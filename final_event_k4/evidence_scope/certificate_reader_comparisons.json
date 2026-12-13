@@ -1,0 +1,4658 @@
+{
+  "source": "798d6df0c1a4f7ebca213e18a4fb83dad6725f446e5a8461f94e4ad481ee369a",
+  "models": {
+    "qwen": {
+      "changed_reply_sha": "f5be0d5be536b346eee4ab7df286215af0a6fed3d5c67504f2df924d1f0d4d69",
+      "groups": {
+        "all": {
+          "n": 186,
+          "gained": 18,
+          "lost": 3,
+          "delta": 0.08064516129032258,
+          "interval": [
+            0.03763440860215054,
+            0.12903225806451613
+          ],
+          "extra_reads": 13,
+          "transitions": [
+            {
+              "old_skip": false,
+              "new_skip": false,
+              "n": 140
+            },
+            {
+              "old_skip": false,
+              "new_skip": true,
+              "n": 13
+            },
+            {
+              "old_skip": true,
+              "new_skip": false,
+              "n": 26
+            },
+            {
+              "old_skip": true,
+              "new_skip": true,
+              "n": 7
+            }
+          ]
+        },
+        "probability": {
+          "n": 15,
+          "gained": 1,
+          "lost": 0,
+          "delta": 0.06666666666666667,
+          "interval": [
+            0.0,
+            0.2
+          ],
+          "extra_reads": 1,
+          "transitions": [
+            {
+              "old_skip": false,
+              "new_skip": false,
+              "n": 14
+            },
+            {
+              "old_skip": true,
+              "new_skip": false,
+              "n": 1
+            }
+          ]
+        }
+      },
+      "rows": {
+        "DML20-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "PGKB4-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "4LNPN-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "UCOGP-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "PVAJ8-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "UZIQS-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "NI15V-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "QLWQ4-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "NJZR7-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "FP5MM-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "LK3BW-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "MZ3I3-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "DPCGS-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "Y2LH1-5": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "OTIA2-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "7EBTI-3": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "U0ACD-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "W70PA-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "SAJ4D-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DLIAR-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "TKOYQ-4": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9M5UE-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2HEUO-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "KKGJ8-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PT0L3-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LOH86-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RJN35-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "4KYZH-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "C46TD-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "892RS-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RGHXS-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "EW3VV-5": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "V25IB-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "V1PRP-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ALXUC-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "5GP8M-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PFTHZ-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ORD96-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ELFEW-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AWN1C-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PTPJL-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "U2AO1-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "N39RU-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "30PG2-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WT405-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AM13K-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9YOI8-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "8V9IX-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "G5IHT-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "1BGZ0-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QVBTC-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QNHM7-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "NB42S-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RS6EK-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0BH84-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "72VBG-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GA7SB-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9WE7L-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "Q5MDU-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "4UYGY-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DJMZC-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WHRBU-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "08QQS-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "8I352-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GXVX8-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DDUXF-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DVT6L-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "S1UFD-5": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0CGMQ-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "X7J7H-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "491X2-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9O889-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GYRQH-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "V0WK7-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "330ZE-3": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AZFKK-9": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2C2AI-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "OJ4IE-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "6AGSX-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GPUFH-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "YMT5U-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "S8X4A-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ZAJAJ-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "BOXK1-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "A5CRZ-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "YB7MW-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LGJAR-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "A9YQJ-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "JOHZ0-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WX711-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AXKNF-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0NJ26-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "G5ZOK-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "KNN3G-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0GH5O-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "CH8XJ-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WZA37-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2GGH3-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QHM66-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "D0Q6H-9": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "USM36-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LGPWK-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "JXS3A-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2QXXW-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "Y5P4Q-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "NVGDG-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "BZMLV-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "R5MFX-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "XXDHJ-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "K197X-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "1X765-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "974PN-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "KKP3R-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "ZG8KO-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "T5E2T-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "C69Y1-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "OA9W5-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "G3A0B-9": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "642HE-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "32MUM-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "GJNI4-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "WSLMS-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OE243-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "88Z3M-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "JIR5V-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "US6P9-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TC3BF-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "TVJ0L-2": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "13XM4-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "R5IQ5-4": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "9SP9P-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "370X8-4": {
+          "delta": -1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "7UPGT-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "85ABO-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "C4OY0-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OEIR9-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "Y89SO-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TVBN3-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "8WQOP-9": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "03D66-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "AMT7R-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "XJFMW-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "0IJ8T-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "NOGF3-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "FPJ9D-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "HONL7-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OOEME-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "BMYMI-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "F0N38-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "URWX9-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "BZ5N5-6": {
+          "delta": -1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "RFMRB-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "EO6XX-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "DKV1Z-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "G8YWY-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "O3HAK-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "COPFE-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "1WAOU-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "ZCH1J-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "N5PLR-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TS2TD-9": {
+          "delta": -1,
+          "versus_replay": -1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "44T8B-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "98KNP-7": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "T82IE-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "S7RXC-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "K34BE-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "5N7DP-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "WMZME-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "D2ORL-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "MVTAL-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "FKGY7-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "DQTAY-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "MTEOU-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OOE32-8": {
+          "delta": 0,
+          "versus_replay": 1,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "A4VK8-8": {
+          "delta": 0,
+          "versus_replay": 1,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "8TDNF-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "X8I9J-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "FJM2Y-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "Q2GBA-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "SUKBV-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "L1BNN-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "0HD0T-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "USXHZ-6": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "K8OB6-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "S591U-8": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "implicit_next"
+        },
+        "MNJWH-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        }
+      }
+    },
+    "dasheng": {
+      "changed_reply_sha": "7c777694c3df2e778bda5270dbb3ce0554b50dbfed9ea002384bee06921550f7",
+      "groups": {
+        "all": {
+          "n": 186,
+          "gained": 17,
+          "lost": 2,
+          "delta": 0.08064516129032258,
+          "interval": [
+            0.03763440860215054,
+            0.12903225806451613
+          ],
+          "extra_reads": 13,
+          "transitions": [
+            {
+              "old_skip": false,
+              "new_skip": false,
+              "n": 140
+            },
+            {
+              "old_skip": false,
+              "new_skip": true,
+              "n": 13
+            },
+            {
+              "old_skip": true,
+              "new_skip": false,
+              "n": 26
+            },
+            {
+              "old_skip": true,
+              "new_skip": true,
+              "n": 7
+            }
+          ]
+        },
+        "probability": {
+          "n": 15,
+          "gained": 1,
+          "lost": 0,
+          "delta": 0.06666666666666667,
+          "interval": [
+            0.0,
+            0.2
+          ],
+          "extra_reads": 1,
+          "transitions": [
+            {
+              "old_skip": false,
+              "new_skip": false,
+              "n": 14
+            },
+            {
+              "old_skip": true,
+              "new_skip": false,
+              "n": 1
+            }
+          ]
+        }
+      },
+      "rows": {
+        "DML20-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "PGKB4-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "4LNPN-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "UCOGP-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "PVAJ8-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "UZIQS-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "NI15V-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "QLWQ4-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "NJZR7-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "FP5MM-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "LK3BW-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "MZ3I3-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "DPCGS-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "Y2LH1-5": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "OTIA2-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "7EBTI-3": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "U0ACD-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "W70PA-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "SAJ4D-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DLIAR-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "TKOYQ-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9M5UE-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2HEUO-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "KKGJ8-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PT0L3-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LOH86-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RJN35-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "4KYZH-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "C46TD-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "892RS-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RGHXS-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "EW3VV-5": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "V25IB-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "V1PRP-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ALXUC-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "5GP8M-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PFTHZ-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ORD96-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ELFEW-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AWN1C-4": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PTPJL-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "U2AO1-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "N39RU-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "30PG2-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WT405-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AM13K-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9YOI8-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "8V9IX-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "G5IHT-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "1BGZ0-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QVBTC-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QNHM7-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "NB42S-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RS6EK-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0BH84-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "72VBG-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GA7SB-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9WE7L-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "Q5MDU-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "4UYGY-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DJMZC-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WHRBU-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "08QQS-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "8I352-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GXVX8-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DDUXF-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DVT6L-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "S1UFD-5": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0CGMQ-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "X7J7H-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "491X2-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9O889-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GYRQH-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "V0WK7-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "330ZE-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AZFKK-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2C2AI-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "OJ4IE-8": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "6AGSX-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GPUFH-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "YMT5U-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "S8X4A-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ZAJAJ-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "BOXK1-6": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "A5CRZ-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "YB7MW-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LGJAR-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "A9YQJ-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "JOHZ0-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WX711-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AXKNF-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0NJ26-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "G5ZOK-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "KNN3G-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0GH5O-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "CH8XJ-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WZA37-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2GGH3-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QHM66-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "D0Q6H-9": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "USM36-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LGPWK-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "JXS3A-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2QXXW-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "Y5P4Q-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "NVGDG-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "BZMLV-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "R5MFX-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "XXDHJ-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "K197X-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "1X765-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "974PN-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "KKP3R-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "ZG8KO-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "T5E2T-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "C69Y1-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "OA9W5-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "G3A0B-9": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "642HE-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "32MUM-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "GJNI4-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "WSLMS-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OE243-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "88Z3M-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "JIR5V-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "US6P9-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TC3BF-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "TVJ0L-2": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "13XM4-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "R5IQ5-4": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "9SP9P-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "370X8-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "7UPGT-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "85ABO-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "C4OY0-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OEIR9-3": {
+          "delta": -1,
+          "versus_replay": -1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "Y89SO-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TVBN3-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "8WQOP-9": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "03D66-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "AMT7R-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "XJFMW-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "0IJ8T-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "NOGF3-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "FPJ9D-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "HONL7-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OOEME-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "BMYMI-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "F0N38-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "URWX9-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "BZ5N5-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "RFMRB-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "EO6XX-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "DKV1Z-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "G8YWY-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "O3HAK-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "COPFE-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "1WAOU-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "ZCH1J-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "N5PLR-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TS2TD-9": {
+          "delta": -1,
+          "versus_replay": -1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "44T8B-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "98KNP-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "T82IE-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "S7RXC-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "K34BE-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "5N7DP-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "WMZME-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "D2ORL-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "MVTAL-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "FKGY7-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "DQTAY-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "MTEOU-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OOE32-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "A4VK8-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "8TDNF-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "X8I9J-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "FJM2Y-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "Q2GBA-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "SUKBV-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "L1BNN-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "0HD0T-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "USXHZ-6": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "K8OB6-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "S591U-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "implicit_next"
+        },
+        "MNJWH-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        }
+      }
+    },
+    "voxtral": {
+      "changed_reply_sha": "04053671c77210c7a2dd19067db66628f2f7129a3ac81f99ee365029f4e629fb",
+      "groups": {
+        "all": {
+          "n": 186,
+          "gained": 14,
+          "lost": 2,
+          "delta": 0.06451612903225806,
+          "interval": [
+            0.026881720430107527,
+            0.10752688172043011
+          ],
+          "extra_reads": 13,
+          "transitions": [
+            {
+              "old_skip": false,
+              "new_skip": false,
+              "n": 140
+            },
+            {
+              "old_skip": false,
+              "new_skip": true,
+              "n": 13
+            },
+            {
+              "old_skip": true,
+              "new_skip": false,
+              "n": 26
+            },
+            {
+              "old_skip": true,
+              "new_skip": true,
+              "n": 7
+            }
+          ]
+        },
+        "probability": {
+          "n": 15,
+          "gained": 1,
+          "lost": 0,
+          "delta": 0.06666666666666667,
+          "interval": [
+            0.0,
+            0.2
+          ],
+          "extra_reads": 1,
+          "transitions": [
+            {
+              "old_skip": false,
+              "new_skip": false,
+              "n": 14
+            },
+            {
+              "old_skip": true,
+              "new_skip": false,
+              "n": 1
+            }
+          ]
+        }
+      },
+      "rows": {
+        "DML20-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "PGKB4-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "4LNPN-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "UCOGP-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "PVAJ8-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "UZIQS-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "NI15V-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "QLWQ4-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "NJZR7-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "FP5MM-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "LK3BW-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "MZ3I3-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "DPCGS-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "Y2LH1-5": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "OTIA2-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "probability"
+        },
+        "7EBTI-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "U0ACD-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "W70PA-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "SAJ4D-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DLIAR-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "TKOYQ-4": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9M5UE-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2HEUO-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "KKGJ8-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PT0L3-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LOH86-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RJN35-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "4KYZH-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "C46TD-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "892RS-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RGHXS-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "EW3VV-5": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "V25IB-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "V1PRP-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ALXUC-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "5GP8M-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PFTHZ-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ORD96-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ELFEW-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AWN1C-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "PTPJL-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "U2AO1-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "N39RU-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "30PG2-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WT405-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AM13K-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9YOI8-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "8V9IX-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "G5IHT-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "1BGZ0-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QVBTC-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QNHM7-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "NB42S-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "RS6EK-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0BH84-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "72VBG-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GA7SB-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9WE7L-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "Q5MDU-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "4UYGY-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DJMZC-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WHRBU-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "08QQS-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "8I352-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GXVX8-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DDUXF-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "DVT6L-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "S1UFD-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0CGMQ-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "X7J7H-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "491X2-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "9O889-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GYRQH-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "V0WK7-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "330ZE-3": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AZFKK-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2C2AI-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "OJ4IE-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "6AGSX-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "GPUFH-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "YMT5U-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "S8X4A-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "ZAJAJ-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "BOXK1-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "A5CRZ-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "YB7MW-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LGJAR-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "A9YQJ-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "JOHZ0-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WX711-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "AXKNF-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0NJ26-7": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "G5ZOK-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "KNN3G-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "0GH5O-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "CH8XJ-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "WZA37-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2GGH3-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "QHM66-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "D0Q6H-9": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "qualified_sound"
+        },
+        "USM36-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "LGPWK-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "JXS3A-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "2QXXW-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "Y5P4Q-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "NVGDG-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "BZMLV-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "R5MFX-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "XXDHJ-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "qualified_sound"
+        },
+        "K197X-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "1X765-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "974PN-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "KKP3R-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "ZG8KO-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "T5E2T-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "C69Y1-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "OA9W5-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "G3A0B-9": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "642HE-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "32MUM-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "GJNI4-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "WSLMS-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OE243-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "88Z3M-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "JIR5V-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "US6P9-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TC3BF-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "TVJ0L-2": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "13XM4-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "R5IQ5-4": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "9SP9P-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "370X8-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "7UPGT-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "85ABO-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "C4OY0-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OEIR9-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "Y89SO-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TVBN3-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "8WQOP-9": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "03D66-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "AMT7R-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "XJFMW-4": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "0IJ8T-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "NOGF3-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "FPJ9D-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "HONL7-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OOEME-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "BMYMI-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "F0N38-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "URWX9-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "BZ5N5-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "RFMRB-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "EO6XX-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "DKV1Z-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "G8YWY-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "O3HAK-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "COPFE-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "1WAOU-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "ZCH1J-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "N5PLR-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "TS2TD-9": {
+          "delta": -1,
+          "versus_replay": -1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "44T8B-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "98KNP-7": {
+          "delta": 1,
+          "versus_replay": 1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "T82IE-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "S7RXC-6": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "K34BE-3": {
+          "delta": -1,
+          "versus_replay": -1,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "5N7DP-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "WMZME-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "D2ORL-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "MVTAL-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "FKGY7-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "DQTAY-2": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "MTEOU-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "OOE32-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "A4VK8-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": true,
+          "new_skip": true,
+          "stratum": "other_sound"
+        },
+        "8TDNF-7": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "other_sound"
+        },
+        "X8I9J-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "FJM2Y-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "Q2GBA-9": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "SUKBV-5": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "L1BNN-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "0HD0T-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "USXHZ-6": {
+          "delta": 1,
+          "versus_replay": 0,
+          "change_reads": 1,
+          "old_skip": true,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "K8OB6-3": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        },
+        "S591U-8": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": -1,
+          "old_skip": false,
+          "new_skip": true,
+          "stratum": "implicit_next"
+        },
+        "MNJWH-1": {
+          "delta": 0,
+          "versus_replay": 0,
+          "change_reads": 0,
+          "old_skip": false,
+          "new_skip": false,
+          "stratum": "implicit_next"
+        }
+      }
+    }
+  }
+}

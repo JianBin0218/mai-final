@@ -1,0 +1,43 @@
+{
+  "cohort": "random",
+  "model": "dasheng",
+  "base": "cce82a65549946f5c91a15239f23a814398768ab7daa38873c2737d0089004c9",
+  "rules": "1a6fb7c3e359c24e1a5636e472261a1ee4949377a3ebe5cf9cb20f9d0596d8bf",
+  "stamp": "78ccc3143d54a6aecb5763e6994bf986cc2acce992455d533af1954c36f6e01b",
+  "groups": {
+    "all": {
+      "turns": 712,
+      "recordings": 144,
+      "bare_model": 689,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.9662560626102292,
+      "ci": [
+        0.9465826168430336,
+        0.9830388833774252
+      ]
+    },
+    "wh": {
+      "turns": 256,
+      "recordings": 115,
+      "bare_model": 237,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.918695652173913,
+      "ci": [
+        0.8723188405797101,
+        0.9578260869565218
+      ]
+    },
+    "wh_auditory_words": {
+      "turns": 1,
+      "recordings": 1,
+      "bare_model": 1,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 1,
+      "ci": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "note": "Bare English yes/no plus optional terminal punctuation. WH is a wording subgroup; an auditory word does not assure audio-only answerability. Human authors could see the video. A recorded model answer was generated with the project prompt. Counts describe response form, not acoustic truth or a causal mediator."
+}

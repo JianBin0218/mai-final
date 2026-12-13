@@ -1,0 +1,343 @@
+{
+  "inputs": {
+    "qwen": {
+      "sessions": "40ff493042e9d2d561bf137a61737b3071e1c9bd6770b23b219b23db5066754d",
+      "endpoints": "86bb713f52a67c81c63885f0eb45a8c5b37d42c8d337e3d66a8a0222ee7e719d",
+      "control": "498f8b5c9922c7126c5d455470478e6aedbd52a5ecd207265db124f631b0029a"
+    },
+    "dasheng": {
+      "sessions": "da4c3357221fabff196c7098d21b5fc23aeee0518a0135c8ec3bcceb36dfe0aa",
+      "endpoints": "e650494df2aeaa23ff1eeaba5b9e57776014fd88bc85689a34f34632995bc4db",
+      "control": "3b2d6d4eb8ce55e690805cb30a894f2b1cf9d005c807e0327f38df8f56b20546"
+    },
+    "voxtral": {
+      "sessions": "b57caa4e337620ee2b6f23b6266b9575c54e6d431b870c2b56a4d9de699cf04d",
+      "endpoints": "40d95e633da418556b5ac6a5142d7e4fa0c323f12d7397f91d74a4418a845b84",
+      "control": "361bcfd52c3de945c4b76d1c081577a2692b3d144972db47178447dedf04e308"
+    }
+  },
+  "rows": [
+    {
+      "model": "qwen",
+      "direct_binary": {
+        "arm": "listen",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "polarity",
+        "n": 124,
+        "total": 72,
+        "mean": 0.5806451612903226,
+        "delta": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "route_binary": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "polarity",
+        "n": 124,
+        "total": 60,
+        "mean": 0.4838709677419355,
+        "delta": -0.0967741935483871,
+        "lo": -0.16129032258064516,
+        "hi": -0.04032258064516129
+      },
+      "route_reads": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "read",
+        "n": 186,
+        "total": 153,
+        "mean": 0.8225806451612904,
+        "delta": -0.1774193548387097,
+        "lo": -0.23118279569892472,
+        "hi": -0.12365591397849462
+      },
+      "route_ms": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "ms",
+        "n": 186,
+        "total": 165057.02283,
+        "mean": 887.403348548387,
+        "delta": -29.143209956989256,
+        "lo": -77.07707610120967,
+        "hi": 14.443666157392448
+      },
+      "filters": {
+        "observed": {
+          "reads": 153,
+          "reuses": 33,
+          "full_gains": 4,
+          "full_losses": 13,
+          "meaning_binary_n": 124,
+          "binary_gains": 3,
+          "binary_losses": 15,
+          "full_delta": -0.04838709677419355,
+          "full_delta_interval": [
+            -0.0913978494623656,
+            -0.010752688172043012
+          ],
+          "binary_delta_interval": [
+            -0.16129032258064516,
+            -0.04032258064516129
+          ]
+        },
+        "eligible_only": {
+          "reads": 175,
+          "reuses": 11,
+          "full_gains": 3,
+          "full_losses": 3,
+          "meaning_binary_n": 124,
+          "binary_gains": 2,
+          "binary_losses": 3,
+          "full_delta": 0.0,
+          "full_delta_interval": [
+            -0.026881720430107527,
+            0.026881720430107527
+          ],
+          "binary_delta_interval": [
+            -0.04032258064516129,
+            0.024193548387096774
+          ]
+        },
+        "primary_citation_only": {
+          "reads": 176,
+          "reuses": 10,
+          "full_gains": 3,
+          "full_losses": 3,
+          "meaning_binary_n": 124,
+          "binary_gains": 2,
+          "binary_losses": 3,
+          "full_delta": 0.0,
+          "full_delta_interval": [
+            -0.026881720430107527,
+            0.026881720430107527
+          ],
+          "binary_delta_interval": [
+            -0.04032258064516129,
+            0.024193548387096774
+          ]
+        }
+      }
+    },
+    {
+      "model": "dasheng",
+      "direct_binary": {
+        "arm": "listen",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "polarity",
+        "n": 124,
+        "total": 98,
+        "mean": 0.7903225806451613,
+        "delta": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "route_binary": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "polarity",
+        "n": 124,
+        "total": 82,
+        "mean": 0.6612903225806451,
+        "delta": -0.12903225806451613,
+        "lo": -0.1935483870967742,
+        "hi": -0.07258064516129033
+      },
+      "route_reads": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "read",
+        "n": 186,
+        "total": 153,
+        "mean": 0.8225806451612904,
+        "delta": -0.1774193548387097,
+        "lo": -0.23118279569892472,
+        "hi": -0.12365591397849462
+      },
+      "route_ms": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "ms",
+        "n": 186,
+        "total": 81905.08873699994,
+        "mean": 440.34993944623653,
+        "delta": 25.90950619892473,
+        "lo": 6.510954012500003,
+        "hi": 43.437610352419355
+      },
+      "filters": {
+        "observed": {
+          "reads": 153,
+          "reuses": 33,
+          "full_gains": 0,
+          "full_losses": 15,
+          "meaning_binary_n": 124,
+          "binary_gains": 0,
+          "binary_losses": 16,
+          "full_delta": -0.08064516129032258,
+          "full_delta_interval": [
+            -0.12365591397849462,
+            -0.043010752688172046
+          ],
+          "binary_delta_interval": [
+            -0.1935483870967742,
+            -0.07258064516129033
+          ]
+        },
+        "eligible_only": {
+          "reads": 175,
+          "reuses": 11,
+          "full_gains": 0,
+          "full_losses": 4,
+          "meaning_binary_n": 124,
+          "binary_gains": 0,
+          "binary_losses": 5,
+          "full_delta": -0.021505376344086023,
+          "full_delta_interval": [
+            -0.043010752688172046,
+            -0.005376344086021506
+          ],
+          "binary_delta_interval": [
+            -0.08064516129032258,
+            -0.008064516129032258
+          ]
+        },
+        "primary_citation_only": {
+          "reads": 176,
+          "reuses": 10,
+          "full_gains": 0,
+          "full_losses": 4,
+          "meaning_binary_n": 124,
+          "binary_gains": 0,
+          "binary_losses": 5,
+          "full_delta": -0.021505376344086023,
+          "full_delta_interval": [
+            -0.043010752688172046,
+            -0.005376344086021506
+          ],
+          "binary_delta_interval": [
+            -0.08064516129032258,
+            -0.008064516129032258
+          ]
+        }
+      }
+    },
+    {
+      "model": "voxtral",
+      "direct_binary": {
+        "arm": "listen",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "polarity",
+        "n": 124,
+        "total": 89,
+        "mean": 0.717741935483871,
+        "delta": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "route_binary": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "polarity",
+        "n": 124,
+        "total": 77,
+        "mean": 0.6209677419354839,
+        "delta": -0.0967741935483871,
+        "lo": -0.1532258064516129,
+        "hi": -0.04838709677419355
+      },
+      "route_reads": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "read",
+        "n": 186,
+        "total": 153,
+        "mean": 0.8225806451612904,
+        "delta": -0.1774193548387097,
+        "lo": -0.23118279569892472,
+        "hi": -0.12365591397849462
+      },
+      "route_ms": {
+        "arm": "fact",
+        "seed": "17",
+        "scope": "acoustic",
+        "metric": "ms",
+        "n": 186,
+        "total": 148775.47697500003,
+        "mean": 799.8681557795699,
+        "delta": -37.693891688172044,
+        "lo": -86.91180469771504,
+        "hi": 6.610705995967734
+      },
+      "filters": {
+        "observed": {
+          "reads": 153,
+          "reuses": 33,
+          "full_gains": 0,
+          "full_losses": 11,
+          "meaning_binary_n": 124,
+          "binary_gains": 0,
+          "binary_losses": 12,
+          "full_delta": -0.05913978494623656,
+          "full_delta_interval": [
+            -0.0967741935483871,
+            -0.026881720430107527
+          ],
+          "binary_delta_interval": [
+            -0.1532258064516129,
+            -0.04838709677419355
+          ]
+        },
+        "eligible_only": {
+          "reads": 175,
+          "reuses": 11,
+          "full_gains": 0,
+          "full_losses": 4,
+          "meaning_binary_n": 124,
+          "binary_gains": 0,
+          "binary_losses": 5,
+          "full_delta": -0.021505376344086023,
+          "full_delta_interval": [
+            -0.043010752688172046,
+            -0.005376344086021506
+          ],
+          "binary_delta_interval": [
+            -0.08064516129032258,
+            -0.008064516129032258
+          ]
+        },
+        "primary_citation_only": {
+          "reads": 176,
+          "reuses": 10,
+          "full_gains": 0,
+          "full_losses": 4,
+          "meaning_binary_n": 124,
+          "binary_gains": 0,
+          "binary_losses": 5,
+          "full_delta": -0.021505376344086023,
+          "full_delta_interval": [
+            -0.043010752688172046,
+            -0.005376344086021506
+          ],
+          "binary_delta_interval": [
+            -0.08064516129032258,
+            -0.008064516129032258
+          ]
+        }
+      }
+    }
+  ],
+  "sampling": "All 186 acoustic follow-ups in the four-stratum deployment evaluation. Three models evaluated on the same sources; the evidence policy has no writer-seed dependence."
+}

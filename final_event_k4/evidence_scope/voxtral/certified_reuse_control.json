@@ -1,0 +1,62 @@
+{
+  "changes_sha": "04053671c77210c7a2dd19067db66628f2f7129a3ac81f99ee365029f4e629fb",
+  "proofs_sha": "4ddb4f2bbec72a02b18d7b8801349f2b0d6aca6c612f7142dfdf2471a51b1c17",
+  "n": 186,
+  "summary": {
+    "observed": {
+      "reads": 153,
+      "reuses": 33,
+      "full_gains": 0,
+      "full_losses": 11,
+      "meaning_binary_n": 124,
+      "binary_gains": 0,
+      "binary_losses": 12,
+      "full_delta": -0.05913978494623656,
+      "full_delta_interval": [
+        -0.0967741935483871,
+        -0.026881720430107527
+      ],
+      "binary_delta_interval": [
+        -0.1532258064516129,
+        -0.04838709677419355
+      ]
+    },
+    "eligible_only": {
+      "reads": 175,
+      "reuses": 11,
+      "full_gains": 0,
+      "full_losses": 4,
+      "meaning_binary_n": 124,
+      "binary_gains": 0,
+      "binary_losses": 5,
+      "full_delta": -0.021505376344086023,
+      "full_delta_interval": [
+        -0.043010752688172046,
+        -0.005376344086021506
+      ],
+      "binary_delta_interval": [
+        -0.08064516129032258,
+        -0.008064516129032258
+      ]
+    },
+    "primary_citation_only": {
+      "reads": 176,
+      "reuses": 10,
+      "full_gains": 0,
+      "full_losses": 4,
+      "meaning_binary_n": 124,
+      "binary_gains": 0,
+      "binary_losses": 5,
+      "full_delta": -0.021505376344086023,
+      "full_delta_interval": [
+        -0.043010752688172046,
+        -0.005376344086021506
+      ],
+      "binary_delta_interval": [
+        -0.08064516129032258,
+        -0.008064516129032258
+      ]
+    }
+  },
+  "note": "Diagnostic on matched final turns with human prefixes. Retain the actual returned cache answer only when the filter passes; substitute its paired direct replay otherwise. The two filtered policies use test annotations. The citation filter requires inclusion of the recorded primary proof, and may reject an alternative valid proof. Latency of an implementable gate is not estimated."
+}

@@ -1,0 +1,76 @@
+{
+  "cohort": "reusable",
+  "model": "qwen",
+  "base": "02faec647fb8247eb813ba26ed5442d19662a79f5d2ba47736bca03e64a51ad6",
+  "rules": "1a6fb7c3e359c24e1a5636e472261a1ee4949377a3ebe5cf9cb20f9d0596d8bf",
+  "stamp": "78ccc3143d54a6aecb5763e6994bf986cc2acce992455d533af1954c36f6e01b",
+  "groups": {
+    "all": {
+      "turns": 165,
+      "recordings": 25,
+      "bare_model": 34,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.2250952380952381,
+      "ci": [
+        0.11318214285714287,
+        0.3431829365079364
+      ]
+    },
+    "wh": {
+      "turns": 62,
+      "recordings": 20,
+      "bare_model": 6,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.15333333333333332,
+      "ci": [
+        0.04,
+        0.2783333333333333
+      ]
+    },
+    "human_proof": {
+      "turns": 28,
+      "recordings": 25,
+      "bare_model": 9,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.34,
+      "ci": [
+        0.16,
+        0.52
+      ]
+    },
+    "human_proof/missing": {
+      "turns": 20,
+      "recordings": 18,
+      "bare_model": 7,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.3611111111111111,
+      "ci": [
+        0.16666666666666666,
+        0.5833333333333334
+      ]
+    },
+    "human_proof/supported": {
+      "turns": 6,
+      "recordings": 6,
+      "bare_model": 2,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0.3333333333333333,
+      "ci": [
+        0.16666666666666666,
+        0.6666666666666666
+      ]
+    },
+    "human_proof/unresolved": {
+      "turns": 2,
+      "recordings": 1,
+      "bare_model": 0,
+      "bare_human": 0,
+      "equal_recording_weight_delta": 0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "note": "Bare English yes/no plus optional terminal punctuation. WH is a wording subgroup; an auditory word does not assure audio-only answerability. Human authors could see the video. A recorded model answer was generated with the project prompt. Counts describe response form, not acoustic truth or a causal mediator."
+}

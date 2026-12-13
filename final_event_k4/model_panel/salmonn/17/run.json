@@ -1,0 +1,28 @@
+{
+  "revision": "ed583f2c565c1110b3bf5772ed42d6744f3cc443",
+  "seed": 17,
+  "k": 4,
+  "protocol_sha256": "9d0bb33670fd565b5edb3af94953d8937a9a42c3ad34931a08bca7be89d7b8d3",
+  "clips_sha256": "c17647e84f420361c5c1d420b92b6007a6f3d4a529aee0f040277393f96bea9d",
+  "schedule_sha256": "bf22011a0d56e0b9b3a3be4ce70747d00624c37e94ecc5a04fac28e507dda0d4",
+  "verified_waveforms": 880,
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "physical_gpu": "5",
+  "native_full_logit_error": 0.015625,
+  "width": 4096,
+  "trainable_parameters": 24576,
+  "training": {
+    "steps": 384,
+    "loss_by_48": [
+      1.073783593873183,
+      0.8211251087486744,
+      0.762955954298377,
+      0.7915019858628511,
+      0.7923506622513136,
+      0.7693570523212353,
+      0.7257361623148123,
+      0.7090430073440075
+    ],
+    "checkpoint_sha256": "0438c84091425201518334cd54c68b07f78c173aa86749294db0010a19833ed4"
+  }
+}

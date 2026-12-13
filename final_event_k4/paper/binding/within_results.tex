@@ -1,0 +1,45 @@
+\paragraph{Two decisions change together.}
+On ESC, Qwen makes the joint transition in 2,522 of 3,072 trials with the transplant and 4 with the sham (Fig.~\ref{fig:binding}). The gap is 82.0 pp [77.6, 86.0]. Even requiring success under \emph{both} option orders leaves 79.4 pp. The difference is 83.6 pp for transitions from no to yes and 80.3 pp for yes to no. Both directions contribute. The donor provides no new acoustic evidence for either alternative.
+
+\input{second_model}
+
+\paragraph{A different test of discrimination.}
+In Table~\ref{tab:behavior} one question stays fixed across two recordings. Here the recording stays fixed across two questions. Qwen answers both of the latter correctly on just 0.7\% of ESC trials with the intact memory, compared with 57.6\% with full audio. Its single-question accuracy changes from 49.9\% to 50.0\% under transplant. For MiDashengLM, both-correct rates are 1.8\% with memory and 91.4\% with audio. Its single-question memory accuracy moves from 50.0\% to 50.2\%. Aggregate accuracy misses the coordinated reversals.
+
+Full audio exceeds chance on individual questions for both models and domains. On ESC it scores 78.1\% and 95.2\%, and on Urban 63.4\% and 75.1\%, with the smallest lower bound at 61.5\%. The paired gains in both-correct rate over memory are 57.0 and 89.6 pp on ESC and 26.9 and 50.6 pp on Urban. The smallest lower bound is 23.1 pp.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llrrrrr}\toprule
+& &\multicolumn{3}{c}{Accuracy} &\multicolumn{2}{c}{Flips}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+Set & Model & Audio & Intact & Edit & Edit & Sham\\\midrule
+\tablerows{identity_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{Direct choice between sound names.} One question offers the two sound names as options. We score both orders. Flips (\%) count changes in the selected event relative to the intact state.}
+\label{tab:identity}
+\end{table}
+
+\paragraph{Offering both names.}
+We ask which of the two candidates is audible in a single forced choice (Table~\ref{tab:identity}). This removes the yes/no response vocabulary. With full audio, Qwen identifies the source on 89.3\% of ESC trials. With intact memory the score is 50.3\%. An edit can change the option selected even in this format. A change of letter alone does not establish recovery of the correct event.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{llrrrrr}\toprule
+& & \multicolumn{2}{c}{Movement} & \multicolumn{3}{c}{Rank accuracy (\%)}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Set & Model & $C$ & $D$ & Intact & Edit & Audio\\\midrule
+\tablerows{margins_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{Does removing a common shift suffice?} Movement is the mean absolute change in each logit component. Rank accuracy gives credit when the present source receives the higher margin across two yes/no questions. Ties receive half credit.}
+\label{tab:margins}
+\end{table}
+
+\paragraph{Could a shared offset hide the correct ranking?}
+After seeing Qwen's decision outcomes we added an exploratory analysis. Let $m_0,m_1$ be the logit of yes minus the logit of no for the two questions, averaged over option orders. Decompose them as
+\begin{equation}
+ C=(m_0+m_1)/2,\qquad D=(m_0-m_1)/2.
+\end{equation}
+A shift in $C$ affects both margins equally. Only $D$ determines which candidate ranks higher. Across all ESC trials the Qwen edit moves $C$ by 8.92 logits on average in absolute value and $D$ by 0.47 (Table~\ref{tab:margins}). Comparing the margins directly cancels any common offset. Accuracy with intact memory is still 50.5\% [49.1, 52.0], compared with 97.3\% [94.9, 99.2] for full audio. This comparison assumes the correct alternative is among two known candidates.
+
+MiDashengLM shows the same separation. The common component moves by 8.31 logits and the contrast by 0.67. Its intact ranking scores 50.3\% [48.8, 52.0], compared with 98.4\% [96.9, 99.6] for full audio. An offset can explain coordinated movement even when the ordering of the alternatives carries little useful information.

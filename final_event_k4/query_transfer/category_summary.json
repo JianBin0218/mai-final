@@ -1,0 +1,25 @@
+{
+  "class_macro": {
+    "targeted_matched": 0.5739772727272727,
+    "targeted_redirect": 0.06843434343434343,
+    "followup_matched": 0.3041901154401154,
+    "followup_redirect": 0.07902958152958153,
+    "blind_base": 0.2717911255411255
+  },
+  "within_stem_strata": {
+    "same training stem": {
+      "gap": 0.7261904761904762,
+      "ci95": [
+        0.5624652777777777,
+        0.8802083333333333
+      ]
+    },
+    "different training stem": {
+      "gap": 0.37666666666666665,
+      "ci95": [
+        0.266025641025641,
+        0.48585560796645694
+      ]
+    }
+  }
+}

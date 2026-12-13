@@ -1,0 +1,694 @@
+{
+  "cohort": "probability",
+  "unit": "One fixed human follow-up per recording. The evidence router has identical actions across readers. Full-answer change versus replay is from the separate Codex changed-answer review.",
+  "n": 144,
+  "first": "4ddb4f2bbec72a02b18d7b8801349f2b0d6aca6c612f7142dfdf2471a51b1c17",
+  "structured": "07154b90c3a156a6adf66045b3575c0761a9e64cf81ee21809cb31c1faad31a6",
+  "outcomes": {
+    "qwen": "f5be0d5be536b346eee4ab7df286215af0a6fed3d5c67504f2df924d1f0d4d69",
+    "dasheng": "7c777694c3df2e778bda5270dbb3ce0554b50dbfed9ea002384bee06921550f7",
+    "voxtral": "04053671c77210c7a2dd19067db66628f2f7129a3ac81f99ee365029f4e629fb"
+  },
+  "published_sha": null,
+  "joint_labels": [
+    {
+      "first": "AUDIO/DETAIL",
+      "second": "AUDIO/DETAIL",
+      "n": 6
+    },
+    {
+      "first": "AUDIO/NEW",
+      "second": "AUDIO/DETAIL",
+      "n": 6
+    },
+    {
+      "first": "AUDIO/NEW",
+      "second": "AUDIO/NEW",
+      "n": 1
+    },
+    {
+      "first": "AUDIO/NEW",
+      "second": "no_valid_certificate",
+      "n": 1
+    },
+    {
+      "first": "AUDIO/REUSE",
+      "second": "AUDIO/DETAIL",
+      "n": 1
+    },
+    {
+      "first": "OTHER/DETAIL",
+      "second": "OTHER/DETAIL",
+      "n": 3
+    },
+    {
+      "first": "OTHER/DETAIL",
+      "second": "VISUAL/DETAIL",
+      "n": 7
+    },
+    {
+      "first": "VISUAL/DETAIL",
+      "second": "OTHER/DETAIL",
+      "n": 2
+    },
+    {
+      "first": "VISUAL/DETAIL",
+      "second": "VISUAL/DETAIL",
+      "n": 81
+    },
+    {
+      "first": "VISUAL/DETAIL",
+      "second": "VISUAL/NEW",
+      "n": 1
+    },
+    {
+      "first": "VISUAL/DETAIL",
+      "second": "VISUAL/REUSE",
+      "n": 3
+    },
+    {
+      "first": "VISUAL/DETAIL",
+      "second": "no_valid_certificate",
+      "n": 1
+    },
+    {
+      "first": "VISUAL/NEW",
+      "second": "VISUAL/DETAIL",
+      "n": 14
+    },
+    {
+      "first": "VISUAL/NEW",
+      "second": "VISUAL/NEW",
+      "n": 5
+    },
+    {
+      "first": "VISUAL/REUSE",
+      "second": "VISUAL/DETAIL",
+      "n": 8
+    },
+    {
+      "first": "VISUAL/REUSE",
+      "second": "VISUAL/REUSE",
+      "n": 1
+    },
+    {
+      "first": "VISUAL/REUSE",
+      "second": "no_valid_certificate",
+      "n": 1
+    },
+    {
+      "first": "VISUAL/UNCLEAR",
+      "second": "VISUAL/DETAIL",
+      "n": 2
+    }
+  ],
+  "first_audio_n": 15,
+  "second_audio_n": 14,
+  "both_audio_unclear_by_second": [],
+  "groups": {
+    "first/DETAIL": {
+      "qwen": {
+        "n": 6,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.16666666666666666,
+        "stratified_paired_interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 6,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.16666666666666666,
+        "stratified_paired_interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 6,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.16666666666666666,
+        "stratified_paired_interval": [
+          -0.5,
+          0.0
+        ]
+      }
+    },
+    "first/NEW": {
+      "qwen": {
+        "n": 8,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 8,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 8,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "first/REUSE": {
+      "qwen": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "joint/both_need_audio_disagree_topic": {
+      "qwen": {
+        "n": 6,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 6,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 6,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "joint/disagree_evidence_decision": {
+      "qwen": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "joint/no_valid_second_certificate": {
+      "qwen": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "joint/same_domain_and_route": {
+      "qwen": {
+        "n": 7,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.14285714285714285,
+        "stratified_paired_interval": [
+          -0.42857142857142855,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 7,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.14285714285714285,
+        "stratified_paired_interval": [
+          -0.42857142857142855,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 7,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.14285714285714285,
+        "stratified_paired_interval": [
+          -0.42857142857142855,
+          0.0
+        ]
+      }
+    },
+    "exact/REUSE": {
+      "qwen": {
+        "n": 0
+      },
+      "dasheng": {
+        "n": 0
+      },
+      "voxtral": {
+        "n": 0
+      }
+    },
+    "exact/DETAIL": {
+      "qwen": {
+        "n": 6,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.16666666666666666,
+        "stratified_paired_interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 6,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.16666666666666666,
+        "stratified_paired_interval": [
+          -0.5,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 6,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.16666666666666666,
+        "stratified_paired_interval": [
+          -0.5,
+          0.0
+        ]
+      }
+    },
+    "exact/NEW": {
+      "qwen": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 1,
+        "skips": 0,
+        "gained": 0,
+        "lost": 0,
+        "mean_delta": 0.0,
+        "stratified_paired_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "exact/UNCLEAR": {
+      "qwen": {
+        "n": 0
+      },
+      "dasheng": {
+        "n": 0
+      },
+      "voxtral": {
+        "n": 0
+      }
+    },
+    "both_require_new_evidence": {
+      "qwen": {
+        "n": 13,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.07692307692307693,
+        "stratified_paired_interval": [
+          -0.23076923076923078,
+          0.0
+        ]
+      },
+      "dasheng": {
+        "n": 13,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.07692307692307693,
+        "stratified_paired_interval": [
+          -0.23076923076923078,
+          0.0
+        ]
+      },
+      "voxtral": {
+        "n": 13,
+        "skips": 1,
+        "gained": 0,
+        "lost": 1,
+        "mean_delta": -0.07692307692307693,
+        "stratified_paired_interval": [
+          -0.23076923076923078,
+          0.0
+        ]
+      }
+    }
+  },
+  "cases": [
+    {
+      "key": "DML20-1",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "both_need_audio_disagree_topic",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "PGKB4-1",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/NEW",
+      "declared": "NEW",
+      "joint": "same_domain_and_route",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "4LNPN-4",
+      "stratum": "probability",
+      "first": "DETAIL",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "same_domain_and_route",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "UCOGP-7",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "both_need_audio_disagree_topic",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "PVAJ8-5",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "both_need_audio_disagree_topic",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "UZIQS-8",
+      "stratum": "probability",
+      "first": "REUSE",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "disagree_evidence_decision",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "NI15V-8",
+      "stratum": "probability",
+      "first": "DETAIL",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "same_domain_and_route",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "QLWQ4-4",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "both_need_audio_disagree_topic",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "NJZR7-8",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "no_valid_certificate",
+      "declared": "REUSE",
+      "joint": "no_valid_second_certificate",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "FP5MM-5",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "both_need_audio_disagree_topic",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "LK3BW-6",
+      "stratum": "probability",
+      "first": "DETAIL",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "same_domain_and_route",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "MZ3I3-6",
+      "stratum": "probability",
+      "first": "NEW",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "both_need_audio_disagree_topic",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "DPCGS-9",
+      "stratum": "probability",
+      "first": "DETAIL",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "same_domain_and_route",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    },
+    {
+      "key": "Y2LH1-5",
+      "stratum": "probability",
+      "first": "DETAIL",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "same_domain_and_route",
+      "action": "reuse",
+      "full_delta": {
+        "qwen": -1,
+        "dasheng": -1,
+        "voxtral": -1
+      }
+    },
+    {
+      "key": "OTIA2-8",
+      "stratum": "probability",
+      "first": "DETAIL",
+      "second": "AUDIO/DETAIL",
+      "declared": "DETAIL",
+      "joint": "same_domain_and_route",
+      "action": "read",
+      "full_delta": {
+        "qwen": 0,
+        "dasheng": 0,
+        "voxtral": 0
+      }
+    }
+  ]
+}

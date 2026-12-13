@@ -1,0 +1,88 @@
+{
+  "commands": [
+    {
+      "gpu": "0",
+      "model": "qwen",
+      "pid": 1932396,
+      "seconds": 3472.466,
+      "stage": "train",
+      "start_utc": "2026-12-12T13:37:43.841568+00:00",
+      "status": -15,
+      "stop_utc": "2026-12-12T14:35:36.307795+00:00"
+    },
+    {
+      "device": "NVIDIA RTX A6000",
+      "gpu": "0",
+      "model": "qwen",
+      "peak_allocated_mib": 18454,
+      "pid": 2012169,
+      "seconds": 2770.779,
+      "stage": "train",
+      "start_utc": "2026-12-12T14:36:09.579748+00:00",
+      "status": 0,
+      "stop_utc": "2026-12-12T15:22:20.358922+00:00"
+    },
+    {
+      "device": "NVIDIA RTX A6000",
+      "gpu": "0",
+      "model": "dasheng",
+      "peak_allocated_mib": 17876,
+      "pid": 2056589,
+      "seconds": 5439.695,
+      "stage": "train",
+      "start_utc": "2026-12-12T15:22:26.021845+00:00",
+      "status": 0,
+      "stop_utc": "2026-12-12T16:53:05.717169+00:00"
+    },
+    {
+      "device": "NVIDIA RTX A6000",
+      "gpu": "0",
+      "model": "qwen",
+      "peak_allocated_mib": 18454,
+      "pid": 2693701,
+      "seconds": 16250.83,
+      "stage": "evaluate",
+      "start_utc": "2026-12-12T16:53:10.248615+00:00",
+      "status": 0,
+      "stop_utc": "2026-12-12T21:24:01.078512+00:00"
+    },
+    {
+      "device": "NVIDIA RTX 6000 Ada Generation",
+      "gpu": "6",
+      "model": "dasheng",
+      "peak_allocated_mib": 17876,
+      "pid": 259558,
+      "seconds": 29444.998,
+      "stage": "evaluate",
+      "start_utc": "2026-12-12T21:24:07.735367+00:00",
+      "status": 0,
+      "stop_utc": "2026-12-13T05:34:52.733697+00:00"
+    },
+    {
+      "device": "NVIDIA RTX A6000",
+      "gpu": "0",
+      "model": "qwen",
+      "peak_allocated_mib": 18454,
+      "pid": 1400545,
+      "seconds": 1954.527,
+      "stage": "domestic_eval",
+      "start_utc": "2026-12-13T05:35:01.283452+00:00",
+      "status": 0,
+      "stop_utc": "2026-12-13T06:07:35.810903+00:00"
+    },
+    {
+      "device": "NVIDIA RTX A6000",
+      "gpu": "0",
+      "model": "dasheng",
+      "peak_allocated_mib": 17876,
+      "pid": 1460628,
+      "seconds": 1873.437,
+      "stage": "domestic_eval",
+      "start_utc": "2026-12-13T06:07:37.717545+00:00",
+      "status": 0,
+      "stop_utc": "2026-12-13T06:38:51.154484+00:00"
+    }
+  ],
+  "elapsed_gpu_process_hours": 17.00187,
+  "serialized": true
+}

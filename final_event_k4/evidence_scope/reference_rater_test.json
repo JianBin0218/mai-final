@@ -1,0 +1,1661 @@
+{
+  "files": {
+    "final_event_k4/evidence_scope/complete_audit.json": "4ddb4f2bbec72a02b18d7b8801349f2b0d6aca6c612f7142dfdf2471a51b1c17",
+    "final_event_k4/evidence_scope/components_test.json": "2a2bc8f0a8479eec4d8851b23dd894246bfe532c428a02830105fd9e528b07d8",
+    "final_event_k4/evidence_scope/structured_test.json": "e8b6fedfbd14e2564b739623f3367e16fe7def0b5cbb7d67b92b81f8c0aae6c3",
+    "final_event_k4/evidence_scope/sample.json": "a8b833505d2876e493dfeedb85ac9a3cc2c74959e36af40a160dd783b0732328",
+    "final_event_k4/cache/evidence_scope/avsd/CAP.json": "51ea6f98b541ffd0013c906e25749e4cad1ab5173fcfa7853652a3b707113857"
+  },
+  "raters": {
+    "phi": {
+      "coverage": {
+        "manual_reviewed": 432,
+        "codex_anchored": 162,
+        "other_valid": 406,
+        "other_anchored": 154,
+        "jointly_anchored": 131,
+        "same_reference_turn": 105
+      },
+      "correct": {
+        "codex": {
+          "first_exchange": 26,
+          "previous_turn": 59,
+          "first_sound_cue": 109,
+          "last_sound_cue": 98,
+          "qnli_top": 63
+        },
+        "phi": {
+          "first_exchange": 18,
+          "previous_turn": 65,
+          "first_sound_cue": 104,
+          "last_sound_cue": 99,
+          "qnli_top": 68
+        }
+      },
+      "cases": [
+        {
+          "key": "03D66-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "0CGMQ-6",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "0GH5O-8",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "13XM4-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "1BGZ0-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 6
+          }
+        },
+        {
+          "key": "1X765-2",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "2C2AI-9",
+          "codex": 9,
+          "other": 9,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 9,
+            "last_sound_cue": 9,
+            "qnli_top": 9
+          }
+        },
+        {
+          "key": "2GGH3-5",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "2HEUO-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "2QXXW-8",
+          "codex": 1,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "30PG2-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "330ZE-3",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "370X8-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "44T8B-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "4KYZH-2",
+          "codex": 2,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "4LNPN-4",
+          "codex": 1,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 0,
+            "last_sound_cue": 0,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "4UYGY-8",
+          "codex": 8,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 8
+          }
+        },
+        {
+          "key": "5GP8M-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 1,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "5N7DP-8",
+          "codex": 1,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "642HE-9",
+          "codex": 7,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "6AGSX-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "72VBG-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "7EBTI-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "88Z3M-9",
+          "codex": 9,
+          "other": 9,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 9,
+            "last_sound_cue": 9,
+            "qnli_top": 9
+          }
+        },
+        {
+          "key": "8V9IX-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "8WQOP-9",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "974PN-6",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "98KNP-7",
+          "codex": 1,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 6
+          }
+        },
+        {
+          "key": "9M5UE-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "A4VK8-8",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "A9YQJ-5",
+          "codex": 1,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "ALXUC-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "AM13K-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "AMT7R-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "AWN1C-4",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "AXKNF-9",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 2,
+            "last_sound_cue": 6,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "AZFKK-9",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "BMYMI-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "BZ5N5-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 6
+          }
+        },
+        {
+          "key": "C46TD-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 4,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "C4OY0-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "C69Y1-8",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "CH8XJ-3",
+          "codex": 1,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "COPFE-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "D0Q6H-9",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "D2ORL-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "DJMZC-8",
+          "codex": 8,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 8
+          }
+        },
+        {
+          "key": "DKV1Z-9",
+          "codex": 7,
+          "other": 9,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 9,
+            "last_sound_cue": 9,
+            "qnli_top": 9
+          }
+        },
+        {
+          "key": "DLIAR-4",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "DPCGS-9",
+          "codex": 9,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 9,
+            "last_sound_cue": 9,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "DVT6L-3",
+          "codex": 3,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "EO6XX-5",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "EW3VV-5",
+          "codex": 4,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "F0N38-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "FJM2Y-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "FPJ9D-6",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 5,
+            "last_sound_cue": 6,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "G3A0B-9",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "G5IHT-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "G5ZOK-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "GJNI4-8",
+          "codex": 6,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "GPUFH-9",
+          "codex": 8,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 9
+          }
+        },
+        {
+          "key": "GXVX8-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "JIR5V-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "JXS3A-8",
+          "codex": 8,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 8
+          }
+        },
+        {
+          "key": "K197X-8",
+          "codex": 8,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "K34BE-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "K8OB6-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "L1BNN-3",
+          "codex": 1,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 1,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "LGJAR-8",
+          "codex": 3,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 6
+          }
+        },
+        {
+          "key": "LK3BW-6",
+          "codex": 1,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "LOH86-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "MNJWH-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "MTEOU-5",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "MVTAL-2",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "N39RU-7",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 3,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "N5PLR-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "NB42S-4",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "NI15V-8",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "NOGF3-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "NVGDG-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "O3HAK-8",
+          "codex": 5,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "OA9W5-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "OE243-3",
+          "codex": 1,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "OEIR9-3",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "OOE32-8",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "OOEME-3",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "OTIA2-8",
+          "codex": 1,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 0,
+            "last_sound_cue": 0,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "PFTHZ-5",
+          "codex": 3,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "PTPJL-5",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "Q2GBA-9",
+          "codex": 9,
+          "other": 9,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 9,
+            "last_sound_cue": 9,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "Q5MDU-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "QHM66-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "QNHM7-3",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "R5MFX-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "RFMRB-8",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "RGHXS-5",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "RS6EK-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 4,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "S1UFD-5",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "S8X4A-2",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "SAJ4D-7",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "SUKBV-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "T5E2T-2",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "T82IE-2",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 1,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "TC3BF-9",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "TKOYQ-4",
+          "codex": 3,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "TS2TD-9",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 9
+          }
+        },
+        {
+          "key": "TVBN3-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "TVJ0L-2",
+          "codex": 2,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "U0ACD-8",
+          "codex": 7,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "U2AO1-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "URWX9-5",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 2,
+            "last_sound_cue": 5,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "US6P9-5",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "USM36-8",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 1,
+            "last_sound_cue": 2,
+            "qnli_top": 8
+          }
+        },
+        {
+          "key": "USXHZ-6",
+          "codex": 6,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 6
+          }
+        },
+        {
+          "key": "UZIQS-8",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "V1PRP-2",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "V25IB-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "W70PA-4",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 3,
+            "last_sound_cue": 4,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "WHRBU-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "WT405-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 6
+          }
+        },
+        {
+          "key": "WX711-8",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "WZA37-3",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "X8I9J-9",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 7,
+            "last_sound_cue": 9,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "XJFMW-4",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 2,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "XXDHJ-8",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 3,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "Y2LH1-5",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 0,
+            "last_sound_cue": 0,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "Y5P4Q-4",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 4,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "YMT5U-9",
+          "codex": 9,
+          "other": 9,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 3,
+            "last_sound_cue": 9,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "ZAJAJ-8",
+          "codex": 3,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 8
+          }
+        },
+        {
+          "key": "ZCH1J-5",
+          "codex": 3,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "ZG8KO-3",
+          "codex": 1,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 3,
+            "first_sound_cue": 1,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        }
+      ],
+      "paired": [
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_first_sound_cue",
+          "n": 131,
+          "delta": -0.08396946564885496,
+          "lo": -0.1450381679389313,
+          "hi": -0.030534351145038167
+        },
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_previous_turn",
+          "n": 131,
+          "delta": 0.29770992366412213,
+          "lo": 0.21374045801526717,
+          "hi": 0.3816793893129771
+        },
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_qnli_top",
+          "n": 131,
+          "delta": 0.26717557251908397,
+          "lo": 0.16793893129770993,
+          "hi": 0.366412213740458
+        },
+        {
+          "rater": "phi",
+          "comparison": "last_sound_cue_minus_first_sound_cue",
+          "n": 131,
+          "delta": -0.03816793893129771,
+          "lo": -0.09923664122137404,
+          "hi": 0.022900763358778626
+        },
+        {
+          "rater": "phi",
+          "comparison": "last_sound_cue_minus_previous_turn",
+          "n": 131,
+          "delta": 0.2595419847328244,
+          "lo": 0.17557251908396945,
+          "hi": 0.3435114503816794
+        },
+        {
+          "rater": "phi",
+          "comparison": "last_sound_cue_minus_qnli_top",
+          "n": 131,
+          "delta": 0.2366412213740458,
+          "lo": 0.13740458015267176,
+          "hi": 0.33587786259541985
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "files": {
+    "route.json": "a0bfb6329341f3023457104da411284269368f1dc171c09a0562370a81ca5fa6",
+    "packets.json": "43d4a5710ef2f27287b778087ea720a2ae4e04e63c4d7fa0cb156b8aad25c23f",
+    "replies.json": "cd48279a48c67feb20a123edabca9d9791f0ca227f07e6a99284ff6ea17d80fa"
+  },
+  "reviewer": "Post hoc single model review, with route citations and human source replies visible. An observer's inability to answer was not treated as grounds for assuming inability from earlier turns.",
+  "rows": {
+    "5c6d2691473a4710cd8e4739025d8682c8a88455c52b7fbe22f94753b7caf0b3": {
+      "request": "what does he say at the end",
+      "cited": [
+        [
+          "is the person speaking at all",
+          "yes most of the video he is laughing but at the end he says something"
+        ]
+      ],
+      "target": "content",
+      "available": "presence only",
+      "requested_property_present": false,
+      "explanation": "The cited turn says he speaks at the end. It supplies none of the words requested."
+    },
+    "6d84acaf241893ea6603421017bf2af17f7df0056380fa99e11eaf93b871a7c3": {
+      "request": "can you hear what they talk about",
+      "cited": [
+        [
+          "is there any sound heard in the video",
+          "yes a tv and the couple talk back and forth"
+        ]
+      ],
+      "target": "intelligibility/content",
+      "available": "presence only",
+      "requested_property_present": false,
+      "explanation": "Hearing two people talk establishes speech. Whether their words or topic can be understood remains open."
+    },
+    "cba9b20fa559b4dd88291060915d660f59eeacc76928f042e564051aed9c882c": {
+      "request": "what language would you guess it is that they speak",
+      "cited": [
+        [
+          "what are the two boys each doing",
+          "the boy with the mug just watches the boy at the desk the boy at the desk pickes up what looks like dishes and a camera from the desk he speaks to the other boy in a foreign language"
+        ]
+      ],
+      "target": "language identity",
+      "available": "unspecified property",
+      "requested_property_present": false,
+      "explanation": "A foreign language is not an identification or guess of the language. The original observer separately declines to guess."
+    }
+  }
+}

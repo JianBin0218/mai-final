@@ -1,0 +1,1551 @@
+{
+  "n": 144,
+  "counts": {
+    "AUDIO/DETAIL": 6,
+    "AUDIO/NEW": 8,
+    "AUDIO/REUSE": 1,
+    "OTHER/DETAIL": 10,
+    "VISUAL/DETAIL": 88,
+    "VISUAL/NEW": 19,
+    "VISUAL/REUSE": 10,
+    "VISUAL/UNCLEAR": 2
+  },
+  "reviewer": "Codex; same blind rubric, full probability stratum",
+  "rows": [
+    {
+      "key": "0D5JP-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No prior description of a shirt logo.",
+      "stratum": "probability"
+    },
+    {
+      "key": "0G50G-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Room type and shelves do not determine overall tidiness.",
+      "stratum": "probability"
+    },
+    {
+      "key": "0OP1K-9",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The importance of any remaining detail is subjective.",
+      "stratum": "probability"
+    },
+    {
+      "key": "0WHOH-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Moving the blanket to the next room does not fix the room's orientation.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1221S-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The man's movements are described but their speed is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1HL2K-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "no he is just sitting there by the window"
+        }
+      ],
+      "rationale": "The prior observer says he is just sitting by the window and denies any additional action.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1JYPW-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Only appearance information is available.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1O4ZZ-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Holding a duster does not establish what the man does with it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1ROX7-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A few throws does not settle the requested exact count.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1X0M3-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Making coffee does not settle the location.",
+      "stratum": "probability"
+    },
+    {
+      "key": "23QFL-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The exit side is known but not the entrance side.",
+      "stratum": "probability"
+    },
+    {
+      "key": "27DCQ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The dog is identified but its color has not been supplied.",
+      "stratum": "probability"
+    },
+    {
+      "key": "29E4A-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The clothing actions are not explicitly exhaustive.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2F7AQ-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No action established for the man.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2GF6R-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Eating a sandwich does not entail finishing it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2UQKZ-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The girl enters a room whose type is unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2Z8G8-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Bread is named but its age and packaging are not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "320ZB-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Throwing the towel gives no color.",
+      "stratum": "probability"
+    },
+    {
+      "key": "3HVKR-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "One seated man does not rule out other people.",
+      "stratum": "probability"
+    },
+    {
+      "key": "3RN5M-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Holding the phone is distinct from using it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "45FWP-4",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Plates need not be on a table.",
+      "stratum": "probability"
+    },
+    {
+      "key": "48BUM-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "One room throughout does not identify the room.",
+      "stratum": "probability"
+    },
+    {
+      "key": "493WS-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Cooking does not specifically require stirring.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4C4LC-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Leaving a room does not specify whether it was a garage.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4HFN2-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "He vacuums before going to the kitchen but the first room is unnamed.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4LNPN-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The man's actions do not establish speech.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4Y8FU-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Dozing does not establish head position.",
+      "stratum": "probability"
+    },
+    {
+      "key": "5B4HF-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Entrance and exit do not establish a second door.",
+      "stratum": "probability"
+    },
+    {
+      "key": "5LPJL-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Toweling her hair is reported without stating that it lasted the entire clip.",
+      "stratum": "probability"
+    },
+    {
+      "key": "5V8OI-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Visible machine and bottles do not give the opening action.",
+      "stratum": "probability"
+    },
+    {
+      "key": "63T5I-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Stairs and filming are described but climbing on something for a view is not established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "6JACT-7",
+      "domain": "VISUAL",
+      "action": "UNCLEAR",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Alone may count just other people or may include the dog. The dog also leaves just before the end.",
+      "stratum": "probability"
+    },
+    {
+      "key": "6QPNW-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The visible seated woman is the plausible target but contact has not been described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "6YGBD-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No other person does not entail no pets.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7K2CS-5",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "a man is walking into a house removing his shirt and then eating something from a dish"
+        }
+      ],
+      "rationale": "The description explicitly places him in a house.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7RDSV-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A cup does not identify its contents.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7VSIV-4",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The boy in a wig is known but his intention is subjective.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7ZPHX-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting on the jacket is compatible with either zipping or leaving it open.",
+      "stratum": "probability"
+    },
+    {
+      "key": "87EXS-4",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No pet information.",
+      "stratum": "probability"
+    },
+    {
+      "key": "8ISS6-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The pillow was picked up but the surface is unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "8N939-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Their narrative importance was not explained.",
+      "stratum": "probability"
+    },
+    {
+      "key": "8XXNK-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Watching television does not identify the program.",
+      "stratum": "probability"
+    },
+    {
+      "key": "97NNW-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Approaching the sink does not establish washing a pan.",
+      "stratum": "probability"
+    },
+    {
+      "key": "9F691-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Room type not mentioned.",
+      "stratum": "probability"
+    },
+    {
+      "key": "9SOKF-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The dog's size is not given.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A015X-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A mirror is compatible with multiple rooms.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A10NL-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Requests a guess about ancestry which cannot be determined from these observations.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A6JLX-6",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Oddness is an opinion about the described behavior.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A75XI-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Sitting and looking at a phone leave possible concurrent actions unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "AGSN7-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A particular standing man and his motion have not been described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "APTS7-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A single visible person does not settle whether he enters after filming starts.",
+      "stratum": "probability"
+    },
+    {
+      "key": "B1FY9-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "she walks to a door with a rag and is cleaning a door knob"
+        }
+      ],
+      "rationale": "Walking to the door precedes cleaning the knob.",
+      "stratum": "probability"
+    },
+    {
+      "key": "B2NBR-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Moving to the floor after the collision could be a fall or deliberate.",
+      "stratum": "probability"
+    },
+    {
+      "key": "BBZKE-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A sequence of actions is described but unmentioned events are still possible.",
+      "stratum": "probability"
+    },
+    {
+      "key": "C4DFA-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Sole visible person does not exclude interacting offscreen.",
+      "stratum": "probability"
+    },
+    {
+      "key": "C93UU-5",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "yes the man is alone"
+        }
+      ],
+      "rationale": "The previous observer says the man is alone in the scene.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CIBGY-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Washing hands might take place in several rooms.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CL9M5-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Standing there does not establish other pre-retrieval activity.",
+      "stratum": "probability"
+    },
+    {
+      "key": "COBEK-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Wiping could happen with a visibly clean chair.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CWPU8-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Besides the couch and guitar the remaining room inventory is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DML20-1",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A count of people on camera gives no soundtrack information.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DOL47-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 8,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Opening the can does not establish drinking from it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DPCGS-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 9,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No talking does not rule out background noise.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DZV6Z-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The two people are established but the object of their gaze is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "E0YEK-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Clothes are mentioned without specifying a closet.",
+      "stratum": "probability"
+    },
+    {
+      "key": "E2EXR-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Computer work does not guarantee visible typing.",
+      "stratum": "probability"
+    },
+    {
+      "key": "F8E8C-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Earlier drinking says nothing about hands at the moment of getting up.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FDPHZ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Walking in at first does not settle later sitting.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FP5MM-5",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Seeing vacuuming does not establish audible sounds.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FQBHO-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Straightening clothes alone leaves a search intention open.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FU2HI-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Sweeping information does not establish age.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FV51S-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Being already in the room leaves the opening activity unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "GQT29-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Named objects establish contact but the inventory is not exhaustive.",
+      "stratum": "probability"
+    },
+    {
+      "key": "GS711-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The prior reply reports the number only.",
+      "stratum": "probability"
+    },
+    {
+      "key": "H2B7U-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The shelf and items are linked but the count is missing.",
+      "stratum": "probability"
+    },
+    {
+      "key": "H3CDC-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "His presence does not describe his opening action.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HBUJ2-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Throwing the pillow is known but retrieval is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HJJ32-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A head count does not describe the opening.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HL9YR-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Steps do not entail a hallway.",
+      "stratum": "probability"
+    },
+    {
+      "key": "INT61-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No subsequent action established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "JO6GB-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A home can contain either a closet or an ordinary room.",
+      "stratum": "probability"
+    },
+    {
+      "key": "JTXAM-8",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "she sneezes and closes the book"
+        }
+      ],
+      "rationale": "Apart from the lamp she also closes the book.",
+      "stratum": "probability"
+    },
+    {
+      "key": "JZ46A-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The question supplies lying on the floor as context and seeks the activity there.",
+      "stratum": "probability"
+    },
+    {
+      "key": "KA8IR-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "she takes off her jacket and folds it in her arms"
+        }
+      ],
+      "rationale": "She folds the jacket in her arms.",
+      "stratum": "probability"
+    },
+    {
+      "key": "LK3BW-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Speech and movement were discussed but coughing or sneezing can be heard without speech.",
+      "stratum": "probability"
+    },
+    {
+      "key": "M704T-8",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 7,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Whether further details matter beyond this summary is open.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MNGT1-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Holding a laptop does not imply opening it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MRSYL-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The opening action does not establish the ending.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MUE2B-3",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The man's search objective in the shower is unestablished.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MY7NU-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Being the person visible at some point leaves possible offscreen intervals.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MZ3I3-6",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Visible shirt removal and drinking do not establish audibility.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NI15V-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Talking is audible but its language is unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NJZR7-8",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Prior descriptions address visible actions but never the audio.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NMC3H-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Two people in the room does not rule out animals.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NNUCA-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The account stops when he grabs the pillow.",
+      "stratum": "probability"
+    },
+    {
+      "key": "O1J7D-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The person's locations do not identify what he holds.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OEBAH-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The objects are named without specifying how her hands hold them.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OIRPJ-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Nothing after the throw has been reported.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OLELC-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Removing a pot lid does not determine if he replaces it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OS7VW-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The man staying in the room provides no room classification.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OTIA2-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The actions listed do not establish speech.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OX5TB-4",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "he stand up and ware shirt and then sits"
+        }
+      ],
+      "rationale": "He also puts on a shirt and then sits.",
+      "stratum": "probability"
+    },
+    {
+      "key": "P14L7-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "basically he is undressing and talking to his friend who wasn t in the view"
+        }
+      ],
+      "rationale": "The initial account says he is also talking to his friend.",
+      "stratum": "probability"
+    },
+    {
+      "key": "PEIV4-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Folding is established but what follows is missing.",
+      "stratum": "probability"
+    },
+    {
+      "key": "PGKB4-1",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The number of visible girls gives no audio information.",
+      "stratum": "probability"
+    },
+    {
+      "key": "PVAJ8-5",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The visible clothing activity gives no audio observation.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Q18ZQ-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 8,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting the camera away has not been established. Not turning it off does not identify the next event.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Q948H-2",
+      "domain": "VISUAL",
+      "action": "UNCLEAR",
+      "ref": 0,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "First could mean the opening state already described or her first action after that state.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QDRWK-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Activities in a room do not establish whether she also leaves.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QLWQ4-4",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Laundry basket activity says nothing about audio.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QMIKJ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Changing channels does not establish that he settled on a program.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QN7Y2-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No earlier description of what happens first.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QO6RV-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "One man's entrance does not establish total number of people.",
+      "stratum": "probability"
+    },
+    {
+      "key": "S47DI-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Tidying says nothing about cleaning supplies.",
+      "stratum": "probability"
+    },
+    {
+      "key": "S5NC8-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The medicine's container was not described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SAK7K-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The earlier question about being alone does not specifically exclude animals.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SL9ZD-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "His entrance is described but the action at the top of the stairs is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SPG5Q-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Time of day was not established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SQYTO-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Neither the TV being switched off nor carrying the chips is established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "T06AT-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Both people are established but the second person's activity is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "T38JM-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Laughing was reported but her or his motivation is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "TI9JB-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "she seperate s clothes and starts folding them and laying them on top of the dryer"
+        }
+      ],
+      "rationale": "The reply describes laying the folded items on top of the dryer.",
+      "stratum": "probability"
+    },
+    {
+      "key": "TYWHY-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Earlier replies address the man speaking but neither movement nor a laptop.",
+      "stratum": "probability"
+    },
+    {
+      "key": "U6EKW-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Starting in the room does not preclude a later move.",
+      "stratum": "probability"
+    },
+    {
+      "key": "UCOGP-7",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No soundtrack information in the visible actions.",
+      "stratum": "probability"
+    },
+    {
+      "key": "UZIQS-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "yes you can hear the washing machine running"
+        }
+      ],
+      "rationale": "An explicitly audible running washer supplies ambient noise alongside the towel activity.",
+      "stratum": "probability"
+    },
+    {
+      "key": "VNUPE-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "His appearance and thus approximate age were not described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "VQP1L-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Other actions by the man do not decide cabinet opening.",
+      "stratum": "probability"
+    },
+    {
+      "key": "VSJ05-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Watching television does not identify room type.",
+      "stratum": "probability"
+    },
+    {
+      "key": "W9U1O-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The person's happiness cannot be determined from reported actions alone.",
+      "stratum": "probability"
+    },
+    {
+      "key": "WOOYQ-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The action sequence is described but the earlier attribution to the person filming was explicitly tentative.",
+      "stratum": "probability"
+    },
+    {
+      "key": "WYZCW-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The prior location was inside the room and no dresser outside has been described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "WZDXS-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No room classification given.",
+      "stratum": "probability"
+    },
+    {
+      "key": "X3UEQ-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "He can leave the frame without leaving the room.",
+      "stratum": "probability"
+    },
+    {
+      "key": "X5E6E-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "One visible person does not fix arrival time.",
+      "stratum": "probability"
+    },
+    {
+      "key": "XE19C-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The dog's movements were described but its color was not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "XIUJE-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "she wraps the towel around her waist"
+        }
+      ],
+      "rationale": "Wrapping a towel rules out an account in which the girl only runs in circles.",
+      "stratum": "probability"
+    },
+    {
+      "key": "XTRH7-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Running does not establish a fearful expression.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Y2LH1-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The woman has been discussed but her speech has not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "YD9OX-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Folding clothes there says nothing about later departure.",
+      "stratum": "probability"
+    },
+    {
+      "key": "YSZVZ-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The description stops at sneezing into the book.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Z06HO-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A visible desk does not establish a television.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Z4Y04-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Cooking is known but the dish is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ZLWXE-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Earlier facts do not determine day or night.",
+      "stratum": "probability"
+    }
+  ]
+}

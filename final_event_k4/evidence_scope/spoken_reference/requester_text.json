@@ -1,0 +1,517 @@
+{
+  "files": {
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/spoken_reference/quote_cases.json": "2ade767afa82acd8fecb7c0efc1ed5b29ae06d091c4eff77750dfec10c8e1ac2",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/spoken_reference/transfer_results.json": "056f1306318e1dc4593aa6f97b9d158295b06aa3db8820c9266b6c693d5857ce",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/spoken_reference/transfer_grades.csv": "5140fcb6fbe1c138177202cb836a8257c930171af4393ace20f7d9359f7e91ee",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/source_overlap.json": "549fea419bc4db151549013c7e2f7581ce06bb4f2816317354cbf2fb345f34b4",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/spoken_reference/transfer_summary.json": "1e29087a7f73c62dde254aed60121b50c0fadcfeb6b52b9f8bb26cfd7435e080",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/spoken_reference/requester_report.py": "ab113a84c7db705aa60cb01f0a0536968c4e6d7b34388d9f154617a37a91bf05"
+  },
+  "models": {
+    "transcript": {
+      "all/all": {
+        "previous": {
+          "n": 26,
+          "meetings": 16,
+          "requesters": 13,
+          "correct": 3,
+          "counts": {
+            "partial": 12,
+            "requests": 0,
+            "abstain": 9,
+            "full": 3,
+            "wrong": 2
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 26,
+          "meetings": 16,
+          "requesters": 13,
+          "correct": 18,
+          "counts": {
+            "full": 18,
+            "requests": 26,
+            "abstain": 4,
+            "partial": 4
+          },
+          "mean_wait_seconds": 4.5824999999999765,
+          "delta_vs_previous": 0.5769230769230769,
+          "leave_one_requester_out_range": [
+            0.5454545454545454,
+            0.625
+          ]
+        },
+        "learned": {
+          "n": 26,
+          "meetings": 16,
+          "requesters": 13,
+          "correct": 6,
+          "counts": {
+            "full": 6,
+            "requests": 9,
+            "abstain": 8,
+            "partial": 10,
+            "wrong": 2
+          },
+          "mean_wait_seconds": 1.6764615384615327,
+          "delta_vs_previous": 0.11538461538461539,
+          "leave_one_requester_out_range": [
+            0.08,
+            0.13636363636363635
+          ]
+        }
+      },
+      "all/seen": {
+        "previous": {
+          "n": 13,
+          "meetings": 9,
+          "requesters": 5,
+          "correct": 1,
+          "counts": {
+            "partial": 6,
+            "requests": 0,
+            "abstain": 4,
+            "wrong": 2,
+            "full": 1
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 13,
+          "meetings": 9,
+          "requesters": 5,
+          "correct": 10,
+          "counts": {
+            "abstain": 2,
+            "requests": 13,
+            "full": 10,
+            "partial": 1
+          },
+          "mean_wait_seconds": 5.195846153846142,
+          "delta_vs_previous": 0.6923076923076923,
+          "leave_one_requester_out_range": [
+            0.6666666666666666,
+            0.75
+          ]
+        },
+        "learned": {
+          "n": 13,
+          "meetings": 9,
+          "requesters": 5,
+          "correct": 2,
+          "counts": {
+            "abstain": 3,
+            "requests": 3,
+            "full": 2,
+            "partial": 6,
+            "wrong": 2
+          },
+          "mean_wait_seconds": 1.4169230769230825,
+          "delta_vs_previous": 0.07692307692307693,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.1111111111111111
+          ]
+        }
+      },
+      "all/unseen": {
+        "previous": {
+          "n": 13,
+          "meetings": 10,
+          "requesters": 8,
+          "correct": 2,
+          "counts": {
+            "partial": 6,
+            "requests": 0,
+            "abstain": 5,
+            "full": 2
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 13,
+          "meetings": 10,
+          "requesters": 8,
+          "correct": 8,
+          "counts": {
+            "full": 8,
+            "requests": 13,
+            "abstain": 2,
+            "partial": 3
+          },
+          "mean_wait_seconds": 3.9691538461538114,
+          "delta_vs_previous": 0.46153846153846156,
+          "leave_one_requester_out_range": [
+            0.4,
+            0.5454545454545454
+          ]
+        },
+        "learned": {
+          "n": 13,
+          "meetings": 10,
+          "requesters": 8,
+          "correct": 4,
+          "counts": {
+            "full": 4,
+            "requests": 6,
+            "abstain": 5,
+            "partial": 4
+          },
+          "mean_wait_seconds": 1.935999999999983,
+          "delta_vs_previous": 0.15384615384615385,
+          "leave_one_requester_out_range": [
+            0.08333333333333333,
+            0.2
+          ]
+        }
+      },
+      "reference/all": {
+        "previous": {
+          "n": 18,
+          "meetings": 14,
+          "requesters": 10,
+          "correct": 0,
+          "counts": {
+            "partial": 9,
+            "requests": 0,
+            "abstain": 8,
+            "wrong": 1
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 18,
+          "meetings": 14,
+          "requesters": 10,
+          "correct": 12,
+          "counts": {
+            "full": 12,
+            "requests": 18,
+            "abstain": 4,
+            "partial": 2
+          },
+          "mean_wait_seconds": 5.726388888888859,
+          "delta_vs_previous": 0.6666666666666666,
+          "leave_one_requester_out_range": [
+            0.625,
+            0.7058823529411765
+          ]
+        },
+        "learned": {
+          "n": 18,
+          "meetings": 14,
+          "requesters": 10,
+          "correct": 2,
+          "counts": {
+            "full": 2,
+            "requests": 6,
+            "abstain": 8,
+            "partial": 7,
+            "wrong": 1
+          },
+          "mean_wait_seconds": 2.218888888888892,
+          "delta_vs_previous": 0.1111111111111111,
+          "leave_one_requester_out_range": [
+            0.058823529411764705,
+            0.14285714285714285
+          ]
+        }
+      },
+      "reference/seen": {
+        "previous": {
+          "n": 11,
+          "meetings": 8,
+          "requesters": 4,
+          "correct": 0,
+          "counts": {
+            "partial": 6,
+            "requests": 0,
+            "abstain": 4,
+            "wrong": 1
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 11,
+          "meetings": 8,
+          "requesters": 4,
+          "correct": 8,
+          "counts": {
+            "abstain": 2,
+            "requests": 11,
+            "full": 8,
+            "partial": 1
+          },
+          "mean_wait_seconds": 5.850999999999962,
+          "delta_vs_previous": 0.7272727272727273,
+          "leave_one_requester_out_range": [
+            0.7,
+            0.8333333333333334
+          ]
+        },
+        "learned": {
+          "n": 11,
+          "meetings": 8,
+          "requesters": 4,
+          "correct": 1,
+          "counts": {
+            "abstain": 3,
+            "requests": 3,
+            "full": 1,
+            "partial": 6,
+            "wrong": 1
+          },
+          "mean_wait_seconds": 1.6745454545454612,
+          "delta_vs_previous": 0.09090909090909091,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.14285714285714285
+          ]
+        }
+      },
+      "reference/unseen": {
+        "previous": {
+          "n": 7,
+          "meetings": 6,
+          "requesters": 6,
+          "correct": 0,
+          "counts": {
+            "partial": 3,
+            "requests": 0,
+            "abstain": 4
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 7,
+          "meetings": 6,
+          "requesters": 6,
+          "correct": 4,
+          "counts": {
+            "full": 4,
+            "requests": 7,
+            "abstain": 2,
+            "partial": 1
+          },
+          "mean_wait_seconds": 5.530571428571414,
+          "delta_vs_previous": 0.5714285714285714,
+          "leave_one_requester_out_range": [
+            0.4,
+            0.6666666666666666
+          ]
+        },
+        "learned": {
+          "n": 7,
+          "meetings": 6,
+          "requesters": 6,
+          "correct": 1,
+          "counts": {
+            "full": 1,
+            "requests": 3,
+            "abstain": 5,
+            "partial": 1
+          },
+          "mean_wait_seconds": 3.0742857142857116,
+          "delta_vs_previous": 0.14285714285714285,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.2
+          ]
+        }
+      },
+      "repetition/all": {
+        "previous": {
+          "n": 8,
+          "meetings": 7,
+          "requesters": 7,
+          "correct": 3,
+          "counts": {
+            "abstain": 1,
+            "requests": 0,
+            "full": 3,
+            "wrong": 1,
+            "partial": 3
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 8,
+          "meetings": 7,
+          "requesters": 7,
+          "correct": 6,
+          "counts": {
+            "full": 6,
+            "requests": 8,
+            "partial": 2
+          },
+          "mean_wait_seconds": 2.0087499999999885,
+          "delta_vs_previous": 0.375,
+          "leave_one_requester_out_range": [
+            0.2857142857142857,
+            0.42857142857142855
+          ]
+        },
+        "learned": {
+          "n": 8,
+          "meetings": 7,
+          "requesters": 7,
+          "correct": 4,
+          "counts": {
+            "full": 4,
+            "requests": 3,
+            "wrong": 1,
+            "partial": 3
+          },
+          "mean_wait_seconds": 0.45599999999997465,
+          "delta_vs_previous": 0.125,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.14285714285714285
+          ]
+        }
+      },
+      "repetition/seen": {
+        "previous": {
+          "n": 2,
+          "meetings": 2,
+          "requesters": 2,
+          "correct": 1,
+          "counts": {
+            "wrong": 1,
+            "requests": 0,
+            "full": 1
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 2,
+          "meetings": 2,
+          "requesters": 2,
+          "correct": 2,
+          "counts": {
+            "full": 2,
+            "requests": 2
+          },
+          "mean_wait_seconds": 1.592500000000129,
+          "delta_vs_previous": 0.5,
+          "leave_one_requester_out_range": [
+            0.0,
+            1.0
+          ]
+        },
+        "learned": {
+          "n": 2,
+          "meetings": 2,
+          "requesters": 2,
+          "correct": 1,
+          "counts": {
+            "wrong": 1,
+            "requests": 0,
+            "full": 1
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "repetition/unseen": {
+        "previous": {
+          "n": 6,
+          "meetings": 5,
+          "requesters": 5,
+          "correct": 2,
+          "counts": {
+            "abstain": 1,
+            "requests": 0,
+            "full": 2,
+            "partial": 3
+          },
+          "mean_wait_seconds": 0.0,
+          "delta_vs_previous": 0.0,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "actual": {
+          "n": 6,
+          "meetings": 5,
+          "requesters": 5,
+          "correct": 4,
+          "counts": {
+            "full": 4,
+            "requests": 6,
+            "partial": 2
+          },
+          "mean_wait_seconds": 2.147499999999942,
+          "delta_vs_previous": 0.3333333333333333,
+          "leave_one_requester_out_range": [
+            0.2,
+            0.4
+          ]
+        },
+        "learned": {
+          "n": 6,
+          "meetings": 5,
+          "requesters": 5,
+          "correct": 3,
+          "counts": {
+            "full": 3,
+            "requests": 3,
+            "partial": 3
+          },
+          "mean_wait_seconds": 0.6079999999999662,
+          "delta_vs_previous": 0.16666666666666666,
+          "leave_one_requester_out_range": [
+            0.0,
+            0.2
+          ]
+        }
+      }
+    }
+  }
+}

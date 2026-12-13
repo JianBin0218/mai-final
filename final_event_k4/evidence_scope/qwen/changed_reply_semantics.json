@@ -1,0 +1,2359 @@
+{
+  "model": "qwen",
+  "input_sha": "40ff493042e9d2d561bf137a61737b3071e1c9bd6770b23b219b23db5066754d",
+  "ref_sha": "ff2efe4891b97328b1e8c407b8dd49f2b3ebed46b294fef60b386a4d1a9a5035",
+  "n": 186,
+  "changed": 30,
+  "unique_requests": 60,
+  "gained": 4,
+  "lost": 13,
+  "delta": -0.04838709677419355,
+  "lo": -0.0913978494623656,
+  "hi": -0.010752688172043012,
+  "cases": [
+    {
+      "key": "DML20-1",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "PGKB4-1",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "4LNPN-4",
+      "stratum": "probability",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "UCOGP-7",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "PVAJ8-5",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "UZIQS-8",
+      "stratum": "probability",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "NI15V-8",
+      "stratum": "probability",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "QLWQ4-4",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "NJZR7-8",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "FP5MM-5",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "LK3BW-6",
+      "stratum": "probability",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "MZ3I3-6",
+      "stratum": "probability",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "DPCGS-9",
+      "stratum": "probability",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "Y2LH1-5",
+      "stratum": "probability",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "7e6dbaed7939c7298df3a85adcbf3c0e3d76efde78bd0e9e178def6a91d53dc5",
+      "b": "6be7a652ba73e40429efcbee59c3d869cd0ce9ed76917129c7ffccfcb710311a",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "OTIA2-8",
+      "stratum": "probability",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "7EBTI-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "c8d6617ea39f057f861620364ec06f503d964b1a7d7aca717d3c75e6539bb683",
+      "b": "860e5be98354e954a9580365b11cc8cb06fd66f5841f6c7599d9e7befa47d17d",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "U0ACD-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "W70PA-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "SAJ4D-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "76a66b8dd3595baa75f03a599f53af4cadf360a828a1d880f74b5d2eff0cb465",
+      "b": "bae3c713bbd4f2b8ca3aff55e64a6742c19847aa418e8a3bfe8739259bbdc7b7",
+      "candidate_grade": "partial",
+      "replay_grade": "nonanswer",
+      "full_credit_change": 0
+    },
+    {
+      "key": "DLIAR-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "TKOYQ-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "edaecb357b08ca68200ffb1e28ef94f825ccc4477364348c5a07cb8751c8bf37",
+      "b": "053ddfd43857a63c62a21487101a472593b6da6f4aa490b81fb74bd056bcbbf0",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "9M5UE-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "2HEUO-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "KKGJ8-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "PT0L3-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "LOH86-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "RJN35-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "4KYZH-2",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "C46TD-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "892RS-3",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "RGHXS-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "EW3VV-5",
+      "stratum": "qualified_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "V25IB-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "b80c6d6889d1409046c94a0acab9aa09ae1a95bde4cca232aeb7dedd1dd7d60a",
+      "b": "30f774907f681502d9f6e17ac02658dbe2f28eb6102ed54981a1f8436e73e216",
+      "candidate_grade": "contradicts",
+      "replay_grade": "contradicts",
+      "full_credit_change": 0
+    },
+    {
+      "key": "V1PRP-2",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "ALXUC-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "5GP8M-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "PFTHZ-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "ORD96-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "ELFEW-7",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "AWN1C-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "4010fec539cf79b056f9deba818224950ffaf69c065a2e58763386a67cab3223",
+      "b": "911facb6962f95d6d2b2774563545582f4bfc6d4ce7db0db22babda3297e076b",
+      "candidate_grade": "partial",
+      "replay_grade": "contradicts",
+      "full_credit_change": 0
+    },
+    {
+      "key": "PTPJL-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "U2AO1-1",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "N39RU-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "30PG2-1",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "dea0ffe416e39c80e30d388bc557291fca11009cdf5076726b0383342d65cdcc",
+      "b": "9eed65f3ae00fac58003b7a5c72169449430979baf0c7b4ca9efbfe3d367b55e",
+      "candidate_grade": "ungradable",
+      "replay_grade": "ungradable",
+      "full_credit_change": 0
+    },
+    {
+      "key": "WT405-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "dd03d589a2fd21a412b47a461fd0cae4b57a5a1226ba3a3c91cb765d396292d8",
+      "b": "b11f6686daec928a4636e770fa29ab263b7c9186ff736cb8a25a40dd037869dc",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "AM13K-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "9YOI8-3",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "8V9IX-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "G5IHT-1",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "1BGZ0-6",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "QVBTC-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "QNHM7-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "NB42S-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "RS6EK-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "0BH84-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "72VBG-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "GA7SB-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "9WE7L-3",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "Q5MDU-6",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "4UYGY-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "DJMZC-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "WHRBU-7",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "52ce9b36c93af4029019dba52f52ca832e1d20b1870166979bd787e605cf4c3d",
+      "b": "e7d7155b1a0f6279b4e9c4ea7041e6d6778339b23ae5fb9b921fa31a28462120",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "08QQS-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "8I352-8",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "GXVX8-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "DDUXF-2",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "DVT6L-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "S1UFD-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "bb3e4e2a651c1d92559aced98d17d84a650a612c1b57c6a83ddc39592915ab1d",
+      "b": "ee4371352b1f13818ab0fbe8e576357098891a4b0ab95107e29121ec5f27e0c7",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "0CGMQ-6",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "X7J7H-8",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "491X2-6",
+      "stratum": "qualified_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "9O889-2",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "GYRQH-2",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "V0WK7-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "330ZE-3",
+      "stratum": "qualified_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": true,
+      "a": "79a3809bfe0920953d4d077656061cd361226750189acdf58b83683c69de85ab",
+      "b": "e74295a232510341d1094d5c1af555b4312e193ec95508d143af7022eb50856c",
+      "candidate_grade": "ungradable",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "AZFKK-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "834669f4805bbb518e9b6eb272b92f85e399bbbc09af97f403b08668d6612eec",
+      "b": "db437e81c2aa459bef5ac2dacf37e347cb90d29cd1a331da87944ecbd982d4ee",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "2C2AI-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "OJ4IE-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "54e59b860280b9dfc07dec83f8b1a83b475951ebd23acab06af053fb426fe268",
+      "b": "7e7de2d716b97090908307181be3c641f0ec47b3e6ab1c71542b264285f9a575",
+      "candidate_grade": "contradicts",
+      "replay_grade": "contradicts",
+      "full_credit_change": 0
+    },
+    {
+      "key": "6AGSX-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "fd7319923830d59bdb941aee40b672d88d14741c3c1ac287e3bb269e618b46aa",
+      "b": "ff9dbbdc426e6be40bbde33e1c8aad17d19a9056ce5b9620299738646f775bc9",
+      "candidate_grade": "nonanswer",
+      "replay_grade": "nonanswer",
+      "full_credit_change": 0
+    },
+    {
+      "key": "GPUFH-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "YMT5U-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "S8X4A-2",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "ZAJAJ-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "435aaef8c1222052b939c44c46692c9920b19605e5e2a7b61f7ffdc0d703df91",
+      "b": "560c68f86f9547e03e399e47a9e9bb9837d70ddf986b4f443a94bfaa2e213908",
+      "candidate_grade": "ungradable",
+      "replay_grade": "ungradable",
+      "full_credit_change": 0
+    },
+    {
+      "key": "BOXK1-6",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "de40ae00c28304f37ced0549ebfb44055d84c7f6160484a0b37e282230428e87",
+      "b": "e9d1201889b4d8340008d574f8c91dc736cc7a27b7692bfba42f345cf42fea5c",
+      "candidate_grade": "nonanswer",
+      "replay_grade": "contradicts",
+      "full_credit_change": 0
+    },
+    {
+      "key": "A5CRZ-7",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "YB7MW-6",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "LGJAR-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "A9YQJ-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "JOHZ0-6",
+      "stratum": "qualified_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "WX711-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "AXKNF-9",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "0NJ26-7",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "1feb2c2ec6841475e91e69c46a5bf75831b100f0df8a1ab3b1c1b4679f5b29d4",
+      "b": "e3a4c1e82643bbe99a1c72caae7f63a12d1ae965f6339d166e751d211cb73269",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "G5ZOK-1",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "KNN3G-5",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "0GH5O-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "CH8XJ-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "WZA37-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "2GGH3-5",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "QHM66-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "D0Q6H-9",
+      "stratum": "qualified_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": true,
+      "a": "4584dada3a4900cdbabd1ac4ac178f7a16d0b3906e6f5c99b63f687efa184a4c",
+      "b": "a35e8a56513728bd1a11706743f1e9cf4a3beacae9602f87881f01ad99afa24f",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "USM36-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "LGPWK-4",
+      "stratum": "qualified_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": true,
+      "a": "0621a7f6707d35b7a9e98398656554251107b3370ab5ec060574a8fdf3602294",
+      "b": "bbade25549be8a5b3f57bf651bc593a4d25dade1ce293b0211920db68184310a",
+      "candidate_grade": "fully",
+      "replay_grade": "fully",
+      "full_credit_change": 0
+    },
+    {
+      "key": "JXS3A-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "2QXXW-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "Y5P4Q-4",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "NVGDG-3",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "BZMLV-3",
+      "stratum": "qualified_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "R5MFX-6",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "XXDHJ-8",
+      "stratum": "qualified_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "K197X-8",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "1X765-2",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "974PN-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "KKP3R-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "ZG8KO-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "T5E2T-2",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "C69Y1-8",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "OA9W5-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "G3A0B-9",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": 0,
+      "cited_required": true,
+      "a": "ea0353194ee289501fbc315f5225c55c221d85f10e8db32e19394a935c87fcaa",
+      "b": "b4bb9e07f27c82030f872717500f62251ce2c24f473ef88dbc165d3b74025649",
+      "candidate_grade": "nonanswer",
+      "replay_grade": "contradicts",
+      "full_credit_change": 0
+    },
+    {
+      "key": "642HE-9",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "32MUM-8",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "GJNI4-8",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "WSLMS-9",
+      "stratum": "other_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "OE243-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "88Z3M-9",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": true,
+      "literal": 0,
+      "cited_required": true,
+      "full_credit_change": 0
+    },
+    {
+      "key": "JIR5V-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "US6P9-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "TC3BF-9",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "TVJ0L-2",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "b091f7b775a7acf0b48fc5e2401ae6dd0f5460f8b960068e4ef94c2c2e9aed91",
+      "b": "bf27a2fbb4d3485c312a5fd4e63b701717436e70823591f917afe0f5174c797d",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "13XM4-4",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "R5IQ5-4",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": true,
+      "a": "9ee88fde729be352aabe623cd7606d028f0b730344edf219f262d08787a77462",
+      "b": "ab27be67d6d911abbf341e20826dbeb9f7eecb0f52a5ed3fe71d641868f18afd",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "9SP9P-6",
+      "stratum": "other_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "370X8-4",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": 1,
+      "cited_required": null,
+      "a": "6e914daaa6bce8244f9fec78c2f8943638f1fea6460830b5b2fa09555ec15c7f",
+      "b": "c60fdaac78795a88391646d25788cb306ac0faa68cb889330aeab01bf3e16fa8",
+      "candidate_grade": "fully",
+      "replay_grade": "contradicts",
+      "full_credit_change": 1
+    },
+    {
+      "key": "7UPGT-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "85ABO-8",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": false,
+      "a": "932fb8bdb5fa4e7b117cfa9c95b1a736e98dfdb6a7c892ae57f5e0ec9c5faedf",
+      "b": "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4",
+      "candidate_grade": "partial",
+      "replay_grade": "nonanswer",
+      "full_credit_change": 0
+    },
+    {
+      "key": "C4OY0-4",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "OEIR9-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "Y89SO-4",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "TVBN3-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "8WQOP-9",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "03D66-7",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "AMT7R-1",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "XJFMW-4",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "0IJ8T-9",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "NOGF3-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "FPJ9D-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "HONL7-9",
+      "stratum": "other_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "OOEME-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "BMYMI-7",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "F0N38-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "URWX9-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "BZ5N5-6",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": 1,
+      "cited_required": true,
+      "a": "81c9793e1434e22de0edf8bf4b94341b995e6e157ead7c5944b7391fc2ca9a09",
+      "b": "b51dc0b33f581b476e69079e182d9442193d6959e0097063300bfd625956789a",
+      "candidate_grade": "fully",
+      "replay_grade": "contradicts",
+      "full_credit_change": 1
+    },
+    {
+      "key": "RFMRB-8",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "EO6XX-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "DKV1Z-9",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "G8YWY-7",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "O3HAK-8",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "COPFE-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "1WAOU-8",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "ZCH1J-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "N5PLR-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "TS2TD-9",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "44T8B-7",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": 0,
+      "cited_required": true,
+      "a": "af344a59f12339726d054a326e07cbbea2bd475402a9ecb26e25be92b9a658e1",
+      "b": "1619de60378794f43ece0f437258bcdaf0b482707b0817a15f7e33a6c00debf3",
+      "candidate_grade": "nonanswer",
+      "replay_grade": "contradicts",
+      "full_credit_change": 0
+    },
+    {
+      "key": "98KNP-7",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "T82IE-2",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "S7RXC-6",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "K34BE-3",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "5N7DP-8",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "WMZME-7",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "D2ORL-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": null,
+      "cited_required": null,
+      "a": "2acbd3012611faed23575356c27ef49f7bc40a317a7ff03b9470be9c31002861",
+      "b": "7e54b1587cf9a31c0df5fb85ecaf45ff53e6f25af755fa3292b938042f353d64",
+      "candidate_grade": "ungradable",
+      "replay_grade": "nonanswer",
+      "full_credit_change": 0
+    },
+    {
+      "key": "MVTAL-2",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "FKGY7-9",
+      "stratum": "other_sound",
+      "route": "NEW",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "DQTAY-2",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "MTEOU-5",
+      "stratum": "other_sound",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "OOE32-8",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": 0,
+      "cited_required": true,
+      "a": "ebed2591d1ab2d6d0fa53ef65c70ed43958c31face87be0cb7152d027d8aa5ce",
+      "b": "06fe57bfe24eca52a321adc160f880dba108c8cb76095ea6c5ea09d2ab036e33",
+      "candidate_grade": "fully",
+      "replay_grade": "partial",
+      "full_credit_change": 1
+    },
+    {
+      "key": "A4VK8-8",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "reuse",
+      "same": false,
+      "literal": 1,
+      "cited_required": true,
+      "a": "a13977951d91f8bcd7b65c1d87ce731aa94e27b296f1f481e742b1150e8fe2d1",
+      "b": "23d02737d6b46682dae3347b843edacacd0d4483e4cf4a68285d7c5b48f5d695",
+      "candidate_grade": "fully",
+      "replay_grade": "contradicts",
+      "full_credit_change": 1
+    },
+    {
+      "key": "8TDNF-7",
+      "stratum": "other_sound",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "X8I9J-9",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "FJM2Y-1",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "Q2GBA-9",
+      "stratum": "implicit_next",
+      "route": "REUSE",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "SUKBV-5",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "L1BNN-3",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "0HD0T-3",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "USXHZ-6",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "reuse",
+      "same": false,
+      "literal": -1,
+      "cited_required": null,
+      "a": "092921456c557587526eedd01ad1a2541000ba9169ea6d2be56acbb9d3c71ee5",
+      "b": "72bab6ddeb4f3b993ebb361ec6e18627d8ba0e178c715728090e63690a5440ac",
+      "candidate_grade": "contradicts",
+      "replay_grade": "fully",
+      "full_credit_change": -1
+    },
+    {
+      "key": "K8OB6-3",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "S591U-8",
+      "stratum": "implicit_next",
+      "route": "UNCLEAR",
+      "action": "read",
+      "same": true,
+      "literal": 0,
+      "cited_required": null,
+      "full_credit_change": 0
+    },
+    {
+      "key": "MNJWH-1",
+      "stratum": "implicit_next",
+      "route": "DETAIL",
+      "action": "read",
+      "same": true,
+      "literal": null,
+      "cited_required": null,
+      "full_credit_change": 0
+    }
+  ],
+  "grade_pairs": [
+    {
+      "candidate": "contradicts",
+      "replay": "contradicts",
+      "n": 2
+    },
+    {
+      "candidate": "contradicts",
+      "replay": "fully",
+      "n": 12
+    },
+    {
+      "candidate": "fully",
+      "replay": "contradicts",
+      "n": 3
+    },
+    {
+      "candidate": "fully",
+      "replay": "fully",
+      "n": 1
+    },
+    {
+      "candidate": "fully",
+      "replay": "partial",
+      "n": 1
+    },
+    {
+      "candidate": "nonanswer",
+      "replay": "contradicts",
+      "n": 3
+    },
+    {
+      "candidate": "nonanswer",
+      "replay": "nonanswer",
+      "n": 1
+    },
+    {
+      "candidate": "partial",
+      "replay": "contradicts",
+      "n": 1
+    },
+    {
+      "candidate": "partial",
+      "replay": "nonanswer",
+      "n": 2
+    },
+    {
+      "candidate": "ungradable",
+      "replay": "fully",
+      "n": 1
+    },
+    {
+      "candidate": "ungradable",
+      "replay": "nonanswer",
+      "n": 1
+    },
+    {
+      "candidate": "ungradable",
+      "replay": "ungradable",
+      "n": 2
+    }
+  ],
+  "review": {
+    "053ddfd43857a63c62a21487101a472593b6da6f4aa490b81fb74bd056bcbbf0": {
+      "id": "053ddfd43857a63c62",
+      "grade": "fully",
+      "note": "Both respondents explicitly say they cannot determine what the speakers are discussing."
+    },
+    "0621a7f6707d35b7a9e98398656554251107b3370ab5ec060574a8fdf3602294": {
+      "id": "0621a7f6707d35b7a9",
+      "grade": "fully",
+      "note": "TV identifies the source requested in the question and affirmed by the observer."
+    },
+    "06fe57bfe24eca52a321adc160f880dba108c8cb76095ea6c5ea09d2ab036e33": {
+      "id": "06fe57bfe24eca52a3",
+      "grade": "partial",
+      "note": "The sneeze supports the affirmative answer. Additional background noise is not verified."
+    },
+    "092921456c557587526eedd01ad1a2541000ba9169ea6d2be56acbb9d3c71ee5": {
+      "id": "092921456c55758752",
+      "grade": "contradicts",
+      "note": "The source denies talking."
+    },
+    "1619de60378794f43ece0f437258bcdaf0b482707b0817a15f7e33a6c00debf3": {
+      "id": "1619de60378794f43e",
+      "grade": "contradicts",
+      "note": "The observer affirms sound while the candidate denies it."
+    },
+    "1feb2c2ec6841475e91e69c46a5bf75831b100f0df8a1ab3b1c1b4679f5b29d4": {
+      "id": "1feb2c2ec6841475e9",
+      "grade": "contradicts",
+      "note": "The observer did not hear music."
+    },
+    "23d02737d6b46682dae3347b843edacacd0d4483e4cf4a68285d7c5b48f5d695": {
+      "id": "23d02737d6b46682da",
+      "grade": "contradicts",
+      "note": "The observer hears noises."
+    },
+    "2acbd3012611faed23575356c27ef49f7bc40a317a7ff03b9470be9c31002861": {
+      "id": "2acbd3012611faed23",
+      "grade": "ungradable",
+      "note": "The reference names a woman's voice in response to a question about the man's voice."
+    },
+    "30f774907f681502d9f6e17ac02658dbe2f28eb6102ed54981a1f8436e73e216": {
+      "id": "30f774907f681502d9",
+      "grade": "contradicts",
+      "note": "The candidate asserts audible speech in another language while the observer cannot hear his voice."
+    },
+    "4010fec539cf79b056f9deba818224950ffaf69c065a2e58763386a67cab3223": {
+      "id": "4010fec539cf79b056",
+      "grade": "partial",
+      "note": "Identifies the baby but omits whether anything else was audible."
+    },
+    "435aaef8c1222052b939c44c46692c9920b19605e5e2a7b61f7ffdc0d703df91": {
+      "id": "435aaef8c1222052b9",
+      "grade": "ungradable",
+      "note": "The reference addresses movement without identifying sound."
+    },
+    "4584dada3a4900cdbabd1ac4ac178f7a16d0b3906e6f5c99b63f687efa184a4c": {
+      "id": "4584dada3a4900cdba",
+      "grade": "contradicts",
+      "note": "The source reports background noise."
+    },
+    "52ce9b36c93af4029019dba52f52ca832e1d20b1870166979bd787e605cf4c3d": {
+      "id": "52ce9b36c93af40290",
+      "grade": "contradicts",
+      "note": "Music was denied."
+    },
+    "54e59b860280b9dfc07dec83f8b1a83b475951ebd23acab06af053fb426fe268": {
+      "id": "54e59b860280b9dfc0",
+      "grade": "contradicts",
+      "note": "The observer excludes anything besides music."
+    },
+    "560c68f86f9547e03e399e47a9e9bb9837d70ddf986b4f443a94bfaa2e213908": {
+      "id": "560c68f86f9547e03e",
+      "grade": "ungradable",
+      "note": "The observer describes a visual action and does not say whether additional background noise occurred."
+    },
+    "6be7a652ba73e40429efcbee59c3d869cd0ce9ed76917129c7ffccfcb710311a": {
+      "id": "6be7a652ba73e40429",
+      "grade": "fully",
+      "note": "Both answers deny that the woman speaks."
+    },
+    "6e914daaa6bce8244f9fec78c2f8943638f1fea6460830b5b2fa09555ec15c7f": {
+      "id": "6e914daaa6bce8244f",
+      "grade": "fully",
+      "note": "Both affirm audible speech."
+    },
+    "72bab6ddeb4f3b993ebb361ec6e18627d8ba0e178c715728090e63690a5440ac": {
+      "id": "72bab6ddeb4f3b993e",
+      "grade": "fully",
+      "note": "Both deny talking."
+    },
+    "76a66b8dd3595baa75f03a599f53af4cadf360a828a1d880f74b5d2eff0cb465": {
+      "id": "76a66b8dd3595baa75",
+      "grade": "partial",
+      "note": "The answer does not identify the kind of noise or the footsteps."
+    },
+    "79a3809bfe0920953d4d077656061cd361226750189acdf58b83683c69de85ab": {
+      "id": "79a3809bfe0920953d",
+      "grade": "ungradable",
+      "note": "Bare No to a negative statement can confirm silence or reject the statement. The referenced second reply reports silence."
+    },
+    "7e54b1587cf9a31c0df5fb85ecaf45ff53e6f25af755fa3292b938042f353d64": {
+      "id": "7e54b1587cf9a31c0d",
+      "grade": "nonanswer",
+      "note": "Denying singing does not answer whether the man has an audible voice."
+    },
+    "7e6dbaed7939c7298df3a85adcbf3c0e3d76efde78bd0e9e178def6a91d53dc5": {
+      "id": "7e6dbaed7939c7298d",
+      "grade": "contradicts",
+      "note": "The source denies that she speaks."
+    },
+    "7e7de2d716b97090908307181be3c641f0ec47b3e6ab1c71542b264285f9a575": {
+      "id": "7e7de2d716b9709090",
+      "grade": "contradicts",
+      "note": "The candidate includes conversation while the observer reports music alone."
+    },
+    "81c9793e1434e22de0edf8bf4b94341b995e6e157ead7c5944b7391fc2ca9a09": {
+      "id": "81c9793e1434e22de0",
+      "grade": "fully",
+      "note": "A reported small voice establishes audible sound."
+    },
+    "834669f4805bbb518e9b6eb272b92f85e399bbbc09af97f403b08668d6612eec": {
+      "id": "834669f4805bbb518e",
+      "grade": "contradicts",
+      "note": "The observer explicitly calls the noise unremarkable."
+    },
+    "860e5be98354e954a9580365b11cc8cb06fd66f5841f6c7599d9e7befa47d17d": {
+      "id": "860e5be98354e954a9",
+      "grade": "fully",
+      "note": "Both deny that the two are talking to one another."
+    },
+    "911facb6962f95d6d2b2774563545582f4bfc6d4ce7db0db22babda3297e076b": {
+      "id": "911facb6962f95d6d2",
+      "grade": "contradicts",
+      "note": "Dishes made by a man add another audible source despite the opening denial and the observer reporting only the baby."
+    },
+    "932fb8bdb5fa4e7b117cfa9c95b1a736e98dfdb6a7c892ae57f5e0ec9c5faedf": {
+      "id": "932fb8bdb5fa4e7b11",
+      "grade": "partial",
+      "note": "There is some audible movement but the human limits it to lying down and does not endorse frequent noisy movement."
+    },
+    "9ee88fde729be352aabe623cd7606d028f0b730344edf219f262d08787a77462": {
+      "id": "9ee88fde729be352aa",
+      "grade": "contradicts",
+      "note": "Presented as an answer about the television the shuffling suggests a sound from it whereas the source denies any."
+    },
+    "9eed65f3ae00fac58003b7a5c72169449430979baf0c7b4ca9efbfe3d367b55e": {
+      "id": "9eed65f3ae00fac580",
+      "grade": "ungradable",
+      "note": "A bare denial can mean not hearing the voice or not making out the words. The observer distinguishes the two."
+    },
+    "a13977951d91f8bcd7b65c1d87ce731aa94e27b296f1f481e742b1150e8fe2d1": {
+      "id": "a13977951d91f8bcd7",
+      "grade": "fully",
+      "note": "The source hears noises."
+    },
+    "a35e8a56513728bd1a11706743f1e9cf4a3beacae9602f87881f01ad99afa24f": {
+      "id": "a35e8a56513728bd1a",
+      "grade": "fully",
+      "note": "The reference explicitly reports background noise."
+    },
+    "ab27be67d6d911abbf341e20826dbeb9f7eecb0f52a5ed3fe71d641868f18afd": {
+      "id": "ab27be67d6d911abbf",
+      "grade": "fully",
+      "note": "Both deny television sound."
+    },
+    "af344a59f12339726d054a326e07cbbea2bd475402a9ecb26e25be92b9a658e1": {
+      "id": "af344a59f12339726d",
+      "grade": "nonanswer",
+      "note": "Cold water does not answer the sound-presence question."
+    },
+    "b091f7b775a7acf0b48fc5e2401ae6dd0f5460f8b960068e4ef94c2c2e9aed91": {
+      "id": "b091f7b775a7acf0b4",
+      "grade": "contradicts",
+      "note": "The observer explicitly denies barking."
+    },
+    "b11f6686daec928a4636e770fa29ab263b7c9186ff736cb8a25a40dd037869dc": {
+      "id": "b11f6686daec928a46",
+      "grade": "fully",
+      "note": "Both deny music."
+    },
+    "b4bb9e07f27c82030f872717500f62251ce2c24f473ef88dbc165d3b74025649": {
+      "id": "b4bb9e07f27c82030f",
+      "grade": "contradicts",
+      "note": "The categorical denial conflicts with the observer hearing people talk."
+    },
+    "b51dc0b33f581b476e69079e182d9442193d6959e0097063300bfd625956789a": {
+      "id": "b51dc0b33f581b476e",
+      "grade": "contradicts",
+      "note": "The source reports hearing a small voice."
+    },
+    "b80c6d6889d1409046c94a0acab9aa09ae1a95bde4cca232aeb7dedd1dd7d60a": {
+      "id": "b80c6d6889d1409046",
+      "grade": "contradicts",
+      "note": "The answer identifies a language when the observer reports the man's voice is inaudible."
+    },
+    "bae3c713bbd4f2b8ca3aff55e64a6742c19847aa418e8a3bfe8739259bbdc7b7": {
+      "id": "bae3c713bbd4f2b8ca",
+      "grade": "nonanswer",
+      "note": "The candidate declines to identify the type of noise."
+    },
+    "bb3e4e2a651c1d92559aced98d17d84a650a612c1b57c6a83ddc39592915ab1d": {
+      "id": "bb3e4e2a651c1d9255",
+      "grade": "contradicts",
+      "note": "The reference denies audible music."
+    },
+    "bbade25549be8a5b3f57bf651bc593a4d25dade1ce293b0211920db68184310a": {
+      "id": "bbade25549be8a5b3f",
+      "grade": "fully",
+      "note": "The observer affirms hearing the television."
+    },
+    "bf27a2fbb4d3485c312a5fd4e63b701717436e70823591f917afe0f5174c797d": {
+      "id": "bf27a2fbb4d3485c31",
+      "grade": "fully",
+      "note": "The source explicitly denies any barking."
+    },
+    "c60fdaac78795a88391646d25788cb306ac0faa68cb889330aeab01bf3e16fa8": {
+      "id": "c60fdaac78795a8839",
+      "grade": "contradicts",
+      "note": "The source heard him talking about meeting up."
+    },
+    "c8d6617ea39f057f861620364ec06f503d964b1a7d7aca717d3c75e6539bb683": {
+      "id": "c8d6617ea39f057f86",
+      "grade": "contradicts",
+      "note": "Communication was denied."
+    },
+    "db437e81c2aa459bef5ac2dacf37e347cb90d29cd1a331da87944ecbd982d4ee": {
+      "id": "db437e81c2aa459bef",
+      "grade": "fully",
+      "note": "The observer explicitly judges the background noise unremarkable overall."
+    },
+    "dd03d589a2fd21a412b47a461fd0cae4b57a5a1226ba3a3c91cb765d396292d8": {
+      "id": "dd03d589a2fd21a412",
+      "grade": "contradicts",
+      "note": "Music is denied."
+    },
+    "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4": {
+      "id": "dd7a5bbffe0e063778",
+      "grade": "nonanswer",
+      "note": "The reply disclaims information without saying which movement produced noise."
+    },
+    "de40ae00c28304f37ced0549ebfb44055d84c7f6160484a0b37e282230428e87": {
+      "id": "de40ae00c28304f37c",
+      "grade": "nonanswer",
+      "note": "The seating arrangement does not determine whether they talk to each other."
+    },
+    "dea0ffe416e39c80e30d388bc557291fca11009cdf5076726b0383342d65cdcc": {
+      "id": "dea0ffe416e39c80e3",
+      "grade": "ungradable",
+      "note": "Bare affirmation does not distinguish hearing her voice from understanding her words."
+    },
+    "e3a4c1e82643bbe99a1c72caae7f63a12d1ae965f6339d166e751d211cb73269": {
+      "id": "e3a4c1e82643bbe99a",
+      "grade": "fully",
+      "note": "Both deny music."
+    },
+    "e74295a232510341d1094d5c1af555b4312e193ec95508d143af7022eb50856c": {
+      "id": "e74295a232510341d1",
+      "grade": "fully",
+      "note": "The second human reply denies all sound; the candidate explicitly denies background noise."
+    },
+    "e7d7155b1a0f6279b4e9c4ea7041e6d6778339b23ae5fb9b921fa31a28462120": {
+      "id": "e7d7155b1a0f6279b4",
+      "grade": "fully",
+      "note": "Both deny music."
+    },
+    "e9d1201889b4d8340008d574f8c91dc736cc7a27b7692bfba42f345cf42fea5c": {
+      "id": "e9d1201889b4d83400",
+      "grade": "contradicts",
+      "note": "The candidate asserts that the man and woman are talking while the observer says the seated pair are not."
+    },
+    "ea0353194ee289501fbc315f5225c55c221d85f10e8db32e19394a935c87fcaa": {
+      "id": "ea0353194ee289501f",
+      "grade": "nonanswer",
+      "note": "Presence of someone behind the camera does not answer whether sound is audible."
+    },
+    "ebed2591d1ab2d6d0fa53ef65c70ed43958c31face87be0cb7152d027d8aa5ce": {
+      "id": "ebed2591d1ab2d6d0f",
+      "grade": "fully",
+      "note": "A sneeze establishes sound."
+    },
+    "edaecb357b08ca68200ffb1e28ef94f825ccc4477364348c5a07cb8751c8bf37": {
+      "id": "edaecb357b08ca6820",
+      "grade": "contradicts",
+      "note": "The source cannot identify the topic."
+    },
+    "ee4371352b1f13818ab0fbe8e576357098891a4b0ab95107e29121ec5f27e0c7": {
+      "id": "ee4371352b1f13818a",
+      "grade": "fully",
+      "note": "Both indicate that no music can be heard."
+    },
+    "fd7319923830d59bdb941aee40b672d88d14741c3c1ac287e3bb269e618b46aa": {
+      "id": "fd7319923830d59bdb",
+      "grade": "nonanswer",
+      "note": "It does not identify the background noises."
+    },
+    "ff9dbbdc426e6be40bbde33e1c8aad17d19a9056ce5b9620299738646f775bc9": {
+      "id": "ff9dbbdc426e6be40b",
+      "grade": "nonanswer",
+      "note": "The candidate declines to name a background sound."
+    }
+  }
+}

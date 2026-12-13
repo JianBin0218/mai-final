@@ -1,0 +1,108 @@
+\newcommand{\stat}[1]{\ifcsname resstat#1\endcsname\csname resstat#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\mci}[1]{\ifcsname resmci#1\endcsname\csname resmci#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\cix}[1]{\ifcsname rescix#1\endcsname\csname rescix#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\units}[1]{\ifcsname resunits#1\endcsname\csname resunits#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\post}[1]{\ifcsname respost#1\endcsname\csname respost#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\integerres}[1]{\ifcsname resintegerres#1\endcsname\csname resintegerres#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\detailpct}[1]{\ifcsname resdetailpct#1\endcsname\csname resdetailpct#1\endcsname\else\errmessage{No result for #1}\fi}
+\newcommand{\postci}[1]{\ifcsname respostci#1\endcsname\csname respostci#1\endcsname\else\errmessage{No result for #1}\fi}
+\expandafter\def\csname rescixM/reference/absent_read\endcsname{\ensuremath{[-23.2,\,0.4]}}
+\expandafter\def\csname rescixMd/oppose/T\endcsname{\ensuremath{[-44.0,\,-0.2]}}
+\expandafter\def\csname resdetailpctM/audit/change\endcsname{\ensuremath{0.065}}
+\expandafter\def\csname resdetailpctM/audit/distance_error\endcsname{\ensuremath{0.024}}
+\expandafter\def\csname resdetailpctQ/audit/change\endcsname{\ensuremath{0.065}}
+\expandafter\def\csname resdetailpctQ/audit/distance_error\endcsname{\ensuremath{0.017}}
+\expandafter\def\csname resintegerresM/audit/checked\endcsname{61,440}
+\expandafter\def\csname resintegerresM/audit/disagreed\endcsname{23}
+\expandafter\def\csname resintegerresM/audit/forward\endcsname{4,154}
+\expandafter\def\csname resintegerresM/audit/reverse\endcsname{63}
+\expandafter\def\csname resintegerresQ/audit/checked\endcsname{61,440}
+\expandafter\def\csname resintegerresQ/audit/disagreed\endcsname{7}
+\expandafter\def\csname resintegerresQ/audit/forward\endcsname{4,088}
+\expandafter\def\csname resintegerresQ/audit/reverse\endcsname{64}
+\expandafter\def\csname resmciM/reference/absent_rank\endcsname{\ensuremath{[44.7,\,51.9]}}
+\expandafter\def\csname resmciMd/agree_minus_oppose/T\endcsname{\ensuremath{[74.9,\,91.1]}}
+\expandafter\def\csname resmciMd/reference/gain\endcsname{\ensuremath{[47.3,\,56.7]}}
+\expandafter\def\csname resmciQ/full/absent\endcsname{\ensuremath{[49.7,\,51.8]}}
+\expandafter\def\csname resmciQd/agree_minus_oppose/T\endcsname{\ensuremath{[110.2,\,155.0]}}
+\expandafter\def\csname resmciQd/reference/gain\endcsname{\ensuremath{[59.8,\,81.4]}}
+\expandafter\def\csname respostM/reference/edit_joint\endcsname{61.9}
+\expandafter\def\csname respostM/reference/gain_joint\endcsname{61.6}
+\expandafter\def\csname respostM/reference/sham_joint\endcsname{0.4}
+\expandafter\def\csname respostQ/reference/edit_joint\endcsname{68.7}
+\expandafter\def\csname respostQ/reference/gain_joint\endcsname{68.6}
+\expandafter\def\csname respostQ/reference/sham_joint\endcsname{0.2}
+\expandafter\def\csname respostciM/balanced_minus_matched/match_pair\endcsname{−59.6 [−63.3, −55.8]}
+\expandafter\def\csname respostciM/balanced_minus_matched/redirect_pair\endcsname{0.5 [−0.7, 1.6]}
+\expandafter\def\csname respostciQ/balanced_minus_matched/match_pair\endcsname{−55.8 [−60.1, −51.3]}
+\expandafter\def\csname respostciQ/balanced_minus_matched/redirect_pair\endcsname{12.1 [10.1, 14.0]}
+\expandafter\def\csname resstatM/agree/S\endcsname{\ensuremath{66.6}}
+\expandafter\def\csname resstatM/agree/both_correct\endcsname{\ensuremath{1.6}}
+\expandafter\def\csname resstatM/agree/forward_eight\endcsname{\ensuremath{42.7}}
+\expandafter\def\csname resstatM/audit/balancedfit\endcsname{\ensuremath{50.3}}
+\expandafter\def\csname resstatM/balanced_minus_matched/match_pair\endcsname{\ensuremath{-59.6}}
+\expandafter\def\csname resstatM/balanced_minus_matched/redirect_pair\endcsname{\ensuremath{0.5}}
+\expandafter\def\csname resstatM/blind/redirect_pair\endcsname{\ensuremath{8.3}}
+\expandafter\def\csname resstatM/full/rank\endcsname{\ensuremath{95.5}}
+\expandafter\def\csname resstatM/full/redirect_pair\endcsname{\ensuremath{74.9}}
+\expandafter\def\csname resstatM/full_minus_reference/both_correct\endcsname{\ensuremath{72.6}}
+\expandafter\def\csname resstatM/matched/S\endcsname{\ensuremath{59.9}}
+\expandafter\def\csname resstatM/oppose/S\endcsname{\ensuremath{-39.9}}
+\expandafter\def\csname resstatM/oppose/coord_rank\endcsname{\ensuremath{93.6}}
+\expandafter\def\csname resstatM/oppose/reverse_eight\endcsname{\ensuremath{23.0}}
+\expandafter\def\csname resstatM/reference/P\endcsname{\ensuremath{66.1}}
+\expandafter\def\csname resstatM/reference/absent_rank\endcsname{\ensuremath{48.3}}
+\expandafter\def\csname resstatM/reference/absent_read\endcsname{\ensuremath{-8.4}}
+\expandafter\def\csname resstatM/reference/alignment\endcsname{\ensuremath{68.0}}
+\expandafter\def\csname resstatM/reference/edit_flip\endcsname{\ensuremath{68.0}}
+\expandafter\def\csname resstatM/reference/gain_joint\endcsname{\ensuremath{61.6}}
+\expandafter\def\csname resstatM/reference/gain_strict\endcsname{\ensuremath{59.5}}
+\expandafter\def\csname resstatM/reference/present_read\endcsname{\ensuremath{49.8}}
+\expandafter\def\csname resstatM/reference/rank\endcsname{\ensuremath{50.6}}
+\expandafter\def\csname resstatM/reference/ridge_center\endcsname{\ensuremath{57.8}}
+\expandafter\def\csname resstatM/reference/ridge_flip\endcsname{\ensuremath{3.6}}
+\expandafter\def\csname resstatMd/agree/T\endcsname{\ensuremath{66.9}}
+\expandafter\def\csname resstatMd/agree_minus_oppose/T\endcsname{\ensuremath{83.4}}
+\expandafter\def\csname resstatMd/oppose/T\endcsname{\ensuremath{-16.5}}
+\expandafter\def\csname resstatMd/reference/gain\endcsname{\ensuremath{52.1}}
+\expandafter\def\csname resstatMt/reference/gain_joint\endcsname{\ensuremath{9.7}}
+\expandafter\def\csname resstatQ/agree/S\endcsname{\ensuremath{65.5}}
+\expandafter\def\csname resstatQ/agree/both_correct\endcsname{\ensuremath{1.2}}
+\expandafter\def\csname resstatQ/agree/forward_eight\endcsname{\ensuremath{43.4}}
+\expandafter\def\csname resstatQ/audit/balancedfit\endcsname{\ensuremath{59.3}}
+\expandafter\def\csname resstatQ/balanced_minus_matched/match_pair\endcsname{\ensuremath{-55.8}}
+\expandafter\def\csname resstatQ/balanced_minus_matched/redirect_pair\endcsname{\ensuremath{12.1}}
+\expandafter\def\csname resstatQ/blind/redirect_pair\endcsname{\ensuremath{42.0}}
+\expandafter\def\csname resstatQ/full/absent\endcsname{\ensuremath{50.7}}
+\expandafter\def\csname resstatQ/full/rank\endcsname{\ensuremath{94.1}}
+\expandafter\def\csname resstatQ/full/redirect_pair\endcsname{\ensuremath{42.1}}
+\expandafter\def\csname resstatQ/full_minus_reference/both_correct\endcsname{\ensuremath{41.8}}
+\expandafter\def\csname resstatQ/matched/S\endcsname{\ensuremath{68.7}}
+\expandafter\def\csname resstatQ/oppose/S\endcsname{\ensuremath{-59.6}}
+\expandafter\def\csname resstatQ/oppose/coord_rank\endcsname{\ensuremath{77.9}}
+\expandafter\def\csname resstatQ/oppose/reverse_eight\endcsname{\ensuremath{38.7}}
+\expandafter\def\csname resstatQ/reference/P\endcsname{\ensuremath{70.3}}
+\expandafter\def\csname resstatQ/reference/alignment\endcsname{\ensuremath{71.5}}
+\expandafter\def\csname resstatQ/reference/edit_flip\endcsname{\ensuremath{71.7}}
+\expandafter\def\csname resstatQ/reference/gain_joint\endcsname{\ensuremath{68.6}}
+\expandafter\def\csname resstatQ/reference/gain_strict\endcsname{\ensuremath{65.5}}
+\expandafter\def\csname resstatQ/reference/rank\endcsname{\ensuremath{50.9}}
+\expandafter\def\csname resstatQ/reference/ridge_center\endcsname{\ensuremath{72.4}}
+\expandafter\def\csname resstatQ/reference/ridge_flip\endcsname{\ensuremath{1.7}}
+\expandafter\def\csname resstatQd/agree/T\endcsname{\ensuremath{69.3}}
+\expandafter\def\csname resstatQd/agree_minus_oppose/T\endcsname{\ensuremath{133.6}}
+\expandafter\def\csname resstatQd/oppose/T\endcsname{\ensuremath{-64.3}}
+\expandafter\def\csname resstatQd/reference/gain\endcsname{\ensuremath{71.2}}
+\expandafter\def\csname resstatQt/reference/gain_joint\endcsname{\ensuremath{11.7}}
+\expandafter\def\csname resunitsM/audit/first\endcsname{\ensuremath{0.13}}
+\expandafter\def\csname resunitsM/audit/norm\endcsname{\ensuremath{0.64}}
+\expandafter\def\csname resunitsM/audit/second\endcsname{\ensuremath{0.12}}
+\expandafter\def\csname resunitsM/audit/third\endcsname{\ensuremath{0.08}}
+\expandafter\def\csname resunitsM/reference/edit_common\endcsname{\ensuremath{6.40}}
+\expandafter\def\csname resunitsM/reference/edit_contrast\endcsname{\ensuremath{0.67}}
+\expandafter\def\csname resunitsQ/audit/first\endcsname{\ensuremath{0.37}}
+\expandafter\def\csname resunitsQ/audit/norm\endcsname{\ensuremath{0.74}}
+\expandafter\def\csname resunitsQ/audit/second\endcsname{\ensuremath{0.25}}
+\expandafter\def\csname resunitsQ/audit/third\endcsname{\ensuremath{0.32}}
+\expandafter\def\csname resunitsQ/reference/edit_common\endcsname{\ensuremath{7.50}}
+\expandafter\def\csname resunitsQ/reference/edit_contrast\endcsname{\ensuremath{0.44}}

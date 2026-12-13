@@ -1,0 +1,838 @@
+{
+  "prospective": "03ad76b7d3c280c3669e1109112fd760d7db17d7b8eb9aa8dcff1e5ff0b1d797",
+  "frozen": "78ccc3143d54a6aecb5763e6994bf986cc2acce992455d533af1954c36f6e01b",
+  "settings": "b98196180324fff335bb3ea9d8ea05ca8e511c803185c338efed6d644caa9b23",
+  "weights": "6acd0471a41dd3f455b2a192fa7aab5f38dcb71172e5a1f7b2d8aaa3b7f13609",
+  "code": "fcdea984e6514cb330564c678cab7a262b9ef33e9656a3e03123f6d70c36cb66",
+  "rows": {
+    "1b652d7800d8b4005d336cf0e5716dedbecc228cb45657c01d36117975b96986": {
+      "label": "resolved",
+      "cited": 3,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "are there any other sounds"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "are there any other sounds"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "are there any other sounds"
+        }
+      }
+    },
+    "35178836870027a0932c1cee5a19f5b869da407d2b2628242e57bb031eeb0af3": {
+      "label": "resolved",
+      "cited": 3,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other noises"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other noises"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other noises"
+        }
+      }
+    },
+    "387b2bbba7eff3c4123ad8c3122ed4cde4adf5c6b4618bd849d8fd6d68549f65": {
+      "label": "standalone",
+      "cited": 0,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what language did the man use to communicate with the woman"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what language did the man use to communicate with the woman"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what language did the man use to communicate with the woman"
+        }
+      }
+    },
+    "5c6d2691473a4710cd8e4739025d8682c8a88455c52b7fbe22f94753b7caf0b3": {
+      "label": "resolved",
+      "cited": 4,
+      "actions": {
+        "fact": {
+          "action": "reuse",
+          "ref": 4,
+          "fact": 4,
+          "facts": [
+            4
+          ]
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what does he say at the end"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what does he say at the end"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what does he say at the end"
+        }
+      }
+    },
+    "6d2b60296a5f02c0ce598f57f32c4db4d2aeb348c60022c91d00f1fc84bb860a": {
+      "label": "resolved",
+      "cited": 4,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other sounds"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other sounds"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other sounds"
+        }
+      }
+    },
+    "6d6fd61640d94822888d461289677d9e4c784c73b99868f75845cb4a46c37f33": {
+      "label": "mixed",
+      "cited": 8,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "does she show any emotions and are there other sounds in the room"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "does she show any emotions and are there other sounds in the room"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "does she show any emotions and are there other sounds in the room"
+        }
+      }
+    },
+    "6d84acaf241893ea6603421017bf2af17f7df0056380fa99e11eaf93b871a7c3": {
+      "label": "resolved",
+      "cited": 2,
+      "actions": {
+        "fact": {
+          "action": "reuse",
+          "ref": 2,
+          "fact": 2,
+          "facts": [
+            2
+          ]
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear what they talk about"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear what they talk about"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear what they talk about"
+        }
+      }
+    },
+    "8a73fa5607da60a00d13e86534d8ba3285ab9f746b0674a77db44168011e863f": {
+      "label": "resolved",
+      "cited": 5,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 4,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you understand what they are saying"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you understand what they are saying"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you understand what they are saying"
+        }
+      }
+    },
+    "9d02aeaa9a982fb542b678d2b6979ca6bd42096a7c2d255f60649ca08b15e00f": {
+      "label": "resolved",
+      "cited": 4,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 3,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other sounds"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other sounds"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other sounds"
+        }
+      }
+    },
+    "9eeeae7a289bc2080082cfe25a2868f200f9e119fe7f96db0c073a60779f5d84": {
+      "label": "resolved",
+      "cited": 2,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is the other voice s female or male"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is the other voice s female or male"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is the other voice s female or male"
+        }
+      }
+    },
+    "b02ceca0f7ea855450860990d38f47fb2f0b8607195455eb1089e47c5794d439": {
+      "label": "resolved",
+      "cited": 3,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other noises"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other noises"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "do you hear any other noises"
+        }
+      }
+    },
+    "b2d49677cd3158988c5e77dbb343ad1a9e90fdc8908818e23a20b7d8cb3e5481": {
+      "label": "resolved",
+      "cited": 2,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear anyone other than her speaking during the video"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear anyone other than her speaking during the video"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear anyone other than her speaking during the video"
+        }
+      }
+    },
+    "b62665b91d44ff90847188a3e939337a71217bc37d110f9f2a30a338975c4378": {
+      "label": "resolved",
+      "cited": 6,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what does the woman say"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what does the woman say"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what does the woman say"
+        }
+      }
+    },
+    "c5228e400c20acdde3a9a3c3a045f4875d87a790db8613a72e91b1af3f6c09ec": {
+      "label": "resolved",
+      "cited": 2,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear any other sounds or voices"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear any other sounds or voices"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear any other sounds or voices"
+        }
+      }
+    },
+    "c5f4ee4842458d12c2075a0a8903c25187f5aeb6e2f0601e504b38c53303cb37": {
+      "label": "resolved",
+      "cited": 6,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 6,
+          "fact": 0,
+          "query": "do you hear any sound on the video"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 6,
+          "fact": 0,
+          "query": "do you hear any sound on the video"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 6,
+          "fact": 0,
+          "query": "do you hear any sound on the video"
+        }
+      }
+    },
+    "cb5576c6f09535c98e9c366ae54d7ae2cf5c11efe46ffea7f9cc7a7c26379c0d": {
+      "label": "mixed",
+      "cited": 1,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 1,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "you never see the woman just hear her speak"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "you never see the woman just hear her speak"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "you never see the woman just hear her speak"
+        }
+      }
+    },
+    "cba9b20fa559b4dd88291060915d660f59eeacc76928f042e564051aed9c882c": {
+      "label": "resolved",
+      "cited": 6,
+      "actions": {
+        "fact": {
+          "action": "reuse",
+          "ref": 2,
+          "fact": 2,
+          "facts": [
+            2
+          ]
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "query": "are there any animals present in the clip"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "query": "are there any animals present in the clip"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "query": "are there any animals present in the clip"
+        }
+      }
+    },
+    "d71caf50bf1017f4ef547f44ee2b86f88292d881378b43fa22081ff25506c761": {
+      "label": "resolved",
+      "cited": 5,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is there any other sound in the background"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is there any other sound in the background"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is there any other sound in the background"
+        }
+      }
+    },
+    "e0ced370333cd5dbe76d1b3e682ed16e6804b795a960931847c488453c0eb717": {
+      "label": "resolved",
+      "cited": 5,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear any other noises"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear any other noises"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you hear any other noises"
+        }
+      }
+    },
+    "e7975a6f767648c985e8993020aa2a292858a63f230769626f0246e4aa3d64ae": {
+      "label": "ambiguous",
+      "cited": 5,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 1,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "are there any other sounds in the video"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "are there any other sounds in the video"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "are there any other sounds in the video"
+        }
+      }
+    },
+    "e8d5813708ecc34d028ff53a865aac54926b65896cce0d5443b66a80ae1b3a0d": {
+      "label": "resolved",
+      "cited": 6,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 6,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is there any other sounds"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is there any other sounds"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "is there any other sounds"
+        }
+      }
+    },
+    "eb4eb91403f2fefcd4c32b7eac03f8593d7707dfd794d6b0c9cac80236650389": {
+      "label": "standalone",
+      "cited": 0,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 8,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what is he saying to the pillow"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what is he saying to the pillow"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "what is he saying to the pillow"
+        }
+      }
+    },
+    "f02654ed50533d9adfdd57c35429645810d6ed2444815f0ef7a2e054eb20ee83": {
+      "label": "resolved",
+      "cited": 7,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 7,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "query": "are they talking in english what is he saying"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "query": "are they talking in english what is he saying"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "query": "are they talking in english what is he saying"
+        }
+      }
+    },
+    "f5aa145942a204e9006467de58deb3842fb3c953619e8ea0b45975acee5f35a6": {
+      "label": "resolved",
+      "cited": 1,
+      "actions": {
+        "fact": {
+          "action": "read",
+          "ref": 1,
+          "fact": 0
+        },
+        "topic_qwen": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you understand what they re saying"
+        },
+        "topic_voxtral": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you understand what they re saying"
+        },
+        "topic_dasheng": {
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "query": "can you understand what they re saying"
+        }
+      }
+    }
+  },
+  "groups": {
+    "ambiguous": {
+      "fact": {
+        "n": 1,
+        "actions": {
+          "read": 1
+        },
+        "exact_cited_row": null
+      },
+      "topic_qwen": {
+        "n": 1,
+        "actions": {
+          "read": 1
+        },
+        "exact_cited_row": null
+      },
+      "topic_voxtral": {
+        "n": 1,
+        "actions": {
+          "read": 1
+        },
+        "exact_cited_row": null
+      },
+      "topic_dasheng": {
+        "n": 1,
+        "actions": {
+          "read": 1
+        },
+        "exact_cited_row": null
+      }
+    },
+    "mixed": {
+      "fact": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      },
+      "topic_qwen": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      },
+      "topic_voxtral": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      },
+      "topic_dasheng": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      }
+    },
+    "resolved": {
+      "fact": {
+        "n": 19,
+        "actions": {
+          "read": 16,
+          "reuse": 3
+        },
+        "exact_cited_row": 5
+      },
+      "topic_qwen": {
+        "n": 19,
+        "actions": {
+          "read": 19
+        },
+        "exact_cited_row": 2
+      },
+      "topic_voxtral": {
+        "n": 19,
+        "actions": {
+          "read": 19
+        },
+        "exact_cited_row": 2
+      },
+      "topic_dasheng": {
+        "n": 19,
+        "actions": {
+          "read": 19
+        },
+        "exact_cited_row": 2
+      }
+    },
+    "standalone": {
+      "fact": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      },
+      "topic_qwen": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      },
+      "topic_voxtral": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      },
+      "topic_dasheng": {
+        "n": 2,
+        "actions": {
+          "read": 2
+        },
+        "exact_cited_row": null
+      }
+    }
+  },
+  "note": "Reference matches use one prospectively cited turn. Other turns can refer to the same topic. Counts are decisions to read, with no measured audio inference or answer accuracy on these text-only panels."
+}

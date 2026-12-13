@@ -1,0 +1,294 @@
+{
+  "cohort": "random",
+  "n": 15,
+  "models": [
+    "qwen",
+    "voxtral"
+  ],
+  "source_sha": "a8b833505d2876e493dfeedb85ac9a3cc2c74959e36af40a160dd783b0732328",
+  "inputs": {
+    "qwen/prefix_transfer_random.json": "808216b605e82bf4963a4654b29d5d661c2c8f10f39e15f23552412107a34f71",
+    "qwen/prefix_policies_random.json": "f7fb08d1745446375b55442a400a522202de4bdfa645f18c4829aa3a7a01c7b7",
+    "voxtral/prefix_transfer_random.json": "4b0da4a5e71a8a34cc41c8e81acccdb42727f6bdfc49ff544e425135f91a032c",
+    "voxtral/prefix_policies_random.json": "8648fbead3e5ecf195111422f6a62f8dcac9aaafc4f29f9564eb720f1d68ab01"
+  },
+  "note": "Same source questions, different model-produced histories. Supported is textual entailment; observer agreement assesses the requested property. One row per source, with seed averages only for the frozen policy.",
+  "counts": {
+    "qwen": {
+      "compatible": 14,
+      "supported": 2
+    },
+    "voxtral": {
+      "compatible": 15,
+      "supported": 0
+    }
+  },
+  "overlap": {
+    "compatible": {
+      "qwen+voxtral": 14,
+      "voxtral": 1
+    },
+    "supported": {
+      "none": 13,
+      "qwen": 2
+    }
+  },
+  "differences": {
+    "qwen-voxtral/compatible": {
+      "first_only": 0,
+      "second_only": 1,
+      "paired_delta": -0.06666666666666667,
+      "ci": [
+        -0.2,
+        0.0
+      ],
+      "mcnemar_exact_two_sided": 1.0
+    },
+    "qwen-voxtral/supported": {
+      "first_only": 2,
+      "second_only": 0,
+      "paired_delta": 0.13333333333333333,
+      "ci": [
+        0.0,
+        0.3333333333333333
+      ],
+      "mcnemar_exact_two_sided": 0.5
+    }
+  },
+  "policy_counts": {
+    "qwen": {
+      "listen": {
+        "read": 15.0,
+        "reuse": 0.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 0.0
+      },
+      "frozen": {
+        "read": 15.0,
+        "reuse": 0.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 0.0
+      },
+      "topic": {
+        "read": 15.0,
+        "reuse": 0.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 0.0
+      },
+      "fact": {
+        "read": 13.0,
+        "reuse": 2.0,
+        "reused_with_sufficient_citation": 2.0,
+        "reuse_without_sufficient_citation": 0.0
+      }
+    },
+    "voxtral": {
+      "listen": {
+        "read": 15.0,
+        "reuse": 0.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 0.0
+      },
+      "frozen": {
+        "read": 15.0,
+        "reuse": 0.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 0.0
+      },
+      "topic": {
+        "read": 15.0,
+        "reuse": 0.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 0.0
+      },
+      "fact": {
+        "read": 14.0,
+        "reuse": 1.0,
+        "reused_with_sufficient_citation": 0.0,
+        "reuse_without_sufficient_citation": 1.0
+      }
+    }
+  },
+  "rows": {
+    "4LNPN-4": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "DML20-1": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "DPCGS-9": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "FP5MM-5": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "LK3BW-6": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "MZ3I3-6": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "NI15V-8": {
+      "qwen": {
+        "compatible": false,
+        "supported": false,
+        "prior": "unresolved"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "NJZR7-8": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "OTIA2-8": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "PGKB4-1": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "PVAJ8-5": {
+      "qwen": {
+        "compatible": true,
+        "supported": true,
+        "prior": "supported"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "QLWQ4-4": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "UCOGP-7": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "UZIQS-8": {
+      "qwen": {
+        "compatible": true,
+        "supported": true,
+        "prior": "supported"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    },
+    "Y2LH1-5": {
+      "qwen": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      },
+      "voxtral": {
+        "compatible": true,
+        "supported": false,
+        "prior": "missing"
+      }
+    }
+  }
+}

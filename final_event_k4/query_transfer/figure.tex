@@ -1,0 +1,31 @@
+\documentclass[border=5pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern}
+\usepackage{pgfplots}
+\usetikzlibrary{calc}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.17}
+\definecolor{blueink}{HTML}{165C88}
+\definecolor{orangeink}{HTML}{A34B13}
+\definecolor{grayink}{HTML}{4B5563}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.45cm},
+ width=7.0cm,height=5.5cm,xmin=-.17,xmax=1.17,ymin=0,ymax=100,xtick={0,1},
+ xticklabels={Same event,Other event},ytick={0,20,40,60,80,100},
+ tick label style={font=\small},title style={font=\bfseries},axis x line*=bottom,axis y line*=left,
+ axis line style={gray!60},ymajorgrids,grid style={gray!18},tick align=outside,
+ legend style={draw=none,font=\small,legend columns=3},legend to name=methodlegend]
+\nextgroupplot[title={ESC-50 controlled mixtures},ylabel={Both recordings correct (\%)}]
+\addplot+[color=blueink,mark=*,mark options={solid,fill=blueink},thick,solid,error bars/.cd,y dir=both,y explicit] coordinates {(-0.025,85.807) += (0,5.599) -= (0,6.120) (0.975,3.516) += (0,2.344) -= (0,1.953)};
+\addplot+[color=orangeink,mark=square*,mark options={solid,fill=orangeink},thick,solid,error bars/.cd,y dir=both,y explicit] coordinates {(0.000,43.229) += (0,5.859) -= (0,5.859) (1.000,7.422) += (0,2.214) -= (0,2.083)};
+\addplot+[color=grayink,mark=triangle*,mark options={solid,fill=grayink},thick,dashed,error bars/.cd,y dir=both,y explicit] coordinates {(0.025,49.740) += (0,5.859) -= (0,5.729) (1.025,49.740) += (0,5.859) -= (0,5.729)};
+\nextgroupplot[title={DESED real recordings}]
+\addplot+[color=blueink,mark=*,mark options={solid,fill=blueink},thick,solid,error bars/.cd,y dir=both,y explicit] coordinates {(-0.025,53.906) += (0,9.115) -= (0,9.115) (0.975,8.594) += (0,3.385) -= (0,3.125)};
+\addlegendentry{Question-aware writer}
+\addplot+[color=orangeink,mark=square*,mark options={solid,fill=orangeink},thick,solid,error bars/.cd,y dir=both,y explicit] coordinates {(0.000,28.516) += (0,7.292) -= (0,6.901) (1.000,8.984) += (0,2.344) -= (0,2.214)};
+\addlegendentry{Follow-up training}
+\addplot+[color=grayink,mark=triangle*,mark options={solid,fill=grayink},thick,dashed,error bars/.cd,y dir=both,y explicit] coordinates {(0.025,26.432) += (0,5.729) -= (0,5.599) (1.025,26.432) += (0,5.729) -= (0,5.599)};
+\addlegendentry{Audio-only writer}
+\end{groupplot}
+\node[anchor=north] at ($(group c1r1.south east)!.5!(group c2r1.south west)+(0,-0.85cm)$) {\pgfplotslegendfromname{methodlegend}};
+\end{tikzpicture}\end{document}

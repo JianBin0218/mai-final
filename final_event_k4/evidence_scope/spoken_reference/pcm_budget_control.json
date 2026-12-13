@@ -1,0 +1,74 @@
+{
+  "summary_sha": "f4748a4361a2964756717f39bfd01ee9dff385b6d2eb5ba114678b80884283d5",
+  "models": {
+    "qwen": {
+      "n": 26,
+      "quotas": {
+        "reference": 6,
+        "repetition": 3
+      },
+      "observed": 3,
+      "reference_previous": 3,
+      "mean_random": 3.625,
+      "attainable_min": 2,
+      "attainable_max": 6,
+      "tail_at_least": 0.8988970588235294,
+      "tail_at_most": 0.45159313725490197,
+      "number_of_allocations": 1039584,
+      "random_full_counts": {
+        "2": 105105,
+        "3": 364364,
+        "4": 401310,
+        "5": 152880,
+        "6": 15925
+      }
+    },
+    "dasheng": {
+      "n": 26,
+      "quotas": {
+        "reference": 6,
+        "repetition": 3
+      },
+      "observed": 2,
+      "reference_previous": 2,
+      "mean_random": 3.375,
+      "attainable_min": 2,
+      "attainable_max": 6,
+      "tail_at_least": 1.0,
+      "tail_at_most": 0.16850490196078433,
+      "number_of_allocations": 1039584,
+      "random_full_counts": {
+        "2": 175175,
+        "3": 420420,
+        "4": 332514,
+        "5": 101920,
+        "6": 9555
+      }
+    },
+    "voxtral": {
+      "n": 26,
+      "quotas": {
+        "reference": 6,
+        "repetition": 3
+      },
+      "observed": 3,
+      "reference_previous": 2,
+      "mean_random": 4.416666666666666,
+      "attainable_min": 2,
+      "attainable_max": 9,
+      "tail_at_least": 0.9669867947178872,
+      "tail_at_most": 0.20633253301320528,
+      "number_of_allocations": 1039584,
+      "random_full_counts": {
+        "2": 34320,
+        "3": 180180,
+        "4": 346346,
+        "5": 310310,
+        "6": 136500,
+        "7": 29120,
+        "8": 2730,
+        "9": 78
+      }
+    }
+  }
+}

@@ -1,0 +1,4603 @@
+{
+  "input_sha": "08b2c7aa340f43ebffe66b0f154441291b37b1ddf8bf3e0627d3a5f694aebf7f",
+  "reviews": {
+    "037d44c2c3520fd0aa4a92deb1a0e1f644306867586559748ecc7cb7577952d9": {
+      "id": "037d44c2c3520fd0aa",
+      "grade": "nonanswer",
+      "note": "A bare No gives no proposed language."
+    },
+    "35b5a1aa9898c189b21bcc283649625b067fba5756c3b9a2fcf02d2aec68fa62": {
+      "id": "35b5a1aa9898c189b2",
+      "grade": "nonanswer",
+      "note": "A bare No does not identify a kind of program."
+    },
+    "7872394f141e7145bb20c51751046e19dd9eda85d08885cf972fc152de0d1140": {
+      "id": "7872394f141e7145bb",
+      "grade": "partial",
+      "note": "It denies frequent noisy movement without preserving the audible exception when he lies down."
+    },
+    "8200ef1ad2fd6404b68b95921fe46b6bb4c27134b034f8a67a2bd36229a915aa": {
+      "id": "8200ef1ad2fd6404b6",
+      "grade": "nonanswer",
+      "note": "It declines to identify what is on TV."
+    },
+    "94b9128f7ff77da7c63e0ab9a2ae4ddaf6c1af36f7082cc125c96323ea9f5657": {
+      "id": "94b9128f7ff77da7c6",
+      "grade": "nonanswer",
+      "note": "The audible language is requested and the reply instead describes the visible man coughing."
+    },
+    "9b475cf5df78eb9c49413a6f0df6036db2169bae80fa1839e3ddbd97a4f34aa2": {
+      "id": "9b475cf5df78eb9c49",
+      "grade": "fully",
+      "note": "It identifies the foreign-language alternative consistently with the observer."
+    },
+    "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4": {
+      "id": "dd7a5bbffe0e063778",
+      "grade": "nonanswer",
+      "note": "The reply disclaims information without saying which movement produced noise."
+    },
+    "ecd0dafb6e223fc5522794895f1137ecfb62ce18a1ffeedb15f2ddc49134bc38": {
+      "id": "ecd0dafb6e223fc552",
+      "grade": "nonanswer",
+      "note": "It declines to name a language."
+    }
+  },
+  "rows": [
+    {
+      "key": "DML20-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "DML20-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "DML20-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "DML20-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "PGKB4-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "PGKB4-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "PGKB4-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "PGKB4-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "4LNPN-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "4LNPN-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "4LNPN-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "4LNPN-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "UCOGP-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "UCOGP-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "UCOGP-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "UCOGP-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "PVAJ8-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "PVAJ8-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "PVAJ8-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "PVAJ8-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "UZIQS-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "UZIQS-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "UZIQS-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "UZIQS-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "NI15V-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "NI15V-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "NI15V-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "NI15V-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "QLWQ4-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "QLWQ4-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "QLWQ4-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "QLWQ4-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "NJZR7-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "NJZR7-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "NJZR7-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "NJZR7-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "FP5MM-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "FP5MM-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "FP5MM-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "FP5MM-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "LK3BW-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "LK3BW-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "LK3BW-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "LK3BW-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "MZ3I3-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "MZ3I3-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "MZ3I3-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "MZ3I3-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "DPCGS-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "DPCGS-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "DPCGS-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "DPCGS-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "Y2LH1-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "Y2LH1-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "Y2LH1-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "Y2LH1-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "OTIA2-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "OTIA2-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "probability"
+    },
+    {
+      "key": "OTIA2-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "probability"
+    },
+    {
+      "key": "OTIA2-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "probability"
+    },
+    {
+      "key": "7EBTI-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "7EBTI-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "7EBTI-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "7EBTI-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U0ACD-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U0ACD-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U0ACD-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U0ACD-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W70PA-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W70PA-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W70PA-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W70PA-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "SAJ4D-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "SAJ4D-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "SAJ4D-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "SAJ4D-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DLIAR-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DLIAR-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DLIAR-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DLIAR-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "TKOYQ-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "TKOYQ-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "TKOYQ-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "TKOYQ-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9M5UE-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9M5UE-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9M5UE-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9M5UE-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2HEUO-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2HEUO-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2HEUO-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2HEUO-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KKGJ8-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KKGJ8-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KKGJ8-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KKGJ8-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PT0L3-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PT0L3-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PT0L3-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PT0L3-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LOH86-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LOH86-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LOH86-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LOH86-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RJN35-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RJN35-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RJN35-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RJN35-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4KYZH-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4KYZH-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4KYZH-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4KYZH-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "C46TD-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "C46TD-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "C46TD-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "C46TD-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "892RS-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "892RS-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "892RS-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "892RS-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RGHXS-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RGHXS-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RGHXS-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RGHXS-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "EW3VV-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "EW3VV-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "EW3VV-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "EW3VV-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V25IB-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V25IB-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V25IB-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V25IB-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V1PRP-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V1PRP-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V1PRP-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V1PRP-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ALXUC-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ALXUC-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ALXUC-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ALXUC-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "5GP8M-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "5GP8M-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "5GP8M-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "5GP8M-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PFTHZ-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PFTHZ-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PFTHZ-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PFTHZ-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ORD96-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ORD96-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ORD96-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ORD96-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ELFEW-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ELFEW-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ELFEW-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ELFEW-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AWN1C-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AWN1C-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AWN1C-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AWN1C-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PTPJL-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PTPJL-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PTPJL-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PTPJL-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U2AO1-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U2AO1-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U2AO1-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U2AO1-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "N39RU-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "N39RU-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "N39RU-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "N39RU-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "30PG2-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "30PG2-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "30PG2-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "30PG2-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WT405-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WT405-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WT405-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WT405-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AM13K-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AM13K-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AM13K-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AM13K-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9YOI8-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9YOI8-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9YOI8-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9YOI8-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8V9IX-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8V9IX-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8V9IX-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8V9IX-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5IHT-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5IHT-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5IHT-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5IHT-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "1BGZ0-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "1BGZ0-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "1BGZ0-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "1BGZ0-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QVBTC-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QVBTC-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QVBTC-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QVBTC-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QNHM7-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QNHM7-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QNHM7-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QNHM7-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NB42S-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NB42S-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NB42S-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NB42S-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RS6EK-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RS6EK-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RS6EK-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RS6EK-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0BH84-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0BH84-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0BH84-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0BH84-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "72VBG-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "72VBG-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "72VBG-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "72VBG-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GA7SB-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GA7SB-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GA7SB-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GA7SB-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9WE7L-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9WE7L-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9WE7L-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9WE7L-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Q5MDU-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Q5MDU-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Q5MDU-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Q5MDU-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4UYGY-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4UYGY-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4UYGY-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4UYGY-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DJMZC-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DJMZC-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DJMZC-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DJMZC-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WHRBU-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WHRBU-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WHRBU-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WHRBU-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "08QQS-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "08QQS-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "08QQS-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "08QQS-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8I352-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8I352-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8I352-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8I352-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GXVX8-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GXVX8-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GXVX8-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GXVX8-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DDUXF-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DDUXF-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DDUXF-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DDUXF-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DVT6L-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DVT6L-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DVT6L-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DVT6L-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S1UFD-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S1UFD-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S1UFD-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S1UFD-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0CGMQ-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0CGMQ-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0CGMQ-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0CGMQ-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "X7J7H-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "X7J7H-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "X7J7H-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "X7J7H-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "491X2-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "491X2-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "491X2-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "491X2-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9O889-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9O889-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9O889-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9O889-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GYRQH-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GYRQH-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GYRQH-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GYRQH-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V0WK7-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V0WK7-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V0WK7-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V0WK7-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "330ZE-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "330ZE-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "330ZE-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "330ZE-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AZFKK-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AZFKK-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AZFKK-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AZFKK-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2C2AI-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2C2AI-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2C2AI-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2C2AI-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "OJ4IE-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "OJ4IE-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "OJ4IE-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "OJ4IE-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "6AGSX-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "6AGSX-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "6AGSX-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "6AGSX-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GPUFH-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GPUFH-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GPUFH-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GPUFH-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YMT5U-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YMT5U-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YMT5U-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YMT5U-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S8X4A-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S8X4A-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S8X4A-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S8X4A-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ZAJAJ-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ZAJAJ-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ZAJAJ-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ZAJAJ-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BOXK1-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BOXK1-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BOXK1-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BOXK1-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A5CRZ-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A5CRZ-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A5CRZ-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A5CRZ-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YB7MW-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YB7MW-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YB7MW-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YB7MW-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGJAR-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGJAR-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGJAR-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGJAR-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A9YQJ-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A9YQJ-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A9YQJ-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A9YQJ-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JOHZ0-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JOHZ0-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JOHZ0-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JOHZ0-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WX711-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WX711-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WX711-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WX711-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AXKNF-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AXKNF-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AXKNF-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AXKNF-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0NJ26-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0NJ26-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0NJ26-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0NJ26-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5ZOK-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5ZOK-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5ZOK-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5ZOK-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KNN3G-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KNN3G-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KNN3G-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KNN3G-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0GH5O-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0GH5O-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0GH5O-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0GH5O-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "CH8XJ-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "CH8XJ-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "CH8XJ-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "CH8XJ-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WZA37-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WZA37-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WZA37-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WZA37-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2GGH3-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2GGH3-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2GGH3-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2GGH3-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QHM66-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QHM66-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QHM66-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QHM66-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "D0Q6H-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "D0Q6H-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "D0Q6H-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "D0Q6H-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "USM36-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "USM36-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "USM36-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "USM36-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGPWK-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGPWK-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGPWK-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGPWK-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JXS3A-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JXS3A-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JXS3A-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JXS3A-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2QXXW-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2QXXW-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2QXXW-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2QXXW-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Y5P4Q-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Y5P4Q-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Y5P4Q-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Y5P4Q-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NVGDG-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NVGDG-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NVGDG-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NVGDG-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BZMLV-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BZMLV-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BZMLV-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BZMLV-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "R5MFX-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "R5MFX-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "R5MFX-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "R5MFX-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "XXDHJ-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "XXDHJ-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "XXDHJ-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "XXDHJ-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "K197X-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K197X-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K197X-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K197X-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1X765-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1X765-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1X765-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1X765-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "974PN-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "974PN-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "974PN-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "974PN-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "KKP3R-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "KKP3R-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "KKP3R-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "KKP3R-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZG8KO-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZG8KO-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZG8KO-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZG8KO-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T5E2T-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T5E2T-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T5E2T-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T5E2T-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C69Y1-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C69Y1-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C69Y1-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C69Y1-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OA9W5-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OA9W5-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OA9W5-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OA9W5-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G3A0B-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G3A0B-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G3A0B-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G3A0B-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "642HE-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound",
+      "current": "35b5a1aa9898c189b21bcc283649625b067fba5756c3b9a2fcf02d2aec68fa62",
+      "original": "8200ef1ad2fd6404b68b95921fe46b6bb4c27134b034f8a67a2bd36229a915aa"
+    },
+    {
+      "key": "642HE-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound",
+      "current": "35b5a1aa9898c189b21bcc283649625b067fba5756c3b9a2fcf02d2aec68fa62",
+      "original": "8200ef1ad2fd6404b68b95921fe46b6bb4c27134b034f8a67a2bd36229a915aa"
+    },
+    {
+      "key": "642HE-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound",
+      "current": "35b5a1aa9898c189b21bcc283649625b067fba5756c3b9a2fcf02d2aec68fa62",
+      "original": "8200ef1ad2fd6404b68b95921fe46b6bb4c27134b034f8a67a2bd36229a915aa"
+    },
+    {
+      "key": "642HE-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound",
+      "current": "35b5a1aa9898c189b21bcc283649625b067fba5756c3b9a2fcf02d2aec68fa62",
+      "original": "8200ef1ad2fd6404b68b95921fe46b6bb4c27134b034f8a67a2bd36229a915aa"
+    },
+    {
+      "key": "32MUM-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "32MUM-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "32MUM-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "32MUM-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "GJNI4-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "GJNI4-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "GJNI4-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "GJNI4-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WSLMS-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WSLMS-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WSLMS-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WSLMS-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OE243-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OE243-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OE243-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OE243-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "88Z3M-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "88Z3M-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "88Z3M-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "88Z3M-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "JIR5V-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "JIR5V-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "JIR5V-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "JIR5V-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "US6P9-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "US6P9-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "US6P9-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "US6P9-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TC3BF-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TC3BF-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TC3BF-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TC3BF-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVJ0L-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVJ0L-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVJ0L-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVJ0L-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "13XM4-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "13XM4-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "13XM4-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "13XM4-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "R5IQ5-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "R5IQ5-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "R5IQ5-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "R5IQ5-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "9SP9P-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "9SP9P-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "9SP9P-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "9SP9P-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "370X8-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "370X8-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "370X8-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "370X8-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "7UPGT-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "7UPGT-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "7UPGT-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "7UPGT-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "85ABO-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound",
+      "current": "7872394f141e7145bb20c51751046e19dd9eda85d08885cf972fc152de0d1140",
+      "original": "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4"
+    },
+    {
+      "key": "85ABO-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound",
+      "current": "7872394f141e7145bb20c51751046e19dd9eda85d08885cf972fc152de0d1140",
+      "original": "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4"
+    },
+    {
+      "key": "85ABO-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound",
+      "current": "7872394f141e7145bb20c51751046e19dd9eda85d08885cf972fc152de0d1140",
+      "original": "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4"
+    },
+    {
+      "key": "85ABO-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound",
+      "current": "7872394f141e7145bb20c51751046e19dd9eda85d08885cf972fc152de0d1140",
+      "original": "dd7a5bbffe0e063778b781cb297e675939230c84ec1fb397928cefdd9c9ee4e4"
+    },
+    {
+      "key": "C4OY0-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C4OY0-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C4OY0-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C4OY0-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OEIR9-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OEIR9-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OEIR9-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OEIR9-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "Y89SO-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "Y89SO-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "Y89SO-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "Y89SO-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVBN3-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVBN3-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVBN3-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVBN3-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8WQOP-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8WQOP-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8WQOP-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8WQOP-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "03D66-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "03D66-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "03D66-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "03D66-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "AMT7R-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "AMT7R-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "AMT7R-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "AMT7R-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "XJFMW-4",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "XJFMW-4",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "XJFMW-4",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "XJFMW-4",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "0IJ8T-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "0IJ8T-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "0IJ8T-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "0IJ8T-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "NOGF3-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "NOGF3-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "NOGF3-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "NOGF3-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FPJ9D-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FPJ9D-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FPJ9D-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FPJ9D-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "HONL7-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "HONL7-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "HONL7-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "HONL7-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOEME-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOEME-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOEME-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOEME-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BMYMI-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BMYMI-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BMYMI-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BMYMI-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "F0N38-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "F0N38-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "F0N38-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "F0N38-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "URWX9-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "URWX9-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "URWX9-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "URWX9-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BZ5N5-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BZ5N5-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BZ5N5-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BZ5N5-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "RFMRB-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "RFMRB-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "RFMRB-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "RFMRB-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "EO6XX-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "EO6XX-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "EO6XX-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "EO6XX-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DKV1Z-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DKV1Z-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DKV1Z-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DKV1Z-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G8YWY-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G8YWY-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G8YWY-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G8YWY-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "O3HAK-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "O3HAK-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "O3HAK-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "O3HAK-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "COPFE-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "COPFE-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "COPFE-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "COPFE-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1WAOU-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1WAOU-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1WAOU-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1WAOU-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZCH1J-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZCH1J-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZCH1J-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZCH1J-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "N5PLR-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "N5PLR-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "N5PLR-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "N5PLR-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TS2TD-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TS2TD-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TS2TD-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TS2TD-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "44T8B-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "44T8B-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "44T8B-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "44T8B-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "98KNP-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "98KNP-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "98KNP-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "98KNP-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T82IE-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T82IE-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T82IE-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T82IE-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "S7RXC-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "S7RXC-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "S7RXC-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "S7RXC-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K34BE-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K34BE-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K34BE-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K34BE-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "5N7DP-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "5N7DP-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "5N7DP-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "5N7DP-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WMZME-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WMZME-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WMZME-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WMZME-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "D2ORL-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "D2ORL-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "D2ORL-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "D2ORL-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MVTAL-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MVTAL-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MVTAL-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MVTAL-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FKGY7-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FKGY7-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FKGY7-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FKGY7-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DQTAY-2",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DQTAY-2",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DQTAY-2",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DQTAY-2",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MTEOU-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MTEOU-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MTEOU-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MTEOU-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOE32-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOE32-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOE32-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOE32-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "A4VK8-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "A4VK8-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "A4VK8-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "A4VK8-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8TDNF-7",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8TDNF-7",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8TDNF-7",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8TDNF-7",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "other_sound"
+    },
+    {
+      "key": "X8I9J-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "X8I9J-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "X8I9J-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "X8I9J-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FJM2Y-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FJM2Y-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FJM2Y-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FJM2Y-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Q2GBA-9",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Q2GBA-9",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Q2GBA-9",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Q2GBA-9",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "SUKBV-5",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "SUKBV-5",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "SUKBV-5",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "SUKBV-5",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "L1BNN-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "L1BNN-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next",
+      "current": "94b9128f7ff77da7c63e0ab9a2ae4ddaf6c1af36f7082cc125c96323ea9f5657",
+      "original": "9b475cf5df78eb9c49413a6f0df6036db2169bae80fa1839e3ddbd97a4f34aa2"
+    },
+    {
+      "key": "L1BNN-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next",
+      "current": "94b9128f7ff77da7c63e0ab9a2ae4ddaf6c1af36f7082cc125c96323ea9f5657",
+      "original": "9b475cf5df78eb9c49413a6f0df6036db2169bae80fa1839e3ddbd97a4f34aa2"
+    },
+    {
+      "key": "L1BNN-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next",
+      "current": "94b9128f7ff77da7c63e0ab9a2ae4ddaf6c1af36f7082cc125c96323ea9f5657",
+      "original": "9b475cf5df78eb9c49413a6f0df6036db2169bae80fa1839e3ddbd97a4f34aa2"
+    },
+    {
+      "key": "0HD0T-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "0HD0T-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "0HD0T-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "0HD0T-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "USXHZ-6",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "USXHZ-6",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "USXHZ-6",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "USXHZ-6",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "K8OB6-3",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next",
+      "current": "037d44c2c3520fd0aa4a92deb1a0e1f644306867586559748ecc7cb7577952d9",
+      "original": "ecd0dafb6e223fc5522794895f1137ecfb62ce18a1ffeedb15f2ddc49134bc38"
+    },
+    {
+      "key": "K8OB6-3",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next",
+      "current": "037d44c2c3520fd0aa4a92deb1a0e1f644306867586559748ecc7cb7577952d9",
+      "original": "ecd0dafb6e223fc5522794895f1137ecfb62ce18a1ffeedb15f2ddc49134bc38"
+    },
+    {
+      "key": "K8OB6-3",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next",
+      "current": "037d44c2c3520fd0aa4a92deb1a0e1f644306867586559748ecc7cb7577952d9",
+      "original": "ecd0dafb6e223fc5522794895f1137ecfb62ce18a1ffeedb15f2ddc49134bc38"
+    },
+    {
+      "key": "K8OB6-3",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next",
+      "current": "037d44c2c3520fd0aa4a92deb1a0e1f644306867586559748ecc7cb7577952d9",
+      "original": "ecd0dafb6e223fc5522794895f1137ecfb62ce18a1ffeedb15f2ddc49134bc38"
+    },
+    {
+      "key": "S591U-8",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "S591U-8",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "S591U-8",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "S591U-8",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "MNJWH-1",
+      "arm": "frozen",
+      "seed": 17,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "MNJWH-1",
+      "arm": "frozen",
+      "seed": 23,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "MNJWH-1",
+      "arm": "frozen",
+      "seed": 41,
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "MNJWH-1",
+      "arm": "topic",
+      "seed": 17,
+      "stratum": "implicit_next"
+    }
+  ],
+  "summary": [
+    {
+      "arm": "topic",
+      "seed": 17,
+      "n": 186,
+      "changed_text": 3.0,
+      "full_gains": 0.0,
+      "full_losses": 0.0,
+      "paired_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "frozen",
+      "seed": 17,
+      "n": 186,
+      "changed_text": 4.0,
+      "full_gains": 1.0,
+      "full_losses": 0.0,
+      "paired_interval": [
+        0.0,
+        0.016129032258064516
+      ]
+    },
+    {
+      "arm": "frozen",
+      "seed": 23,
+      "n": 186,
+      "changed_text": 4.0,
+      "full_gains": 1.0,
+      "full_losses": 0.0,
+      "paired_interval": [
+        0.0,
+        0.016129032258064516
+      ]
+    },
+    {
+      "arm": "frozen",
+      "seed": 41,
+      "n": 186,
+      "changed_text": 4.0,
+      "full_gains": 1.0,
+      "full_losses": 0.0,
+      "paired_interval": [
+        0.0,
+        0.016129032258064516
+      ]
+    },
+    {
+      "arm": "frozen",
+      "seed": "mean",
+      "n": 186,
+      "changed_text": 4.0,
+      "full_gains": 1.0,
+      "full_losses": 0.0,
+      "paired_interval": [
+        0.0,
+        0.016129032258064516
+      ]
+    }
+  ]
+}

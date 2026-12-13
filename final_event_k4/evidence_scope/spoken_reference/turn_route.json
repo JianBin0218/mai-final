@@ -1,0 +1,156 @@
+{
+  "inputs": {
+    "TURN_ROUTE.md": "a3ca5569de40d5c454c0dd67dfb8b054424bc998ebde6c833775fa89f93033d9",
+    "turn_route.py": "3326530da76ff4fa88bd37bb11f89f597b4c4c9b139472fcadb2bc5a7f3c5714",
+    "quote_cases.json": "2ade767afa82acd8fecb7c0efc1ed5b29ae06d091c4eff77750dfec10c8e1ac2",
+    "quote_grades.csv": "fc99e0efa3dbb12480f4935a571aaf4a919fd1d3ab66663cebd86b05444f6fe8"
+  },
+  "rows": {
+    "Bed014-216": {
+      "repeat": 0.43673956394195557,
+      "identify": 0.43223288655281067,
+      "learned": 0,
+      "surface": 1
+    },
+    "Bmr009-1265": {
+      "repeat": 0.2404385358095169,
+      "identify": 0.2800765335559845,
+      "learned": 1,
+      "surface": 1
+    },
+    "Bmr021-76": {
+      "repeat": 0.4434402287006378,
+      "identify": 0.49742749333381653,
+      "learned": 1,
+      "surface": 1
+    },
+    "Bmr022-749": {
+      "repeat": 0.4146360456943512,
+      "identify": 0.502799928188324,
+      "learned": 1,
+      "surface": 1
+    },
+    "Bed003-1707": {
+      "repeat": 0.3956158757209778,
+      "identify": 0.4839494228363037,
+      "learned": 1,
+      "surface": 0
+    },
+    "Bed008-135": {
+      "repeat": 0.17379094660282135,
+      "identify": 0.3459974229335785,
+      "learned": 1,
+      "surface": 0
+    },
+    "Bed012-352": {
+      "repeat": 0.3952561318874359,
+      "identify": 0.3815329670906067,
+      "learned": 0,
+      "surface": 0
+    },
+    "Bmr006-1632": {
+      "repeat": 0.5110061764717102,
+      "identify": 0.4026188254356384,
+      "learned": 0,
+      "surface": 0
+    },
+    "Bmr007-1518": {
+      "repeat": 0.6409223079681396,
+      "identify": 0.529219388961792,
+      "learned": 0,
+      "surface": 0
+    },
+    "Bmr007-984": {
+      "repeat": 0.5064912438392639,
+      "identify": 0.46703818440437317,
+      "learned": 0,
+      "surface": 0
+    },
+    "Bmr008-2000": {
+      "repeat": 0.3558734953403473,
+      "identify": 0.34316354990005493,
+      "learned": 0,
+      "surface": 0
+    },
+    "Bmr012-338": {
+      "repeat": 0.6313745975494385,
+      "identify": 0.6938876509666443,
+      "learned": 1,
+      "surface": 0
+    },
+    "Bmr018-1343": {
+      "repeat": 0.47795379161834717,
+      "identify": 0.518378734588623,
+      "learned": 1,
+      "surface": 0
+    },
+    "Bns003-1028": {
+      "repeat": 0.38259604573249817,
+      "identify": 0.37693604826927185,
+      "learned": 0,
+      "surface": 0
+    },
+    "Btr001-3057": {
+      "repeat": 0.4144575297832489,
+      "identify": 0.2991248667240143,
+      "learned": 0,
+      "surface": 0
+    }
+  },
+  "counts": {
+    "identity": {
+      "previous": {
+        "n": 4,
+        "requests": 0,
+        "correct": 0
+      },
+      "actual": {
+        "n": 4,
+        "requests": 4,
+        "correct": 3
+      },
+      "surface": {
+        "n": 4,
+        "requests": 4,
+        "correct": 3
+      },
+      "learned": {
+        "n": 4,
+        "requests": 3,
+        "correct": 2
+      },
+      "oracle": {
+        "n": 4,
+        "requests": 3,
+        "correct": 3
+      }
+    },
+    "repetition": {
+      "previous": {
+        "n": 11,
+        "requests": 0,
+        "correct": 6
+      },
+      "actual": {
+        "n": 11,
+        "requests": 11,
+        "correct": 5
+      },
+      "surface": {
+        "n": 11,
+        "requests": 0,
+        "correct": 6
+      },
+      "learned": {
+        "n": 11,
+        "requests": 4,
+        "correct": 7
+      },
+      "oracle": {
+        "n": 11,
+        "requests": 2,
+        "correct": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,2652 @@
+{
+  "ESC": {
+    "Qwen2-Audio": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.990234375,
+          "low": 0.9830729166666667,
+          "high": 0.99609375
+        },
+        "repeat_conflict": {
+          "estimate": 0.9895833333333334,
+          "low": 0.98046875,
+          "high": 0.9973958333333333
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.986328125,
+          "low": 0.9785156250000001,
+          "high": 0.9928385416666667
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.5553385416666667,
+          "low": 0.5283203125,
+          "high": 0.5856119791666666
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.43489583333333337,
+          "low": 0.40462239583333337,
+          "high": 0.46256510416666663
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9908854166666666,
+          "low": 0.9830729166666666,
+          "high": 0.9973958333333333
+        },
+        "matched_pair": {
+          "estimate": 0.8580729166666667,
+          "low": 0.796875,
+          "high": 0.9140625
+        },
+        "redirect_pair": {
+          "estimate": 0.03515625,
+          "low": 0.015625,
+          "high": 0.058593749999999986
+        },
+        "matched_accuracy": {
+          "estimate": 0.927734375,
+          "low": 0.8964843750000001,
+          "high": 0.9563802083333334
+        },
+        "redirect_accuracy": {
+          "estimate": 0.5065104166666666,
+          "low": 0.4947916666666667,
+          "high": 0.5188802083333333
+        },
+        "matched_yes": {
+          "estimate": 0.45247395833333337,
+          "low": 0.41861979166666663,
+          "high": 0.48437500000000006
+        },
+        "redirect_yes": {
+          "estimate": 0.44791666666666663,
+          "low": 0.4134114583333333,
+          "high": 0.48046875000000006
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.8229166666666666,
+          "low": 0.7526041666666667,
+          "high": 0.8893229166666666
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.6171875,
+          "low": 0.55078125,
+          "high": 0.6875
+        },
+        "repeat_conflict": {
+          "estimate": 0.4375,
+          "low": 0.3359375,
+          "high": 0.546875
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.5703125,
+          "low": 0.50390625,
+          "high": 0.63671875
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.591796875,
+          "low": 0.55078125,
+          "high": 0.63671875
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.025390625,
+          "low": -0.01953125,
+          "high": 0.072265625
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.828125,
+          "low": 0.7734375,
+          "high": 0.87890625
+        },
+        "matched_pair": {
+          "estimate": 0.5625,
+          "low": 0.48046875,
+          "high": 0.64453125
+        },
+        "redirect_pair": {
+          "estimate": 0.5625,
+          "low": 0.48046875,
+          "high": 0.64453125
+        },
+        "matched_accuracy": {
+          "estimate": 0.78125,
+          "low": 0.740234375,
+          "high": 0.822265625
+        },
+        "redirect_accuracy": {
+          "estimate": 0.78125,
+          "low": 0.740234375,
+          "high": 0.822265625
+        },
+        "matched_yes": {
+          "estimate": 0.67578125,
+          "low": 0.62109375,
+          "high": 0.728515625
+        },
+        "redirect_yes": {
+          "estimate": 0.67578125,
+          "low": 0.62109375,
+          "high": 0.728515625
+        }
+      }
+    },
+    "Phi-4-multimodal": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.7415364583333333,
+          "low": 0.7083333333333334,
+          "high": 0.7734375
+        },
+        "repeat_conflict": {
+          "estimate": 0.7473958333333334,
+          "low": 0.7057291666666667,
+          "high": 0.78515625
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.470703125,
+          "low": 0.42968749999999994,
+          "high": 0.5110677083333334
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6901041666666666,
+          "low": 0.6588541666666666,
+          "high": 0.7210286458333334
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.05143229166666667,
+          "low": 0.03938802083333333,
+          "high": 0.06477864583333334
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.4375,
+          "low": 0.3958333333333333,
+          "high": 0.47916666666666674
+        },
+        "matched_pair": {
+          "estimate": 0.09375,
+          "low": 0.07552083333333334,
+          "high": 0.11328125000000001
+        },
+        "redirect_pair": {
+          "estimate": 0.10286458333333334,
+          "low": 0.07421875,
+          "high": 0.13411458333333331
+        },
+        "matched_accuracy": {
+          "estimate": 0.4947916666666667,
+          "low": 0.4778645833333333,
+          "high": 0.5110677083333334
+        },
+        "redirect_accuracy": {
+          "estimate": 0.49153645833333337,
+          "low": 0.470703125,
+          "high": 0.51171875
+        },
+        "matched_yes": {
+          "estimate": 0.5807291666666667,
+          "low": 0.5455729166666666,
+          "high": 0.6152343749999999
+        },
+        "redirect_yes": {
+          "estimate": 0.5787760416666666,
+          "low": 0.5358072916666665,
+          "high": 0.6217447916666666
+        },
+        "matched_minus_redirect": {
+          "estimate": -0.009114583333333336,
+          "low": -0.04166666666666668,
+          "high": 0.0234375
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.91015625,
+          "low": 0.86328125,
+          "high": 0.953125
+        },
+        "repeat_conflict": {
+          "estimate": 0.9140625,
+          "low": 0.859375,
+          "high": 0.9609375
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.84765625,
+          "low": 0.7578125,
+          "high": 0.921875
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.904296875,
+          "low": 0.857421875,
+          "high": 0.94921875
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.005859375,
+          "low": -0.005859375,
+          "high": 0.0234375
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.84765625,
+          "low": 0.7578125,
+          "high": 0.921875
+        },
+        "matched_pair": {
+          "estimate": 0.03515625,
+          "low": 0.01171875,
+          "high": 0.0625
+        },
+        "redirect_pair": {
+          "estimate": 0.03515625,
+          "low": 0.01171875,
+          "high": 0.0625
+        },
+        "matched_accuracy": {
+          "estimate": 0.509765625,
+          "low": 0.4921875,
+          "high": 0.52734375
+        },
+        "redirect_accuracy": {
+          "estimate": 0.509765625,
+          "low": 0.4921875,
+          "high": 0.52734375
+        },
+        "matched_yes": {
+          "estimate": 0.923828125,
+          "low": 0.87890625,
+          "high": 0.9609375
+        },
+        "redirect_yes": {
+          "estimate": 0.923828125,
+          "low": 0.87890625,
+          "high": 0.9609375
+        }
+      }
+    },
+    "MiDashengLM-7B": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9544270833333333,
+          "low": 0.93359375,
+          "high": 0.9726562500000001
+        },
+        "repeat_conflict": {
+          "estimate": 0.9453125,
+          "low": 0.91796875,
+          "high": 0.9687499999999999
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9544270833333333,
+          "low": 0.93359375,
+          "high": 0.9726562500000001
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.5498046875,
+          "low": 0.529296875,
+          "high": 0.5735677083333331
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.4046223958333333,
+          "low": 0.3733723958333333,
+          "high": 0.4348958333333333
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9791666666666667,
+          "low": 0.966145833333333,
+          "high": 0.9908854166666665
+        },
+        "matched_pair": {
+          "estimate": 0.8229166666666666,
+          "low": 0.765625,
+          "high": 0.87890625
+        },
+        "redirect_pair": {
+          "estimate": 0.04036458333333333,
+          "low": 0.022135416666666664,
+          "high": 0.06249999999999999
+        },
+        "matched_accuracy": {
+          "estimate": 0.9114583333333334,
+          "low": 0.8828125,
+          "high": 0.939453125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.49869791666666663,
+          "low": 0.4798177083333334,
+          "high": 0.5169270833333333
+        },
+        "matched_yes": {
+          "estimate": 0.45572916666666663,
+          "low": 0.4225260416666666,
+          "high": 0.48763020833333337
+        },
+        "redirect_yes": {
+          "estimate": 0.45182291666666674,
+          "low": 0.4166666666666667,
+          "high": 0.486328125
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.7825520833333333,
+          "low": 0.7187499999999999,
+          "high": 0.8450520833333334
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.515625,
+          "low": 0.484375,
+          "high": 0.55078125
+        },
+        "repeat_conflict": {
+          "estimate": 0.1328125,
+          "low": 0.0625,
+          "high": 0.203125
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.515625,
+          "low": 0.484375,
+          "high": 0.55078125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.509765625,
+          "low": 0.5,
+          "high": 0.52734375
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.005859375,
+          "low": -0.025390625,
+          "high": 0.037109375
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.984375,
+          "low": 0.96875,
+          "high": 0.99609375
+        },
+        "matched_pair": {
+          "estimate": 0.859375,
+          "low": 0.78515625,
+          "high": 0.92578125
+        },
+        "redirect_pair": {
+          "estimate": 0.859375,
+          "low": 0.78515625,
+          "high": 0.92578125
+        },
+        "matched_accuracy": {
+          "estimate": 0.9296875,
+          "low": 0.892578125,
+          "high": 0.962890625
+        },
+        "redirect_accuracy": {
+          "estimate": 0.9296875,
+          "low": 0.892578125,
+          "high": 0.962890625
+        },
+        "matched_yes": {
+          "estimate": 0.4765625,
+          "low": 0.431640625,
+          "high": 0.51953125
+        },
+        "redirect_yes": {
+          "estimate": 0.4765625,
+          "low": 0.431640625,
+          "high": 0.51953125
+        }
+      }
+    },
+    "MiDashengLM-7B minus Qwen2-Audio": {
+      "repeat": {
+        "estimate": -0.035807291666666664,
+        "low": -0.05208333333333332,
+        "high": -0.02083333333333333
+      },
+      "repeat_conflict": {
+        "estimate": -0.04427083333333333,
+        "low": -0.06901041666666666,
+        "high": -0.023437499999999993
+      },
+      "repeat_reversed_layout": {
+        "estimate": -0.03190104166666667,
+        "low": -0.048193359375,
+        "high": -0.016276041666666678
+      },
+      "independent_recording_repeat": {
+        "estimate": -0.005533854166666668,
+        "low": -0.022135416666666668,
+        "high": 0.009114583333333329
+      },
+      "repeat_minus_independent": {
+        "estimate": -0.0302734375,
+        "low": -0.05240885416666667,
+        "high": -0.008138020833333334
+      },
+      "matched_layout_consistency": {
+        "estimate": -0.011718749999999997,
+        "low": -0.024739583333333325,
+        "high": 1.0408340855860843e-17
+      },
+      "matched_pair": {
+        "estimate": -0.03515625,
+        "low": -0.06640625,
+        "high": -0.006510416666666661
+      },
+      "redirect_pair": {
+        "estimate": 0.005208333333333333,
+        "low": -0.01822916666666667,
+        "high": 0.027343749999999997
+      },
+      "matched_accuracy": {
+        "estimate": -0.016276041666666668,
+        "low": -0.031901041666666664,
+        "high": -0.001302083333333353
+      },
+      "redirect_accuracy": {
+        "estimate": -0.007812500000000002,
+        "low": -0.029296875,
+        "high": 0.013671875
+      },
+      "matched_yes": {
+        "estimate": 0.0032552083333333296,
+        "low": -0.015625000000000007,
+        "high": 0.02473958333333333
+      },
+      "redirect_yes": {
+        "estimate": 0.00390625,
+        "low": -0.018880208333333325,
+        "high": 0.029296875000000007
+      },
+      "matched_minus_redirect": {
+        "estimate": -0.040364583333333336,
+        "low": -0.07552083333333331,
+        "high": -0.006510416666666657
+      }
+    },
+    "MiDashengLM-7B minus Phi-4-multimodal": {
+      "repeat": {
+        "estimate": 0.212890625,
+        "low": 0.17447916666666666,
+        "high": 0.25260416666666663
+      },
+      "repeat_conflict": {
+        "estimate": 0.19791666666666666,
+        "low": 0.14713541666666669,
+        "high": 0.25
+      },
+      "repeat_reversed_layout": {
+        "estimate": 0.4837239583333333,
+        "low": 0.4381510416666667,
+        "high": 0.53125
+      },
+      "independent_recording_repeat": {
+        "estimate": -0.14029947916666669,
+        "low": -0.17675781249999997,
+        "high": -0.10319010416666669
+      },
+      "repeat_minus_independent": {
+        "estimate": 0.35319010416666663,
+        "low": 0.31738281250000006,
+        "high": 0.38834635416666663
+      },
+      "matched_layout_consistency": {
+        "estimate": 0.5416666666666667,
+        "low": 0.4973958333333333,
+        "high": 0.5859375000000001
+      },
+      "matched_pair": {
+        "estimate": 0.7291666666666667,
+        "low": 0.6705729166666666,
+        "high": 0.7864583333333334
+      },
+      "redirect_pair": {
+        "estimate": -0.0625,
+        "low": -0.10026041666666669,
+        "high": -0.02473958333333333
+      },
+      "matched_accuracy": {
+        "estimate": 0.41666666666666663,
+        "low": 0.38606770833333337,
+        "high": 0.4479166666666667
+      },
+      "redirect_accuracy": {
+        "estimate": 0.0071614583333333235,
+        "low": -0.021484375000000007,
+        "high": 0.03515624999999999
+      },
+      "matched_yes": {
+        "estimate": -0.125,
+        "low": -0.16471354166666666,
+        "high": -0.0826822916666667
+      },
+      "redirect_yes": {
+        "estimate": -0.126953125,
+        "low": -0.18229166666666666,
+        "high": -0.07226562500000001
+      },
+      "matched_minus_redirect": {
+        "estimate": 0.7916666666666667,
+        "low": 0.7213541666666666,
+        "high": 0.8606770833333335
+      }
+    },
+    "recordings": 128
+  },
+  "DESED": {
+    "Qwen2-Audio": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.974609375,
+          "low": 0.96484375,
+          "high": 0.9830729166666667
+        },
+        "repeat_conflict": {
+          "estimate": 0.9739583333333334,
+          "low": 0.9570312500000001,
+          "high": 0.9869791666666666
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9654947916666667,
+          "low": 0.9550781249999999,
+          "high": 0.9752604166666666
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6712239583333333,
+          "low": 0.6311848958333334,
+          "high": 0.7115885416666665
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.30338541666666663,
+          "low": 0.2594401041666667,
+          "high": 0.3470052083333333
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9752604166666667,
+          "low": 0.9635416666666665,
+          "high": 0.9856770833333334
+        },
+        "matched_pair": {
+          "estimate": 0.5390625,
+          "low": 0.44791666666666663,
+          "high": 0.6302083333333333
+        },
+        "redirect_pair": {
+          "estimate": 0.0859375,
+          "low": 0.05468750000000001,
+          "high": 0.11979166666666667
+        },
+        "matched_accuracy": {
+          "estimate": 0.7688802083333334,
+          "low": 0.7226562500000001,
+          "high": 0.814453125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4973958333333333,
+          "low": 0.46809895833333337,
+          "high": 0.525390625
+        },
+        "matched_yes": {
+          "estimate": 0.501953125,
+          "low": 0.43880208333333337,
+          "high": 0.5683593750000001
+        },
+        "redirect_yes": {
+          "estimate": 0.49739583333333337,
+          "low": 0.4342447916666666,
+          "high": 0.5651041666666665
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.453125,
+          "low": 0.34501953125,
+          "high": 0.5611979166666665
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.61328125,
+          "low": 0.5,
+          "high": 0.72265625
+        },
+        "repeat_conflict": {
+          "estimate": 0.5625,
+          "low": 0.4140625,
+          "high": 0.703125
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.59765625,
+          "low": 0.484375,
+          "high": 0.70703125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.564453125,
+          "low": 0.46479492187500004,
+          "high": 0.666015625
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.048828125,
+          "low": 0.00390625,
+          "high": 0.095703125
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.94921875,
+          "low": 0.91796875,
+          "high": 0.9765625
+        },
+        "matched_pair": {
+          "estimate": 0.35546875,
+          "low": 0.24609375,
+          "high": 0.47265625
+        },
+        "redirect_pair": {
+          "estimate": 0.35546875,
+          "low": 0.24609375,
+          "high": 0.47265625
+        },
+        "matched_accuracy": {
+          "estimate": 0.677734375,
+          "low": 0.623046875,
+          "high": 0.736328125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.677734375,
+          "low": 0.623046875,
+          "high": 0.736328125
+        },
+        "matched_yes": {
+          "estimate": 0.689453125,
+          "low": 0.615234375,
+          "high": 0.763671875
+        },
+        "redirect_yes": {
+          "estimate": 0.689453125,
+          "low": 0.615234375,
+          "high": 0.763671875
+        }
+      }
+    },
+    "Phi-4-multimodal": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.712890625,
+          "low": 0.677734375,
+          "high": 0.7473958333333331
+        },
+        "repeat_conflict": {
+          "estimate": 0.703125,
+          "low": 0.6614583333333333,
+          "high": 0.7434895833333334
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.474609375,
+          "low": 0.44205729166666674,
+          "high": 0.5071614583333334
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.5960286458333333,
+          "low": 0.5651041666666666,
+          "high": 0.6256591796875001
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.11686197916666666,
+          "low": 0.1005859375,
+          "high": 0.13346354166666663
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.5598958333333333,
+          "low": 0.5195312500000001,
+          "high": 0.6002604166666666
+        },
+        "matched_pair": {
+          "estimate": 0.19270833333333331,
+          "low": 0.16015625,
+          "high": 0.22526041666666674
+        },
+        "redirect_pair": {
+          "estimate": 0.16276041666666669,
+          "low": 0.1431966145833333,
+          "high": 0.18359374999999997
+        },
+        "matched_accuracy": {
+          "estimate": 0.52734375,
+          "low": 0.5065104166666666,
+          "high": 0.5475260416666667
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4928385416666667,
+          "low": 0.4778645833333334,
+          "high": 0.5084635416666665
+        },
+        "matched_yes": {
+          "estimate": 0.5989583333333334,
+          "low": 0.5657552083333334,
+          "high": 0.6328125
+        },
+        "redirect_yes": {
+          "estimate": 0.5891927083333334,
+          "low": 0.5553385416666665,
+          "high": 0.6243489583333333
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.029947916666666664,
+          "low": -0.006510416666666667,
+          "high": 0.06770833333333334
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.9296875,
+          "low": 0.88671875,
+          "high": 0.96484375
+        },
+        "repeat_conflict": {
+          "estimate": 0.9375,
+          "low": 0.8828125,
+          "high": 0.9765625
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.921875,
+          "low": 0.875,
+          "high": 0.9609375
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.92578125,
+          "low": 0.87890625,
+          "high": 0.96484375
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.00390625,
+          "low": 0.0,
+          "high": 0.01171875
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9375,
+          "low": 0.8984375,
+          "high": 0.96875
+        },
+        "matched_pair": {
+          "estimate": 0.0625,
+          "low": 0.03125,
+          "high": 0.1015625
+        },
+        "redirect_pair": {
+          "estimate": 0.0625,
+          "low": 0.03125,
+          "high": 0.1015625
+        },
+        "matched_accuracy": {
+          "estimate": 0.52734375,
+          "low": 0.509765625,
+          "high": 0.546875
+        },
+        "redirect_accuracy": {
+          "estimate": 0.52734375,
+          "low": 0.509765625,
+          "high": 0.546875
+        },
+        "matched_yes": {
+          "estimate": 0.9609375,
+          "low": 0.9375,
+          "high": 0.98046875
+        },
+        "redirect_yes": {
+          "estimate": 0.9609375,
+          "low": 0.9375,
+          "high": 0.98046875
+        }
+      }
+    },
+    "MiDashengLM-7B": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.8938802083333333,
+          "low": 0.8587239583333335,
+          "high": 0.9264322916666666
+        },
+        "repeat_conflict": {
+          "estimate": 0.8919270833333333,
+          "low": 0.85546875,
+          "high": 0.9257812499999998
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.8873697916666667,
+          "low": 0.8522135416666667,
+          "high": 0.9192708333333334
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.5501302083333333,
+          "low": 0.5348307291666667,
+          "high": 0.5664062499999999
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.34375,
+          "low": 0.31184082031249993,
+          "high": 0.37434895833333337
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.94140625,
+          "low": 0.9244791666666664,
+          "high": 0.9583333333333331
+        },
+        "matched_pair": {
+          "estimate": 0.7044270833333334,
+          "low": 0.6419270833333331,
+          "high": 0.7643229166666667
+        },
+        "redirect_pair": {
+          "estimate": 0.10026041666666666,
+          "low": 0.0625,
+          "high": 0.14192708333333331
+        },
+        "matched_accuracy": {
+          "estimate": 0.8404947916666667,
+          "low": 0.8053385416666667,
+          "high": 0.8743489583333333
+        },
+        "redirect_accuracy": {
+          "estimate": 0.5052083333333333,
+          "low": 0.4765625000000001,
+          "high": 0.5338541666666666
+        },
+        "matched_yes": {
+          "estimate": 0.451171875,
+          "low": 0.41796875,
+          "high": 0.4837239583333333
+        },
+        "redirect_yes": {
+          "estimate": 0.45442708333333337,
+          "low": 0.423828125,
+          "high": 0.4850260416666667
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.6041666666666666,
+          "low": 0.5182291666666666,
+          "high": 0.6875000000000001
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.515625,
+          "low": 0.4609375,
+          "high": 0.5703125
+        },
+        "repeat_conflict": {
+          "estimate": 0.1875,
+          "low": 0.1015625,
+          "high": 0.2890625
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.515625,
+          "low": 0.4609375,
+          "high": 0.5703125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.498046875,
+          "low": 0.494140625,
+          "high": 0.5
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.017578125,
+          "low": -0.037109375,
+          "high": 0.072265625
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9609375,
+          "low": 0.9375,
+          "high": 0.98046875
+        },
+        "matched_pair": {
+          "estimate": 0.83203125,
+          "low": 0.76953125,
+          "high": 0.890625
+        },
+        "redirect_pair": {
+          "estimate": 0.83203125,
+          "low": 0.76953125,
+          "high": 0.890625
+        },
+        "matched_accuracy": {
+          "estimate": 0.9140625,
+          "low": 0.880859375,
+          "high": 0.9453125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.9140625,
+          "low": 0.880859375,
+          "high": 0.9453125
+        },
+        "matched_yes": {
+          "estimate": 0.4609375,
+          "low": 0.427734375,
+          "high": 0.49609375
+        },
+        "redirect_yes": {
+          "estimate": 0.4609375,
+          "low": 0.427734375,
+          "high": 0.49609375
+        }
+      }
+    },
+    "MiDashengLM-7B minus Qwen2-Audio": {
+      "repeat": {
+        "estimate": -0.08072916666666667,
+        "low": -0.11263020833333336,
+        "high": -0.05078125
+      },
+      "repeat_conflict": {
+        "estimate": -0.08203125,
+        "low": -0.1158854166666667,
+        "high": -0.050781250000000014
+      },
+      "repeat_reversed_layout": {
+        "estimate": -0.078125,
+        "low": -0.11197916666666669,
+        "high": -0.04557291666666668
+      },
+      "independent_recording_repeat": {
+        "estimate": -0.12109375,
+        "low": -0.17024739583333334,
+        "high": -0.07356770833333333
+      },
+      "repeat_minus_independent": {
+        "estimate": 0.040364583333333336,
+        "low": 0.000651041666666667,
+        "high": 0.08171386718749991
+      },
+      "matched_layout_consistency": {
+        "estimate": -0.03385416666666667,
+        "low": -0.05598958333333333,
+        "high": -0.013020833333333336
+      },
+      "matched_pair": {
+        "estimate": 0.16536458333333331,
+        "low": 0.08333333333333331,
+        "high": 0.2526041666666667
+      },
+      "redirect_pair": {
+        "estimate": 0.014322916666666668,
+        "low": -0.026041666666666664,
+        "high": 0.055989583333333336
+      },
+      "matched_accuracy": {
+        "estimate": 0.07161458333333333,
+        "low": 0.02994791666666667,
+        "high": 0.11588541666666663
+      },
+      "redirect_accuracy": {
+        "estimate": 0.007812499999999998,
+        "low": -0.026041666666666657,
+        "high": 0.04231770833333334
+      },
+      "matched_yes": {
+        "estimate": -0.05078125,
+        "low": -0.11783854166666667,
+        "high": 0.016927083333333336
+      },
+      "redirect_yes": {
+        "estimate": -0.04296874999999999,
+        "low": -0.10611979166666663,
+        "high": 0.019531249999999993
+      },
+      "matched_minus_redirect": {
+        "estimate": 0.15104166666666669,
+        "low": 0.05989583333333335,
+        "high": 0.24739583333333331
+      }
+    },
+    "MiDashengLM-7B minus Phi-4-multimodal": {
+      "repeat": {
+        "estimate": 0.18098958333333331,
+        "low": 0.14453125000000003,
+        "high": 0.21875000000000003
+      },
+      "repeat_conflict": {
+        "estimate": 0.18880208333333331,
+        "low": 0.1484375,
+        "high": 0.23046875
+      },
+      "repeat_reversed_layout": {
+        "estimate": 0.41276041666666674,
+        "low": 0.36523437500000006,
+        "high": 0.46030273437499986
+      },
+      "independent_recording_repeat": {
+        "estimate": -0.0458984375,
+        "low": -0.07714843749999999,
+        "high": -0.014648437499999991
+      },
+      "repeat_minus_independent": {
+        "estimate": 0.22688802083333334,
+        "low": 0.19791666666666669,
+        "high": 0.2548828125
+      },
+      "matched_layout_consistency": {
+        "estimate": 0.38151041666666663,
+        "low": 0.3372395833333333,
+        "high": 0.42451171874999966
+      },
+      "matched_pair": {
+        "estimate": 0.51171875,
+        "low": 0.4479166666666667,
+        "high": 0.5768229166666667
+      },
+      "redirect_pair": {
+        "estimate": -0.0625,
+        "low": -0.10677083333333333,
+        "high": -0.01559244791666713
+      },
+      "matched_accuracy": {
+        "estimate": 0.31315104166666663,
+        "low": 0.27734375000000006,
+        "high": 0.34960937500000006
+      },
+      "redirect_accuracy": {
+        "estimate": 0.012369791666666663,
+        "low": -0.018880208333333336,
+        "high": 0.04361979166666666
+      },
+      "matched_yes": {
+        "estimate": -0.14778645833333334,
+        "low": -0.19075520833333334,
+        "high": -0.10611979166666671
+      },
+      "redirect_yes": {
+        "estimate": -0.134765625,
+        "low": -0.1816569010416667,
+        "high": -0.08723958333333336
+      },
+      "matched_minus_redirect": {
+        "estimate": 0.57421875,
+        "low": 0.4869791666666666,
+        "high": 0.6640625
+      }
+    },
+    "recordings": 128
+  },
+  "Urban0": {
+    "Qwen2-Audio": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9786458333333332,
+          "low": 0.971875,
+          "high": 0.9848958333333334
+        },
+        "repeat_conflict": {
+          "estimate": 0.98125,
+          "low": 0.9739583333333333,
+          "high": 0.9885416666666668
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9546875,
+          "low": 0.9442708333333336,
+          "high": 0.9645833333333333
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.62890625,
+          "low": 0.6039062499999999,
+          "high": 0.6549479166666667
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.3497395833333333,
+          "low": 0.3221354166666666,
+          "high": 0.37604166666666655
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9510416666666668,
+          "low": 0.9395833333333332,
+          "high": 0.9624999999999998
+        },
+        "matched_pair": {
+          "estimate": 0.5572916666666666,
+          "low": 0.4843749999999999,
+          "high": 0.6270833333333334
+        },
+        "redirect_pair": {
+          "estimate": 0.103125,
+          "low": 0.06354166666666668,
+          "high": 0.14583333333333334
+        },
+        "matched_accuracy": {
+          "estimate": 0.7682291666666666,
+          "low": 0.728125,
+          "high": 0.8062500000000001
+        },
+        "redirect_accuracy": {
+          "estimate": 0.47916666666666663,
+          "low": 0.4515494791666666,
+          "high": 0.5088671874999999
+        },
+        "matched_yes": {
+          "estimate": 0.4598958333333334,
+          "low": 0.4140625000000001,
+          "high": 0.5052083333333331
+        },
+        "redirect_yes": {
+          "estimate": 0.446875,
+          "low": 0.40104166666666663,
+          "high": 0.4921874999999999
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.4541666666666666,
+          "low": 0.3479166666666666,
+          "high": 0.5541666666666665
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.71875,
+          "low": 0.66875,
+          "high": 0.76875
+        },
+        "repeat_conflict": {
+          "estimate": 0.65625,
+          "low": 0.59375,
+          "high": 0.71875
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.7,
+          "low": 0.646875,
+          "high": 0.753125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.7171875,
+          "low": 0.675,
+          "high": 0.7578125
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.0015625,
+          "low": -0.028125,
+          "high": 0.03125
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.81875,
+          "low": 0.7875,
+          "high": 0.8500781249999988
+        },
+        "matched_pair": {
+          "estimate": 0.303125,
+          "low": 0.25,
+          "high": 0.359375
+        },
+        "redirect_pair": {
+          "estimate": 0.303125,
+          "low": 0.25,
+          "high": 0.359375
+        },
+        "matched_accuracy": {
+          "estimate": 0.6375,
+          "low": 0.6093359375,
+          "high": 0.6671875
+        },
+        "redirect_accuracy": {
+          "estimate": 0.6375,
+          "low": 0.6093359375,
+          "high": 0.6671875
+        },
+        "matched_yes": {
+          "estimate": 0.815625,
+          "low": 0.784375,
+          "high": 0.846875
+        },
+        "redirect_yes": {
+          "estimate": 0.815625,
+          "low": 0.784375,
+          "high": 0.846875
+        }
+      }
+    },
+    "Phi-4-multimodal": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.7119791666666666,
+          "low": 0.6854166666666667,
+          "high": 0.7390625000000004
+        },
+        "repeat_conflict": {
+          "estimate": 0.7229166666666667,
+          "low": 0.6885416666666668,
+          "high": 0.7552083333333335
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.4026041666666667,
+          "low": 0.3770833333333333,
+          "high": 0.42916666666666653
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6333333333333333,
+          "low": 0.6096354166666665,
+          "high": 0.6570312499999998
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.07864583333333333,
+          "low": 0.06328124999999998,
+          "high": 0.09479166666666666
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.409375,
+          "low": 0.3812500000000001,
+          "high": 0.4385416666666666
+        },
+        "matched_pair": {
+          "estimate": 0.15,
+          "low": 0.12916666666666662,
+          "high": 0.171875
+        },
+        "redirect_pair": {
+          "estimate": 0.13645833333333332,
+          "low": 0.11979166666666666,
+          "high": 0.15312499999999998
+        },
+        "matched_accuracy": {
+          "estimate": 0.5078125,
+          "low": 0.49477864583333303,
+          "high": 0.5213541666666665
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4979166666666666,
+          "low": 0.4843750000000001,
+          "high": 0.5114583333333333
+        },
+        "matched_yes": {
+          "estimate": 0.5869791666666666,
+          "low": 0.5572916666666665,
+          "high": 0.6166666666666666
+        },
+        "redirect_yes": {
+          "estimate": 0.596875,
+          "low": 0.5703125,
+          "high": 0.6234505208333331
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.013541666666666669,
+          "low": -0.009374999999999998,
+          "high": 0.036458333333333336
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.828125,
+          "low": 0.790625,
+          "high": 0.865625
+        },
+        "repeat_conflict": {
+          "estimate": 0.80625,
+          "low": 0.7625,
+          "high": 0.85
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.678125,
+          "low": 0.621875,
+          "high": 0.734375
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.796875,
+          "low": 0.7671875,
+          "high": 0.8265625
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.03125,
+          "low": 0.009375,
+          "high": 0.0546875
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.678125,
+          "low": 0.621875,
+          "high": 0.734375
+        },
+        "matched_pair": {
+          "estimate": 0.159375,
+          "low": 0.11875,
+          "high": 0.203125
+        },
+        "redirect_pair": {
+          "estimate": 0.159375,
+          "low": 0.11875,
+          "high": 0.203125
+        },
+        "matched_accuracy": {
+          "estimate": 0.5578125,
+          "low": 0.53125,
+          "high": 0.584375
+        },
+        "redirect_accuracy": {
+          "estimate": 0.5578125,
+          "low": 0.53125,
+          "high": 0.584375
+        },
+        "matched_yes": {
+          "estimate": 0.8390625,
+          "low": 0.8109375,
+          "high": 0.8671875
+        },
+        "redirect_yes": {
+          "estimate": 0.8390625,
+          "low": 0.8109375,
+          "high": 0.8671875
+        }
+      }
+    },
+    "MiDashengLM-7B": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9265625,
+          "low": 0.9098958333333338,
+          "high": 0.9421874999999998
+        },
+        "repeat_conflict": {
+          "estimate": 0.9354166666666666,
+          "low": 0.9135416666666668,
+          "high": 0.9552083333333334
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9203125,
+          "low": 0.9046875000000002,
+          "high": 0.9359374999999999
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6796875,
+          "low": 0.6622395833333332,
+          "high": 0.6974023437500001
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.246875,
+          "low": 0.22786458333333331,
+          "high": 0.2653645833333333
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9583333333333333,
+          "low": 0.9479166666666667,
+          "high": 0.9687500000000002
+        },
+        "matched_pair": {
+          "estimate": 0.415625,
+          "low": 0.36354166666666676,
+          "high": 0.4677083333333334
+        },
+        "redirect_pair": {
+          "estimate": 0.103125,
+          "low": 0.07291666666666666,
+          "high": 0.13541666666666669
+        },
+        "matched_accuracy": {
+          "estimate": 0.690625,
+          "low": 0.6588541666666669,
+          "high": 0.7213671875000002
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4921875,
+          "low": 0.4697916666666668,
+          "high": 0.5145833333333335
+        },
+        "matched_yes": {
+          "estimate": 0.32083333333333336,
+          "low": 0.2979166666666666,
+          "high": 0.34427083333333325
+        },
+        "redirect_yes": {
+          "estimate": 0.3067708333333333,
+          "low": 0.2796875000000001,
+          "high": 0.3354166666666667
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.3125,
+          "low": 0.23645833333333335,
+          "high": 0.3854166666666667
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.453125,
+          "low": 0.4125,
+          "high": 0.490625
+        },
+        "repeat_conflict": {
+          "estimate": 0.33125,
+          "low": 0.25625,
+          "high": 0.4
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.440625,
+          "low": 0.4,
+          "high": 0.48125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.484375,
+          "low": 0.4625,
+          "high": 0.50625
+        },
+        "repeat_minus_independent": {
+          "estimate": -0.03125,
+          "low": -0.071875,
+          "high": 0.0078125
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.909375,
+          "low": 0.878125,
+          "high": 0.9375
+        },
+        "matched_pair": {
+          "estimate": 0.571875,
+          "low": 0.503125,
+          "high": 0.640625
+        },
+        "redirect_pair": {
+          "estimate": 0.571875,
+          "low": 0.503125,
+          "high": 0.640625
+        },
+        "matched_accuracy": {
+          "estimate": 0.7640625,
+          "low": 0.7203125,
+          "high": 0.80625
+        },
+        "redirect_accuracy": {
+          "estimate": 0.7640625,
+          "low": 0.7203125,
+          "high": 0.80625
+        },
+        "matched_yes": {
+          "estimate": 0.4328125,
+          "low": 0.3984375,
+          "high": 0.4703125
+        },
+        "redirect_yes": {
+          "estimate": 0.4328125,
+          "low": 0.3984375,
+          "high": 0.4703125
+        }
+      }
+    },
+    "MiDashengLM-7B minus Qwen2-Audio": {
+      "repeat": {
+        "estimate": -0.052083333333333336,
+        "low": -0.07031249999999999,
+        "high": -0.034895833333333334
+      },
+      "repeat_conflict": {
+        "estimate": -0.04583333333333334,
+        "low": -0.07083333333333336,
+        "high": -0.022916666666666665
+      },
+      "repeat_reversed_layout": {
+        "estimate": -0.03437500000000001,
+        "low": -0.052604166666666674,
+        "high": -0.01614583333333335
+      },
+      "independent_recording_repeat": {
+        "estimate": 0.05078125,
+        "low": 0.02447916666666667,
+        "high": 0.07708333333333335
+      },
+      "repeat_minus_independent": {
+        "estimate": -0.10286458333333334,
+        "low": -0.13072916666666667,
+        "high": -0.07473958333333333
+      },
+      "matched_layout_consistency": {
+        "estimate": 0.007291666666666657,
+        "low": -0.008333333333333337,
+        "high": 0.02187499999999999
+      },
+      "matched_pair": {
+        "estimate": -0.14166666666666666,
+        "low": -0.20104166666666679,
+        "high": -0.08541666666666665
+      },
+      "redirect_pair": {
+        "estimate": 0.0,
+        "low": -0.029166666666666664,
+        "high": 0.026041666666666675
+      },
+      "matched_accuracy": {
+        "estimate": -0.07760416666666667,
+        "low": -0.10781250000000005,
+        "high": -0.04947916666666667
+      },
+      "redirect_accuracy": {
+        "estimate": 0.013020833333333337,
+        "low": -0.01145833333333333,
+        "high": 0.03750000000000001
+      },
+      "matched_yes": {
+        "estimate": -0.1390625,
+        "low": -0.17970052083333338,
+        "high": -0.09739583333333333
+      },
+      "redirect_yes": {
+        "estimate": -0.14010416666666664,
+        "low": -0.18281250000000004,
+        "high": -0.09635416666666666
+      },
+      "matched_minus_redirect": {
+        "estimate": -0.14166666666666666,
+        "low": -0.21145833333333336,
+        "high": -0.07291666666666667
+      }
+    },
+    "MiDashengLM-7B minus Phi-4-multimodal": {
+      "repeat": {
+        "estimate": 0.21458333333333335,
+        "low": 0.1833333333333333,
+        "high": 0.24635416666666665
+      },
+      "repeat_conflict": {
+        "estimate": 0.2125,
+        "low": 0.16874999999999998,
+        "high": 0.25520833333333337
+      },
+      "repeat_reversed_layout": {
+        "estimate": 0.5177083333333333,
+        "low": 0.4864583333333332,
+        "high": 0.5479166666666666
+      },
+      "independent_recording_repeat": {
+        "estimate": 0.04635416666666666,
+        "low": 0.015364583333333338,
+        "high": 0.07735026041666658
+      },
+      "repeat_minus_independent": {
+        "estimate": 0.16822916666666665,
+        "low": 0.14583333333333334,
+        "high": 0.19062500000000002
+      },
+      "matched_layout_consistency": {
+        "estimate": 0.5489583333333334,
+        "low": 0.5177083333333333,
+        "high": 0.5791666666666668
+      },
+      "matched_pair": {
+        "estimate": 0.265625,
+        "low": 0.21562499999999996,
+        "high": 0.31666666666666665
+      },
+      "redirect_pair": {
+        "estimate": -0.03333333333333334,
+        "low": -0.06875,
+        "high": 0.0031250000000000006
+      },
+      "matched_accuracy": {
+        "estimate": 0.1828125,
+        "low": 0.14895833333333336,
+        "high": 0.21718749999999995
+      },
+      "redirect_accuracy": {
+        "estimate": -0.0057291666666666645,
+        "low": -0.031250000000000014,
+        "high": 0.020833333333333315
+      },
+      "matched_yes": {
+        "estimate": -0.2661458333333333,
+        "low": -0.3005208333333334,
+        "high": -0.22968750000000004
+      },
+      "redirect_yes": {
+        "estimate": -0.2901041666666667,
+        "low": -0.3223958333333333,
+        "high": -0.2572916666666668
+      },
+      "matched_minus_redirect": {
+        "estimate": 0.2989583333333334,
+        "low": 0.2197916666666667,
+        "high": 0.3739583333333333
+      }
+    },
+    "recordings": 160
+  },
+  "Urban6": {
+    "Qwen2-Audio": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9822916666666666,
+          "low": 0.9749999999999999,
+          "high": 0.9895833333333333
+        },
+        "repeat_conflict": {
+          "estimate": 0.9875,
+          "low": 0.9802083333333336,
+          "high": 0.9937500000000004
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9635416666666666,
+          "low": 0.9505208333333334,
+          "high": 0.9755208333333334
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6380208333333334,
+          "low": 0.6054622395833331,
+          "high": 0.6726562500000002
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.34427083333333336,
+          "low": 0.30911458333333336,
+          "high": 0.37760416666666663
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9666666666666668,
+          "low": 0.9541666666666668,
+          "high": 0.978125
+        },
+        "matched_pair": {
+          "estimate": 0.5406249999999999,
+          "low": 0.4677083333333334,
+          "high": 0.6104166666666668
+        },
+        "redirect_pair": {
+          "estimate": 0.08645833333333333,
+          "low": 0.05,
+          "high": 0.12708333333333335
+        },
+        "matched_accuracy": {
+          "estimate": 0.75625,
+          "low": 0.7151041666666665,
+          "high": 0.7953124999999999
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4708333333333333,
+          "low": 0.4421875,
+          "high": 0.5015625
+        },
+        "matched_yes": {
+          "estimate": 0.4375,
+          "low": 0.39583333333333337,
+          "high": 0.47916666666666663
+        },
+        "redirect_yes": {
+          "estimate": 0.4260416666666666,
+          "low": 0.3848958333333333,
+          "high": 0.4677083333333332
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.4541666666666666,
+          "low": 0.3572916666666667,
+          "high": 0.5447916666666668
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.715625,
+          "low": 0.671875,
+          "high": 0.7625
+        },
+        "repeat_conflict": {
+          "estimate": 0.6625,
+          "low": 0.6,
+          "high": 0.725
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.678125,
+          "low": 0.628125,
+          "high": 0.73125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.703125,
+          "low": 0.6671875,
+          "high": 0.7390625
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.0125,
+          "low": -0.01875,
+          "high": 0.04375
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.809375,
+          "low": 0.762421875,
+          "high": 0.85625
+        },
+        "matched_pair": {
+          "estimate": 0.315625,
+          "low": 0.259375,
+          "high": 0.371875
+        },
+        "redirect_pair": {
+          "estimate": 0.315625,
+          "low": 0.259375,
+          "high": 0.371875
+        },
+        "matched_accuracy": {
+          "estimate": 0.6390625,
+          "low": 0.6078125,
+          "high": 0.6703125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.6390625,
+          "low": 0.6078125,
+          "high": 0.6703125
+        },
+        "matched_yes": {
+          "estimate": 0.8015625,
+          "low": 0.7703125,
+          "high": 0.8328125
+        },
+        "redirect_yes": {
+          "estimate": 0.8015625,
+          "low": 0.7703125,
+          "high": 0.8328125
+        }
+      }
+    },
+    "Phi-4-multimodal": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.7354166666666667,
+          "low": 0.7062369791666664,
+          "high": 0.7651041666666667
+        },
+        "repeat_conflict": {
+          "estimate": 0.7375,
+          "low": 0.7052083333333333,
+          "high": 0.7697916666666669
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.4041666666666667,
+          "low": 0.3734375,
+          "high": 0.4354166666666667
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.63125,
+          "low": 0.6072916666666667,
+          "high": 0.6549479166666667
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.10416666666666667,
+          "low": 0.08906249999999999,
+          "high": 0.1190104166666667
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.4072916666666667,
+          "low": 0.3802083333333334,
+          "high": 0.4333333333333334
+        },
+        "matched_pair": {
+          "estimate": 0.13854166666666665,
+          "low": 0.11770833333333333,
+          "high": 0.159375
+        },
+        "redirect_pair": {
+          "estimate": 0.146875,
+          "low": 0.12916666666666665,
+          "high": 0.16666666666666663
+        },
+        "matched_accuracy": {
+          "estimate": 0.4932291666666666,
+          "low": 0.4802083333333337,
+          "high": 0.5057291666666668
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4901041666666666,
+          "low": 0.47604166666666686,
+          "high": 0.5046875
+        },
+        "matched_yes": {
+          "estimate": 0.5901041666666667,
+          "low": 0.5635416666666667,
+          "high": 0.6171875
+        },
+        "redirect_yes": {
+          "estimate": 0.5890625,
+          "low": 0.5645833333333333,
+          "high": 0.6135416666666668
+        },
+        "matched_minus_redirect": {
+          "estimate": -0.008333333333333331,
+          "low": -0.031250000000000014,
+          "high": 0.014583333333333332
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.821875,
+          "low": 0.784375,
+          "high": 0.859375
+        },
+        "repeat_conflict": {
+          "estimate": 0.80625,
+          "low": 0.7625,
+          "high": 0.8501562499999977
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.684375,
+          "low": 0.628125,
+          "high": 0.7375
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.8015625,
+          "low": 0.7703125,
+          "high": 0.8328125
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.0203125,
+          "low": -0.00625,
+          "high": 0.046875
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.690625,
+          "low": 0.6375,
+          "high": 0.74375
+        },
+        "matched_pair": {
+          "estimate": 0.14375,
+          "low": 0.1,
+          "high": 0.190625
+        },
+        "redirect_pair": {
+          "estimate": 0.14375,
+          "low": 0.1,
+          "high": 0.190625
+        },
+        "matched_accuracy": {
+          "estimate": 0.5421875,
+          "low": 0.5140625,
+          "high": 0.5703125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.5421875,
+          "low": 0.5140625,
+          "high": 0.5703125
+        },
+        "matched_yes": {
+          "estimate": 0.8390625,
+          "low": 0.8109375,
+          "high": 0.8671875
+        },
+        "redirect_yes": {
+          "estimate": 0.8390625,
+          "low": 0.8109375,
+          "high": 0.8671875
+        }
+      }
+    },
+    "MiDashengLM-7B": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9411458333333332,
+          "low": 0.9302083333333331,
+          "high": 0.9526041666666665
+        },
+        "repeat_conflict": {
+          "estimate": 0.9416666666666667,
+          "low": 0.9270833333333333,
+          "high": 0.9562499999999998
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9390625,
+          "low": 0.927083333333333,
+          "high": 0.9515624999999999
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.7052083333333334,
+          "low": 0.6841145833333333,
+          "high": 0.7263020833333333
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.2359375,
+          "low": 0.2153645833333334,
+          "high": 0.2559895833333333
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9635416666666667,
+          "low": 0.9541666666666668,
+          "high": 0.9729166666666664
+        },
+        "matched_pair": {
+          "estimate": 0.38125,
+          "low": 0.32916666666666655,
+          "high": 0.4343749999999999
+        },
+        "redirect_pair": {
+          "estimate": 0.09270833333333332,
+          "low": 0.0625,
+          "high": 0.125
+        },
+        "matched_accuracy": {
+          "estimate": 0.6755208333333333,
+          "low": 0.6463541666666667,
+          "high": 0.7046875
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4864583333333333,
+          "low": 0.4593750000000001,
+          "high": 0.5119791666666667
+        },
+        "matched_yes": {
+          "estimate": 0.29322916666666665,
+          "low": 0.26875000000000016,
+          "high": 0.3182291666666667
+        },
+        "redirect_yes": {
+          "estimate": 0.28854166666666664,
+          "low": 0.2645833333333333,
+          "high": 0.31354166666666666
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.2885416666666667,
+          "low": 0.21562500000000004,
+          "high": 0.3583333333333333
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.428125,
+          "low": 0.3875,
+          "high": 0.46875
+        },
+        "repeat_conflict": {
+          "estimate": 0.30625,
+          "low": 0.25,
+          "high": 0.3625
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.428125,
+          "low": 0.3875,
+          "high": 0.46875
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.465625,
+          "low": 0.4453125,
+          "high": 0.484375
+        },
+        "repeat_minus_independent": {
+          "estimate": -0.0375,
+          "low": -0.08125,
+          "high": 0.00625
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.928125,
+          "low": 0.903125,
+          "high": 0.95
+        },
+        "matched_pair": {
+          "estimate": 0.56875,
+          "low": 0.50625,
+          "high": 0.628125
+        },
+        "redirect_pair": {
+          "estimate": 0.56875,
+          "low": 0.50625,
+          "high": 0.628125
+        },
+        "matched_accuracy": {
+          "estimate": 0.7734375,
+          "low": 0.7390625,
+          "high": 0.8078125
+        },
+        "redirect_accuracy": {
+          "estimate": 0.7734375,
+          "low": 0.7390625,
+          "high": 0.8078125
+        },
+        "matched_yes": {
+          "estimate": 0.4078125,
+          "low": 0.378125,
+          "high": 0.4390625
+        },
+        "redirect_yes": {
+          "estimate": 0.4078125,
+          "low": 0.378125,
+          "high": 0.4390625
+        }
+      }
+    },
+    "MiDashengLM-7B minus Qwen2-Audio": {
+      "repeat": {
+        "estimate": -0.041145833333333326,
+        "low": -0.053125,
+        "high": -0.029166666666666664
+      },
+      "repeat_conflict": {
+        "estimate": -0.04583333333333334,
+        "low": -0.06250000000000001,
+        "high": -0.029166666666666664
+      },
+      "repeat_reversed_layout": {
+        "estimate": -0.024479166666666673,
+        "low": -0.04166666666666667,
+        "high": -0.007291666666666688
+      },
+      "independent_recording_repeat": {
+        "estimate": 0.0671875,
+        "low": 0.03359375000000001,
+        "high": 0.1002604166666667
+      },
+      "repeat_minus_independent": {
+        "estimate": -0.10833333333333332,
+        "low": -0.14296875000000003,
+        "high": -0.07395182291666673
+      },
+      "matched_layout_consistency": {
+        "estimate": -0.003124999999999997,
+        "low": -0.014583333333333334,
+        "high": 0.009375
+      },
+      "matched_pair": {
+        "estimate": -0.159375,
+        "low": -0.22083333333333338,
+        "high": -0.09999999999999998
+      },
+      "redirect_pair": {
+        "estimate": 0.006249999999999999,
+        "low": -0.026041666666666675,
+        "high": 0.036458333333333336
+      },
+      "matched_accuracy": {
+        "estimate": -0.08072916666666667,
+        "low": -0.1119791666666667,
+        "high": -0.04895833333333335
+      },
+      "redirect_accuracy": {
+        "estimate": 0.015624999999999995,
+        "low": -0.017187500000000005,
+        "high": 0.046354166666666675
+      },
+      "matched_yes": {
+        "estimate": -0.14427083333333332,
+        "low": -0.1859375,
+        "high": -0.10364583333333333
+      },
+      "redirect_yes": {
+        "estimate": -0.1375,
+        "low": -0.17397135416666668,
+        "high": -0.09947916666666667
+      },
+      "matched_minus_redirect": {
+        "estimate": -0.165625,
+        "low": -0.23333333333333325,
+        "high": -0.1
+      }
+    },
+    "MiDashengLM-7B minus Phi-4-multimodal": {
+      "repeat": {
+        "estimate": 0.20572916666666666,
+        "low": 0.17447916666666669,
+        "high": 0.2364713541666665
+      },
+      "repeat_conflict": {
+        "estimate": 0.2041666666666667,
+        "low": 0.1687500000000001,
+        "high": 0.23958333333333331
+      },
+      "repeat_reversed_layout": {
+        "estimate": 0.5348958333333333,
+        "low": 0.5026041666666666,
+        "high": 0.5671874999999998
+      },
+      "independent_recording_repeat": {
+        "estimate": 0.07395833333333332,
+        "low": 0.04010416666666667,
+        "high": 0.10781250000000005
+      },
+      "repeat_minus_independent": {
+        "estimate": 0.13177083333333334,
+        "low": 0.10781250000000002,
+        "high": 0.15598958333333332
+      },
+      "matched_layout_consistency": {
+        "estimate": 0.55625,
+        "low": 0.5260416666666666,
+        "high": 0.5864583333333335
+      },
+      "matched_pair": {
+        "estimate": 0.24270833333333336,
+        "low": 0.1895833333333333,
+        "high": 0.2968749999999999
+      },
+      "redirect_pair": {
+        "estimate": -0.05416666666666666,
+        "low": -0.09479166666666669,
+        "high": -0.011458333333333334
+      },
+      "matched_accuracy": {
+        "estimate": 0.18229166666666666,
+        "low": 0.14999999999999997,
+        "high": 0.2151041666666667
+      },
+      "redirect_accuracy": {
+        "estimate": -0.0036458333333333273,
+        "low": -0.0375,
+        "high": 0.029166666666666664
+      },
+      "matched_yes": {
+        "estimate": -0.296875,
+        "low": -0.3322916666666667,
+        "high": -0.26145833333333324
+      },
+      "redirect_yes": {
+        "estimate": -0.30052083333333335,
+        "low": -0.32917968750000004,
+        "high": -0.27135416666666673
+      },
+      "matched_minus_redirect": {
+        "estimate": 0.296875,
+        "low": 0.2177083333333334,
+        "high": 0.3739583333333334
+      }
+    },
+    "recordings": 160
+  },
+  "DogEngine": {
+    "Qwen2-Audio": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9970238095238094,
+          "low": 0.9947916666666667,
+          "high": 0.9992559523809523
+        },
+        "repeat_conflict": {
+          "estimate": 0.9985119047619049,
+          "low": 0.9955357142857143,
+          "high": 1.0
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.9806547619047619,
+          "low": 0.9724702380952379,
+          "high": 0.9888392857142856
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.65625,
+          "low": 0.6205357142857143,
+          "high": 0.6927176339285713
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.3407738095238095,
+          "low": 0.30394345238095244,
+          "high": 0.37611607142857145
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9806547619047619,
+          "low": 0.9717261904761904,
+          "high": 0.9895833333333331
+        },
+        "matched_pair": {
+          "estimate": 0.543154761904762,
+          "low": 0.4851190476190478,
+          "high": 0.6041666666666667
+        },
+        "redirect_pair": {
+          "estimate": 0.03720238095238095,
+          "low": 0.014880952380952384,
+          "high": 0.06101190476190476
+        },
+        "matched_accuracy": {
+          "estimate": 0.752232142857143,
+          "low": 0.7202380952380955,
+          "high": 0.7849702380952384
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4561011904761904,
+          "low": 0.4248511904761904,
+          "high": 0.4873511904761905
+        },
+        "matched_yes": {
+          "estimate": 0.4933035714285715,
+          "low": 0.44345238095238093,
+          "high": 0.5416666666666667
+        },
+        "redirect_yes": {
+          "estimate": 0.490327380952381,
+          "low": 0.4404761904761904,
+          "high": 0.5394345238095238
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.505952380952381,
+          "low": 0.4404761904761906,
+          "high": 0.574404761904762
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.6919642857142857,
+          "low": 0.6205357142857143,
+          "high": 0.7589285714285714
+        },
+        "repeat_conflict": {
+          "estimate": 0.6607142857142857,
+          "low": 0.5714285714285714,
+          "high": 0.75
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.6473214285714286,
+          "low": 0.5892857142857143,
+          "high": 0.7053571428571429
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6941964285714286,
+          "low": 0.6495535714285714,
+          "high": 0.7410714285714286
+        },
+        "repeat_minus_independent": {
+          "estimate": -0.002232142857142857,
+          "low": -0.044642857142857144,
+          "high": 0.04017857142857143
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.8169642857142857,
+          "low": 0.78125,
+          "high": 0.8526785714285714
+        },
+        "matched_pair": {
+          "estimate": 0.29910714285714285,
+          "low": 0.2544642857142857,
+          "high": 0.3482142857142857
+        },
+        "redirect_pair": {
+          "estimate": 0.29910714285714285,
+          "low": 0.2544642857142857,
+          "high": 0.3482142857142857
+        },
+        "matched_accuracy": {
+          "estimate": 0.6272321428571429,
+          "low": 0.6004464285714286,
+          "high": 0.65625
+        },
+        "redirect_accuracy": {
+          "estimate": 0.6272321428571429,
+          "low": 0.6004464285714286,
+          "high": 0.65625
+        },
+        "matched_yes": {
+          "estimate": 0.8013392857142857,
+          "low": 0.765625,
+          "high": 0.8348214285714286
+        },
+        "redirect_yes": {
+          "estimate": 0.8013392857142857,
+          "low": 0.765625,
+          "high": 0.8348214285714286
+        }
+      }
+    },
+    "Phi-4-multimodal": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.6979166666666667,
+          "low": 0.6726004464285714,
+          "high": 0.7224702380952382
+        },
+        "repeat_conflict": {
+          "estimate": 0.6845238095238095,
+          "low": 0.6473214285714287,
+          "high": 0.7202752976190473
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.35416666666666663,
+          "low": 0.3355654761904763,
+          "high": 0.37276785714285704
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6130952380952381,
+          "low": 0.5933779761904762,
+          "high": 0.6320777529761903
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.08482142857142858,
+          "low": 0.06956845238095237,
+          "high": 0.10119047619047619
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.4375,
+          "low": 0.4017857142857143,
+          "high": 0.4732142857142857
+        },
+        "matched_pair": {
+          "estimate": 0.19642857142857142,
+          "low": 0.17857142857142858,
+          "high": 0.21428571428571425
+        },
+        "redirect_pair": {
+          "estimate": 0.1264880952380952,
+          "low": 0.10565476190476189,
+          "high": 0.14732142857142858
+        },
+        "matched_accuracy": {
+          "estimate": 0.5104166666666667,
+          "low": 0.4970238095238095,
+          "high": 0.5230654761904762
+        },
+        "redirect_accuracy": {
+          "estimate": 0.4970238095238095,
+          "low": 0.4836309523809522,
+          "high": 0.5096912202380949
+        },
+        "matched_yes": {
+          "estimate": 0.6324404761904762,
+          "low": 0.6071428571428573,
+          "high": 0.65625
+        },
+        "redirect_yes": {
+          "estimate": 0.5877976190476192,
+          "low": 0.5736607142857144,
+          "high": 0.6011904761904762
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.06994047619047619,
+          "low": 0.043154761904761904,
+          "high": 0.09672619047619048
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.8392857142857143,
+          "low": 0.8080357142857143,
+          "high": 0.8705357142857143
+        },
+        "repeat_conflict": {
+          "estimate": 0.8214285714285714,
+          "low": 0.7767857142857143,
+          "high": 0.8660714285714286
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.7857142857142857,
+          "low": 0.7544642857142857,
+          "high": 0.8169642857142857
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.8169642857142857,
+          "low": 0.7901785714285714,
+          "high": 0.8459821428571429
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.022321428571428572,
+          "low": 0.004464285714285714,
+          "high": 0.04017857142857143
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.7857142857142857,
+          "low": 0.7544642857142857,
+          "high": 0.8169642857142857
+        },
+        "matched_pair": {
+          "estimate": 0.15625,
+          "low": 0.13392857142857142,
+          "high": 0.17857142857142858
+        },
+        "redirect_pair": {
+          "estimate": 0.15625,
+          "low": 0.13392857142857142,
+          "high": 0.17857142857142858
+        },
+        "matched_accuracy": {
+          "estimate": 0.5714285714285714,
+          "low": 0.5580357142857143,
+          "high": 0.5825892857142857
+        },
+        "redirect_accuracy": {
+          "estimate": 0.5714285714285714,
+          "low": 0.5580357142857143,
+          "high": 0.5825892857142857
+        },
+        "matched_yes": {
+          "estimate": 0.8928571428571429,
+          "low": 0.8772321428571429,
+          "high": 0.9084821428571429
+        },
+        "redirect_yes": {
+          "estimate": 0.8928571428571429,
+          "low": 0.8772321428571429,
+          "high": 0.9084821428571429
+        }
+      }
+    },
+    "MiDashengLM-7B": {
+      "writer": {
+        "repeat": {
+          "estimate": 0.9330357142857142,
+          "low": 0.918154761904762,
+          "high": 0.9471726190476192
+        },
+        "repeat_conflict": {
+          "estimate": 0.9375,
+          "low": 0.918154761904762,
+          "high": 0.9568452380952381
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.931547619047619,
+          "low": 0.9159226190476192,
+          "high": 0.9464285714285715
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.6253720238095237,
+          "low": 0.5974702380952381,
+          "high": 0.6532738095238093
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.3076636904761904,
+          "low": 0.27976190476190477,
+          "high": 0.33482142857142844
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9791666666666667,
+          "low": 0.9702380952380951,
+          "high": 0.9880952380952381
+        },
+        "matched_pair": {
+          "estimate": 0.5476190476190477,
+          "low": 0.48511904761904784,
+          "high": 0.6116071428571429
+        },
+        "redirect_pair": {
+          "estimate": 0.14285714285714285,
+          "low": 0.09375,
+          "high": 0.19642857142857142
+        },
+        "matched_accuracy": {
+          "estimate": 0.7633928571428571,
+          "low": 0.730654761904762,
+          "high": 0.7983630952380955
+        },
+        "redirect_accuracy": {
+          "estimate": 0.5357142857142857,
+          "low": 0.503720238095238,
+          "high": 0.5699404761904762
+        },
+        "matched_yes": {
+          "estimate": 0.4821428571428572,
+          "low": 0.4345238095238095,
+          "high": 0.5290178571428573
+        },
+        "redirect_yes": {
+          "estimate": 0.4613095238095238,
+          "low": 0.42038690476190477,
+          "high": 0.5014880952380952
+        },
+        "matched_minus_redirect": {
+          "estimate": 0.4047619047619047,
+          "low": 0.30803571428571436,
+          "high": 0.49553571428571414
+        }
+      },
+      "full_audio": {
+        "repeat": {
+          "estimate": 0.46875,
+          "low": 0.4107142857142857,
+          "high": 0.53125
+        },
+        "repeat_conflict": {
+          "estimate": 0.35714285714285715,
+          "low": 0.2767857142857143,
+          "high": 0.4375
+        },
+        "repeat_reversed_layout": {
+          "estimate": 0.46875,
+          "low": 0.4107142857142857,
+          "high": 0.53125
+        },
+        "independent_recording_repeat": {
+          "estimate": 0.4642857142857143,
+          "low": 0.43526785714285715,
+          "high": 0.49330357142857145
+        },
+        "repeat_minus_independent": {
+          "estimate": 0.004464285714285714,
+          "low": -0.046875,
+          "high": 0.05803571428571429
+        },
+        "matched_layout_consistency": {
+          "estimate": 0.9330357142857143,
+          "low": 0.8973214285714286,
+          "high": 0.9642857142857143
+        },
+        "matched_pair": {
+          "estimate": 0.5669642857142857,
+          "low": 0.5089285714285714,
+          "high": 0.625
+        },
+        "redirect_pair": {
+          "estimate": 0.5669642857142857,
+          "low": 0.5089285714285714,
+          "high": 0.625
+        },
+        "matched_accuracy": {
+          "estimate": 0.7700892857142857,
+          "low": 0.7366071428571429,
+          "high": 0.8035714285714286
+        },
+        "redirect_accuracy": {
+          "estimate": 0.7700892857142857,
+          "low": 0.7366071428571429,
+          "high": 0.8035714285714286
+        },
+        "matched_yes": {
+          "estimate": 0.5602678571428571,
+          "low": 0.5133928571428571,
+          "high": 0.6049107142857143
+        },
+        "redirect_yes": {
+          "estimate": 0.5602678571428571,
+          "low": 0.5133928571428571,
+          "high": 0.6049107142857143
+        }
+      }
+    },
+    "MiDashengLM-7B minus Qwen2-Audio": {
+      "repeat": {
+        "estimate": -0.06398809523809525,
+        "low": -0.07886904761904763,
+        "high": -0.04985119047619048
+      },
+      "repeat_conflict": {
+        "estimate": -0.06101190476190477,
+        "low": -0.08035714285714289,
+        "high": -0.041666666666666664
+      },
+      "repeat_reversed_layout": {
+        "estimate": -0.04910714285714287,
+        "low": -0.06324404761904767,
+        "high": -0.03497023809523811
+      },
+      "independent_recording_repeat": {
+        "estimate": -0.03087797619047618,
+        "low": -0.07626488095238092,
+        "high": 0.01116071428571429
+      },
+      "repeat_minus_independent": {
+        "estimate": -0.033110119047619055,
+        "low": -0.07514880952380955,
+        "high": 0.011542038690476058
+      },
+      "matched_layout_consistency": {
+        "estimate": -0.0014880952380952447,
+        "low": -0.010416666666666676,
+        "high": 0.007440476190476184
+      },
+      "matched_pair": {
+        "estimate": 0.004464285714285711,
+        "low": -0.0818452380952381,
+        "high": 0.09523809523809522
+      },
+      "redirect_pair": {
+        "estimate": 0.1056547619047619,
+        "low": 0.061011904761904746,
+        "high": 0.15476190476190474
+      },
+      "matched_accuracy": {
+        "estimate": 0.011160714285714286,
+        "low": -0.03348214285714286,
+        "high": 0.05729166666666668
+      },
+      "redirect_accuracy": {
+        "estimate": 0.07961309523809525,
+        "low": 0.045386904761904746,
+        "high": 0.11383928571428573
+      },
+      "matched_yes": {
+        "estimate": -0.011160714285714279,
+        "low": -0.05282738095238094,
+        "high": 0.030505952380952384
+      },
+      "redirect_yes": {
+        "estimate": -0.02901785714285715,
+        "low": -0.06398809523809523,
+        "high": 0.007440476190476174
+      },
+      "matched_minus_redirect": {
+        "estimate": -0.10119047619047619,
+        "low": -0.21428571428571422,
+        "high": 0.00892857142857144
+      }
+    },
+    "MiDashengLM-7B minus Phi-4-multimodal": {
+      "repeat": {
+        "estimate": 0.23511904761904762,
+        "low": 0.20161830357142854,
+        "high": 0.26860119047619047
+      },
+      "repeat_conflict": {
+        "estimate": 0.25297619047619047,
+        "low": 0.20386904761904753,
+        "high": 0.30208333333333337
+      },
+      "repeat_reversed_layout": {
+        "estimate": 0.5773809523809523,
+        "low": 0.5535714285714288,
+        "high": 0.6019345238095237
+      },
+      "independent_recording_repeat": {
+        "estimate": 0.012276785714285718,
+        "low": -0.02455357142857142,
+        "high": 0.049107142857142856
+      },
+      "repeat_minus_independent": {
+        "estimate": 0.2228422619047619,
+        "low": 0.19010416666666666,
+        "high": 0.25297619047619047
+      },
+      "matched_layout_consistency": {
+        "estimate": 0.5416666666666666,
+        "low": 0.508891369047619,
+        "high": 0.5758928571428571
+      },
+      "matched_pair": {
+        "estimate": 0.3511904761904763,
+        "low": 0.293154761904762,
+        "high": 0.41071428571428586
+      },
+      "redirect_pair": {
+        "estimate": 0.01636904761904761,
+        "low": -0.04017857142857143,
+        "high": 0.07589285714285712
+      },
+      "matched_accuracy": {
+        "estimate": 0.2529761904761904,
+        "low": 0.2217261904761904,
+        "high": 0.28720238095238093
+      },
+      "redirect_accuracy": {
+        "estimate": 0.0386904761904762,
+        "low": 0.0014880952380952428,
+        "high": 0.07738095238095237
+      },
+      "matched_yes": {
+        "estimate": -0.15029761904761904,
+        "low": -0.21205357142857148,
+        "high": -0.08928571428571429
+      },
+      "redirect_yes": {
+        "estimate": -0.12648809523809526,
+        "low": -0.17485119047619047,
+        "high": -0.07961309523809525
+      },
+      "matched_minus_redirect": {
+        "estimate": 0.3348214285714285,
+        "low": 0.24404761904761904,
+        "high": 0.42410714285714274
+      }
+    },
+    "recordings": 112
+  }
+}

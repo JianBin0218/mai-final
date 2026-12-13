@@ -1,0 +1,3023 @@
+{
+  "files": {
+    "MEANING.md": "8107a87e5f0eb46c0b2d09c933516c974f773322d500faec978e7595c2ff7d06",
+    "qwen.json": "6a8cedd6ae65564f71f2f9c39497a9241f5f780ef636e11cf36751c1d5d12013",
+    "report_qwen.json": "ae45a28e957259a4e640ed0a209d49a0cadca273ae10ed147987e4d9935936fe",
+    "meaning.py": "2019429510561769086da291001564c0e6b4c6d7cf60d2648a9de3f0436731e2"
+  },
+  "labels": {
+    "0072c5da2dc0b1dd3c7eb0fc8ec2b50a02750cde0aa42ee0d89b279baaec038e": "no",
+    "04d609b6193dace3e29629267bedfb44d9e0310fea10aca5f31f357fc01eebed": "no",
+    "050c75c02aee634102be88010fdc98009279e65424ce0daad145e9b61d4d6e34": "no",
+    "0773029b1bd1fd29a9f412dd9de9c7b427c0c5481a63d49831d9450d23a2f9ab": "yes",
+    "0860ab5b5b3cf1b89bc9b1daf1c7c5d457f239c3da3be32aa35495fdc924e090": "no",
+    "11e20663af2fb797c6b13e0ec2b056b37f0722276e6932875ba7f3561c5ca4b1": "no",
+    "127ad805fd00c81b0ead9f2eb31e8eb8b9dd87b0beaeb94b46a24efe6415a1d9": "no",
+    "129a171b0fb81c01e4839ff85c3141f8991e60d11e3f94a31689fccb4269c0f5": "no",
+    "13c846a17101ef0355d304a4e0c934302eabe5301a82ad6d152843f24030240a": "yes",
+    "2357d1ae3a9633c45b4b70e04625b564f82a656498ff4303b863ec357565dd46": "no",
+    "28cd2c995b6775a5bbde24f8fd10f3a274c9c6ef8b542a3242b8d61a9f8b8912": "no",
+    "2bb1a2b4ffb7291fdc9528314fc91671fb67a601ebad66eb1f5199c85c12e28f": "no",
+    "3d0cba9127b70424413980f6cb6954ee054b69947521bbef2feef438d32c9eb1": "no",
+    "48bafdea61fde0b1c5b1a8416688d132539528fa7b3bd01726a7912ef45e65ec": "no",
+    "4d41e09c2b0a759de5da13861f2b8313a52412b939cfab2b03994e30762cac30": "no",
+    "5173fb8f1da0269353d06823c4c973ec5cebdda0acf89ab9c813c6ddbdc977c4": "yes",
+    "51c38b2ef9f26ccff9b3b7256578a9225e98bb0b07a05918a78f2b2690c0dcb3": "no",
+    "537e80145dfd60e45c5dbd2111c6d4864bd5cd597c57ffa4215e39ef766156b1": "no",
+    "55e2db2d57397772ffb0a261877f82af1c7e30d1a51309e445f26b2bd568620e": "no",
+    "58bc3338be3bb8cb8f1a2b71c301ceabc52c0cde44aa1bb37f6d8552b835db24": "no",
+    "62dd7661717f24d557f17f45b9f613bcdf3ea58ad2fdc842f494d67f6ccb4103": "no",
+    "6623e811bdb773703efd2c3242a7818f3f709819635a00d492eb518119b06380": "no",
+    "6c42c8e984c2e505c45f9558a164f91146706f94eeb7b59a333d065f550f7fc7": "no",
+    "6dc5ceeadda673c81f714ba3897064272e49dcce753ff7d303719df6ee72e4c1": "yes",
+    "6f370ecd7e293fcca151d15e0ac030d70cc435fc47c48962b13a2a88fbe0cd86": "no",
+    "775cc67d841831196fe4b871e9e25e3b0352e94a4e5572160fddca913c22b156": "yes",
+    "85ac2621151a269cbecf0a7a1b76594cd16d47b6d1a08aa225e0edc7b98cee90": "no",
+    "88addfc9bacc049c7521c396b1a60f52ed825e2603af90bd85a3e2f645df69e3": "no",
+    "9955d2bed5bf56ae583bdae6fac6d5d1ca58df321bc052e0f791bca4f88d4d05": "yes",
+    "9f9bedca0d04d940bba1b9f6c9dd61ef5dd49f808171939102c480c3e4d412fc": "no",
+    "a6b54c69c9bf1c62d332bcaa08960259ead0621ee3eaf133ca3ae93f187e509b": "no",
+    "abed84ed7cf6efa6024e5634761d12e7b2e437559cea5cbf58bb670ce1ec305e": "yes",
+    "ad60a1ad96de860cc8a32c4198cc367526da7f23241d4a5c67d7937fcc3fe555": "no",
+    "bd41029c270e706d87f73c8878f2f0d75a68fb121411992a3ef5e71a40d7c59b": "yes",
+    "c5b737afe3a01bde0452884530ba24de0a5c9d39d0a3bb15bc5c4d4003de8cb3": "unclear",
+    "c6ad686363cddc8734d30e6bfd4d2fb58348530bd81c675e1a9d665224aa4361": "yes",
+    "ce04bd6ff4cb7c03945255a3496c7c986ad3d8cc0e42eeae00f07852e335eacd": "no",
+    "cf042f4873923364b589ecfc7a9362a233ac57199599039953be8b21a9c95e2d": "no",
+    "d473a20e8f9002db583924f71c5d800a914e57388b3c98df15676aacaa6d2f70": "no",
+    "da8355abe7e1da54ec5a1bfce3f6a2bbd535174edec4827db4be4cf3444f659d": "no",
+    "e7cc47a044a22efa631abb200219f1e0aeaa646b755dae4f73247881881d8239": "no",
+    "f2df54714e9965b3aba8df413ed664e9fc2dbe7e000d48c83506388ae4f478e3": "unclear",
+    "f6729f1205684307faeb57b413b262e9a11bb1a9e708e69376b810ea9b833644": "no",
+    "f852ec7d47149d1ef583d03105fbe82042e0cb7817ea4aee7ce46ecde6d4c984": "unclear",
+    "fc63865cd612c72fd90cfa0155ab5841c42990d04f121df498fcba6e0c053952": "yes"
+  },
+  "rows": [
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 71,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.0875,
+        "lo": 0.0,
+        "hi": 0.2125
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.45,
+          "hi": 0.55
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.125
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "empty",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 37,
+        "0/1": 2,
+        "0/None": 1
+      },
+      "changed": {
+        "mean": 0.075,
+        "lo": 0.0,
+        "hi": 0.2
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.475,
+          "lo": 0.425,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 71,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.0875,
+        "lo": 0.0,
+        "hi": 0.2125
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.45,
+          "hi": 0.55
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.125
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 23,
+      "polarity_cells": {
+        "0/0": 71,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.0875,
+        "lo": 0.0,
+        "hi": 0.2125
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.45,
+          "hi": 0.55
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.125
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 41,
+      "polarity_cells": {
+        "0/0": 71,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.0875,
+        "lo": 0.0,
+        "hi": 0.2125
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.45,
+          "hi": 0.55
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.125
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "frozen",
+      "seed": "mean",
+      "polarity_cells": {
+        "0/0": 213,
+        "0/1": 15,
+        "0/None": 6,
+        "1/1": 6
+      },
+      "changed": {
+        "mean": 0.0875,
+        "lo": 0.0,
+        "hi": 0.2125
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.45,
+          "hi": 0.55
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.125
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "topic",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 69,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 4
+      },
+      "changed": {
+        "mean": 0.0875,
+        "lo": 0.0,
+        "hi": 0.2125
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.45,
+          "hi": 0.55
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": 0.0,
+          "hi": 0.075
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.525,
+          "lo": 0.45,
+          "hi": 0.6
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.475,
+          "lo": 0.4,
+          "hi": 0.55
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": -0.05,
+          "hi": 0.2
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.125,
+          "lo": 0.025,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": -0.05,
+          "lo": -0.15,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "all",
+      "history": "both",
+      "arm": "fact",
+      "seed": 17,
+      "polarity_cells": {
+        "1/1": 4,
+        "None/1": 2,
+        "0/0": 65,
+        "0/1": 5,
+        "0/None": 2,
+        "None/None": 2
+      },
+      "changed": {
+        "mean": 0.1125,
+        "lo": 0.025,
+        "hi": 0.2375
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "audio_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.1
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "accuracy": {
+          "n_pairs": 20,
+          "mean": 0.4875,
+          "lo": 0.4375,
+          "hi": 0.5375
+        },
+        "no_initial_polarity": {
+          "n_pairs": 20,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "matched_correct": {
+          "n_pairs": 20,
+          "mean": 0.5,
+          "lo": 0.425,
+          "hi": 0.575
+        },
+        "swapped_correct": {
+          "n_pairs": 20,
+          "mean": 0.475,
+          "lo": 0.4,
+          "hi": 0.55
+        },
+        "prefix_positive_change": {
+          "n_pairs": 20,
+          "mean": 0.025,
+          "lo": -0.05,
+          "hi": 0.125
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 20,
+          "mean": 0.075,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 20,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/1": 5,
+        "0/0": 63,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4444444444444444,
+          "hi": 0.5555555555555556
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "empty",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/1": 2,
+        "0/0": 33,
+        "0/None": 1
+      },
+      "changed": {
+        "mean": 0.08333333333333333,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.4722222222222222,
+          "lo": 0.4166666666666667,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 63,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4444444444444444,
+          "hi": 0.5555555555555556
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 23,
+      "polarity_cells": {
+        "0/0": 63,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4444444444444444,
+          "hi": 0.5555555555555556
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 41,
+      "polarity_cells": {
+        "0/1": 5,
+        "0/0": 63,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4444444444444444,
+          "hi": 0.5555555555555556
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "frozen",
+      "seed": "mean",
+      "polarity_cells": {
+        "0/1": 15,
+        "0/0": 189,
+        "0/None": 6,
+        "1/1": 6
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4444444444444444,
+          "hi": 0.5555555555555556
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "topic",
+      "seed": 17,
+      "polarity_cells": {
+        "0/1": 5,
+        "0/0": 61,
+        "0/None": 2,
+        "1/1": 4
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4444444444444444,
+          "hi": 0.5555555555555556
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": 0.0,
+          "hi": 0.08333333333333333
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5277777777777778,
+          "lo": 0.4444444444444444,
+          "hi": 0.6111111111111112
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.4722222222222222,
+          "lo": 0.3888888888888889,
+          "hi": 0.5555555555555556
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": -0.05555555555555555,
+          "hi": 0.2222222222222222
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.1388888888888889,
+          "lo": 0.027777777777777776,
+          "hi": 0.2777777777777778
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": -0.05555555555555555,
+          "lo": -0.16666666666666666,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "neither_prefix_settles",
+      "history": "both",
+      "arm": "fact",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 61,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2,
+        "None/None": 2
+      },
+      "changed": {
+        "mean": 0.09722222222222222,
+        "lo": 0.0,
+        "hi": 0.2222222222222222
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "audio_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "accuracy": {
+          "n_pairs": 18,
+          "mean": 0.4861111111111111,
+          "lo": 0.4305555555555556,
+          "hi": 0.5416666666666666
+        },
+        "no_initial_polarity": {
+          "n_pairs": 18,
+          "mean": 0.05555555555555555,
+          "lo": 0.0,
+          "hi": 0.1388888888888889
+        },
+        "matched_correct": {
+          "n_pairs": 18,
+          "mean": 0.5,
+          "lo": 0.4166666666666667,
+          "hi": 0.5833333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 18,
+          "mean": 0.4722222222222222,
+          "lo": 0.3888888888888889,
+          "hi": 0.5555555555555556
+        },
+        "prefix_positive_change": {
+          "n_pairs": 18,
+          "mean": 0.027777777777777776,
+          "lo": -0.05555555555555555,
+          "hi": 0.1111111111111111
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 18,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.16666666666666666
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 18,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 14,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "empty",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 8
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 14,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 23,
+      "polarity_cells": {
+        "0/0": 14,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 41,
+      "polarity_cells": {
+        "0/0": 14,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "frozen",
+      "seed": "mean",
+      "polarity_cells": {
+        "0/0": 42,
+        "1/1": 6
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "topic",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 14,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "music",
+      "history": "both",
+      "arm": "fact",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 14,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 4,
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.375
+        },
+        "audio_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "accuracy": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.3125,
+          "hi": 0.6875
+        },
+        "no_initial_polarity": {
+          "n_pairs": 4,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 4,
+          "mean": 0.5,
+          "lo": 0.125,
+          "hi": 0.875
+        },
+        "prefix_positive_change": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": -0.375,
+          "hi": 0.375
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 4,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 4,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 17,
+        "0/1": 5,
+        "0/None": 2
+      },
+      "changed": {
+        "mean": 0.2916666666666667,
+        "lo": 0.041666666666666664,
+        "hi": 0.625
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.25,
+          "hi": 0.75
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "empty",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 9,
+        "0/1": 2,
+        "0/None": 1
+      },
+      "changed": {
+        "mean": 0.25,
+        "lo": 0.0,
+        "hi": 0.5833333333333334
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.4166666666666667,
+          "lo": 0.25,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 17,
+        "0/1": 5,
+        "0/None": 2
+      },
+      "changed": {
+        "mean": 0.2916666666666667,
+        "lo": 0.041666666666666664,
+        "hi": 0.625
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.25,
+          "hi": 0.75
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 23,
+      "polarity_cells": {
+        "0/0": 17,
+        "0/1": 5,
+        "0/None": 2
+      },
+      "changed": {
+        "mean": 0.2916666666666667,
+        "lo": 0.041666666666666664,
+        "hi": 0.625
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.25,
+          "hi": 0.75
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 41,
+      "polarity_cells": {
+        "0/0": 17,
+        "0/1": 5,
+        "0/None": 2
+      },
+      "changed": {
+        "mean": 0.2916666666666667,
+        "lo": 0.041666666666666664,
+        "hi": 0.625
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.25,
+          "hi": 0.75
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "frozen",
+      "seed": "mean",
+      "polarity_cells": {
+        "0/0": 51,
+        "0/1": 15,
+        "0/None": 6
+      },
+      "changed": {
+        "mean": 0.2916666666666667,
+        "lo": 0.041666666666666664,
+        "hi": 0.625
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.25,
+          "hi": 0.75
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "topic",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 15,
+        "0/1": 5,
+        "0/None": 2,
+        "1/1": 2
+      },
+      "changed": {
+        "mean": 0.2916666666666667,
+        "lo": 0.041666666666666664,
+        "hi": 0.625
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5833333333333334,
+          "lo": 0.3333333333333333,
+          "hi": 0.8333333333333334
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.4166666666666667,
+          "lo": 0.25,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5833333333333334
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.25,
+          "lo": 0.0,
+          "hi": 0.5833333333333334
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": -0.16666666666666666,
+          "lo": -0.5,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "sound",
+      "history": "both",
+      "arm": "fact",
+      "seed": 17,
+      "polarity_cells": {
+        "1/1": 2,
+        "None/1": 2,
+        "0/0": 13,
+        "0/1": 5,
+        "0/None": 2
+      },
+      "changed": {
+        "mean": 0.375,
+        "lo": 0.125,
+        "hi": 0.6666666666666666
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "accuracy": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.375,
+          "hi": 0.625
+        },
+        "no_initial_polarity": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "matched_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.25,
+          "hi": 0.75
+        },
+        "swapped_correct": {
+          "n_pairs": 6,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 6,
+          "mean": 0.08333333333333333,
+          "lo": 0.0,
+          "hi": 0.25
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 6,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 40
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "empty",
+      "arm": "listen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 20
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 40
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 23,
+      "polarity_cells": {
+        "0/0": 40
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "frozen",
+      "seed": 41,
+      "polarity_cells": {
+        "0/0": 40
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "frozen",
+      "seed": "mean",
+      "polarity_cells": {
+        "0/0": 120
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "topic",
+      "seed": 17,
+      "polarity_cells": {
+        "0/0": 40
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    {
+      "scope": "speech",
+      "history": "both",
+      "arm": "fact",
+      "seed": 17,
+      "polarity_cells": {
+        "None/None": 2,
+        "0/0": 38
+      },
+      "changed": {
+        "mean": 0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "metrics": {
+        "both_correct": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "accuracy": {
+          "n_pairs": 10,
+          "mean": 0.475,
+          "lo": 0.425,
+          "hi": 0.5
+        },
+        "no_initial_polarity": {
+          "n_pairs": 10,
+          "mean": 0.05,
+          "lo": 0.0,
+          "hi": 0.15
+        },
+        "matched_correct": {
+          "n_pairs": 10,
+          "mean": 0.5,
+          "lo": 0.5,
+          "hi": 0.5
+        },
+        "swapped_correct": {
+          "n_pairs": 10,
+          "mean": 0.45,
+          "lo": 0.35,
+          "hi": 0.5
+        },
+        "prefix_positive_change": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "prefix_polarity_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "audio_minus_prefix_flip": {
+          "n_pairs": 10,
+          "mean": 0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+\section{Introduction}
+
+Suppose a recording contains a vacuum cleaner followed by an airplane. A listener asks whether a vacuum cleaner is audible. A system stores a short memory for this question. Later the user wants to know what else happened. If the reader says yes to both \emph{airplane} and \emph{water dripping}, it gets one right. If it answers no to both, it still gets one right. Accuracy hides a potentially important difference. What made the two answers move together?
+
+\input{example}
+
+We ask this question before the system generates a single reply. The writer sees the same waveform twice. Once we ask it about a sound in the recording, once about an absent alternative. We evaluate each memory with two separate questions about the other source. Figure~\ref{fig:example} illustrates the test. A reader that assigns evidence to the right sound should be able to accept one alternative and reject the other. One which reuses a binary judgment can move both answers together.
+
+A training shortcut could produce this behavior. If a memory is always read with the question it was written for, passing along one decision suffices for that loss. We test this account by making the shortcut predict opposite behavior in two training conditions. We change which memory goes to which loss while preserving the audio, the questions asked on both sides and every reader label. We then score ordinary, unedited memories on separate source recordings.
+
+\input{lead}

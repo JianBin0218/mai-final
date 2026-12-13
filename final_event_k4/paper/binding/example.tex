@@ -1,0 +1,31 @@
+% The example is verified against both option layouts by make_tables.py.
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\footnotesize,>=Latex,
+   every node/.style={inner sep=1pt}]
+\path[fill=slate!7] (0,115) rectangle (230,138);
+\node[text=slate,font=\sffamily\bfseries\footnotesize] at (115,127) {One recording \quad Vacuum + Airplane};
+\draw[slate,->] (57,115)--(57,105);
+\draw[slate,->] (173,115)--(173,105);
+\foreach \x/\q/\ans/\role in {57/Vacuum/Yes/Original,173/Crow/No/Donor}{
+  \node[font=\sffamily\scriptsize,text=slate] at (\x,99) {\role\ writer question};
+  \node[font=\sffamily\bfseries\footnotesize] at (\x,85) {\q? \quad \ans};
+}
+\draw[warm,->,line width=.85pt] (171,76) -- (171,67) -- (57,67) -- (57,76);
+\node[fill=white,text=warm,font=\sffamily\bfseries\scriptsize] at (114,67) {Copy one projection};
+\path[fill=slate!7] (0,42) rectangle (230,57);
+\node[anchor=west,text=slate] at (2,49.5) {Reader asks};
+\foreach \x/\t in {95/Truth,143/Intact,196/Edited}{
+  \node[text=slate] at (\x,49.5) {\t};
+}
+\foreach \y/\event/\truth in {31/Airplane/Yes,12/Water drips/No}{
+ \node[anchor=west] at (2,\y) {\event?};
+ \node[text=cool] at (95,\y) {\truth};
+ \node[font=\sffamily\bfseries\footnotesize] at (143,\y) {Yes};
+ \draw[slate,->] (158,\y) -- (178,\y);
+ \node[text=warm,font=\sffamily\bfseries\footnotesize] at (196,\y) {No};
+}
+\end{tikzpicture}
+\caption{\textbf{Same audio, different writing question.} Both writes use exactly the same samples. The top answers are labels, never supplied to the writer. The bottom rows are separate Qwen reads of one memory before and after the edit (ESC group 0, seed 17). Only the airplane is present among these two alternatives. Both replies change together, leaving accuracy at 50\%.}
+\label{fig:example}
+\end{figure}

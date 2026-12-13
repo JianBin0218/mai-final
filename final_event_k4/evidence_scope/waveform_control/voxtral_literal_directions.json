@@ -1,0 +1,1628 @@
+{
+  "archive": "5ee7087782a9db7d00b1655c7313e1a6f8d9208d12d7e3119673508050d045ac",
+  "source": "ff2efe4891b97328b1e8c407b8dd49f2b3ebed46b294fef60b386a4d1a9a5035",
+  "intent": "57b3421e3ad7fa2f22cfd4e85a56e378e69e3103f296df3e325336c5201b5595",
+  "code": "ebdc026261c43616ea2b7c5131e59f0a014a39aee5f4dc2b4cf28f87ebcf6156",
+  "replicated": 186,
+  "all_n": 186,
+  "groups": {
+    "all": {
+      "n": 124,
+      "arms": {
+        "aligned": {
+          "hit": 89,
+          "predictions": {
+            "yes": 66,
+            "no": 58
+          }
+        },
+        "donor": {
+          "hit": 84,
+          "predictions": {
+            "yes": 70,
+            "no": 53,
+            "other": 1
+          }
+        },
+        "text": {
+          "hit": 81,
+          "predictions": {
+            "yes": 72,
+            "no": 49,
+            "other": 3
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 124,
+            "n_pairs": 83,
+            "mean": 0.04032258064516129,
+            "ci": [
+              -0.024193548387096774,
+              0.10317460317460317
+            ]
+          },
+          "gains": 12,
+          "losses": 7,
+          "flips": 18
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 124,
+            "n_pairs": 83,
+            "mean": 0.06451612903225806,
+            "ci": [
+              -0.01681028343540806,
+              0.14516129032258066
+            ]
+          },
+          "gains": 17,
+          "losses": 9,
+          "flips": 25
+        },
+        "donor-text": {
+          "effect": {
+            "n": 124,
+            "n_pairs": 83,
+            "mean": 0.024193548387096774,
+            "ci": [
+              -0.05511811023622047,
+              0.10236220472440945
+            ]
+          },
+          "gains": 13,
+          "losses": 10,
+          "flips": 22
+        }
+      }
+    },
+    "source_no": {
+      "n": 67,
+      "arms": {
+        "aligned": {
+          "hit": 45,
+          "predictions": {
+            "yes": 22,
+            "no": 45
+          }
+        },
+        "donor": {
+          "hit": 40,
+          "predictions": {
+            "yes": 26,
+            "no": 40,
+            "other": 1
+          }
+        },
+        "text": {
+          "hit": 37,
+          "predictions": {
+            "yes": 28,
+            "no": 37,
+            "other": 2
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 67,
+            "n_pairs": 59,
+            "mean": 0.07462686567164178,
+            "ci": [
+              -0.030303030303030304,
+              0.1774193548387097
+            ]
+          },
+          "gains": 9,
+          "losses": 4,
+          "flips": 12
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 67,
+            "n_pairs": 59,
+            "mean": 0.11940298507462686,
+            "ci": [
+              0.0,
+              0.23687343358395943
+            ]
+          },
+          "gains": 12,
+          "losses": 4,
+          "flips": 15
+        },
+        "donor-text": {
+          "effect": {
+            "n": 67,
+            "n_pairs": 59,
+            "mean": 0.04477611940298507,
+            "ci": [
+              -0.07462686567164178,
+              0.16666666666666666
+            ]
+          },
+          "gains": 9,
+          "losses": 6,
+          "flips": 14
+        }
+      }
+    },
+    "probability": {
+      "n": 13,
+      "arms": {
+        "aligned": {
+          "hit": 10,
+          "predictions": {
+            "yes": 7,
+            "no": 6
+          }
+        },
+        "donor": {
+          "hit": 10,
+          "predictions": {
+            "yes": 7,
+            "no": 6
+          }
+        },
+        "text": {
+          "hit": 7,
+          "predictions": {
+            "yes": 6,
+            "no": 7
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 13,
+            "n_pairs": 13,
+            "mean": 0.0,
+            "ci": [
+              -0.23076923076923078,
+              0.23076923076923078
+            ]
+          },
+          "gains": 1,
+          "losses": 1,
+          "flips": 2
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 13,
+            "n_pairs": 13,
+            "mean": 0.23076923076923078,
+            "ci": [
+              0.0,
+              0.46153846153846156
+            ]
+          },
+          "gains": 3,
+          "losses": 0,
+          "flips": 3
+        },
+        "donor-text": {
+          "effect": {
+            "n": 13,
+            "n_pairs": 13,
+            "mean": 0.23076923076923078,
+            "ci": [
+              0.0,
+              0.46153846153846156
+            ]
+          },
+          "gains": 3,
+          "losses": 0,
+          "flips": 3
+        }
+      }
+    },
+    "source_yes": {
+      "n": 57,
+      "arms": {
+        "aligned": {
+          "hit": 44,
+          "predictions": {
+            "yes": 44,
+            "no": 13
+          }
+        },
+        "donor": {
+          "hit": 44,
+          "predictions": {
+            "yes": 44,
+            "no": 13
+          }
+        },
+        "text": {
+          "hit": 44,
+          "predictions": {
+            "yes": 44,
+            "no": 12,
+            "other": 1
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 57,
+            "n_pairs": 48,
+            "mean": 0.0,
+            "ci": [
+              -0.07272727272727272,
+              0.07017543859649122
+            ]
+          },
+          "gains": 3,
+          "losses": 3,
+          "flips": 6
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 57,
+            "n_pairs": 48,
+            "mean": 0.0,
+            "ci": [
+              -0.09804725168756026,
+              0.09680581910183382
+            ]
+          },
+          "gains": 5,
+          "losses": 5,
+          "flips": 10
+        },
+        "donor-text": {
+          "effect": {
+            "n": 57,
+            "n_pairs": 48,
+            "mean": 0.0,
+            "ci": [
+              -0.0967741935483871,
+              0.1
+            ]
+          },
+          "gains": 4,
+          "losses": 4,
+          "flips": 8
+        }
+      }
+    },
+    "detail": {
+      "n": 65,
+      "arms": {
+        "aligned": {
+          "hit": 47,
+          "predictions": {
+            "no": 29,
+            "yes": 36
+          }
+        },
+        "donor": {
+          "hit": 46,
+          "predictions": {
+            "no": 30,
+            "yes": 34,
+            "other": 1
+          }
+        },
+        "text": {
+          "hit": 42,
+          "predictions": {
+            "no": 25,
+            "yes": 37,
+            "other": 3
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 65,
+            "n_pairs": 53,
+            "mean": 0.015384615384615385,
+            "ci": [
+              -0.08196721311475409,
+              0.11290322580645161
+            ]
+          },
+          "gains": 6,
+          "losses": 5,
+          "flips": 10
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 65,
+            "n_pairs": 53,
+            "mean": 0.07692307692307693,
+            "ci": [
+              -0.029850746268656716,
+              0.1791044776119403
+            ]
+          },
+          "gains": 8,
+          "losses": 3,
+          "flips": 10
+        },
+        "donor-text": {
+          "effect": {
+            "n": 65,
+            "n_pairs": 53,
+            "mean": 0.06153846153846154,
+            "ci": [
+              -0.01639344262295082,
+              0.14705882352941177
+            ]
+          },
+          "gains": 6,
+          "losses": 2,
+          "flips": 7
+        }
+      }
+    },
+    "detail_skipped": {
+      "n": 11,
+      "arms": {
+        "aligned": {
+          "hit": 8,
+          "predictions": {
+            "no": 7,
+            "yes": 4
+          }
+        },
+        "donor": {
+          "hit": 7,
+          "predictions": {
+            "no": 6,
+            "yes": 4,
+            "other": 1
+          }
+        },
+        "text": {
+          "hit": 7,
+          "predictions": {
+            "no": 6,
+            "yes": 4,
+            "other": 1
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 11,
+            "n_pairs": 11,
+            "mean": 0.09090909090909091,
+            "ci": [
+              0.0,
+              0.2727272727272727
+            ]
+          },
+          "gains": 1,
+          "losses": 0,
+          "flips": 0
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 11,
+            "n_pairs": 11,
+            "mean": 0.09090909090909091,
+            "ci": [
+              -0.18181818181818182,
+              0.36363636363636365
+            ]
+          },
+          "gains": 2,
+          "losses": 1,
+          "flips": 2
+        },
+        "donor-text": {
+          "effect": {
+            "n": 11,
+            "n_pairs": 11,
+            "mean": 0.0,
+            "ci": [
+              -0.2727272727272727,
+              0.2727272727272727
+            ]
+          },
+          "gains": 1,
+          "losses": 1,
+          "flips": 2
+        }
+      }
+    },
+    "detail_read": {
+      "n": 54,
+      "arms": {
+        "aligned": {
+          "hit": 39,
+          "predictions": {
+            "yes": 32,
+            "no": 22
+          }
+        },
+        "donor": {
+          "hit": 39,
+          "predictions": {
+            "yes": 30,
+            "no": 24
+          }
+        },
+        "text": {
+          "hit": 35,
+          "predictions": {
+            "yes": 33,
+            "no": 19,
+            "other": 2
+          }
+        }
+      },
+      "contrasts": {
+        "aligned-donor": {
+          "effect": {
+            "n": 54,
+            "n_pairs": 45,
+            "mean": 0.0,
+            "ci": [
+              -0.11538461538461539,
+              0.11320754716981132
+            ]
+          },
+          "gains": 5,
+          "losses": 5,
+          "flips": 10
+        },
+        "aligned-text": {
+          "effect": {
+            "n": 54,
+            "n_pairs": 45,
+            "mean": 0.07407407407407407,
+            "ci": [
+              -0.03636363636363636,
+              0.18867924528301888
+            ]
+          },
+          "gains": 6,
+          "losses": 2,
+          "flips": 8
+        },
+        "donor-text": {
+          "effect": {
+            "n": 54,
+            "n_pairs": 45,
+            "mean": 0.07407407407407407,
+            "ci": [
+              0.0,
+              0.16071428571428573
+            ]
+          },
+          "gains": 5,
+          "losses": 1,
+          "flips": 5
+        }
+      }
+    }
+  },
+  "rows": {
+    "MZ3I3-6": {
+      "pair": "642HE-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "LGPWK-4": {
+      "pair": "LGPWK-4",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "EO6XX-5": {
+      "pair": "0HD0T-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "ELFEW-7": {
+      "pair": "ELFEW-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "Y2LH1-5": {
+      "pair": "Q2GBA-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "0NJ26-7": {
+      "pair": "0NJ26-7",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "NB42S-4": {
+      "pair": "NB42S-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "Y5P4Q-4": {
+      "pair": "MTEOU-5",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "5GP8M-3": {
+      "pair": "5GP8M-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "URWX9-5": {
+      "pair": "RFMRB-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "974PN-6": {
+      "pair": "974PN-6",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "R5IQ5-4": {
+      "pair": "R5IQ5-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "U2AO1-1": {
+      "pair": "ALXUC-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "44T8B-7": {
+      "pair": "44T8B-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "QNHM7-3": {
+      "pair": "G8YWY-7",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "370X8-4": {
+      "pair": "370X8-4",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "OE243-3": {
+      "pair": "44T8B-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "A9YQJ-5": {
+      "pair": "A9YQJ-5",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "N5PLR-6": {
+      "pair": "N5PLR-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "T5E2T-2": {
+      "pair": "A5CRZ-7",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "S8X4A-2": {
+      "pair": "AMT7R-1",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "OEIR9-3": {
+      "pair": "491X2-6",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "BZMLV-3": {
+      "pair": "BZMLV-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "C69Y1-8": {
+      "pair": "C69Y1-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "ZCH1J-5": {
+      "pair": "EW3VV-5",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "G8YWY-7": {
+      "pair": "G8YWY-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "A4VK8-8": {
+      "pair": "A4VK8-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "USXHZ-6": {
+      "pair": "AZFKK-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "QVBTC-7": {
+      "pair": "N5PLR-6",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "KNN3G-5": {
+      "pair": "GJNI4-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "2C2AI-9": {
+      "pair": "2C2AI-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "YMT5U-9": {
+      "pair": "TKOYQ-4",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "0BH84-5": {
+      "pair": "0BH84-5",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "BZ5N5-6": {
+      "pair": "BZ5N5-6",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "OJ4IE-8": {
+      "pair": "974PN-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "WX711-8": {
+      "pair": "PGKB4-1",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "DDUXF-2": {
+      "pair": "2HEUO-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "TC3BF-9": {
+      "pair": "85ABO-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "LGJAR-8": {
+      "pair": "G5ZOK-1",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "C46TD-4": {
+      "pair": "BZMLV-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "9WE7L-3": {
+      "pair": "9WE7L-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "DML20-1": {
+      "pair": "88Z3M-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "QLWQ4-4": {
+      "pair": "AWN1C-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "O3HAK-8": {
+      "pair": "GA7SB-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "9SP9P-6": {
+      "pair": "9SP9P-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "SUKBV-5": {
+      "pair": "K34BE-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "MTEOU-5": {
+      "pair": "MTEOU-5",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "PT0L3-8": {
+      "pair": "COPFE-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "OTIA2-8": {
+      "pair": "G3A0B-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "C4OY0-4": {
+      "pair": "C4OY0-4",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "K197X-8": {
+      "pair": "K197X-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "2HEUO-3": {
+      "pair": "2HEUO-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "WSLMS-9": {
+      "pair": "R5IQ5-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "RJN35-9": {
+      "pair": "0CGMQ-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "FJM2Y-1": {
+      "pair": "0NJ26-7",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": null
+      }
+    },
+    "NVGDG-3": {
+      "pair": "LGPWK-4",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "9M5UE-5": {
+      "pair": "72VBG-5",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "JIR5V-6": {
+      "pair": "2C2AI-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "NJZR7-8": {
+      "pair": "FKGY7-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "N39RU-7": {
+      "pair": "JXS3A-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "9O889-2": {
+      "pair": "0IJ8T-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "WHRBU-7": {
+      "pair": "30PG2-1",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "GJNI4-8": {
+      "pair": "GJNI4-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "DPCGS-9": {
+      "pair": "DPCGS-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "1WAOU-8": {
+      "pair": "1WAOU-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "ZG8KO-3": {
+      "pair": "5GP8M-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "AWN1C-4": {
+      "pair": "AWN1C-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "7EBTI-3": {
+      "pair": "7EBTI-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "X8I9J-9": {
+      "pair": "L1BNN-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "PVAJ8-5": {
+      "pair": "8V9IX-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "2QXXW-8": {
+      "pair": "2QXXW-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "D0Q6H-9": {
+      "pair": "D0Q6H-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "NOGF3-3": {
+      "pair": "NOGF3-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "F0N38-3": {
+      "pair": "9YOI8-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": null
+      }
+    },
+    "4KYZH-2": {
+      "pair": "1X765-2",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "1X765-2": {
+      "pair": "1X765-2",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "491X2-6": {
+      "pair": "491X2-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "TVBN3-6": {
+      "pair": "GYRQH-2",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "DQTAY-2": {
+      "pair": "98KNP-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "ALXUC-3": {
+      "pair": "ALXUC-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "DLIAR-4": {
+      "pair": "DLIAR-4",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "4LNPN-4": {
+      "pair": "4LNPN-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "X7J7H-8": {
+      "pair": "WZA37-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "WMZME-7": {
+      "pair": "D2ORL-5",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "JXS3A-8": {
+      "pair": "JXS3A-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "WT405-7": {
+      "pair": "C4OY0-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "OOE32-8": {
+      "pair": "DKV1Z-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "TS2TD-9": {
+      "pair": "JOHZ0-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "8TDNF-7": {
+      "pair": "8TDNF-7",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "UZIQS-8": {
+      "pair": "ELFEW-7",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "ORD96-9": {
+      "pair": "ORD96-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "5N7DP-8": {
+      "pair": "4LNPN-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "1BGZ0-6": {
+      "pair": "1BGZ0-6",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "G3A0B-9": {
+      "pair": "G3A0B-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "PFTHZ-5": {
+      "pair": "PFTHZ-5",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "GPUFH-9": {
+      "pair": "GPUFH-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "G5IHT-1": {
+      "pair": "G5IHT-1",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "JOHZ0-6": {
+      "pair": "JOHZ0-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "FPJ9D-6": {
+      "pair": "BZ5N5-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "KKGJ8-7": {
+      "pair": "892RS-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "USM36-8": {
+      "pair": "A9YQJ-5",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "UCOGP-7": {
+      "pair": "S1UFD-5",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "FKGY7-9": {
+      "pair": "FKGY7-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "BOXK1-6": {
+      "pair": "03D66-7",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "DVT6L-3": {
+      "pair": "DVT6L-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "RGHXS-5": {
+      "pair": "DVT6L-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "RFMRB-8": {
+      "pair": "RFMRB-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "V1PRP-2": {
+      "pair": "370X8-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "TKOYQ-4": {
+      "pair": "TKOYQ-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": null,
+        "text": null
+      }
+    },
+    "0HD0T-3": {
+      "pair": "0HD0T-3",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "U0ACD-8": {
+      "pair": "8I352-8",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "7UPGT-6": {
+      "pair": "7UPGT-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "S591U-8": {
+      "pair": "GPUFH-9",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "XJFMW-4": {
+      "pair": "9WE7L-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "PGKB4-1": {
+      "pair": "PGKB4-1",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "LK3BW-6": {
+      "pair": "AM13K-5",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "Y89SO-4": {
+      "pair": "A4VK8-8",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 1
+      }
+    },
+    "TVJ0L-2": {
+      "pair": "R5MFX-6",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "88Z3M-9": {
+      "pair": "88Z3M-9",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "892RS-3": {
+      "pair": "892RS-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 0,
+        "text": 0
+      }
+    },
+    "Q5MDU-6": {
+      "pair": "NOGF3-3",
+      "yes": true,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "KKP3R-5": {
+      "pair": "9SP9P-6",
+      "yes": true,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    },
+    "V0WK7-8": {
+      "pair": "NB42S-4",
+      "yes": false,
+      "polarity": {
+        "aligned": 0,
+        "donor": 1,
+        "text": 0
+      }
+    },
+    "S1UFD-5": {
+      "pair": "S1UFD-5",
+      "yes": false,
+      "polarity": {
+        "aligned": 1,
+        "donor": 1,
+        "text": 1
+      }
+    }
+  }
+}

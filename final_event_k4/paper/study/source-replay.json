@@ -1,0 +1,40 @@
+{
+  "archive": "a1fb3a55f50615d1b7583d4aaddd328ecb3684d84f8dd7287a7a4135c1fcc11f",
+  "gpu": false,
+  "source_replay": true,
+  "regenerated": 43,
+  "audio": [
+    "All fit inputs and schedules verified",
+    "FSD 19 categories, 105 new cross-slot pairs",
+    "ESC 31 categories, 61 new cross-slot pairs",
+    "Reproduced selection of 128 videos from official DESED public labels",
+    "Read and speech plans d7cd79d0f78d2edb30da4f7d29e2fa1489df4c98958eb7dddac16632b12c496a cd7bb5299eeae393f2f50f93027151887627fa0612739b37e4d58496ce9caaea",
+    "Training sources and rendered clips reproduce all 192 file hashes",
+    "Verified 320 parents and 640 waveforms 4c0e97f48eb7c00ccc3066c75e8abc9fba2c48b74d1ba2a201f993de13f675e5",
+    "All original domestic recordings verified"
+  ],
+  "checks": [
+    "verify_inputs pid=1588907 gpu=none cores=0-3 exit=0",
+    "verify_reference pid=1588932 gpu=none cores=0-3 exit=0",
+    "test_metrics pid=1588936 gpu=none cores=0-3 exit=0",
+    "replay pid=1588940 gpu=none cores=0-3 exit=0",
+    "domestic_results pid=1589737 gpu=none cores=0-3 exit=0",
+    "recount pid=1589781 gpu=none cores=0-3 exit=0",
+    "source_change pid=1590222 gpu=none cores=0-3 exit=0",
+    "index_results pid=1590693 gpu=none cores=0-3 exit=0",
+    "audio pid=1590696 gpu=none cores=0-3 exit=0",
+    "scoring pid=1591722 gpu=none cores=0-3 exit=0",
+    "states pid=1591927 gpu=none cores=0-3 exit=0",
+    "precision pid=1596923 gpu=none cores=0-3 exit=0",
+    "tables pid=1599530 gpu=none cores=0-3 exit=0",
+    "explorer pid=1599547 gpu=none cores=0-3 exit=0",
+    "pass1 pid=1599723 gpu=none cores=0-3 exit=0",
+    "references pid=1599749 gpu=none cores=0-3 exit=0",
+    "pass2 pid=1599750 gpu=none cores=0-3 exit=0",
+    "pass3 pid=1599814 gpu=none cores=0-3 exit=0",
+    "board1 pid=1599855 gpu=none cores=0-3 exit=0",
+    "board2 pid=1599921 gpu=none cores=0-3 exit=0"
+  ],
+  "page_hashes_match": true,
+  "all_nonpdf_content_matches": true
+}

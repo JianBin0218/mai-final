@@ -1,0 +1,7 @@
+\paragraph{Dependence on training.}
+All \arm{Agree} runs show strong positive scores. The effect under \arm{Oppose} varies more, approaching zero for MiDashengLM at seed 67 (Table~\ref{tab:seeds}). Training accuracy also differs across the assignments despite equal computation, with \arm{Balanced} close to chance on MiDashengLM (Table~\ref{tab:fit}).
+
+\paragraph{Layouts and sources.}
+The signs persist when reversing the second question's options, rejecting ties or requiring both layouts (Table~\ref{tab:checks}). After replacing the writing source, all eight decisions follow its label on \stat{Q/agree/forward_eight}\% and \stat{M/agree/forward_eight}\% of \arm{Agree} pairs. Under \arm{Oppose}, \stat{Q/oppose/reverse_eight}\% and \stat{M/oppose/reverse_eight}\% fully reverse. Even the sixteen-answer check retains both signs.
+
+The ordering also holds with simultaneous sources and in the smaller ESC test (Table~\ref{tab:timings}). Overlap reduces the edit advantage on both corpora. It also lowers full-audio $Q$ in all four comparisons (Table~\ref{tab:timediff}). This limits attribution to the memory interface.

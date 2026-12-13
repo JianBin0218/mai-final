@@ -1,0 +1,469 @@
+{
+  "files": {
+    "final_event_k4/evidence_scope/second_dev.csv": "eec3263ffbdd08e1425723dc89d0fb9028d5032e51ec8d797ff73df6134ef181",
+    "final_event_k4/evidence_scope/calibration_review.csv": "58f5a972385901396e6e208c38a743cab24ffc1c2292977e0d692c680a729248",
+    "final_event_k4/evidence_scope/fact_dev.json": "9dd80b7dcbd79066ed6761582e2a736669c343889f7b5c59c7e22b95b0a1ecf6",
+    "final_event_k4/evidence_scope/structured_dev.json": "906886385a78cc84bc4f9d120eb0e66871d11dc1a3e530f8de5920b351aa6230",
+    "final_event_k4/evidence_scope/gemma_labels_dev.json": "3c32dd1ba6746db6840e4831895638bbcd566ebe2d5b89a10d06ff83e61a228f",
+    "final_event_k4/evidence_scope/sample.json": "a8b833505d2876e493dfeedb85ac9a3cc2c74959e36af40a160dd783b0732328",
+    "final_event_k4/cache/evidence_scope/avsd/CAP.json": "51ea6f98b541ffd0013c906e25749e4cad1ab5173fcfa7853652a3b707113857"
+  },
+  "raters": {
+    "phi": {
+      "coverage": {
+        "manual_reviewed": 56,
+        "other_valid": 54,
+        "codex_anchored": 16,
+        "other_anchored": 20,
+        "jointly_anchored": 14,
+        "same_reference_turn": 11
+      },
+      "correct": {
+        "codex": {
+          "first_exchange": 3,
+          "previous_turn": 6,
+          "first_sound_cue": 10,
+          "last_sound_cue": 10,
+          "qnli_top": 5
+        },
+        "phi": {
+          "first_exchange": 3,
+          "previous_turn": 8,
+          "first_sound_cue": 10,
+          "last_sound_cue": 10,
+          "qnli_top": 5
+        }
+      },
+      "cases": [
+        {
+          "key": "FQAAB-6",
+          "codex": 5,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "0W39H-7",
+          "codex": 7,
+          "other": 7,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "HJM82-5",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "1B9DK-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "2OJY8-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "SHMU7-2",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "3DNW1-1",
+          "codex": 1,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 1,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "MJO7C-8",
+          "codex": 7,
+          "other": 8,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "R1OUC-6",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "E23CT-9",
+          "codex": 5,
+          "other": 5,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "5EFVR-2",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 2,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "XVNJC-6",
+          "codex": 2,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "GUCB4-8",
+          "codex": 6,
+          "other": 6,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 8
+          }
+        },
+        {
+          "key": "2CR02-8",
+          "codex": 4,
+          "other": 2,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 8
+          }
+        }
+      ],
+      "paired": [
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_first_sound_cue",
+          "n": 14,
+          "delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_previous_turn",
+          "n": 14,
+          "delta": 0.2857142857142857,
+          "lo": 0.0,
+          "hi": 0.5714285714285714
+        },
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_qnli_top",
+          "n": 14,
+          "delta": 0.35714285714285715,
+          "lo": 0.0,
+          "hi": 0.6428571428571429
+        },
+        {
+          "rater": "phi",
+          "comparison": "last_sound_cue_minus_first_sound_cue",
+          "n": 14,
+          "delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        {
+          "rater": "phi",
+          "comparison": "last_sound_cue_minus_previous_turn",
+          "n": 14,
+          "delta": 0.14285714285714285,
+          "lo": -0.21428571428571427,
+          "hi": 0.42857142857142855
+        },
+        {
+          "rater": "phi",
+          "comparison": "last_sound_cue_minus_qnli_top",
+          "n": 14,
+          "delta": 0.35714285714285715,
+          "lo": 0.0,
+          "hi": 0.6428571428571429
+        }
+      ]
+    },
+    "gemma": {
+      "coverage": {
+        "manual_reviewed": 56,
+        "other_valid": 56,
+        "codex_anchored": 16,
+        "other_anchored": 23,
+        "jointly_anchored": 11,
+        "same_reference_turn": 1
+      },
+      "correct": {
+        "codex": {
+          "first_exchange": 1,
+          "previous_turn": 3,
+          "first_sound_cue": 6,
+          "last_sound_cue": 6,
+          "qnli_top": 4
+        },
+        "gemma": {
+          "first_exchange": 2,
+          "previous_turn": 0,
+          "first_sound_cue": 3,
+          "last_sound_cue": 3,
+          "qnli_top": 2
+        }
+      },
+      "cases": [
+        {
+          "key": "FQAAB-6",
+          "codex": 5,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 3,
+            "last_sound_cue": 3,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "0W39H-7",
+          "codex": 7,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 7,
+            "last_sound_cue": 7,
+            "qnli_top": 7
+          }
+        },
+        {
+          "key": "HJM82-5",
+          "codex": 1,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 1,
+            "last_sound_cue": 1,
+            "qnli_top": 1
+          }
+        },
+        {
+          "key": "2OJY8-6",
+          "codex": 6,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 6,
+            "last_sound_cue": 6,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "TZSIE-7",
+          "codex": 5,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 7,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 4
+          }
+        },
+        {
+          "key": "MJO7C-8",
+          "codex": 7,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 8,
+            "last_sound_cue": 8,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "R1OUC-6",
+          "codex": 6,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 2,
+            "last_sound_cue": 2,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "E23CT-9",
+          "codex": 5,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 9,
+            "first_sound_cue": 5,
+            "last_sound_cue": 5,
+            "qnli_top": 5
+          }
+        },
+        {
+          "key": "YT9AL-5",
+          "codex": 4,
+          "other": 3,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 5,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 3
+          }
+        },
+        {
+          "key": "XVNJC-6",
+          "codex": 2,
+          "other": 1,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 6,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 2
+          }
+        },
+        {
+          "key": "2CR02-8",
+          "codex": 4,
+          "other": 4,
+          "candidates": {
+            "first_exchange": 1,
+            "previous_turn": 8,
+            "first_sound_cue": 4,
+            "last_sound_cue": 4,
+            "qnli_top": 8
+          }
+        }
+      ],
+      "paired": [
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_first_sound_cue",
+          "n": 11,
+          "delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_previous_turn",
+          "n": 11,
+          "delta": 0.2727272727272727,
+          "lo": -0.09090909090909091,
+          "hi": 0.6363636363636364
+        },
+        {
+          "rater": "codex",
+          "comparison": "last_sound_cue_minus_qnli_top",
+          "n": 11,
+          "delta": 0.18181818181818182,
+          "lo": -0.09090909090909091,
+          "hi": 0.5454545454545454
+        },
+        {
+          "rater": "gemma",
+          "comparison": "last_sound_cue_minus_first_sound_cue",
+          "n": 11,
+          "delta": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        {
+          "rater": "gemma",
+          "comparison": "last_sound_cue_minus_previous_turn",
+          "n": 11,
+          "delta": 0.2727272727272727,
+          "lo": 0.0,
+          "hi": 0.5454545454545454
+        },
+        {
+          "rater": "gemma",
+          "comparison": "last_sound_cue_minus_qnli_top",
+          "n": 11,
+          "delta": 0.09090909090909091,
+          "lo": -0.18181818181818182,
+          "hi": 0.36363636363636365
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+\section{Training and stability checks}
+\label{sec:stability}
+
+\paragraph{Pair definitions.}
+Within each read layout, $Q$ requires two correct answers under \emph{one} memory on one clip. An acoustic pair instead fixes both questions and varies the source the read question concerns. Reversing which clip is named first does not change the pair outcome. We average over the four mixtures, both slot directions and both layouts within groups.
+
+\input{precision_tables}
+
+\paragraph{From four to eight replies.}
+Let $D=(g(x_1)-g(x_2))/2$ in Eq.~\ref{eq:swap}. Then $F_8=\Pr(D=1)$ and $R_8=\Pr(D=-1)$. A text preference may produce both $F$ and $R$ in a group. It cannot produce either extreme of $D$ without reacting to the acoustic substitution. We added this check during training before evaluating new test cases. It uses the same reads as the primary score.
+
+\paragraph{From four to single replies.}
+Let $n$ count the replies that agree with their respective writing labels in one four-answer trial. Then $W=\mathbb{E}[(n-2)/2]$. The extreme terms give $F-R$, so
+\begin{equation}
+ W=S+\tfrac12\big(\Pr[n=3]-\Pr[n=1]\big).
+\end{equation}
+The two measures can differ if many trials follow a single direction on three of four replies. We report both before using $W$ in the decomposition.
+
+\input{stability_results}

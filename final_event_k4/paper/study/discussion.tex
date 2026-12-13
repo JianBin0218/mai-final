@@ -1,0 +1,9 @@
+\section{Discussion}
+
+The training assignment controls which way a pair of replies moves on new sounds. This causal claim concerns the assigned supervision in our fixed training procedure. It does not tell us which features the writer extracts. In particular, all supervision is correct, yet both extreme assignments admit a strategy based on the writing label alone. Their opposite errors are nearly invisible in average accuracy.
+
+\paragraph{What the comparison leaves open.}
+\arm{Balanced} removes the predictive value of that label at the cost of a harder optimization problem. Its final training accuracy on the assigned questions is just \stat{Q/audit/balancedfit}\% for Qwen and \stat{M/audit/balancedfit}\% for MiDashengLM. A longer schedule or another memory interface could behave differently. We cannot infer that retaining both kinds of evidence is impossible with four vectors. The supervised readouts make this distinction especially important.
+
+\paragraph{Scope.}
+We studied two backbones, familiar event names, English binary prompts and one memory size. Background labels can be incomplete. A projection swap can create an unusual state, and its control tests one orthogonal direction. The sign reversal in unedited replies needs neither a projection nor a particular account of the internal code. For a memory intended for reuse, our results motivate checking how answers co-vary and whether a fixed question tracks a change in its own sound.

@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\midtab
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Qwen2-Audio} & \multicolumn{5}{c}{MiDashengLM}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+Training & Loss & Assigned & Same & New & $S$ & Loss & Assigned & Same & New & $S$\\
+\midrule
+\rows{training_rows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Fit on the 192 training recordings.} Loss averages the last 48 updates. Assigned gives accuracy of the final writer on its actual training assignments and option orders. Same and New are final accuracy on matched and all opposite-slot questions in both layouts. Values other than loss use a 100-point scale.}
+\label{tab:fit}
+\end{table*}
+
+\begin{table*}[t]
+\midtab
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+Model & Training & 17 & 23 & 41 & 53 & 67 & 79 & Mean [source 95\%] & Crossed 95\%\\
+\midrule
+\rows{seeds_rows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Every seed on sequential FSD50K.} Cells give $100S$. Original refers to separate archived checkpoints with three seeds. Crossed intervals vary source groups and seeds.}
+\label{tab:seeds}
+\end{table*}
+

@@ -1,0 +1,606 @@
+{
+  "protocol": "4e1f701022e9cd7818e3064708e3352f3a46cc951ce1616df0dcee2840c0e0c9",
+  "script": "a8383bc186855e8bf1f9209c2ee65f4fce5b14d9f197eb9b815ad8da04ed6739",
+  "full_archive": "0e23f65c57312e5a726ca6faada5459bbc8ed35c018858506796e7e6546e8cb9",
+  "files": {
+    "qwen": {
+      "native": "7f2464b4583dd8e7d37c094644c85f9929385497f591f0497f81aa7fd193c540",
+      "outcomes": "c1401832e9db291c761b2993db610ec7e056d5f605cb0b9205261713e18d565b",
+      "literal": "d9428b3b365a29c27e18fb3659a0da9548809679932931aa24206cb878052a9e"
+    },
+    "dasheng": {
+      "native": "a0b2071a1a808df431ebb14cdc85e720b145872ca355ba59f1bb335a54d243a0",
+      "outcomes": "fe7c4c4509970299ca0f7c007f2404ed537ba6ce2812ed024fd6a30f5f8c906d",
+      "literal": "092b2115a36a6d5f0c87d606ea95304b5e41786835af37b032e6fb5c29e43449"
+    },
+    "voxtral": {
+      "native": "5ee7087782a9db7d00b1655c7313e1a6f8d9208d12d7e3119673508050d045ac",
+      "outcomes": "57b3421e3ad7fa2f22cfd4e85a56e378e69e3103f296df3e325336c5201b5595",
+      "literal": "c86af1a1c3468c203fbf91f02935a4bca412d882c22603396a625f5a9eee6765"
+    }
+  },
+  "groups": {
+    "qwen": {
+      "all": {
+        "global": {
+          "n": 186,
+          "strata": 1,
+          "reads": 153,
+          "audio": 103,
+          "text": 92,
+          "selected": 102,
+          "original": 95,
+          "expected_random": 101.04838709677419,
+          "excess": 0.9516129032258078,
+          "oracle": 116,
+          "random_range": [
+            97,
+            105
+          ],
+          "random_at_least_observed": 0.4243511879050818,
+          "read_helped": 22,
+          "missed_help": 2,
+          "read_hurt": 12,
+          "avoided_harm": 1,
+          "reader_ms": 558.6993337411093,
+          "expected_random_reader_ms": 558.2178118660702
+        },
+        "matched": {
+          "n": 186,
+          "strata": 8,
+          "reads": 153,
+          "audio": 103,
+          "text": 92,
+          "selected": 102,
+          "original": 95,
+          "expected_random": 102.07227555053642,
+          "excess": -0.07227555053641765,
+          "oracle": 115,
+          "random_range": [
+            98,
+            106
+          ],
+          "random_at_least_observed": 0.6068337174601636,
+          "read_helped": 22,
+          "missed_help": 2,
+          "read_hurt": 12,
+          "avoided_harm": 1,
+          "reader_ms": 558.6993337411093,
+          "expected_random_reader_ms": 555.4565666171499
+        }
+      },
+      "determinate": {
+        "global": {
+          "n": 158,
+          "strata": 1,
+          "reads": 130,
+          "audio": 94,
+          "text": 83,
+          "selected": 93,
+          "original": 86,
+          "expected_random": 92.0506329113924,
+          "excess": 0.9493670886076018,
+          "oracle": 104,
+          "random_range": [
+            88,
+            96
+          ],
+          "random_at_least_observed": 0.4180666282417987,
+          "read_helped": 19,
+          "missed_help": 2,
+          "read_hurt": 9,
+          "avoided_harm": 1,
+          "reader_ms": 539.0595681582212,
+          "expected_random_reader_ms": 542.1711055960819
+        },
+        "matched": {
+          "n": 158,
+          "strata": 8,
+          "reads": 130,
+          "audio": 94,
+          "text": 83,
+          "selected": 93,
+          "original": 86,
+          "expected_random": 92.67274402251432,
+          "excess": 0.32725597748567736,
+          "oracle": 103,
+          "random_range": [
+            89,
+            96
+          ],
+          "random_at_least_observed": 0.5348016114688688,
+          "read_helped": 19,
+          "missed_help": 2,
+          "read_hurt": 9,
+          "avoided_harm": 1,
+          "reader_ms": 539.0595681582212,
+          "expected_random_reader_ms": 539.1007823990091
+        }
+      },
+      "detail": {
+        "global": {
+          "n": 105,
+          "strata": 1,
+          "reads": 88,
+          "audio": 61,
+          "text": 58,
+          "selected": 60,
+          "original": 53,
+          "expected_random": 60.51428571428571,
+          "excess": -0.5142857142857125,
+          "oracle": 69,
+          "random_range": [
+            57,
+            64
+          ],
+          "random_at_least_observed": 0.7397045303921499,
+          "read_helped": 10,
+          "missed_help": 1,
+          "read_hurt": 8,
+          "avoided_harm": 0,
+          "reader_ms": 572.1993282481674,
+          "expected_random_reader_ms": 565.9626137229766
+        },
+        "matched": {
+          "n": 105,
+          "strata": 8,
+          "reads": 88,
+          "audio": 61,
+          "text": 58,
+          "selected": 60,
+          "original": 53,
+          "expected_random": 61.508288770053476,
+          "excess": -1.5082887700534755,
+          "oracle": 69,
+          "random_range": [
+            59,
+            64
+          ],
+          "random_at_least_observed": 0.9252435719595162,
+          "read_helped": 10,
+          "missed_help": 1,
+          "read_hurt": 8,
+          "avoided_harm": 0,
+          "reader_ms": 572.1993282481674,
+          "expected_random_reader_ms": 564.798250463943
+        }
+      },
+      "probability": {
+        "global": {
+          "n": 15,
+          "strata": 1,
+          "reads": 14,
+          "audio": 10,
+          "text": 9,
+          "selected": 10,
+          "original": 9,
+          "expected_random": 9.933333333333334,
+          "excess": 0.06666666666666643,
+          "oracle": 11,
+          "random_range": [
+            9,
+            11
+          ],
+          "random_at_least_observed": 0.8666666666666667,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 1,
+          "avoided_harm": 0,
+          "reader_ms": 510.5407426133752,
+          "expected_random_reader_ms": 528.5478808027175
+        },
+        "matched": {
+          "n": 15,
+          "strata": 2,
+          "reads": 14,
+          "audio": 10,
+          "text": 9,
+          "selected": 10,
+          "original": 9,
+          "expected_random": 10.0,
+          "excess": 0.0,
+          "oracle": 11,
+          "random_range": [
+            9,
+            11
+          ],
+          "random_at_least_observed": 0.9230769230769231,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 1,
+          "avoided_harm": 0,
+          "reader_ms": 510.5407426133752,
+          "expected_random_reader_ms": 529.0680336061482
+        }
+      }
+    },
+    "dasheng": {
+      "all": {
+        "global": {
+          "n": 186,
+          "strata": 1,
+          "reads": 153,
+          "audio": 81,
+          "text": 92,
+          "selected": 83,
+          "original": 71,
+          "expected_random": 82.95161290322581,
+          "excess": 0.04838709677419217,
+          "oracle": 94,
+          "random_range": [
+            80,
+            86
+          ],
+          "random_at_least_observed": 0.6063916432873796,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 11,
+          "avoided_harm": 2,
+          "reader_ms": 402.07983070098226,
+          "expected_random_reader_ms": 384.219414162871
+        },
+        "matched": {
+          "n": 186,
+          "strata": 8,
+          "reads": 153,
+          "audio": 81,
+          "text": 92,
+          "selected": 83,
+          "original": 71,
+          "expected_random": 83.12787212787212,
+          "excess": -0.12787212787212354,
+          "oracle": 92,
+          "random_range": [
+            81,
+            86
+          ],
+          "random_at_least_observed": 0.655676295654376,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 11,
+          "avoided_harm": 2,
+          "reader_ms": 402.07983070098226,
+          "expected_random_reader_ms": 383.4383863657956
+        }
+      },
+      "determinate": {
+        "global": {
+          "n": 158,
+          "strata": 1,
+          "reads": 130,
+          "audio": 77,
+          "text": 88,
+          "selected": 79,
+          "original": 67,
+          "expected_random": 78.9493670886076,
+          "excess": 0.05063291139239823,
+          "oracle": 90,
+          "random_range": [
+            76,
+            82
+          ],
+          "random_at_least_observed": 0.6069869193195288,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 11,
+          "avoided_harm": 2,
+          "reader_ms": 389.6849827230849,
+          "expected_random_reader_ms": 372.2509036017727
+        },
+        "matched": {
+          "n": 158,
+          "strata": 8,
+          "reads": 130,
+          "audio": 77,
+          "text": 88,
+          "selected": 79,
+          "original": 67,
+          "expected_random": 79.03726437682295,
+          "excess": -0.03726437682294659,
+          "oracle": 88,
+          "random_range": [
+            76,
+            82
+          ],
+          "random_at_least_observed": 0.633269125633471,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 11,
+          "avoided_harm": 2,
+          "reader_ms": 389.6849827230849,
+          "expected_random_reader_ms": 372.1569192492959
+        }
+      },
+      "detail": {
+        "global": {
+          "n": 105,
+          "strata": 1,
+          "reads": 88,
+          "audio": 47,
+          "text": 53,
+          "selected": 48,
+          "original": 40,
+          "expected_random": 47.97142857142857,
+          "excess": 0.028571428571432023,
+          "oracle": 55,
+          "random_range": [
+            46,
+            50
+          ],
+          "random_at_least_observed": 0.6457894533266243,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 7,
+          "avoided_harm": 1,
+          "reader_ms": 398.02064725996127,
+          "expected_random_reader_ms": 382.2004626133604
+        },
+        "matched": {
+          "n": 105,
+          "strata": 8,
+          "reads": 88,
+          "audio": 47,
+          "text": 53,
+          "selected": 48,
+          "original": 40,
+          "expected_random": 48.11657754010695,
+          "excess": -0.11657754010695243,
+          "oracle": 55,
+          "random_range": [
+            46,
+            51
+          ],
+          "random_at_least_observed": 0.6778390917090608,
+          "read_helped": 2,
+          "missed_help": 0,
+          "read_hurt": 7,
+          "avoided_harm": 1,
+          "reader_ms": 398.02064725996127,
+          "expected_random_reader_ms": 381.6624875218724
+        }
+      },
+      "probability": {
+        "global": {
+          "n": 15,
+          "strata": 1,
+          "reads": 14,
+          "audio": 6,
+          "text": 8,
+          "selected": 6,
+          "original": 5,
+          "expected_random": 6.133333333333334,
+          "excess": -0.13333333333333375,
+          "oracle": 7,
+          "random_range": [
+            5,
+            7
+          ],
+          "random_at_least_observed": 0.9333333333333333,
+          "read_helped": 1,
+          "missed_help": 0,
+          "read_hurt": 3,
+          "avoided_harm": 0,
+          "reader_ms": 457.9949418703715,
+          "expected_random_reader_ms": 450.62892495551034
+        },
+        "matched": {
+          "n": 15,
+          "strata": 2,
+          "reads": 14,
+          "audio": 6,
+          "text": 8,
+          "selected": 6,
+          "original": 5,
+          "expected_random": 6.153846153846154,
+          "excess": -0.1538461538461542,
+          "oracle": 7,
+          "random_range": [
+            5,
+            7
+          ],
+          "random_at_least_observed": 0.9230769230769231,
+          "read_helped": 1,
+          "missed_help": 0,
+          "read_hurt": 3,
+          "avoided_harm": 0,
+          "reader_ms": 457.9949418703715,
+          "expected_random_reader_ms": 447.69947271292597
+        }
+      }
+    },
+    "voxtral": {
+      "all": {
+        "global": {
+          "n": 186,
+          "strata": 1,
+          "reads": 153,
+          "audio": 72,
+          "text": 67,
+          "selected": 72,
+          "original": 65,
+          "expected_random": 71.11290322580645,
+          "excess": 0.8870967741935516,
+          "oracle": 87,
+          "random_range": [
+            67,
+            75
+          ],
+          "random_at_least_observed": 0.4328555806575025,
+          "read_helped": 16,
+          "missed_help": 4,
+          "read_hurt": 11,
+          "avoided_harm": 4,
+          "reader_ms": 543.2975858923107,
+          "expected_random_reader_ms": 549.5810594310045
+        },
+        "matched": {
+          "n": 186,
+          "strata": 8,
+          "reads": 153,
+          "audio": 72,
+          "text": 67,
+          "selected": 72,
+          "original": 65,
+          "expected_random": 70.59879975097367,
+          "excess": 1.4012002490263313,
+          "oracle": 84,
+          "random_range": [
+            66,
+            75
+          ],
+          "random_at_least_observed": 0.3427291949786614,
+          "read_helped": 16,
+          "missed_help": 4,
+          "read_hurt": 11,
+          "avoided_harm": 4,
+          "reader_ms": 543.2975858923107,
+          "expected_random_reader_ms": 547.8428332698567
+        }
+      },
+      "determinate": {
+        "global": {
+          "n": 158,
+          "strata": 1,
+          "reads": 130,
+          "audio": 66,
+          "text": 61,
+          "selected": 66,
+          "original": 60,
+          "expected_random": 65.11392405063292,
+          "excess": 0.8860759493670827,
+          "oracle": 78,
+          "random_range": [
+            61,
+            69
+          ],
+          "random_at_least_observed": 0.42667122235219074,
+          "read_helped": 14,
+          "missed_help": 3,
+          "read_hurt": 9,
+          "avoided_harm": 3,
+          "reader_ms": 541.7125897579295,
+          "expected_random_reader_ms": 545.3656523299803
+        },
+        "matched": {
+          "n": 158,
+          "strata": 8,
+          "reads": 130,
+          "audio": 66,
+          "text": 61,
+          "selected": 66,
+          "original": 60,
+          "expected_random": 65.02554179566563,
+          "excess": 0.9744582043343684,
+          "oracle": 77,
+          "random_range": [
+            61,
+            69
+          ],
+          "random_at_least_observed": 0.4096907503076996,
+          "read_helped": 14,
+          "missed_help": 3,
+          "read_hurt": 9,
+          "avoided_harm": 3,
+          "reader_ms": 541.7125897579295,
+          "expected_random_reader_ms": 544.8167602773215
+        }
+      },
+      "detail": {
+        "global": {
+          "n": 105,
+          "strata": 1,
+          "reads": 88,
+          "audio": 40,
+          "text": 36,
+          "selected": 39,
+          "original": 34,
+          "expected_random": 39.352380952380955,
+          "excess": -0.3523809523809547,
+          "oracle": 45,
+          "random_range": [
+            37,
+            42
+          ],
+          "random_at_least_observed": 0.7399207830979507,
+          "read_helped": 7,
+          "missed_help": 2,
+          "read_hurt": 4,
+          "avoided_harm": 1,
+          "reader_ms": 559.3171319724726,
+          "expected_random_reader_ms": 567.4248581277651
+        },
+        "matched": {
+          "n": 105,
+          "strata": 8,
+          "reads": 88,
+          "audio": 40,
+          "text": 36,
+          "selected": 39,
+          "original": 34,
+          "expected_random": 39.03636363636364,
+          "excess": -0.03636363636363882,
+          "oracle": 44,
+          "random_range": [
+            36,
+            42
+          ],
+          "random_at_least_observed": 0.6546762747560747,
+          "read_helped": 7,
+          "missed_help": 2,
+          "read_hurt": 4,
+          "avoided_harm": 1,
+          "reader_ms": 559.3171319724726,
+          "expected_random_reader_ms": 565.6192466095
+        }
+      },
+      "probability": {
+        "global": {
+          "n": 15,
+          "strata": 1,
+          "reads": 14,
+          "audio": 8,
+          "text": 6,
+          "selected": 8,
+          "original": 7,
+          "expected_random": 7.866666666666666,
+          "excess": 0.13333333333333375,
+          "oracle": 9,
+          "random_range": [
+            7,
+            9
+          ],
+          "random_at_least_observed": 0.8,
+          "read_helped": 3,
+          "missed_help": 0,
+          "read_hurt": 1,
+          "avoided_harm": 0,
+          "reader_ms": 453.01778581924736,
+          "expected_random_reader_ms": 453.95444991791425
+        },
+        "matched": {
+          "n": 15,
+          "strata": 2,
+          "reads": 14,
+          "audio": 8,
+          "text": 6,
+          "selected": 8,
+          "original": 7,
+          "expected_random": 7.769230769230769,
+          "excess": 0.23076923076923084,
+          "oracle": 8,
+          "random_range": [
+            7,
+            8
+          ],
+          "random_at_least_observed": 0.7692307692307693,
+          "read_helped": 3,
+          "missed_help": 0,
+          "read_hurt": 1,
+          "avoided_harm": 0,
+          "reader_ms": 453.01778581924736,
+          "expected_random_reader_ms": 453.86158881637346
+        }
+      }
+    }
+  }
+}

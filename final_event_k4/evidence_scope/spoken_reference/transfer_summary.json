@@ -1,0 +1,498 @@
+{
+  "summary": {
+    "reference": {
+      "previous": {
+        "n": 18,
+        "requests": 0,
+        "correct": 0,
+        "meetings": 14,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 12,
+            "delta": -0.6666666666666666,
+            "ci": [
+              -0.875,
+              -0.4
+            ]
+          }
+        }
+      },
+      "actual": {
+        "n": 18,
+        "requests": 18,
+        "correct": 12,
+        "meetings": 14,
+        "mean_wait": 5.726388888888859,
+        "paired": {
+          "previous": {
+            "gains": 12,
+            "losses": 0,
+            "delta": 0.6666666666666666,
+            "ci": [
+              0.4,
+              0.875
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "shifted": {
+        "n": 18,
+        "requests": 0,
+        "correct": 0,
+        "meetings": 14,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 12,
+            "delta": -0.6666666666666666,
+            "ci": [
+              -0.875,
+              -0.4
+            ]
+          }
+        }
+      },
+      "surface": {
+        "n": 18,
+        "requests": 0,
+        "correct": 0,
+        "meetings": 14,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 12,
+            "delta": -0.6666666666666666,
+            "ci": [
+              -0.875,
+              -0.4
+            ]
+          }
+        }
+      },
+      "learned": {
+        "n": 18,
+        "requests": 6,
+        "correct": 2,
+        "meetings": 14,
+        "mean_wait": 2.218888888888892,
+        "paired": {
+          "previous": {
+            "gains": 2,
+            "losses": 0,
+            "delta": 0.1111111111111111,
+            "ci": [
+              0.0,
+              0.25
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 10,
+            "delta": -0.5555555555555556,
+            "ci": [
+              -0.7619047619047619,
+              -0.3125
+            ]
+          }
+        }
+      },
+      "oracle": {
+        "n": 18,
+        "requests": 12,
+        "correct": 12,
+        "meetings": 14,
+        "mean_wait": 4.8615555555555225,
+        "paired": {
+          "previous": {
+            "gains": 12,
+            "losses": 0,
+            "delta": 0.6666666666666666,
+            "ci": [
+              0.4,
+              0.875
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "repetition": {
+      "previous": {
+        "n": 8,
+        "requests": 0,
+        "correct": 3,
+        "meetings": 7,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 3,
+            "delta": -0.375,
+            "ci": [
+              -0.75,
+              -0.1
+            ]
+          }
+        }
+      },
+      "actual": {
+        "n": 8,
+        "requests": 8,
+        "correct": 6,
+        "meetings": 7,
+        "mean_wait": 2.0087499999999885,
+        "paired": {
+          "previous": {
+            "gains": 3,
+            "losses": 0,
+            "delta": 0.375,
+            "ci": [
+              0.1,
+              0.75
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "shifted": {
+        "n": 8,
+        "requests": 0,
+        "correct": 0,
+        "meetings": 7,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 3,
+            "delta": -0.375,
+            "ci": [
+              -0.6666666666666666,
+              -0.125
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 6,
+            "delta": -0.75,
+            "ci": [
+              -1.0,
+              -0.5
+            ]
+          }
+        }
+      },
+      "surface": {
+        "n": 8,
+        "requests": 0,
+        "correct": 3,
+        "meetings": 7,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 3,
+            "delta": -0.375,
+            "ci": [
+              -0.75,
+              -0.1
+            ]
+          }
+        }
+      },
+      "learned": {
+        "n": 8,
+        "requests": 3,
+        "correct": 4,
+        "meetings": 7,
+        "mean_wait": 0.45599999999997465,
+        "paired": {
+          "previous": {
+            "gains": 1,
+            "losses": 0,
+            "delta": 0.125,
+            "ci": [
+              0.0,
+              0.42857142857142855
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 2,
+            "delta": -0.25,
+            "ci": [
+              -0.5714285714285714,
+              0.0
+            ]
+          }
+        }
+      },
+      "oracle": {
+        "n": 8,
+        "requests": 3,
+        "correct": 6,
+        "meetings": 7,
+        "mean_wait": 0.8536249999999619,
+        "paired": {
+          "previous": {
+            "gains": 3,
+            "losses": 0,
+            "delta": 0.375,
+            "ci": [
+              0.1,
+              0.75
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "all": {
+      "previous": {
+        "n": 26,
+        "requests": 0,
+        "correct": 3,
+        "meetings": 16,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 15,
+            "delta": -0.5769230769230769,
+            "ci": [
+              -0.76,
+              -0.37037037037037035
+            ]
+          }
+        }
+      },
+      "actual": {
+        "n": 26,
+        "requests": 26,
+        "correct": 18,
+        "meetings": 16,
+        "mean_wait": 4.5824999999999765,
+        "paired": {
+          "previous": {
+            "gains": 15,
+            "losses": 0,
+            "delta": 0.5769230769230769,
+            "ci": [
+              0.37037037037037035,
+              0.76
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "shifted": {
+        "n": 26,
+        "requests": 0,
+        "correct": 0,
+        "meetings": 16,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 3,
+            "delta": -0.11538461538461539,
+            "ci": [
+              -0.23338235294117643,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 18,
+            "delta": -0.6923076923076923,
+            "ci": [
+              -0.8518518518518519,
+              -0.5
+            ]
+          }
+        }
+      },
+      "surface": {
+        "n": 26,
+        "requests": 0,
+        "correct": 3,
+        "meetings": 16,
+        "mean_wait": 0,
+        "paired": {
+          "previous": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 15,
+            "delta": -0.5769230769230769,
+            "ci": [
+              -0.76,
+              -0.37037037037037035
+            ]
+          }
+        }
+      },
+      "learned": {
+        "n": 26,
+        "requests": 9,
+        "correct": 6,
+        "meetings": 16,
+        "mean_wait": 1.6764615384615327,
+        "paired": {
+          "previous": {
+            "gains": 3,
+            "losses": 0,
+            "delta": 0.11538461538461539,
+            "ci": [
+              0.0,
+              0.24
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 12,
+            "delta": -0.46153846153846156,
+            "ci": [
+              -0.6153846153846154,
+              -0.28557142857143064
+            ]
+          }
+        }
+      },
+      "oracle": {
+        "n": 26,
+        "requests": 15,
+        "correct": 18,
+        "meetings": 16,
+        "mean_wait": 3.6283461538461195,
+        "paired": {
+          "previous": {
+            "gains": 15,
+            "losses": 0,
+            "delta": 0.5769230769230769,
+            "ci": [
+              0.37037037037037035,
+              0.76
+            ]
+          },
+          "actual": {
+            "gains": 0,
+            "losses": 0,
+            "delta": 0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "results_sha": "056f1306318e1dc4593aa6f97b9d158295b06aa3db8820c9266b6c693d5857ce",
+  "grade_sha": "5140fcb6fbe1c138177202cb836a8257c930171af4393ace20f7d9359f7e91ee"
+}

@@ -1,0 +1,145 @@
+{
+  "domain": {
+    "agreed": 28,
+    "n": 30,
+    "kappa": 0.8901098901098902,
+    "confusion": {
+      "VISUAL / VISUAL": 13,
+      "AUDIO / AUDIO": 12,
+      "OTHER / OTHER": 3,
+      "OTHER / VISUAL": 2
+    }
+  },
+  "route": {
+    "agreed": 17,
+    "n": 30,
+    "kappa": -0.1271676300578034,
+    "confusion": {
+      "DETAIL / DETAIL": 17,
+      "REUSE / DETAIL": 5,
+      "NEW / DETAIL": 4,
+      "DETAIL / REUSE": 2,
+      "UNCLEAR / DETAIL": 1,
+      "DETAIL / NEW": 1
+    }
+  },
+  "reuse": {
+    "agreed": 23,
+    "n": 30,
+    "kappa": -0.10526315789473645,
+    "confusion": {
+      "False / False": 23,
+      "True / False": 5,
+      "False / True": 2
+    }
+  },
+  "form": {
+    "agreed": 29,
+    "n": 30,
+    "kappa": 0.9295774647887324,
+    "confusion": {
+      "OPEN / OPEN": 11,
+      "BINARY / BINARY": 18,
+      "OPEN / BINARY": 1
+    }
+  },
+  "ref": {
+    "agreed": 20,
+    "n": 24,
+    "kappa": 0.8012422360248448,
+    "confusion": {
+      "1 / 1": 6,
+      "4 / 4": 3,
+      "5 / 6": 1,
+      "7 / 7": 2,
+      "2 / 9": 1,
+      "2 / 2": 4,
+      "6 / 6": 3,
+      "1 / 3": 1,
+      "3 / 3": 1,
+      "7 / 8": 1,
+      "5 / 5": 1
+    }
+  },
+  "fact": {
+    "agreed": 0,
+    "n": 0,
+    "kappa": null,
+    "confusion": {}
+  },
+  "coverage": {
+    "reviewed": 32,
+    "valid": 30,
+    "invalid_keys": [
+      "TZSIE-7",
+      "YT9AL-5"
+    ],
+    "route_disagreements": [
+      {
+        "key": "FQAAB-6",
+        "first": "REUSE",
+        "second": "DETAIL"
+      },
+      {
+        "key": "9M9OB-9",
+        "first": "NEW",
+        "second": "DETAIL"
+      },
+      {
+        "key": "0W39H-7",
+        "first": "REUSE",
+        "second": "DETAIL"
+      },
+      {
+        "key": "G5LEA-9",
+        "first": "DETAIL",
+        "second": "REUSE"
+      },
+      {
+        "key": "JKWJ6-4",
+        "first": "REUSE",
+        "second": "DETAIL"
+      },
+      {
+        "key": "U4NWI-4",
+        "first": "UNCLEAR",
+        "second": "DETAIL"
+      },
+      {
+        "key": "HJM82-5",
+        "first": "REUSE",
+        "second": "DETAIL"
+      },
+      {
+        "key": "TRFB0-3",
+        "first": "NEW",
+        "second": "DETAIL"
+      },
+      {
+        "key": "9VF2C-5",
+        "first": "REUSE",
+        "second": "DETAIL"
+      },
+      {
+        "key": "IK72J-9",
+        "first": "NEW",
+        "second": "DETAIL"
+      },
+      {
+        "key": "E23CT-9",
+        "first": "DETAIL",
+        "second": "REUSE"
+      },
+      {
+        "key": "6TV29-9",
+        "first": "DETAIL",
+        "second": "NEW"
+      },
+      {
+        "key": "CC2VQ-7",
+        "first": "NEW",
+        "second": "DETAIL"
+      }
+    ]
+  }
+}

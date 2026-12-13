@@ -1,0 +1,152 @@
+{
+  "event/audio": {
+    "accuracy": {
+      "estimate": 0.80078125,
+      "ci95": [
+        0.73046875,
+        0.8671875
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.6015625,
+      "ci95": [
+        0.4609375,
+        0.734375
+      ]
+    },
+    "correct_trials": 205,
+    "correct_pairs": 77,
+    "correct_physical_pairs_both_layouts": 31,
+    "physical_pairs": 64,
+    "direction_correct": 128,
+    "direction_tied": 0
+  },
+  "event/text": {
+    "accuracy": {
+      "estimate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "correct_trials": 128,
+    "correct_pairs": 0,
+    "correct_physical_pairs_both_layouts": 0,
+    "physical_pairs": 64,
+    "direction_correct": 0,
+    "direction_tied": 128
+  },
+  "order/audio": {
+    "accuracy": {
+      "estimate": 0.50390625,
+      "ci95": [
+        0.5,
+        0.51171875
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.0078125,
+      "ci95": [
+        0.0,
+        0.0234375
+      ]
+    },
+    "correct_trials": 129,
+    "correct_pairs": 1,
+    "correct_physical_pairs_both_layouts": 0,
+    "physical_pairs": 64,
+    "direction_correct": 87,
+    "direction_tied": 7
+  },
+  "order/text": {
+    "accuracy": {
+      "estimate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "correct_trials": 128,
+    "correct_pairs": 0,
+    "correct_physical_pairs_both_layouts": 0,
+    "physical_pairs": 64,
+    "direction_correct": 0,
+    "direction_tied": 128
+  },
+  "audio_same_two_clips": {
+    "identity_correct_on_both": 96,
+    "identity_and_order_correct_on_both": 1,
+    "order_pairs_including_layouts": 128
+  },
+  "text_same_two_clips": {
+    "identity_correct_on_both": 64,
+    "identity_and_order_correct_on_both": 0,
+    "order_pairs_including_layouts": 128
+  },
+  "exact_logit_ties": {
+    "audio": 7,
+    "text": 20
+  },
+  "audio_event_minus_order": {
+    "accuracy": {
+      "estimate": 0.296875,
+      "ci95": [
+        0.2265625,
+        0.3671875
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.59375,
+      "ci95": [
+        0.453125,
+        0.734375
+      ]
+    }
+  },
+  "event_audio_minus_text": {
+    "accuracy": {
+      "estimate": 0.30078125,
+      "ci95": [
+        0.23046875,
+        0.3671875
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.6015625,
+      "ci95": [
+        0.4609375,
+        0.734375
+      ]
+    }
+  },
+  "order_audio_minus_text": {
+    "accuracy": {
+      "estimate": 0.00390625,
+      "ci95": [
+        0.0,
+        0.01171875
+      ]
+    },
+    "both_correct": {
+      "estimate": 0.0078125,
+      "ci95": [
+        0.0,
+        0.0234375
+      ]
+    }
+  }
+}

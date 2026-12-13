@@ -1,0 +1,3378 @@
+{
+  "files": {
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/waveform_control/PROTOCOL.md": "1c00d098326fb9234dcd486cdcb172ee80398c90d3e89e3612b4486548b2561c",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/waveform_control/study.py": "8a7ac8da7379805358d0154fe664d7258968ce4708e2a3ee2cc700d07d7b2963",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/waveform_control/infer.py": "fa1b0f4c3fb853c672a62629ce0face14c1ba8e681c1f919d9b637d4acf821d8",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/waveform_control/grades.py": "9e89e4fdfb9a2ca9daf93544ee04b31355a4f47c81b3a07b7a20164b5cccac11",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/waveform_control/summary.py": "fc789765d5ac6e8c5c54aa2183ac9103966655778259c228cb85885f0288969e",
+    "final_event_k4/evidence_scope/frozen.json": "78ccc3143d54a6aecb5763e6994bf986cc2acce992455d533af1954c36f6e01b",
+    "final_event_k4/evidence_scope/grade.py": "c9d928493b4b47e2088201d40161436f8f4230e3a1027157058b07a3cf18651f",
+    "final_event_k4/evidence_scope/grade_packets.py": "cea92908b6ec91441126b96d1561c355723e22a13acc24e79e2ae0e065ca6695",
+    "final_event_k4/evidence_scope/judge_weights.json": "495dc511592b545c237caf9ef636ff26eca407b92e51fc9bdf536a2d6b0a5cab",
+    "final_event_k4/evidence_scope/acoustic.py": "86fa0e8dfe1baf0fa99bc558a819dfd16ae0b7e371f6682b1aff75646a7536c3",
+    "final_event_k4/evidence_scope/sample.json": "a8b833505d2876e493dfeedb85ac9a3cc2c74959e36af40a160dd783b0732328",
+    "final_event_k4/evidence_scope/media_all.json": "7b6cfd3600f472ee78dda683033ccabc40199f783d179ee68b757dd5f5066151",
+    "final_event_k4/evidence_scope/complete_audit.json": "4ddb4f2bbec72a02b18d7b8801349f2b0d6aca6c612f7142dfdf2471a51b1c17",
+    "final_event_k4/evidence_scope/route_agreement_all.json": "cf6b6b6d3ff7f15278f8f8c3e9fdcb4ac75d561ff44ae3a4f6f1cdfa0da4f591",
+    "final_event_k4/evidence_scope/complete_source_audit.json": "ff2efe4891b97328b1e8c407b8dd49f2b3ebed46b294fef60b386a4d1a9a5035",
+    "final_event_k4/evidence_scope/spoken_repairs/evaluate_spoken.py": "08a9108f8634af7f492b5bd89fd6789e668ee0dad921d22b0e9a466aefd94c98"
+  },
+  "sessions": {
+    "qwen": "40ff493042e9d2d561bf137a61737b3071e1c9bd6770b23b219b23db5066754d",
+    "dasheng": "da4c3357221fabff196c7098d21b5fc23aeee0518a0135c8ec3bcceb36dfe0aa",
+    "voxtral": "b57caa4e337620ee2b6f23b6266b9575c54e6d431b870c2b56a4d9de699cf04d"
+  },
+  "source": "51ea6f98b541ffd0013c906e25749e4cad1ab5173fcfa7853652a3b707113857",
+  "sequence": [
+    "YB7MW-6",
+    "MZ3I3-6",
+    "LGPWK-4",
+    "EO6XX-5",
+    "ELFEW-7",
+    "Y2LH1-5",
+    "0NJ26-7",
+    "NB42S-4",
+    "Y5P4Q-4",
+    "5GP8M-3",
+    "URWX9-5",
+    "974PN-6",
+    "DJMZC-8",
+    "R5IQ5-4",
+    "U2AO1-1",
+    "44T8B-7",
+    "QNHM7-3",
+    "370X8-4",
+    "OE243-3",
+    "A9YQJ-5",
+    "N5PLR-6",
+    "K8OB6-3",
+    "T5E2T-2",
+    "9YOI8-3",
+    "85ABO-8",
+    "LOH86-5",
+    "S8X4A-2",
+    "OEIR9-3",
+    "ZAJAJ-8",
+    "BZMLV-3",
+    "C69Y1-8",
+    "ZCH1J-5",
+    "G8YWY-7",
+    "8V9IX-7",
+    "NI15V-8",
+    "COPFE-3",
+    "2GGH3-5",
+    "A4VK8-8",
+    "USXHZ-6",
+    "V25IB-4",
+    "QVBTC-7",
+    "BMYMI-7",
+    "KNN3G-5",
+    "PTPJL-5",
+    "2C2AI-9",
+    "YMT5U-9",
+    "0BH84-5",
+    "BZ5N5-6",
+    "OJ4IE-8",
+    "WX711-8",
+    "US6P9-5",
+    "0GH5O-8",
+    "DDUXF-2",
+    "TC3BF-9",
+    "FP5MM-5",
+    "LGJAR-8",
+    "C46TD-4",
+    "HONL7-9",
+    "9WE7L-3",
+    "DML20-1",
+    "WZA37-3",
+    "S7RXC-6",
+    "QLWQ4-4",
+    "O3HAK-8",
+    "08QQS-4",
+    "9SP9P-6",
+    "SUKBV-5",
+    "32MUM-8",
+    "MTEOU-5",
+    "CH8XJ-3",
+    "PT0L3-8",
+    "OTIA2-8",
+    "C4OY0-4",
+    "EW3VV-5",
+    "AM13K-5",
+    "K197X-8",
+    "13XM4-4",
+    "AMT7R-1",
+    "2HEUO-3",
+    "4UYGY-8",
+    "WSLMS-9",
+    "RJN35-9",
+    "GXVX8-5",
+    "FJM2Y-1",
+    "NVGDG-3",
+    "9M5UE-5",
+    "JIR5V-6",
+    "QHM66-4",
+    "SAJ4D-7",
+    "NJZR7-8",
+    "N39RU-7",
+    "A5CRZ-7",
+    "DKV1Z-9",
+    "D2ORL-5",
+    "9O889-2",
+    "0IJ8T-9",
+    "Q2GBA-9",
+    "WHRBU-7",
+    "L1BNN-3",
+    "GJNI4-8",
+    "DPCGS-9",
+    "1WAOU-8",
+    "8I352-8",
+    "ZG8KO-3",
+    "AWN1C-4",
+    "0CGMQ-6",
+    "7EBTI-3",
+    "642HE-9",
+    "K34BE-3",
+    "X8I9J-9",
+    "PVAJ8-5",
+    "2QXXW-8",
+    "D0Q6H-9",
+    "03D66-7",
+    "T82IE-2",
+    "NOGF3-3",
+    "6AGSX-5",
+    "F0N38-3",
+    "4KYZH-2",
+    "W70PA-4",
+    "G5ZOK-1",
+    "1X765-2",
+    "491X2-6",
+    "AZFKK-9",
+    "GA7SB-4",
+    "TVBN3-6",
+    "72VBG-5",
+    "DQTAY-2",
+    "ALXUC-3",
+    "OA9W5-5",
+    "DLIAR-4",
+    "4LNPN-4",
+    "X7J7H-8",
+    "WMZME-7",
+    "JXS3A-8",
+    "WT405-7",
+    "OOE32-8",
+    "RS6EK-4",
+    "TS2TD-9",
+    "8TDNF-7",
+    "UZIQS-8",
+    "ORD96-9",
+    "5N7DP-8",
+    "OOEME-3",
+    "R5MFX-6",
+    "1BGZ0-6",
+    "GYRQH-2",
+    "30PG2-1",
+    "G3A0B-9",
+    "PFTHZ-5",
+    "GPUFH-9",
+    "G5IHT-1",
+    "JOHZ0-6",
+    "FPJ9D-6",
+    "98KNP-7",
+    "KKGJ8-7",
+    "USM36-8",
+    "XXDHJ-8",
+    "UCOGP-7",
+    "FKGY7-9",
+    "BOXK1-6",
+    "DVT6L-3",
+    "RGHXS-5",
+    "RFMRB-8",
+    "MVTAL-2",
+    "V1PRP-2",
+    "TKOYQ-4",
+    "0HD0T-3",
+    "330ZE-3",
+    "AXKNF-9",
+    "U0ACD-8",
+    "MNJWH-1",
+    "7UPGT-6",
+    "S591U-8",
+    "XJFMW-4",
+    "PGKB4-1",
+    "LK3BW-6",
+    "Y89SO-4",
+    "TVJ0L-2",
+    "88Z3M-9",
+    "892RS-3",
+    "Q5MDU-6",
+    "KKP3R-5",
+    "V0WK7-8",
+    "S1UFD-5",
+    "8WQOP-9"
+  ],
+  "rows": {
+    "SAJ4D-7": {
+      "key": "SAJ4D-7",
+      "donor": "6AGSX-5",
+      "pair": "6AGSX-5",
+      "video": "SAJ4D",
+      "release": "vid7797",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 82477,
+      "wav_sha": "fce6c66403278b68b745881d5f38eb14dc794cfd525dcdb0a030798a4c2e44d8",
+      "path": "final_event_k4/cache/evidence_scope/audio/SAJ4D.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "6AGSX-5": {
+      "key": "6AGSX-5",
+      "donor": "SAJ4D-7",
+      "pair": "6AGSX-5",
+      "video": "6AGSX",
+      "release": "vid2418",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 99567,
+      "wav_sha": "1bfcdd933a2574e0c1be4565bb34370981fd98f81fceb5084e1c76c0d1eb2f66",
+      "path": "final_event_k4/cache/evidence_scope/audio/6AGSX.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "NOGF3-3": {
+      "key": "NOGF3-3",
+      "donor": "Q5MDU-6",
+      "pair": "NOGF3-3",
+      "video": "NOGF3",
+      "release": "vid1777",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 104397,
+      "wav_sha": "cb9cb0274163af78b19b1953b587e926947236ee7c4a47b347ce7c10a280a349",
+      "path": "final_event_k4/cache/evidence_scope/audio/NOGF3.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "Q5MDU-6": {
+      "key": "Q5MDU-6",
+      "donor": "NOGF3-3",
+      "pair": "NOGF3-3",
+      "video": "Q5MDU",
+      "release": "vid8620",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 149722,
+      "wav_sha": "320979cb84362a3e6d66396924baf35f840ac954ac1ea3b7e97d666aede194af",
+      "path": "final_event_k4/cache/evidence_scope/audio/Q5MDU.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "NJZR7-8": {
+      "key": "NJZR7-8",
+      "donor": "FKGY7-9",
+      "pair": "FKGY7-9",
+      "video": "NJZR7",
+      "release": "vid6789",
+      "turn": 8,
+      "stratum": "probability",
+      "samples": 165326,
+      "wav_sha": "cb5a28fbced05d00546b16d7015568ef210d2e4e45c7aceb3d3fdeb61328bc5a",
+      "path": "final_event_k4/cache/evidence_scope/audio/NJZR7.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "FKGY7-9": {
+      "key": "FKGY7-9",
+      "donor": "NJZR7-8",
+      "pair": "FKGY7-9",
+      "video": "FKGY7",
+      "release": "vid7253",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 199135,
+      "wav_sha": "7948d4476be5e1e3945becb032a0e0bab07c770fea7d2a48451fb2b40948f482",
+      "path": "final_event_k4/cache/evidence_scope/audio/FKGY7.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "LK3BW-6": {
+      "key": "LK3BW-6",
+      "donor": "AM13K-5",
+      "pair": "AM13K-5",
+      "video": "LK3BW",
+      "release": "vid4726",
+      "turn": 6,
+      "stratum": "probability",
+      "samples": 232200,
+      "wav_sha": "2b555e303cd180a514a17e9786dc54a38a873eb849a1c33c9504f521194619b9",
+      "path": "final_event_k4/cache/evidence_scope/audio/LK3BW.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "AM13K-5": {
+      "key": "AM13K-5",
+      "donor": "LK3BW-6",
+      "pair": "AM13K-5",
+      "video": "AM13K",
+      "release": "vid2943",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 232571,
+      "wav_sha": "af6396cb752ab97552caddc698bfe7d9d068392235df23469e296554139d4ddc",
+      "path": "final_event_k4/cache/evidence_scope/audio/AM13K.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "ALXUC-3": {
+      "key": "ALXUC-3",
+      "donor": "U2AO1-1",
+      "pair": "ALXUC-3",
+      "video": "ALXUC",
+      "release": "vid3152",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 249290,
+      "wav_sha": "1742df7d848c2dccfdb82481b1226634cbd4b14bef848128a4c1234c70f8c519",
+      "path": "final_event_k4/cache/evidence_scope/audio/ALXUC.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "U2AO1-1": {
+      "key": "U2AO1-1",
+      "donor": "ALXUC-3",
+      "pair": "ALXUC-3",
+      "video": "U2AO1",
+      "release": "vid9235",
+      "turn": 1,
+      "stratum": "qualified_sound",
+      "samples": 260435,
+      "wav_sha": "605b37f0ccaeb9446f9fd8d2553fde265a66fead0c497780cf4d2ffacfb22bdf",
+      "path": "final_event_k4/cache/evidence_scope/audio/U2AO1.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "K34BE-3": {
+      "key": "K34BE-3",
+      "donor": "SUKBV-5",
+      "pair": "K34BE-3",
+      "video": "K34BE",
+      "release": "vid3699",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 268980,
+      "wav_sha": "4fbcac36dfbc16e31fe94a880d8ca4860b0936a7cd3d0807941bcb6f08d79925",
+      "path": "final_event_k4/cache/evidence_scope/audio/K34BE.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "SUKBV-5": {
+      "key": "SUKBV-5",
+      "donor": "K34BE-3",
+      "pair": "K34BE-3",
+      "video": "SUKBV",
+      "release": "vid5533",
+      "turn": 5,
+      "stratum": "implicit_next",
+      "samples": 273067,
+      "wav_sha": "82995ff07efe2a641406e856dcbe8740a4c5d5d2b9b62375ea89b3e5d5e91c4b",
+      "path": "final_event_k4/cache/evidence_scope/audio/SUKBV.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "Y89SO-4": {
+      "key": "Y89SO-4",
+      "donor": "A4VK8-8",
+      "pair": "A4VK8-8",
+      "video": "Y89SO",
+      "release": "vid8113",
+      "turn": 4,
+      "stratum": "other_sound",
+      "samples": 273438,
+      "wav_sha": "1c8457fd357f75e65cb2e37b33dc3c891c4b415c1af19dc77838da5284cd9fc0",
+      "path": "final_event_k4/cache/evidence_scope/audio/Y89SO.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "A4VK8-8": {
+      "key": "A4VK8-8",
+      "donor": "Y89SO-4",
+      "pair": "A4VK8-8",
+      "video": "A4VK8",
+      "release": "vid2958",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 289042,
+      "wav_sha": "c4fee46f919b4c71e0109951b2c35d1c98d5d60b07fd1eec4a24cf9eaeb8a168",
+      "path": "final_event_k4/cache/evidence_scope/audio/A4VK8.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "X7J7H-8": {
+      "key": "X7J7H-8",
+      "donor": "WZA37-3",
+      "pair": "WZA37-3",
+      "video": "X7J7H",
+      "release": "vid7205",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 293129,
+      "wav_sha": "c6e30e2a2226d3ce327607100847fb658b73c5a472ca9ce5ff3724ef24341ccf",
+      "path": "final_event_k4/cache/evidence_scope/audio/X7J7H.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "WZA37-3": {
+      "key": "WZA37-3",
+      "donor": "X7J7H-8",
+      "pair": "WZA37-3",
+      "video": "WZA37",
+      "release": "vid6801",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 332881,
+      "wav_sha": "dbb136ac785a865606f84ab9eca24f62d3d30bb6999cdf67b57d3ee7cd92675e",
+      "path": "final_event_k4/cache/evidence_scope/audio/WZA37.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "BMYMI-7": {
+      "key": "BMYMI-7",
+      "donor": "1BGZ0-6",
+      "pair": "1BGZ0-6",
+      "video": "BMYMI",
+      "release": "vid7950",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 333996,
+      "wav_sha": "bac9afcf845d84d0a3b8184c5896ecdb510e23515e0c02b9fd101f828810ba2b",
+      "path": "final_event_k4/cache/evidence_scope/audio/BMYMI.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "1BGZ0-6": {
+      "key": "1BGZ0-6",
+      "donor": "BMYMI-7",
+      "pair": "1BGZ0-6",
+      "video": "1BGZ0",
+      "release": "vid8523",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 345885,
+      "wav_sha": "9da4ecbd5ed3723a08318aacb0019ebc592287bf54a609b9f5809332ec8d2e95",
+      "path": "final_event_k4/cache/evidence_scope/audio/1BGZ0.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "DJMZC-8": {
+      "key": "DJMZC-8",
+      "donor": "7UPGT-6",
+      "pair": "7UPGT-6",
+      "video": "DJMZC",
+      "release": "vid2927",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 357402,
+      "wav_sha": "c2006843d280046865b0d8cee31bf6b32a67f2c8b9feec1c5249f788e9214ad5",
+      "path": "final_event_k4/cache/evidence_scope/audio/DJMZC.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "7UPGT-6": {
+      "key": "7UPGT-6",
+      "donor": "DJMZC-8",
+      "pair": "7UPGT-6",
+      "video": "7UPGT",
+      "release": "vid1955",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 372262,
+      "wav_sha": "1512443cab570fc2d0d725f2931aedbbd1680726bf61703980a291530c57976c",
+      "path": "final_event_k4/cache/evidence_scope/audio/7UPGT.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "G3A0B-9": {
+      "key": "G3A0B-9",
+      "donor": "OTIA2-8",
+      "pair": "G3A0B-9",
+      "video": "G3A0B",
+      "release": "vid3987",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 377835,
+      "wav_sha": "2cabae8921bdf2b0d0513799cfae77dd8ed6a4606d3c408da7f2346e067550ea",
+      "path": "final_event_k4/cache/evidence_scope/audio/G3A0B.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "OTIA2-8": {
+      "key": "OTIA2-8",
+      "donor": "G3A0B-9",
+      "pair": "G3A0B-9",
+      "video": "OTIA2",
+      "release": "vid8942",
+      "turn": 8,
+      "stratum": "probability",
+      "samples": 378950,
+      "wav_sha": "c82107670345f02805cd5168d8e64b6a5cc7defb68333c7c032bf77eb8a83de1",
+      "path": "final_event_k4/cache/evidence_scope/audio/OTIA2.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "PFTHZ-5": {
+      "key": "PFTHZ-5",
+      "donor": "US6P9-5",
+      "pair": "PFTHZ-5",
+      "video": "PFTHZ",
+      "release": "vid6443",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 380807,
+      "wav_sha": "a8ae45827550c520559aa1335ea53cbcb359b0d9ec1690363347306a74e1691f",
+      "path": "final_event_k4/cache/evidence_scope/audio/PFTHZ.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "US6P9-5": {
+      "key": "US6P9-5",
+      "donor": "PFTHZ-5",
+      "pair": "PFTHZ-5",
+      "video": "US6P9",
+      "release": "vid6858",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 387123,
+      "wav_sha": "dd99252de779853081705d4a7d90d28ada0d15ead6b633b6d6d5adf56069f38a",
+      "path": "final_event_k4/cache/evidence_scope/audio/US6P9.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "XXDHJ-8": {
+      "key": "XXDHJ-8",
+      "donor": "DLIAR-4",
+      "pair": "DLIAR-4",
+      "video": "XXDHJ",
+      "release": "vid3349",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 388981,
+      "wav_sha": "b31d0ab7986c3698862d6b2125b463a7bfd1dc2e5c8f4ffd532aa09772f4a81c",
+      "path": "final_event_k4/cache/evidence_scope/audio/XXDHJ.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "DLIAR-4": {
+      "key": "DLIAR-4",
+      "donor": "XXDHJ-8",
+      "pair": "DLIAR-4",
+      "video": "DLIAR",
+      "release": "vid7519",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 407185,
+      "wav_sha": "6769aecb324b199623ebfae1f66af8337fbc528af9051f4b9505f1b52940a692",
+      "path": "final_event_k4/cache/evidence_scope/audio/DLIAR.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "85ABO-8": {
+      "key": "85ABO-8",
+      "donor": "TC3BF-9",
+      "pair": "85ABO-8",
+      "video": "85ABO",
+      "release": "vid1631",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 407928,
+      "wav_sha": "64cbe8565584e8e91b2703964074ef3eacace2bed9457412629936a60fc764c2",
+      "path": "final_event_k4/cache/evidence_scope/audio/85ABO.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "TC3BF-9": {
+      "key": "TC3BF-9",
+      "donor": "85ABO-8",
+      "pair": "85ABO-8",
+      "video": "TC3BF",
+      "release": "vid3901",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 416473,
+      "wav_sha": "ffbc505cfe4be0dc4f0b47eb18fda3f26870ceee242ce02dbd5d902952b8e6cc",
+      "path": "final_event_k4/cache/evidence_scope/audio/TC3BF.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "QNHM7-3": {
+      "key": "QNHM7-3",
+      "donor": "G8YWY-7",
+      "pair": "G8YWY-7",
+      "video": "QNHM7",
+      "release": "vid2563",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 416845,
+      "wav_sha": "fa6e1f1ee74ebd864ee9a625397982b0e365e17d7d7d0d187399ad666d80a2d4",
+      "path": "final_event_k4/cache/evidence_scope/audio/QNHM7.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "G8YWY-7": {
+      "key": "G8YWY-7",
+      "donor": "QNHM7-3",
+      "pair": "G8YWY-7",
+      "video": "G8YWY",
+      "release": "vid4523",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 423532,
+      "wav_sha": "73dcd982435f40b5152cb339f79875e4a698541b5e3b1901fdfccd068120ff6e",
+      "path": "final_event_k4/cache/evidence_scope/audio/G8YWY.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "TVJ0L-2": {
+      "key": "TVJ0L-2",
+      "donor": "R5MFX-6",
+      "pair": "R5MFX-6",
+      "video": "TVJ0L",
+      "release": "vid4297",
+      "turn": 2,
+      "stratum": "other_sound",
+      "samples": 423532,
+      "wav_sha": "04302b30a739bc78540674a39184cd5c41f9ba52e42095a3144b8b3e2644ac0d",
+      "path": "final_event_k4/cache/evidence_scope/audio/TVJ0L.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "R5MFX-6": {
+      "key": "R5MFX-6",
+      "donor": "TVJ0L-2",
+      "pair": "R5MFX-6",
+      "video": "R5MFX",
+      "release": "vid7887",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 428362,
+      "wav_sha": "11a644ba22b033d297305c1af30fc384dffad0ae4a9734ab10d3ad38ddb8ee1f",
+      "path": "final_event_k4/cache/evidence_scope/audio/R5MFX.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "88Z3M-9": {
+      "key": "88Z3M-9",
+      "donor": "DML20-1",
+      "pair": "88Z3M-9",
+      "video": "88Z3M",
+      "release": "vid6030",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 436164,
+      "wav_sha": "63c46216b3e4d0ca3c70ab550fb2b45cfd3d80a7baf39453888ac1bcaeeb4bbe",
+      "path": "final_event_k4/cache/evidence_scope/audio/88Z3M.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "DML20-1": {
+      "key": "DML20-1",
+      "donor": "88Z3M-9",
+      "pair": "88Z3M-9",
+      "video": "DML20",
+      "release": "vid6240",
+      "turn": 1,
+      "stratum": "probability",
+      "samples": 443392,
+      "wav_sha": "b6ddd9182d51caa8e91e797b32676968b6073f394aacb6d6dfd29448da1ef76b",
+      "path": "final_event_k4/cache/evidence_scope/audio/DML20.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "DQTAY-2": {
+      "key": "DQTAY-2",
+      "donor": "98KNP-7",
+      "pair": "98KNP-7",
+      "video": "DQTAY",
+      "release": "vid1481",
+      "turn": 2,
+      "stratum": "other_sound",
+      "samples": 443966,
+      "wav_sha": "a9a4de85511c3d79a1d9251bca53306348b7f8df456d11d0a70513eb6b2a036f",
+      "path": "final_event_k4/cache/evidence_scope/audio/DQTAY.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "98KNP-7": {
+      "key": "98KNP-7",
+      "donor": "DQTAY-2",
+      "pair": "98KNP-7",
+      "video": "98KNP",
+      "release": "vid6205",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 444337,
+      "wav_sha": "24bdd70bb462fdb5af8ad5f5c8670029e5ac3f197ab9ff5aba8175a854e8f2e6",
+      "path": "final_event_k4/cache/evidence_scope/audio/98KNP.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "2GGH3-5": {
+      "key": "2GGH3-5",
+      "donor": "CH8XJ-3",
+      "pair": "2GGH3-5",
+      "video": "2GGH3",
+      "release": "vid1792",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 447309,
+      "wav_sha": "3955297bdc2ebdbe5790dd366e80a5b5a3cf7578434859f4dd9482a1e185db7d",
+      "path": "final_event_k4/cache/evidence_scope/audio/2GGH3.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "CH8XJ-3": {
+      "key": "CH8XJ-3",
+      "donor": "2GGH3-5",
+      "pair": "2GGH3-5",
+      "video": "CH8XJ",
+      "release": "vid1074",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 451768,
+      "wav_sha": "94edcb9f673fb9c400e84640fdf850910f9b586a68d296a210389e3841d2e061",
+      "path": "final_event_k4/cache/evidence_scope/audio/CH8XJ.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "330ZE-3": {
+      "key": "330ZE-3",
+      "donor": "13XM4-4",
+      "pair": "13XM4-4",
+      "video": "330ZE",
+      "release": "vid3138",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 452139,
+      "wav_sha": "c9735a593121ec6fbd7a45d215d7b2be069b04ce0519cb6e0e6322a0994e3f06",
+      "path": "final_event_k4/cache/evidence_scope/audio/330ZE.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "13XM4-4": {
+      "key": "13XM4-4",
+      "donor": "330ZE-3",
+      "pair": "13XM4-4",
+      "video": "13XM4",
+      "release": "vid8298",
+      "turn": 4,
+      "stratum": "other_sound",
+      "samples": 452882,
+      "wav_sha": "1876d527e086203e1e8ce64677812af57c965585c37607396372cbf6034848e1",
+      "path": "final_event_k4/cache/evidence_scope/audio/13XM4.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "U0ACD-8": {
+      "key": "U0ACD-8",
+      "donor": "8I352-8",
+      "pair": "8I352-8",
+      "video": "U0ACD",
+      "release": "vid6564",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 457712,
+      "wav_sha": "06d3b74ec57762be9d41333d729afb8a80ba07513f08ba6ee08c202abb7e630c",
+      "path": "final_event_k4/cache/evidence_scope/audio/U0ACD.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "8I352-8": {
+      "key": "8I352-8",
+      "donor": "U0ACD-8",
+      "pair": "8I352-8",
+      "video": "8I352",
+      "release": "vid5397",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 461799,
+      "wav_sha": "ab6f4685ea001e9e9001fb7528378055ae955945e430cf5c797194714f597f5e",
+      "path": "final_event_k4/cache/evidence_scope/audio/8I352.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "LOH86-5": {
+      "key": "LOH86-5",
+      "donor": "K197X-8",
+      "pair": "K197X-8",
+      "video": "LOH86",
+      "release": "vid3865",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 464028,
+      "wav_sha": "500b7a810b37f71947492056d7e6d9e0a11e3ab8fa5a5032c15fe1617ddf804d",
+      "path": "final_event_k4/cache/evidence_scope/audio/LOH86.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "K197X-8": {
+      "key": "K197X-8",
+      "donor": "LOH86-5",
+      "pair": "K197X-8",
+      "video": "K197X",
+      "release": "vid3752",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 465514,
+      "wav_sha": "aa7af449e8b03849463eaabcc44d6f1cdfd3457de5ce1f9b6e0086731650054b",
+      "path": "final_event_k4/cache/evidence_scope/audio/K197X.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "DVT6L-3": {
+      "key": "DVT6L-3",
+      "donor": "RGHXS-5",
+      "pair": "DVT6L-3",
+      "video": "DVT6L",
+      "release": "vid2390",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 465514,
+      "wav_sha": "330329be30f4430b246f39f7926d2d23c6e3fa5c4adb9c7fc085e4f90f76ff57",
+      "path": "final_event_k4/cache/evidence_scope/audio/DVT6L.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "RGHXS-5": {
+      "key": "RGHXS-5",
+      "donor": "DVT6L-3",
+      "pair": "DVT6L-3",
+      "video": "RGHXS",
+      "release": "vid180",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 465885,
+      "wav_sha": "83f00507310ede1be870fc2a5fc64993dcf4146d84be217a0408f3274e33c4c1",
+      "path": "final_event_k4/cache/evidence_scope/audio/RGHXS.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "EO6XX-5": {
+      "key": "EO6XX-5",
+      "donor": "0HD0T-3",
+      "pair": "0HD0T-3",
+      "video": "EO6XX",
+      "release": "vid4565",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 466628,
+      "wav_sha": "aa9b955af1a7120da589e0038ed9b6857cbe4b8333535e4c83c711074b082a94",
+      "path": "final_event_k4/cache/evidence_scope/audio/EO6XX.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "0HD0T-3": {
+      "key": "0HD0T-3",
+      "donor": "EO6XX-5",
+      "pair": "0HD0T-3",
+      "video": "0HD0T",
+      "release": "vid6678",
+      "turn": 3,
+      "stratum": "implicit_next",
+      "samples": 469229,
+      "wav_sha": "f084b57552eb74f8a36c942bf223974c4d9a869bbba1093599dbf58fcf88052f",
+      "path": "final_event_k4/cache/evidence_scope/audio/0HD0T.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "V1PRP-2": {
+      "key": "V1PRP-2",
+      "donor": "370X8-4",
+      "pair": "370X8-4",
+      "video": "V1PRP",
+      "release": "vid240",
+      "turn": 2,
+      "stratum": "qualified_sound",
+      "samples": 471830,
+      "wav_sha": "d5e186d88473ad760e5e3e48c6eb4ef134e71b398f204939577150f3da78ebb6",
+      "path": "final_event_k4/cache/evidence_scope/audio/V1PRP.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "370X8-4": {
+      "key": "370X8-4",
+      "donor": "V1PRP-2",
+      "pair": "370X8-4",
+      "video": "370X8",
+      "release": "vid342",
+      "turn": 4,
+      "stratum": "other_sound",
+      "samples": 472573,
+      "wav_sha": "4c3a8c9b116476fb5383a022f95222038bb7197a0dcdd17a569ccbfc68b5dd9a",
+      "path": "final_event_k4/cache/evidence_scope/audio/370X8.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "44T8B-7": {
+      "key": "44T8B-7",
+      "donor": "OE243-3",
+      "pair": "44T8B-7",
+      "video": "44T8B",
+      "release": "vid9590",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 474802,
+      "wav_sha": "ffcae890bab23d32a9a645cfa98080bcfcda77f6251f79852478e3ee6d96fccf",
+      "path": "final_event_k4/cache/evidence_scope/audio/44T8B.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "OE243-3": {
+      "key": "OE243-3",
+      "donor": "44T8B-7",
+      "pair": "44T8B-7",
+      "video": "OE243",
+      "release": "vid8576",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 476659,
+      "wav_sha": "ffddc3333176ab2a5e2539048287eccc911ee352f6ca11203c54a9efb10db0f3",
+      "path": "final_event_k4/cache/evidence_scope/audio/OE243.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "UZIQS-8": {
+      "key": "UZIQS-8",
+      "donor": "ELFEW-7",
+      "pair": "ELFEW-7",
+      "video": "UZIQS",
+      "release": "vid4836",
+      "turn": 8,
+      "stratum": "probability",
+      "samples": 477031,
+      "wav_sha": "421a22d0020cd15dec6b7052aad885530c71a02279e9b6b70cc56a9f1d9e1d55",
+      "path": "final_event_k4/cache/evidence_scope/audio/UZIQS.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "ELFEW-7": {
+      "key": "ELFEW-7",
+      "donor": "UZIQS-8",
+      "pair": "ELFEW-7",
+      "video": "ELFEW",
+      "release": "vid2046",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 479260,
+      "wav_sha": "4a56fd561d891e8e097c90cce92169f647f45403f8405b38556f1ddcc018a6bd",
+      "path": "final_event_k4/cache/evidence_scope/audio/ELFEW.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "4UYGY-8": {
+      "key": "4UYGY-8",
+      "donor": "08QQS-4",
+      "pair": "08QQS-4",
+      "video": "4UYGY",
+      "release": "vid2306",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 480003,
+      "wav_sha": "361c580f1af8248001cae93b15dceebdc53435b7d1b36e25d77e2d3713ac6671",
+      "path": "final_event_k4/cache/evidence_scope/audio/4UYGY.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "08QQS-4": {
+      "key": "08QQS-4",
+      "donor": "4UYGY-8",
+      "pair": "08QQS-4",
+      "video": "08QQS",
+      "release": "vid1841",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 480003,
+      "wav_sha": "b9c5afe9ad83b627fec55444e674dc44c163e87409816ac991fdc8d622904033",
+      "path": "final_event_k4/cache/evidence_scope/audio/08QQS.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "S591U-8": {
+      "key": "S591U-8",
+      "donor": "GPUFH-9",
+      "pair": "GPUFH-9",
+      "video": "S591U",
+      "release": "vid8117",
+      "turn": 8,
+      "stratum": "implicit_next",
+      "samples": 480003,
+      "wav_sha": "dbb8e995d439a83bcfcee49b5d0aa8de3e5bf6d68d4decf810d2460157f56015",
+      "path": "final_event_k4/cache/evidence_scope/audio/S591U.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "GPUFH-9": {
+      "key": "GPUFH-9",
+      "donor": "S591U-8",
+      "pair": "GPUFH-9",
+      "video": "GPUFH",
+      "release": "vid7130",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 481118,
+      "wav_sha": "add1870941882a04263f79c6e73dcbd92bbd9d4cbe5cf86bf08577733e207ed7",
+      "path": "final_event_k4/cache/evidence_scope/audio/GPUFH.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "S8X4A-2": {
+      "key": "S8X4A-2",
+      "donor": "AMT7R-1",
+      "pair": "AMT7R-1",
+      "video": "S8X4A",
+      "release": "vid598",
+      "turn": 2,
+      "stratum": "qualified_sound",
+      "samples": 481118,
+      "wav_sha": "810be7cab9269d483d940f0d46f4a9c663c5f460c7d4d89e684b82587c437a5b",
+      "path": "final_event_k4/cache/evidence_scope/audio/S8X4A.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "AMT7R-1": {
+      "key": "AMT7R-1",
+      "donor": "S8X4A-2",
+      "pair": "AMT7R-1",
+      "video": "AMT7R",
+      "release": "vid9382",
+      "turn": 1,
+      "stratum": "other_sound",
+      "samples": 481861,
+      "wav_sha": "f6b3e78e8aa817b58163e8fe279c906d8c026fb7ae8e46228259e8b242f9be29",
+      "path": "final_event_k4/cache/evidence_scope/audio/AMT7R.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "Y2LH1-5": {
+      "key": "Y2LH1-5",
+      "donor": "Q2GBA-9",
+      "pair": "Q2GBA-9",
+      "video": "Y2LH1",
+      "release": "vid6764",
+      "turn": 5,
+      "stratum": "probability",
+      "samples": 483328,
+      "wav_sha": "0d83b9e834ec93b647c68e87eeba39cd6733ac14e89e58aefedca9a3ff03285b",
+      "path": "final_event_k4/cache/evidence_scope/audio/Y2LH1.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "Q2GBA-9": {
+      "key": "Q2GBA-9",
+      "donor": "Y2LH1-5",
+      "pair": "Q2GBA-9",
+      "video": "Q2GBA",
+      "release": "vid7466",
+      "turn": 9,
+      "stratum": "implicit_next",
+      "samples": 483347,
+      "wav_sha": "112ba745c8c511a79ecf1e5a6e2a03561386c8e2f6067649705f6b096ff165de",
+      "path": "final_event_k4/cache/evidence_scope/audio/Q2GBA.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "AZFKK-9": {
+      "key": "AZFKK-9",
+      "donor": "USXHZ-6",
+      "pair": "AZFKK-9",
+      "video": "AZFKK",
+      "release": "vid1820",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 484011,
+      "wav_sha": "3ae72c789040a4e5dc6193e2f2ab3863a3777d0b090339c6cd9a8261d52d791f",
+      "path": "final_event_k4/cache/evidence_scope/audio/AZFKK.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "USXHZ-6": {
+      "key": "USXHZ-6",
+      "donor": "AZFKK-9",
+      "pair": "AZFKK-9",
+      "video": "USXHZ",
+      "release": "vid4782",
+      "turn": 6,
+      "stratum": "implicit_next",
+      "samples": 484461,
+      "wav_sha": "e3d75ffa252bf26f07dc2414c683b3ea542c24fa8b0b3237dc2216b60c06c9c2",
+      "path": "final_event_k4/cache/evidence_scope/audio/USXHZ.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "KNN3G-5": {
+      "key": "KNN3G-5",
+      "donor": "GJNI4-8",
+      "pair": "GJNI4-8",
+      "video": "KNN3G",
+      "release": "vid1950",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 484833,
+      "wav_sha": "5cbda8719c4984592c0bb24308a87e3f1c67107c5523ca6219bd830183be40bb",
+      "path": "final_event_k4/cache/evidence_scope/audio/KNN3G.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "GJNI4-8": {
+      "key": "GJNI4-8",
+      "donor": "KNN3G-5",
+      "pair": "GJNI4-8",
+      "video": "GJNI4",
+      "release": "vid711",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 484833,
+      "wav_sha": "9f70f8f2b52d92cd4ede5d709ed778e80f2df967273abc6e9154c0398b9ab955",
+      "path": "final_event_k4/cache/evidence_scope/audio/GJNI4.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "JXS3A-8": {
+      "key": "JXS3A-8",
+      "donor": "N39RU-7",
+      "pair": "JXS3A-8",
+      "video": "JXS3A",
+      "release": "vid2720",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 485576,
+      "wav_sha": "29b7432b8098690bf66e7eef54635756054cb79fdce020d93ea6627cf251af7f",
+      "path": "final_event_k4/cache/evidence_scope/audio/JXS3A.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "N39RU-7": {
+      "key": "N39RU-7",
+      "donor": "JXS3A-8",
+      "pair": "JXS3A-8",
+      "video": "N39RU",
+      "release": "vid6040",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 485947,
+      "wav_sha": "a1ad69962bb073324dd9ac9e428b98afce59d41f86fabe37fdfe3cc1bb52721c",
+      "path": "final_event_k4/cache/evidence_scope/audio/N39RU.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "FJM2Y-1": {
+      "key": "FJM2Y-1",
+      "donor": "0NJ26-7",
+      "pair": "0NJ26-7",
+      "video": "FJM2Y",
+      "release": "vid2034",
+      "turn": 1,
+      "stratum": "implicit_next",
+      "samples": 486319,
+      "wav_sha": "cbd64645f73563ffc8c36aa245f7b94f46292e944285f9d0ac9fb31a044134db",
+      "path": "final_event_k4/cache/evidence_scope/audio/FJM2Y.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "0NJ26-7": {
+      "key": "0NJ26-7",
+      "donor": "FJM2Y-1",
+      "pair": "0NJ26-7",
+      "video": "0NJ26",
+      "release": "vid774",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 486690,
+      "wav_sha": "270db9a83dd6df208aaca44c854fd5d02ab87518ccaff35353f87699d5011ee1",
+      "path": "final_event_k4/cache/evidence_scope/audio/0NJ26.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "S7RXC-6": {
+      "key": "S7RXC-6",
+      "donor": "ORD96-9",
+      "pair": "ORD96-9",
+      "video": "S7RXC",
+      "release": "vid3851",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 486690,
+      "wav_sha": "a7379bb3d8d84b8ccd5c3f6906e68c1f07c2701fd847b871de94d4646bc814fc",
+      "path": "final_event_k4/cache/evidence_scope/audio/S7RXC.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "ORD96-9": {
+      "key": "ORD96-9",
+      "donor": "S7RXC-6",
+      "pair": "ORD96-9",
+      "video": "ORD96",
+      "release": "vid6873",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 486690,
+      "wav_sha": "3cbafe0f612eaf6c40d446b99e3f21b81664417353229cd9b32547e407f909bd",
+      "path": "final_event_k4/cache/evidence_scope/audio/ORD96.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "RS6EK-4": {
+      "key": "RS6EK-4",
+      "donor": "8WQOP-9",
+      "pair": "8WQOP-9",
+      "video": "RS6EK",
+      "release": "vid8004",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 487062,
+      "wav_sha": "1ac8671df2fa3ec1e641704630d2a34c129712f2ccc14b9ada462e63a9bb38de",
+      "path": "final_event_k4/cache/evidence_scope/audio/RS6EK.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "8WQOP-9": {
+      "key": "8WQOP-9",
+      "donor": "RS6EK-4",
+      "pair": "8WQOP-9",
+      "video": "8WQOP",
+      "release": "vid4638",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 487805,
+      "wav_sha": "1dfefdb1b5623958d0cf5e17e1ae0b8309ed5432d8768134267508b43381da87",
+      "path": "final_event_k4/cache/evidence_scope/audio/8WQOP.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "DPCGS-9": {
+      "key": "DPCGS-9",
+      "donor": "FP5MM-5",
+      "pair": "DPCGS-9",
+      "video": "DPCGS",
+      "release": "vid513",
+      "turn": 9,
+      "stratum": "probability",
+      "samples": 487805,
+      "wav_sha": "c4617d6df62096091f4e1adb71b05c0dcc872d3db8f56455623d1af21cf899a8",
+      "path": "final_event_k4/cache/evidence_scope/audio/DPCGS.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "FP5MM-5": {
+      "key": "FP5MM-5",
+      "donor": "DPCGS-9",
+      "pair": "DPCGS-9",
+      "video": "FP5MM",
+      "release": "vid7788",
+      "turn": 5,
+      "stratum": "probability",
+      "samples": 488107,
+      "wav_sha": "0c58ef25204be549faef8c7afc864f3ef401f0f02127b9914c54dcd1483bb2c1",
+      "path": "final_event_k4/cache/evidence_scope/audio/FP5MM.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "0GH5O-8": {
+      "key": "0GH5O-8",
+      "donor": "32MUM-8",
+      "pair": "0GH5O-8",
+      "video": "0GH5O",
+      "release": "vid7483",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 488176,
+      "wav_sha": "e717c52c0ab886ced5f2ca5039dfc41fa0615f29c949951c02fc152a3dec192c",
+      "path": "final_event_k4/cache/evidence_scope/audio/0GH5O.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "32MUM-8": {
+      "key": "32MUM-8",
+      "donor": "0GH5O-8",
+      "pair": "0GH5O-8",
+      "video": "32MUM",
+      "release": "vid7260",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 488548,
+      "wav_sha": "5025a5b5f5025339f09aeef1a1e0d33e6ac5a91fbbc025524f2ee458f514074d",
+      "path": "final_event_k4/cache/evidence_scope/audio/32MUM.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "OJ4IE-8": {
+      "key": "OJ4IE-8",
+      "donor": "974PN-6",
+      "pair": "974PN-6",
+      "video": "OJ4IE",
+      "release": "vid3784",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 488548,
+      "wav_sha": "a8bcf6bf4e09c51fea41aad6d2b64f9a575d4fc2e3e6189874578815878781ee",
+      "path": "final_event_k4/cache/evidence_scope/audio/OJ4IE.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "974PN-6": {
+      "key": "974PN-6",
+      "donor": "OJ4IE-8",
+      "pair": "974PN-6",
+      "video": "974PN",
+      "release": "vid4668",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 488548,
+      "wav_sha": "b28a14ad05a68d908ea756d4f204c2fe1836bbbe5e9ab3d5ce49a2dbb13a606f",
+      "path": "final_event_k4/cache/evidence_scope/audio/974PN.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "O3HAK-8": {
+      "key": "O3HAK-8",
+      "donor": "GA7SB-4",
+      "pair": "GA7SB-4",
+      "video": "O3HAK",
+      "release": "vid6438",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 488548,
+      "wav_sha": "24ed266b2dca867383d8c1f6a909275dc769fe5f730fc11392b969467bf0c118",
+      "path": "final_event_k4/cache/evidence_scope/audio/O3HAK.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "GA7SB-4": {
+      "key": "GA7SB-4",
+      "donor": "O3HAK-8",
+      "pair": "GA7SB-4",
+      "video": "GA7SB",
+      "release": "vid8160",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 488920,
+      "wav_sha": "892dc2a1948f0cda1faa335779472669897c3b0c74ed3d9fc180b67ecd9830a4",
+      "path": "final_event_k4/cache/evidence_scope/audio/GA7SB.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "WT405-7": {
+      "key": "WT405-7",
+      "donor": "C4OY0-4",
+      "pair": "C4OY0-4",
+      "video": "WT405",
+      "release": "vid3695",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 489291,
+      "wav_sha": "21b05ee1a0cbc09557a67efe6212da86b7170a815d6f5088d3bae64988b19679",
+      "path": "final_event_k4/cache/evidence_scope/audio/WT405.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "C4OY0-4": {
+      "key": "C4OY0-4",
+      "donor": "WT405-7",
+      "pair": "C4OY0-4",
+      "video": "C4OY0",
+      "release": "vid887",
+      "turn": 4,
+      "stratum": "other_sound",
+      "samples": 489663,
+      "wav_sha": "e98079fe86787db8cc315f93ab01cd2995c8f4c1021a279968c29e3d289ae3b8",
+      "path": "final_event_k4/cache/evidence_scope/audio/C4OY0.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "D0Q6H-9": {
+      "key": "D0Q6H-9",
+      "donor": "MNJWH-1",
+      "pair": "D0Q6H-9",
+      "video": "D0Q6H",
+      "release": "vid3775",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 489663,
+      "wav_sha": "8a0e26d1fc543d0dbedba5e749482f83925585e6b7c1ff4d7d625ff760648f19",
+      "path": "final_event_k4/cache/evidence_scope/audio/D0Q6H.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "MNJWH-1": {
+      "key": "MNJWH-1",
+      "donor": "D0Q6H-9",
+      "pair": "D0Q6H-9",
+      "video": "MNJWH",
+      "release": "vid6418",
+      "turn": 1,
+      "stratum": "implicit_next",
+      "samples": 490406,
+      "wav_sha": "3877dc2850a3b50100653bc5cdc8b2b7c16e517424f0a7a0e88282f502a509dc",
+      "path": "final_event_k4/cache/evidence_scope/audio/MNJWH.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "V25IB-4": {
+      "key": "V25IB-4",
+      "donor": "NI15V-8",
+      "pair": "NI15V-8",
+      "video": "V25IB",
+      "release": "vid7034",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 490406,
+      "wav_sha": "71dcaa6e8131184be98b811ba2f9df00ca3b444f0e449a84001d819d0d90eca2",
+      "path": "final_event_k4/cache/evidence_scope/audio/V25IB.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "NI15V-8": {
+      "key": "NI15V-8",
+      "donor": "V25IB-4",
+      "pair": "NI15V-8",
+      "video": "NI15V",
+      "release": "vid8517",
+      "turn": 8,
+      "stratum": "probability",
+      "samples": 490406,
+      "wav_sha": "cd38903f37702811a7cb2475c980f6df729ef136d32ff3dc73dc28ef86d74897",
+      "path": "final_event_k4/cache/evidence_scope/audio/NI15V.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "R5IQ5-4": {
+      "key": "R5IQ5-4",
+      "donor": "WSLMS-9",
+      "pair": "R5IQ5-4",
+      "video": "R5IQ5",
+      "release": "vid910",
+      "turn": 4,
+      "stratum": "other_sound",
+      "samples": 490777,
+      "wav_sha": "66e3226b540f0b63b723fcf8372ff7f2e0a6e2331a13ad6b32ebed188b09c976",
+      "path": "final_event_k4/cache/evidence_scope/audio/R5IQ5.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "WSLMS-9": {
+      "key": "WSLMS-9",
+      "donor": "R5IQ5-4",
+      "pair": "R5IQ5-4",
+      "video": "WSLMS",
+      "release": "vid2962",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 490777,
+      "wav_sha": "d31f0b026a0861ba90539604bf9fd623f9247c542cc19410cfb5059054cce809",
+      "path": "final_event_k4/cache/evidence_scope/audio/WSLMS.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "PTPJL-5": {
+      "key": "PTPJL-5",
+      "donor": "GXVX8-5",
+      "pair": "GXVX8-5",
+      "video": "PTPJL",
+      "release": "vid1579",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 491520,
+      "wav_sha": "97cf077f4260780b94c1e005121f9c10688f451fa857a02a2de0587d9174095a",
+      "path": "final_event_k4/cache/evidence_scope/audio/PTPJL.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "GXVX8-5": {
+      "key": "GXVX8-5",
+      "donor": "PTPJL-5",
+      "pair": "GXVX8-5",
+      "video": "GXVX8",
+      "release": "vid3523",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 491892,
+      "wav_sha": "164da5094b9e5567541609bd1e2ad7fd7c1cc3af13f5555f453f917064255e19",
+      "path": "final_event_k4/cache/evidence_scope/audio/GXVX8.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "2C2AI-9": {
+      "key": "2C2AI-9",
+      "donor": "JIR5V-6",
+      "pair": "2C2AI-9",
+      "video": "2C2AI",
+      "release": "vid2036",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 491892,
+      "wav_sha": "2138d5c2723fa46962ad8ceb3d5b9a4ebb1c39b21e1f099fc623f3da5a1b343b",
+      "path": "final_event_k4/cache/evidence_scope/audio/2C2AI.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "JIR5V-6": {
+      "key": "JIR5V-6",
+      "donor": "2C2AI-9",
+      "pair": "2C2AI-9",
+      "video": "JIR5V",
+      "release": "vid5874",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 492263,
+      "wav_sha": "4861fc5ae7f748a47aa318f535dfa1e39ca731ddf56ad7b4315cf1240902f101",
+      "path": "final_event_k4/cache/evidence_scope/audio/JIR5V.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "KKGJ8-7": {
+      "key": "KKGJ8-7",
+      "donor": "892RS-3",
+      "pair": "892RS-3",
+      "video": "KKGJ8",
+      "release": "vid7475",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 492544,
+      "wav_sha": "d30eadce8d9d79979e36f4683778b6fca16ff045316c6166241974980943f931",
+      "path": "final_event_k4/cache/evidence_scope/audio/KKGJ8.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "892RS-3": {
+      "key": "892RS-3",
+      "donor": "KKGJ8-7",
+      "pair": "892RS-3",
+      "video": "892RS",
+      "release": "vid2078",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 492544,
+      "wav_sha": "7321b296497be552dbf477589914b67dcb61b7fbfee784c63cc29cc3777de88c",
+      "path": "final_event_k4/cache/evidence_scope/audio/892RS.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "WX711-8": {
+      "key": "WX711-8",
+      "donor": "PGKB4-1",
+      "pair": "PGKB4-1",
+      "video": "WX711",
+      "release": "vid9787",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 493006,
+      "wav_sha": "e019d1587a210239db5e9e4ef593f2a5a671d11a49d756e1415e2fdb43474582",
+      "path": "final_event_k4/cache/evidence_scope/audio/WX711.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "PGKB4-1": {
+      "key": "PGKB4-1",
+      "donor": "WX711-8",
+      "pair": "PGKB4-1",
+      "video": "PGKB4",
+      "release": "vid2789",
+      "turn": 1,
+      "stratum": "probability",
+      "samples": 493378,
+      "wav_sha": "bf99a805fc37796f618911202fe54a8ae3e80a8272a0fc3fd9c9e8ea89330064",
+      "path": "final_event_k4/cache/evidence_scope/audio/PGKB4.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "L1BNN-3": {
+      "key": "L1BNN-3",
+      "donor": "X8I9J-9",
+      "pair": "L1BNN-3",
+      "video": "L1BNN",
+      "release": "vid1261",
+      "turn": 3,
+      "stratum": "implicit_next",
+      "samples": 493378,
+      "wav_sha": "96f1351b557ce83ad1308f8ea1dbd8e9ecdb661886d1d36660d035ebd28847b9",
+      "path": "final_event_k4/cache/evidence_scope/audio/L1BNN.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "X8I9J-9": {
+      "key": "X8I9J-9",
+      "donor": "L1BNN-3",
+      "pair": "L1BNN-3",
+      "video": "X8I9J",
+      "release": "vid360",
+      "turn": 9,
+      "stratum": "implicit_next",
+      "samples": 494251,
+      "wav_sha": "c7a728a451cfdc186765287f37830b0e9373bf1a1d7dc5f12b6633dffb2d5143",
+      "path": "final_event_k4/cache/evidence_scope/audio/X8I9J.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "9YOI8-3": {
+      "key": "9YOI8-3",
+      "donor": "F0N38-3",
+      "pair": "9YOI8-3",
+      "video": "9YOI8",
+      "release": "vid9123",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 494492,
+      "wav_sha": "ce4ab65ef6193a3819c0809524dab064ff4482a794b24878f956935426620738",
+      "path": "final_event_k4/cache/evidence_scope/audio/9YOI8.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "F0N38-3": {
+      "key": "F0N38-3",
+      "donor": "9YOI8-3",
+      "pair": "9YOI8-3",
+      "video": "F0N38",
+      "release": "vid3165",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 495235,
+      "wav_sha": "2de77a3d677cd1408ea5a640d6031e1f4b5d1cefcbe68e4a206ad01c14a598df",
+      "path": "final_event_k4/cache/evidence_scope/audio/F0N38.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "OOEME-3": {
+      "key": "OOEME-3",
+      "donor": "7EBTI-3",
+      "pair": "7EBTI-3",
+      "video": "OOEME",
+      "release": "vid4222",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 495235,
+      "wav_sha": "4f89906f6567582a76e4da1308174082548efaf96c63ee73d7fe4f704ae88198",
+      "path": "final_event_k4/cache/evidence_scope/audio/OOEME.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "7EBTI-3": {
+      "key": "7EBTI-3",
+      "donor": "OOEME-3",
+      "pair": "7EBTI-3",
+      "video": "7EBTI",
+      "release": "vid1902",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 495235,
+      "wav_sha": "3ab3ec98634660f682223e6b37c9624eeb7946210f7f7a1ad8dbb0c2e89bbd5b",
+      "path": "final_event_k4/cache/evidence_scope/audio/7EBTI.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "V0WK7-8": {
+      "key": "V0WK7-8",
+      "donor": "NB42S-4",
+      "pair": "NB42S-4",
+      "video": "V0WK7",
+      "release": "vid8157",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 495607,
+      "wav_sha": "18f99115d815f24bb3649526133419dbf7308905f2e51fc20eac9fb920ef3f2c",
+      "path": "final_event_k4/cache/evidence_scope/audio/V0WK7.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "NB42S-4": {
+      "key": "NB42S-4",
+      "donor": "V0WK7-8",
+      "pair": "NB42S-4",
+      "video": "NB42S",
+      "release": "vid6677",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 495616,
+      "wav_sha": "23bd96c85b2dadcd44ac13f19f5f6cfbc6f66e5b46d773cc8ca52f2df130b475",
+      "path": "final_event_k4/cache/evidence_scope/audio/NB42S.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "UCOGP-7": {
+      "key": "UCOGP-7",
+      "donor": "S1UFD-5",
+      "pair": "S1UFD-5",
+      "video": "UCOGP",
+      "release": "vid2026",
+      "turn": 7,
+      "stratum": "probability",
+      "samples": 495978,
+      "wav_sha": "5f71dbbd550e86758bbe17008803d77f53f777591ed9caa6f35a2421d0bec2cb",
+      "path": "final_event_k4/cache/evidence_scope/audio/UCOGP.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "S1UFD-5": {
+      "key": "S1UFD-5",
+      "donor": "UCOGP-7",
+      "pair": "S1UFD-5",
+      "video": "S1UFD",
+      "release": "vid2498",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 495978,
+      "wav_sha": "6ee2cefbb44e1ae68e605f019511cb52e72397a664ff88a029578ca50ebf55a3",
+      "path": "final_event_k4/cache/evidence_scope/audio/S1UFD.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "BOXK1-6": {
+      "key": "BOXK1-6",
+      "donor": "03D66-7",
+      "pair": "03D66-7",
+      "video": "BOXK1",
+      "release": "vid7825",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 497464,
+      "wav_sha": "014d80ba4b12dcd3adefa83c691bd2cc8b51a9b36e35fef70bf9c9ef50342195",
+      "path": "final_event_k4/cache/evidence_scope/audio/BOXK1.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "03D66-7": {
+      "key": "03D66-7",
+      "donor": "BOXK1-6",
+      "pair": "03D66-7",
+      "video": "03D66",
+      "release": "vid2190",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 497464,
+      "wav_sha": "110fb70a2d1e1da2fe6dc9ddcf99793547068b8e2389b81afa290766f86883ef",
+      "path": "final_event_k4/cache/evidence_scope/audio/03D66.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "72VBG-5": {
+      "key": "72VBG-5",
+      "donor": "9M5UE-5",
+      "pair": "72VBG-5",
+      "video": "72VBG",
+      "release": "vid1237",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 497836,
+      "wav_sha": "93308ab84d4a7da7eff3e1e177887ade262e2d5273a599c315cb2e3f1116643d",
+      "path": "final_event_k4/cache/evidence_scope/audio/72VBG.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "9M5UE-5": {
+      "key": "9M5UE-5",
+      "donor": "72VBG-5",
+      "pair": "72VBG-5",
+      "video": "9M5UE",
+      "release": "vid5722",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 497836,
+      "wav_sha": "21a72cef3f339e890a6ea12f6df643f85cd6b03a39bfb0c1a6c5d454394da0f7",
+      "path": "final_event_k4/cache/evidence_scope/audio/9M5UE.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "XJFMW-4": {
+      "key": "XJFMW-4",
+      "donor": "9WE7L-3",
+      "pair": "9WE7L-3",
+      "video": "XJFMW",
+      "release": "vid7057",
+      "turn": 4,
+      "stratum": "other_sound",
+      "samples": 498579,
+      "wav_sha": "907d92a2b8362bb0c9ccd97cbd12d702695abdc7aa7d573f49f12f45417d2f70",
+      "path": "final_event_k4/cache/evidence_scope/audio/XJFMW.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "9WE7L-3": {
+      "key": "9WE7L-3",
+      "donor": "XJFMW-4",
+      "pair": "9WE7L-3",
+      "video": "9WE7L",
+      "release": "vid7430",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 498951,
+      "wav_sha": "48e9873e87d94da1a5221a5f42c9e1b477f2bb3232758d69775304c2b10498a4",
+      "path": "final_event_k4/cache/evidence_scope/audio/9WE7L.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "9O889-2": {
+      "key": "9O889-2",
+      "donor": "0IJ8T-9",
+      "pair": "0IJ8T-9",
+      "video": "9O889",
+      "release": "vid1389",
+      "turn": 2,
+      "stratum": "qualified_sound",
+      "samples": 499322,
+      "wav_sha": "50d403dac93e36a161fdbf144bfc88e3d12bb39085738e726533b49dd5dd806b",
+      "path": "final_event_k4/cache/evidence_scope/audio/9O889.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "0IJ8T-9": {
+      "key": "0IJ8T-9",
+      "donor": "9O889-2",
+      "pair": "0IJ8T-9",
+      "video": "0IJ8T",
+      "release": "vid5824",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 499322,
+      "wav_sha": "cbc2f8c49ca850024bd9bd6266e39eddebb5e0829dbf86a8352a1c6e20fdd5cc",
+      "path": "final_event_k4/cache/evidence_scope/audio/0IJ8T.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "YMT5U-9": {
+      "key": "YMT5U-9",
+      "donor": "TKOYQ-4",
+      "pair": "TKOYQ-4",
+      "video": "YMT5U",
+      "release": "vid6097",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 500808,
+      "wav_sha": "6ee3c464aa4b83d111030628feee37bb63530e5159de72048e5ac552e6039a1d",
+      "path": "final_event_k4/cache/evidence_scope/audio/YMT5U.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "TKOYQ-4": {
+      "key": "TKOYQ-4",
+      "donor": "YMT5U-9",
+      "pair": "TKOYQ-4",
+      "video": "TKOYQ",
+      "release": "vid5021",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 501180,
+      "wav_sha": "882852db115032825c65e0f94fbd282ac9d221e7be368f28d21f7f0fb2d44dae",
+      "path": "final_event_k4/cache/evidence_scope/audio/TKOYQ.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "W70PA-4": {
+      "key": "W70PA-4",
+      "donor": "0BH84-5",
+      "pair": "0BH84-5",
+      "video": "W70PA",
+      "release": "vid6787",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 501923,
+      "wav_sha": "ff4bcd7d98cd9b48076f9d7884d1c5b572b040ab46034d7a5d2cfb21f78fabe9",
+      "path": "final_event_k4/cache/evidence_scope/audio/W70PA.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "0BH84-5": {
+      "key": "0BH84-5",
+      "donor": "W70PA-4",
+      "pair": "0BH84-5",
+      "video": "0BH84",
+      "release": "vid7534",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 502784,
+      "wav_sha": "0a2084f676f2b043d70b6577a9e0ac9ffc2c5ce60aab3f8e9f7c2ef88ace77d7",
+      "path": "final_event_k4/cache/evidence_scope/audio/0BH84.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "URWX9-5": {
+      "key": "URWX9-5",
+      "donor": "RFMRB-8",
+      "pair": "RFMRB-8",
+      "video": "URWX9",
+      "release": "vid3242",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 503780,
+      "wav_sha": "3a7417a36f6af5adbe5ad7176d720ffa2c2db4a676a83cbf0afb1d1d0a610cb1",
+      "path": "final_event_k4/cache/evidence_scope/audio/URWX9.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "RFMRB-8": {
+      "key": "RFMRB-8",
+      "donor": "URWX9-5",
+      "pair": "RFMRB-8",
+      "video": "RFMRB",
+      "release": "vid5865",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 504152,
+      "wav_sha": "dafaa4fbe9a0c3e1d606f68224323c63111c87cbea845db8bb351f73f7fce794",
+      "path": "final_event_k4/cache/evidence_scope/audio/RFMRB.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "GYRQH-2": {
+      "key": "GYRQH-2",
+      "donor": "TVBN3-6",
+      "pair": "GYRQH-2",
+      "video": "GYRQH",
+      "release": "vid4253",
+      "turn": 2,
+      "stratum": "qualified_sound",
+      "samples": 504895,
+      "wav_sha": "fff0a8437adb9e1e765d614c56f2c428222d22d84ff4d174be23517d0a4cec6a",
+      "path": "final_event_k4/cache/evidence_scope/audio/GYRQH.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "TVBN3-6": {
+      "key": "TVBN3-6",
+      "donor": "GYRQH-2",
+      "pair": "GYRQH-2",
+      "video": "TVBN3",
+      "release": "vid6274",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 504895,
+      "wav_sha": "7c104aa2882e92497ecb2b797dc5b595f476e107726b610a4d6b4173f2f1801a",
+      "path": "final_event_k4/cache/evidence_scope/audio/TVBN3.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "WHRBU-7": {
+      "key": "WHRBU-7",
+      "donor": "30PG2-1",
+      "pair": "30PG2-1",
+      "video": "WHRBU",
+      "release": "vid3655",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 505638,
+      "wav_sha": "a3bd494344781847224de42dc64eef192bbd331b886addee9101c471e0a3100e",
+      "path": "final_event_k4/cache/evidence_scope/audio/WHRBU.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "30PG2-1": {
+      "key": "30PG2-1",
+      "donor": "WHRBU-7",
+      "pair": "30PG2-1",
+      "video": "30PG2",
+      "release": "vid1399",
+      "turn": 1,
+      "stratum": "qualified_sound",
+      "samples": 506381,
+      "wav_sha": "7a34cf98bd79cf6bcbfa2fb66455a5b1324e53031922884aa69e8d7312eeb3ef",
+      "path": "final_event_k4/cache/evidence_scope/audio/30PG2.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "K8OB6-3": {
+      "key": "K8OB6-3",
+      "donor": "HONL7-9",
+      "pair": "HONL7-9",
+      "video": "K8OB6",
+      "release": "vid9254",
+      "turn": 3,
+      "stratum": "implicit_next",
+      "samples": 507124,
+      "wav_sha": "58f2b71f4246136e19105f87930a6cd3a690a3cc65572a17c21a640aaf7efccb",
+      "path": "final_event_k4/cache/evidence_scope/audio/K8OB6.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "HONL7-9": {
+      "key": "HONL7-9",
+      "donor": "K8OB6-3",
+      "pair": "HONL7-9",
+      "video": "HONL7",
+      "release": "vid2786",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 507124,
+      "wav_sha": "5f27c363bc2a0738c07dfcf0eff9b335568c40acd126dc9516342a75bddb548e",
+      "path": "final_event_k4/cache/evidence_scope/audio/HONL7.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "C46TD-4": {
+      "key": "C46TD-4",
+      "donor": "BZMLV-3",
+      "pair": "BZMLV-3",
+      "video": "C46TD",
+      "release": "vid8184",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 507496,
+      "wav_sha": "656b156c47b577294f4c3c686a880dd6ad2eca285ad6e20442d1e890f33ade7e",
+      "path": "final_event_k4/cache/evidence_scope/audio/C46TD.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "BZMLV-3": {
+      "key": "BZMLV-3",
+      "donor": "C46TD-4",
+      "pair": "BZMLV-3",
+      "video": "BZMLV",
+      "release": "vid7294",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 508239,
+      "wav_sha": "361e29fbe3516bdcd2f2d41674c37e0c2f9b457fdc35cbe69521805d06338573",
+      "path": "final_event_k4/cache/evidence_scope/audio/BZMLV.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "T82IE-2": {
+      "key": "T82IE-2",
+      "donor": "YB7MW-6",
+      "pair": "T82IE-2",
+      "video": "T82IE",
+      "release": "vid5963",
+      "turn": 2,
+      "stratum": "other_sound",
+      "samples": 508239,
+      "wav_sha": "a1670bb955b95964878ec3165b59b25f050ece516825760d155155183bed757d",
+      "path": "final_event_k4/cache/evidence_scope/audio/T82IE.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "YB7MW-6": {
+      "key": "YB7MW-6",
+      "donor": "T82IE-2",
+      "pair": "T82IE-2",
+      "video": "YB7MW",
+      "release": "vid8067",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 508982,
+      "wav_sha": "c94377a8d5d5ea07d08d8fcaf1ee24f8128bfa2dbbb72246aa8923af59cf9ff9",
+      "path": "final_event_k4/cache/evidence_scope/audio/YB7MW.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "AXKNF-9": {
+      "key": "AXKNF-9",
+      "donor": "1WAOU-8",
+      "pair": "1WAOU-8",
+      "video": "AXKNF",
+      "release": "vid2365",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 510096,
+      "wav_sha": "505111ebe4ba2db618ac7695a04399e5b43d81e59be19ee22f6b85434405c672",
+      "path": "final_event_k4/cache/evidence_scope/audio/AXKNF.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "1WAOU-8": {
+      "key": "1WAOU-8",
+      "donor": "AXKNF-9",
+      "pair": "1WAOU-8",
+      "video": "1WAOU",
+      "release": "vid2636",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 510096,
+      "wav_sha": "1cb4b46905dc48985cc11255529f1030a58780d353885f18772d80c14cb67013",
+      "path": "final_event_k4/cache/evidence_scope/audio/1WAOU.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "9SP9P-6": {
+      "key": "9SP9P-6",
+      "donor": "KKP3R-5",
+      "pair": "9SP9P-6",
+      "video": "9SP9P",
+      "release": "vid5678",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 510468,
+      "wav_sha": "6235d50eb6e53546c4cbf107500cc73946b29e908dfcfab155a25f4f8b782bf0",
+      "path": "final_event_k4/cache/evidence_scope/audio/9SP9P.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "KKP3R-5": {
+      "key": "KKP3R-5",
+      "donor": "9SP9P-6",
+      "pair": "9SP9P-6",
+      "video": "KKP3R",
+      "release": "vid5063",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 512325,
+      "wav_sha": "52be3f2000dfcd3c966a45131fe96ec28f06d6d305b7f17af7fec6639fd88a19",
+      "path": "final_event_k4/cache/evidence_scope/audio/KKP3R.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "DKV1Z-9": {
+      "key": "DKV1Z-9",
+      "donor": "OOE32-8",
+      "pair": "DKV1Z-9",
+      "video": "DKV1Z",
+      "release": "vid3888",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 512683,
+      "wav_sha": "a257fe422d06e29ce3ab389a7b437631df32365059111ffbbd02f82042fd1fd5",
+      "path": "final_event_k4/cache/evidence_scope/audio/DKV1Z.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "OOE32-8": {
+      "key": "OOE32-8",
+      "donor": "DKV1Z-9",
+      "pair": "DKV1Z-9",
+      "video": "OOE32",
+      "release": "vid5728",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 515755,
+      "wav_sha": "6e7afe8f72c10f5eec9df3185af384f59f9ee991d500c0d758ae81a299a93c60",
+      "path": "final_event_k4/cache/evidence_scope/audio/OOE32.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "NVGDG-3": {
+      "key": "NVGDG-3",
+      "donor": "LGPWK-4",
+      "pair": "LGPWK-4",
+      "video": "NVGDG",
+      "release": "vid336",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 516040,
+      "wav_sha": "074a70740965453187392a79e3d24a51017a3eb7d41bce503a7c180e5efb2a8e",
+      "path": "final_event_k4/cache/evidence_scope/audio/NVGDG.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "LGPWK-4": {
+      "key": "LGPWK-4",
+      "donor": "NVGDG-3",
+      "pair": "LGPWK-4",
+      "video": "LGPWK",
+      "release": "vid9089",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 517527,
+      "wav_sha": "6092f0626cbf86038b2ae6089eecd8c4def21b3882cfaf0ba30203d1a8befd4d",
+      "path": "final_event_k4/cache/evidence_scope/audio/LGPWK.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "QHM66-4": {
+      "key": "QHM66-4",
+      "donor": "G5IHT-1",
+      "pair": "G5IHT-1",
+      "video": "QHM66",
+      "release": "vid7901",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 517898,
+      "wav_sha": "b656bef3e97b389b611bbb0abb76a2d13e546f804fb48f5e8bcd09a74116f314",
+      "path": "final_event_k4/cache/evidence_scope/audio/QHM66.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "G5IHT-1": {
+      "key": "G5IHT-1",
+      "donor": "QHM66-4",
+      "pair": "G5IHT-1",
+      "video": "G5IHT",
+      "release": "vid7045",
+      "turn": 1,
+      "stratum": "qualified_sound",
+      "samples": 518641,
+      "wav_sha": "861dba2119c2b7fc341aaa5550ad8093fd0bc8da5b8875b81d46cf8231edfd4b",
+      "path": "final_event_k4/cache/evidence_scope/audio/G5IHT.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "G5ZOK-1": {
+      "key": "G5ZOK-1",
+      "donor": "LGJAR-8",
+      "pair": "G5ZOK-1",
+      "video": "G5ZOK",
+      "release": "vid445",
+      "turn": 1,
+      "stratum": "qualified_sound",
+      "samples": 519384,
+      "wav_sha": "480a4f9f2d64ead1e1dc88193f5af68d3a7e1d12181b01a004e111b26866de07",
+      "path": "final_event_k4/cache/evidence_scope/audio/G5ZOK.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "LGJAR-8": {
+      "key": "LGJAR-8",
+      "donor": "G5ZOK-1",
+      "pair": "G5ZOK-1",
+      "video": "LGJAR",
+      "release": "vid9379",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 522356,
+      "wav_sha": "f7d3acfbef65484b9fc084ac06db82c29d1b5cec4870916503353e404f779b55",
+      "path": "final_event_k4/cache/evidence_scope/audio/LGJAR.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "5GP8M-3": {
+      "key": "5GP8M-3",
+      "donor": "ZG8KO-3",
+      "pair": "5GP8M-3",
+      "video": "5GP8M",
+      "release": "vid9081",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 524585,
+      "wav_sha": "7654feb6e391d0f2cdf7eec6773f3179f6cd53a90a5ebe87340576c46e6e658b",
+      "path": "final_event_k4/cache/evidence_scope/audio/5GP8M.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "ZG8KO-3": {
+      "key": "ZG8KO-3",
+      "donor": "5GP8M-3",
+      "pair": "5GP8M-3",
+      "video": "ZG8KO",
+      "release": "vid6601",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 524585,
+      "wav_sha": "9d55f2bc5f2fbdbb710c4cf7f09eb49e128c43460e6d8e37017dab5dcb2da70f",
+      "path": "final_event_k4/cache/evidence_scope/audio/ZG8KO.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "5N7DP-8": {
+      "key": "5N7DP-8",
+      "donor": "4LNPN-4",
+      "pair": "4LNPN-4",
+      "video": "5N7DP",
+      "release": "vid4538",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 528672,
+      "wav_sha": "cab08cc6854db5654b41c063a356aee29b71898ef3ab1c6bce38f359fee8c0b1",
+      "path": "final_event_k4/cache/evidence_scope/audio/5N7DP.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "4LNPN-4": {
+      "key": "4LNPN-4",
+      "donor": "5N7DP-8",
+      "pair": "4LNPN-4",
+      "video": "4LNPN",
+      "release": "vid9208",
+      "turn": 4,
+      "stratum": "probability",
+      "samples": 529415,
+      "wav_sha": "20274345de7650dd5b16407af16023e6f10c504e09d8ab6ef1a14341d8a36117",
+      "path": "final_event_k4/cache/evidence_scope/audio/4LNPN.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "USM36-8": {
+      "key": "USM36-8",
+      "donor": "A9YQJ-5",
+      "pair": "A9YQJ-5",
+      "video": "USM36",
+      "release": "vid7405",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 530530,
+      "wav_sha": "c116699f6192fbce20e5eb89540d9333cde19fb6bb878fdef74e36de9ddac659",
+      "path": "final_event_k4/cache/evidence_scope/audio/USM36.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "A9YQJ-5": {
+      "key": "A9YQJ-5",
+      "donor": "USM36-8",
+      "pair": "A9YQJ-5",
+      "video": "A9YQJ",
+      "release": "vid9260",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 532759,
+      "wav_sha": "abde1567219df877bc2b3a399f9af125fa22693935331c0626434862badf84af",
+      "path": "final_event_k4/cache/evidence_scope/audio/A9YQJ.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "FPJ9D-6": {
+      "key": "FPJ9D-6",
+      "donor": "BZ5N5-6",
+      "pair": "BZ5N5-6",
+      "video": "FPJ9D",
+      "release": "vid9120",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 534988,
+      "wav_sha": "f2ed993dbc2926e6f822c948225fe21896663fb26b1a961445c48d767b1e403f",
+      "path": "final_event_k4/cache/evidence_scope/audio/FPJ9D.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "BZ5N5-6": {
+      "key": "BZ5N5-6",
+      "donor": "FPJ9D-6",
+      "pair": "BZ5N5-6",
+      "video": "BZ5N5",
+      "release": "vid9014",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 537217,
+      "wav_sha": "d4607a95dbadae89d9318af376343142f2a3ebd2ab023e39cc983f044696d395",
+      "path": "final_event_k4/cache/evidence_scope/audio/BZ5N5.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "TS2TD-9": {
+      "key": "TS2TD-9",
+      "donor": "JOHZ0-6",
+      "pair": "JOHZ0-6",
+      "video": "TS2TD",
+      "release": "vid2689",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 540561,
+      "wav_sha": "9a232b81aa81aae8007de31db4936277685746c5dbbd39312efdb8c4e33e9ebb",
+      "path": "final_event_k4/cache/evidence_scope/audio/TS2TD.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "JOHZ0-6": {
+      "key": "JOHZ0-6",
+      "donor": "TS2TD-9",
+      "pair": "JOHZ0-6",
+      "video": "JOHZ0",
+      "release": "vid9661",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 541304,
+      "wav_sha": "026e7703cc83531ae64b11a6b0dfd01e412975722bec819fac94e67f0ef43485",
+      "path": "final_event_k4/cache/evidence_scope/audio/JOHZ0.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "ZAJAJ-8": {
+      "key": "ZAJAJ-8",
+      "donor": "8TDNF-7",
+      "pair": "8TDNF-7",
+      "video": "ZAJAJ",
+      "release": "vid1728",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 542047,
+      "wav_sha": "b97b1b4ecb9c2a682a9dea1bb2d879e42e6306d7b4a371643fab3538b827fbe6",
+      "path": "final_event_k4/cache/evidence_scope/audio/ZAJAJ.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "8TDNF-7": {
+      "key": "8TDNF-7",
+      "donor": "ZAJAJ-8",
+      "pair": "8TDNF-7",
+      "video": "8TDNF",
+      "release": "vid2547",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 545019,
+      "wav_sha": "c4d156ce06e21d0d50335cefbe3e765bad87ce8869daf43edd8d36352527764e",
+      "path": "final_event_k4/cache/evidence_scope/audio/8TDNF.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "0CGMQ-6": {
+      "key": "0CGMQ-6",
+      "donor": "RJN35-9",
+      "pair": "0CGMQ-6",
+      "video": "0CGMQ",
+      "release": "vid633",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 545390,
+      "wav_sha": "510605277aa6d0534804635005f5878ac01351a088fb80747babd7261234e1dc",
+      "path": "final_event_k4/cache/evidence_scope/audio/0CGMQ.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "RJN35-9": {
+      "key": "RJN35-9",
+      "donor": "0CGMQ-6",
+      "pair": "0CGMQ-6",
+      "video": "RJN35",
+      "release": "vid2960",
+      "turn": 9,
+      "stratum": "qualified_sound",
+      "samples": 547991,
+      "wav_sha": "c07204b1be52527afbe0c07db80c4e4b2f8e698e3ec954374dd3733832f38aac",
+      "path": "final_event_k4/cache/evidence_scope/audio/RJN35.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "QVBTC-7": {
+      "key": "QVBTC-7",
+      "donor": "N5PLR-6",
+      "pair": "N5PLR-6",
+      "video": "QVBTC",
+      "release": "vid9255",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 549106,
+      "wav_sha": "b82a8d6d61bbce1ae27ed2143c5a8b8611fb8938768d60a4cc47183e61e5aec4",
+      "path": "final_event_k4/cache/evidence_scope/audio/QVBTC.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "N5PLR-6": {
+      "key": "N5PLR-6",
+      "donor": "QVBTC-7",
+      "pair": "N5PLR-6",
+      "video": "N5PLR",
+      "release": "vid8096",
+      "turn": 6,
+      "stratum": "other_sound",
+      "samples": 551253,
+      "wav_sha": "4acdddb21b43682a8a5ddd0554cf59a7fe1ea8eb11633f0fe2849d523b7d5eb0",
+      "path": "final_event_k4/cache/evidence_scope/audio/N5PLR.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "OA9W5-5": {
+      "key": "OA9W5-5",
+      "donor": "2QXXW-8",
+      "pair": "2QXXW-8",
+      "video": "OA9W5",
+      "release": "vid362",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 552449,
+      "wav_sha": "356736d3c2eaecbd20b7506ccd925fb1533bac0abc41618cc750f0fb03a3e197",
+      "path": "final_event_k4/cache/evidence_scope/audio/OA9W5.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "2QXXW-8": {
+      "key": "2QXXW-8",
+      "donor": "OA9W5-5",
+      "pair": "2QXXW-8",
+      "video": "2QXXW",
+      "release": "vid6492",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 553192,
+      "wav_sha": "b4d39fbbd82f5b1fcb34214032665afbe56489804f2c30c3d2c5871e8ce8c00d",
+      "path": "final_event_k4/cache/evidence_scope/audio/2QXXW.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "PT0L3-8": {
+      "key": "PT0L3-8",
+      "donor": "COPFE-3",
+      "pair": "COPFE-3",
+      "video": "PT0L3",
+      "release": "vid6743",
+      "turn": 8,
+      "stratum": "qualified_sound",
+      "samples": 562852,
+      "wav_sha": "70ae9e679bf77084c5cdc27fd7dbdcfaa276d440bd11f937b46e9b9e818930e9",
+      "path": "final_event_k4/cache/evidence_scope/audio/PT0L3.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "COPFE-3": {
+      "key": "COPFE-3",
+      "donor": "PT0L3-8",
+      "pair": "COPFE-3",
+      "video": "COPFE",
+      "release": "vid5117",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 565081,
+      "wav_sha": "4376fc7f005cfc39c7085401f3bef998723918a227721a4b2549999ed41be631",
+      "path": "final_event_k4/cache/evidence_scope/audio/COPFE.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "491X2-6": {
+      "key": "491X2-6",
+      "donor": "OEIR9-3",
+      "pair": "491X2-6",
+      "video": "491X2",
+      "release": "vid620",
+      "turn": 6,
+      "stratum": "qualified_sound",
+      "samples": 565453,
+      "wav_sha": "193453954f5766b72bdcd084c1aa26953e20af235a1c6bbf23a14efa032c9312",
+      "path": "final_event_k4/cache/evidence_scope/audio/491X2.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "OEIR9-3": {
+      "key": "OEIR9-3",
+      "donor": "491X2-6",
+      "pair": "491X2-6",
+      "video": "OEIR9",
+      "release": "vid9492",
+      "turn": 3,
+      "stratum": "other_sound",
+      "samples": 567310,
+      "wav_sha": "c733a3708074c24f625976ce0c350c8b879f4f633cc75bb087126d166e4adecc",
+      "path": "final_event_k4/cache/evidence_scope/audio/OEIR9.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "4KYZH-2": {
+      "key": "4KYZH-2",
+      "donor": "1X765-2",
+      "pair": "1X765-2",
+      "video": "4KYZH",
+      "release": "vid9563",
+      "turn": 2,
+      "stratum": "qualified_sound",
+      "samples": 586258,
+      "wav_sha": "abcc4a94150848216017585a68fafeb810d102ba327bdd3b6c8bfd8e52b79e55",
+      "path": "final_event_k4/cache/evidence_scope/audio/4KYZH.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "1X765-2": {
+      "key": "1X765-2",
+      "donor": "4KYZH-2",
+      "pair": "1X765-2",
+      "video": "1X765",
+      "release": "vid179",
+      "turn": 2,
+      "stratum": "other_sound",
+      "samples": 589601,
+      "wav_sha": "ed5ee1033bea877a4953d6e1e84ce864d1fe3f2a8ff4e773c081365a1266849e",
+      "path": "final_event_k4/cache/evidence_scope/audio/1X765.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "2HEUO-3": {
+      "key": "2HEUO-3",
+      "donor": "DDUXF-2",
+      "pair": "2HEUO-3",
+      "video": "2HEUO",
+      "release": "vid4612",
+      "turn": 3,
+      "stratum": "qualified_sound",
+      "samples": 594431,
+      "wav_sha": "e8edc93a5a17363092263ab307fb3f8f5d1352fecc5dcff7b31180b7622b7ea0",
+      "path": "final_event_k4/cache/evidence_scope/audio/2HEUO.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "DDUXF-2": {
+      "key": "DDUXF-2",
+      "donor": "2HEUO-3",
+      "pair": "2HEUO-3",
+      "video": "DDUXF",
+      "release": "vid2157",
+      "turn": 2,
+      "stratum": "qualified_sound",
+      "samples": 603719,
+      "wav_sha": "ddd6d0215ddcaca40b059a8dca75e86c47832714bb21d98d44f7c9fc307f79e7",
+      "path": "final_event_k4/cache/evidence_scope/audio/DDUXF.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "PVAJ8-5": {
+      "key": "PVAJ8-5",
+      "donor": "8V9IX-7",
+      "pair": "8V9IX-7",
+      "video": "PVAJ8",
+      "release": "vid5378",
+      "turn": 5,
+      "stratum": "probability",
+      "samples": 604834,
+      "wav_sha": "e5edf192a252af80ef343cc5a9100ccbfb3c1132199ca7f3caa656a07e45aeec",
+      "path": "final_event_k4/cache/evidence_scope/audio/PVAJ8.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "8V9IX-7": {
+      "key": "8V9IX-7",
+      "donor": "PVAJ8-5",
+      "pair": "8V9IX-7",
+      "video": "8V9IX",
+      "release": "vid5258",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 633069,
+      "wav_sha": "6c2c6d3d97cba41ae6e912105d06d67a72b6a68bc9f8ec886443453847fbcbe9",
+      "path": "final_event_k4/cache/evidence_scope/audio/8V9IX.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "D2ORL-5": {
+      "key": "D2ORL-5",
+      "donor": "WMZME-7",
+      "pair": "D2ORL-5",
+      "video": "D2ORL",
+      "release": "vid6909",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 640871,
+      "wav_sha": "93597cb6b8675a9d460b915ea48b4b1ab6526a231db9c5d9a118951fbb1ebfcd",
+      "path": "final_event_k4/cache/evidence_scope/audio/D2ORL.wav",
+      "order": [
+        "donor",
+        "text",
+        "aligned"
+      ]
+    },
+    "WMZME-7": {
+      "key": "WMZME-7",
+      "donor": "D2ORL-5",
+      "pair": "D2ORL-5",
+      "video": "WMZME",
+      "release": "vid3668",
+      "turn": 7,
+      "stratum": "other_sound",
+      "samples": 647187,
+      "wav_sha": "aa28825950fc3ca792ffaad32c2a526526cadeee7bee936bd66eba62de4b52e1",
+      "path": "final_event_k4/cache/evidence_scope/audio/WMZME.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "MVTAL-2": {
+      "key": "MVTAL-2",
+      "donor": "C69Y1-8",
+      "pair": "C69Y1-8",
+      "video": "MVTAL",
+      "release": "vid1539",
+      "turn": 2,
+      "stratum": "other_sound",
+      "samples": 648673,
+      "wav_sha": "d467074cd8a8f9f2c52c554ea9dda4b38defee81ea9f9e4ffeff277aa09e8e9f",
+      "path": "final_event_k4/cache/evidence_scope/audio/MVTAL.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "C69Y1-8": {
+      "key": "C69Y1-8",
+      "donor": "MVTAL-2",
+      "pair": "C69Y1-8",
+      "video": "C69Y1",
+      "release": "vid5241",
+      "turn": 8,
+      "stratum": "other_sound",
+      "samples": 671061,
+      "wav_sha": "d0e2de59e46d9540626b7d528eb4cc4ceb0dfc7f5f44d9fe2ed41327445c3561",
+      "path": "final_event_k4/cache/evidence_scope/audio/C69Y1.wav",
+      "order": [
+        "aligned",
+        "donor",
+        "text"
+      ]
+    },
+    "MZ3I3-6": {
+      "key": "MZ3I3-6",
+      "donor": "642HE-9",
+      "pair": "642HE-9",
+      "video": "MZ3I3",
+      "release": "vid9397",
+      "turn": 6,
+      "stratum": "probability",
+      "samples": 680995,
+      "wav_sha": "731263c58ca8bf215e3759666f25a792c8e55a04d82bfa01791a33b249852063",
+      "path": "final_event_k4/cache/evidence_scope/audio/MZ3I3.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "642HE-9": {
+      "key": "642HE-9",
+      "donor": "MZ3I3-6",
+      "pair": "642HE-9",
+      "video": "642HE",
+      "release": "vid5274",
+      "turn": 9,
+      "stratum": "other_sound",
+      "samples": 682853,
+      "wav_sha": "043a389831493d3c9c2922f80df1d74ad7ba3a0eda92252d7b7079fd4f94ee34",
+      "path": "final_event_k4/cache/evidence_scope/audio/642HE.wav",
+      "order": [
+        "text",
+        "donor",
+        "aligned"
+      ]
+    },
+    "ZCH1J-5": {
+      "key": "ZCH1J-5",
+      "donor": "EW3VV-5",
+      "pair": "EW3VV-5",
+      "video": "ZCH1J",
+      "release": "vid1407",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 713689,
+      "wav_sha": "4c6f1a20de5bc5ee7505ffd3c147faddb1f710bf715c4e9b94c98ddb85c0a7d7",
+      "path": "final_event_k4/cache/evidence_scope/audio/ZCH1J.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "EW3VV-5": {
+      "key": "EW3VV-5",
+      "donor": "ZCH1J-5",
+      "pair": "EW3VV-5",
+      "video": "EW3VV",
+      "release": "vid3179",
+      "turn": 5,
+      "stratum": "qualified_sound",
+      "samples": 727806,
+      "wav_sha": "62120322eeeed86bd5661baa0efb2fb38bd1bb3d8c50df10d5d0cf8936ce4801",
+      "path": "final_event_k4/cache/evidence_scope/audio/EW3VV.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "AWN1C-4": {
+      "key": "AWN1C-4",
+      "donor": "QLWQ4-4",
+      "pair": "AWN1C-4",
+      "video": "AWN1C",
+      "release": "vid8087",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 734494,
+      "wav_sha": "0966de1919c188db5fc2103b89de37cdb2608976b6aae055b131b5a01ede89b1",
+      "path": "final_event_k4/cache/evidence_scope/audio/AWN1C.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "QLWQ4-4": {
+      "key": "QLWQ4-4",
+      "donor": "AWN1C-4",
+      "pair": "AWN1C-4",
+      "video": "QLWQ4",
+      "release": "vid65",
+      "turn": 4,
+      "stratum": "probability",
+      "samples": 735608,
+      "wav_sha": "4574182761820cc4cd22854e2354419d8e0a0b740ab7cca9d3416c2cff937fc7",
+      "path": "final_event_k4/cache/evidence_scope/audio/QLWQ4.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "T5E2T-2": {
+      "key": "T5E2T-2",
+      "donor": "A5CRZ-7",
+      "pair": "A5CRZ-7",
+      "video": "T5E2T",
+      "release": "vid2725",
+      "turn": 2,
+      "stratum": "other_sound",
+      "samples": 778333,
+      "wav_sha": "5077c61c5b0e62652ab0fa76cffd1acef3238c061965b2eb38624f5c04ddcd28",
+      "path": "final_event_k4/cache/evidence_scope/audio/T5E2T.wav",
+      "order": [
+        "text",
+        "aligned",
+        "donor"
+      ]
+    },
+    "A5CRZ-7": {
+      "key": "A5CRZ-7",
+      "donor": "T5E2T-2",
+      "pair": "A5CRZ-7",
+      "video": "A5CRZ",
+      "release": "vid2619",
+      "turn": 7,
+      "stratum": "qualified_sound",
+      "samples": 798379,
+      "wav_sha": "1f8b6816ef56712b7bc65a796c153c90e08415227ed8e09d17f43491fb848856",
+      "path": "final_event_k4/cache/evidence_scope/audio/A5CRZ.wav",
+      "order": [
+        "aligned",
+        "text",
+        "donor"
+      ]
+    },
+    "Y5P4Q-4": {
+      "key": "Y5P4Q-4",
+      "donor": "MTEOU-5",
+      "pair": "MTEOU-5",
+      "video": "Y5P4Q",
+      "release": "vid3197",
+      "turn": 4,
+      "stratum": "qualified_sound",
+      "samples": 825516,
+      "wav_sha": "7e368c2089c63da367c0493a7ed3c1842ecba28fd484ec094d50c98548353a93",
+      "path": "final_event_k4/cache/evidence_scope/audio/Y5P4Q.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    },
+    "MTEOU-5": {
+      "key": "MTEOU-5",
+      "donor": "Y5P4Q-4",
+      "pair": "MTEOU-5",
+      "video": "MTEOU",
+      "release": "vid5213",
+      "turn": 5,
+      "stratum": "other_sound",
+      "samples": 1002359,
+      "wav_sha": "d88444f1c965c4382369d4dcb7aca25bf57d8afd8a0893d91454a3111c132962",
+      "path": "final_event_k4/cache/evidence_scope/audio/MTEOU.wav",
+      "order": [
+        "donor",
+        "aligned",
+        "text"
+      ]
+    }
+  }
+}
