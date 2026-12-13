@@ -1,0 +1,20 @@
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.txt -text
+*.pdf binary
+*.pt binary
+*.npz binary
+paper/ieeenat_fullname.bst -whitespace
+
+# Preserve release hashes with core.autocrlf enabled.
+*.py text eol=lf
+*.md text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+*.sty text eol=lf
+*.bst text eol=lf
+*.html text eol=lf
+*.tsv -text
+*.jsonl -text
+*.gz binary
+*.zip binary

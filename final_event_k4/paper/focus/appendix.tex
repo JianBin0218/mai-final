@@ -1,0 +1,69 @@
+\section{Controls and reproducibility}
+\label{sec:appendix}
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular*}{.96\textwidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Checkpoint & Full & Same & New & Excess repeat & Transplant $-$ sham [95\% interval]\\\midrule
+\tablerows{panel_rows}
+\bottomrule\end{tabular*}
+\caption{\textbf{Checkpoint coverage on ESC-50.} Full, Same and New are complementary-pair accuracies (\%) as in Table~\ref{tab:behavior}. Excess repeat subtracts expected agreement under independent sampling within each prompt, layout and source group (pp). The final column uses the direction of change from Table~\ref{tab:effects}. Stars mark interventions added after inspecting behavioral outcomes.}
+\label{tab:panel}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular*}{.96\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}\toprule
+Set & Reader & Native flips & Linear flips & Native sham (\%) & Native $-$ linear (pp) [95\%]\\\midrule
+\tablerows{counts_rows}
+\bottomrule\end{tabular*}
+\caption{\textbf{Raw changes for Figure~\ref{fig:linked}.} Each native decision contributes once per option layout, so its denominator is twice that of the linear classifier. The interval uses paired source quartets. Counting each layout or seed as an independent recording would inflate the sample size.}
+\label{tab:counts}
+\end{table*}
+
+\paragraph{Which models support an interpretation?}
+We selected the event task on a separate Qwen pilot. MiDashengLM qualified on that pilot with a full-audio gain over text of at least 15 pp on complementary pairs and positive lower 95\% bounds on pair and individual gains. The other checkpoints in Table~\ref{tab:panel} test scope. High repetition alone can reflect format bias when a model fails to discriminate either target.
+
+\paragraph{Analysis chronology.}
+We reused ESC evaluation sources for redirection and specified the UrbanSound8K replication before scoring. We designed the transplant after observing repetition on ESC. FSD50K was independent for the writer study, then reused for intervention and format controls. The readout linkage followed inspection of the component results. No test data entered the ridge fits or projection estimates.
+
+\paragraph{Direction checks.}
+Within each of the six fits, directions estimated independently on alternating training quartets have cosine similarities between 0.976 and 0.995. Each edit uses a donor from the same quartet. A single sign shuffle of the training groups (seed 20261211) defines the sham. We average equally across the three fixed writer seeds. Table~\ref{tab:seeds} reports their variation. Ties affect fewer than 0.5\% of eligible intact and edited native decisions in each model and domain.
+
+\paragraph{Which baseline?}
+Table~\ref{tab:behavior} uses the original behavioral runs. Each intervention includes its own intact baseline scored alongside the edited memories. Native scores can vary slightly across batches, particularly near a logit tie. We always form differences within the same run. Table~\ref{tab:effects} uses all targets and compares transplant against sham. Figure~\ref{fig:linked} uses targets with an exact training stem and compares each reader against its own intact decision.
+
+\paragraph{Linking stored outcomes.}
+The analysis checks the writer checkpoint, question stem, event labels, donor identity and original tensor fingerprints. For Qwen we recovered the float32 arrays and directly regenerated the original and edited hashes for all 1,536 states across the ESC and DESED tests. Direct scoring agrees in sign with Eq.~\ref{eq:linear} on all 1,848 eligible edited and centered scores. The largest absolute discrepancy was below $4\times10^{-7}$. For MiDashengLM, all 924 eligible original fingerprints match the saved linear-readout records. We used archived float32 scores and displacements in Eq.~\ref{eq:linear} for this model. The analytic computation omits per-element rounding of the edited vector. The smallest absolute resulting score exceeds $2.8\times10^{-4}$.
+
+\newpage
+\section{Sensitivity across writer seeds}
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{3.9pt}
+\begin{tabular}{lrrrrr}\toprule
+Reader & Seed & Native & Linear & Gap & Center\\\midrule
+\tablerows{seeds_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{ESC by seed.} Native and Linear are flip rates (\%). Gap is their difference (pp). Center gives linear accuracy on $B$ after fixing the first projection (\%).}
+\label{tab:seeds}
+\end{table}
+
+The smallest ESC gap is 72.0 pp (Table~\ref{tab:seeds}). Each seed uses the same sources. The CPU replay reproduces Table~\ref{tab:counts} with bootstrap seed 20261212. For a per-memory difference $D_i$, the estimate for a resample with quartet multiplicities $m_g$ is
+\begin{equation}
+ \hat{D}^* = \frac{\sum_g m_g \sum_{i \in g} D_i}{\sum_g m_g n_g},
+\end{equation}
+where $n_g$ counts eligible memories across all three seeds. ESC groups with one or two eligible targets contribute 12 or 24 states per model.
+
+\newpage
+\section{A control on adapting the reader}
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{llrr}\toprule
+Model & Side & Same [95\%] & New [95\%]\\\midrule
+\tablerows{adapters_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{Changing one side of the interface.} Changes in complementary-pair accuracy (pp) on ESC relative to the original system scored in the same run. Positive changes favor adaptation.}
+\label{tab:adapters}
+\end{table}
+
+We applied rank-one updates to attention query projections at 25, 50 and 75\% depth. Both arms shared initialization and 384 steps with two matched and two redirected losses each. The reader-only arm preserved the original memory hashes. The re-evaluated baselines (matched, redirected) were (85.9, 3.9) for Qwen and (82.3, 4.0) for MiDashengLM, in percent. We required a positive lower 95\% bound for the redirected gain and a matched lower bound of at least $-5$ pp. Qwen's writer update cleared the first requirement at a matched cost of 12.6 pp. This result concerns the specific layers and rank tested.

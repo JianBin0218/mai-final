@@ -1,0 +1,86 @@
+{
+  "report": "0e23f65c57312e5a726ca6faada5459bbc8ed35c018858506796e7e6546e8cb9",
+  "budget": "ec8ce0f223cea135bbc1aa41ef5838ca8ddaf6891e5bda195ce2b777cd1ffc76",
+  "script": "ae904c9d384ad27a64c50dd93b20847ef6255c29facc30b021ee23b95f584cab",
+  "models": {
+    "qwen": {
+      "comparisons": {
+        "direct": {
+          "n": 186,
+          "gain": 1,
+          "loss": 2,
+          "difference": -0.005376344086021506,
+          "interval": [
+            -0.021505376344086023,
+            0.010752688172043012
+          ]
+        },
+        "deployed": {
+          "n": 186,
+          "gain": 14,
+          "loss": 7,
+          "difference": 0.03763440860215054,
+          "interval": [
+            -0.010752688172043012,
+            0.08602150537634409
+          ]
+        }
+      },
+      "direct_reader_ms": 552.9969435270315,
+      "selected_reader_ms": 558.6993337411093
+    },
+    "dasheng": {
+      "comparisons": {
+        "direct": {
+          "n": 186,
+          "gain": 2,
+          "loss": 0,
+          "difference": 0.010752688172043012,
+          "interval": [
+            0.0,
+            0.026881720430107527
+          ]
+        },
+        "deployed": {
+          "n": 186,
+          "gain": 14,
+          "loss": 2,
+          "difference": 0.06451612903225806,
+          "interval": [
+            0.026881720430107527,
+            0.10752688172043011
+          ]
+        }
+      },
+      "direct_reader_ms": 414.48347146187217,
+      "selected_reader_ms": 402.07983070098226
+    },
+    "voxtral": {
+      "comparisons": {
+        "direct": {
+          "n": 186,
+          "gain": 4,
+          "loss": 4,
+          "difference": 0,
+          "interval": [
+            -0.026881720430107527,
+            0.026881720430107527
+          ]
+        },
+        "deployed": {
+          "n": 186,
+          "gain": 10,
+          "loss": 3,
+          "difference": 0.03763440860215054,
+          "interval": [
+            0.0,
+            0.07526881720430108
+          ]
+        }
+      },
+      "direct_reader_ms": 584.919563137866,
+      "selected_reader_ms": 543.2975858923107
+    }
+  },
+  "note": "10,000 paired recording bootstrap resamples within original sampling strata; intervals describe this selected cohort. Reader calls only, excluding routing, writing, and scheduling. Model results share the same recordings."
+}

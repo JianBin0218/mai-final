@@ -1,0 +1,98 @@
+group,size,turn,role,kind,query,original,tracker,antecedent,tracker_output,original_output,gold,rule
+0,3,1,B,recent1,Did you notice it?,1,1,1,Door,Door,Door,focus
+0,3,3,C,latest,"So, was that completely absent?",1,1,1,Alarm,Alarm,Alarm,focus
+0,3,4,B,anchor1,"Regarding that sound we were discussing just before I mentioned the alarm, is that sound audible at all in the clip?",0,1,1,Door,Alarm,Door,relative
+0,3,5,A,first,Do you hear that first kind of sound at all in the clip?,1,1,1,Squeak,Squeak,Squeak,ordinal
+0,3,6,B,after1,Is there any sign of the second sound we were discussing present in the clip?,1,1,1,Door,Door,Door,ordinal
+0,3,7,C,third,Can you detect that third distinct sound anywhere within the recording?,0,1,1,Alarm,Door,Alarm,ordinal
+1,3,1,B,recent1,Did you hear it?,0,1,1,Thump_and_thud,,Thump_and_thud,focus
+1,3,3,C,latest,Was it completely gone?,0,0,1,Rattle_(instrument),Rattle_(instrument),Rattle,focus
+1,3,4,A,first,Can you detect the presence of that initial sound we were discussing?,1,1,1,Tap,Tap,Tap,ordinal
+1,3,5,B,anchor1,"Before I mentioned ""rattle,"" was that earlier sound completely absent from the clip?",0,1,1,Thump_and_thud,Rattle_(instrument),Thump_and_thud,relative
+1,3,6,C,third,Is that third candidate noise present at all in the audio?,0,0,1,Rattle_(instrument),Rattle_(instrument),Rattle,ordinal
+1,3,7,A,after1,Do you hear that first thing we mentioned anywhere in the recording?,1,1,1,Tap,Tap,Tap,ordinal
+2,3,1,B,recent1,Was it there?,1,1,1,Fire,Fire,Fire,focus
+2,3,3,C,latest,Was there absolutely no sound of that?,1,1,1,Hiss,Hiss,Hiss,focus
+2,3,4,B,anchor1,"Regarding that sound we were discussing right before we got to the hiss, was that sound audible at all within the clip?",0,1,1,Fire,Hiss,Fire,relative
+2,3,5,A,first,Is the initial noise we discussed present in the clip?,1,1,1,Explosion,Explosion,Explosion,ordinal
+3,3,1,B,recent1,Was it present?,1,1,1,Squeak,Squeak,Squeak,focus
+3,3,3,C,latest,Did you not hear that one at all?,1,1,1,Slam,Slam,Slam,focus
+3,3,4,A,first,And the first one – did you notice that?,1,1,1,Wood,Wood,Wood,ordinal
+3,3,5,B,anchor1,"Regarding that sound we were discussing right before I mentioned ""slam,"" was that particular sound completely absent from the recording?",0,1,1,Squeak,Slam,Squeak,relative
+3,3,6,B,after1,"The second one, was that present?",1,1,1,Squeak,Squeak,Squeak,ordinal
+3,3,7,C,third,Can you detect the presence of that third noise we were looking for?,0,1,1,Slam,Squeak,Slam,ordinal
+4,3,1,B,recent1,Did you hear that?,1,1,1,Alarm,Alarm,Alarm,focus
+4,3,3,C,latest,Was that completely gone?,1,1,1,Train,Train,Train,focus
+4,3,4,B,anchor1,"Regarding that earlier sound we discussed just before I mentioned the train, do you hear any trace of it anywhere in the clip?",0,1,1,Alarm,Train,Alarm,relative
+4,3,5,A,first,Are you hearing anything that resembles the initial sound we brought up?,1,1,1,Hiss,Hiss,Hiss,ordinal
+4,3,6,C,third,Is there any trace of the third potential noise present in the clip?,0,1,1,Train,,Train,ordinal
+4,3,7,A,after1,Do you hear anything that might be related to the first sound we discussed?,1,1,1,Hiss,Hiss,Hiss,ordinal
+5,3,1,B,recent1,Was it present?,1,1,1,Door,Door,Door,focus
+5,3,3,C,latest,Did you not hear that?,1,1,1,Alarm,Alarm,Alarm,focus
+5,3,4,A,first,Is the initial noise we were looking for present at all?,1,1,1,Bell,Bell,Bell,ordinal
+5,3,5,B,anchor1,"Considering the sound we were discussing right before I mentioned the alarm, was that sound completely absent from the recording?",0,1,1,Door,Alarm,Door,relative
+5,3,6,C,third,Do you hear that third thing we discussed anywhere in the audio?,1,1,1,Alarm,Alarm,Alarm,ordinal
+5,3,7,B,after1,Can you detect that second sound we were checking for in the clip?,1,1,1,Door,Door,Door,ordinal
+6,3,1,B,recent1,Was it audible?,1,1,1,Alarm,Alarm,Alarm,focus
+6,3,3,C,latest,Was it completely absent?,1,1,1,Engine,Engine,Engine,focus
+6,3,4,B,anchor1,"Regarding that sound we discussed just before I mentioned the engine, was that audible at all in the clip?",0,1,1,Alarm,Engine,Alarm,relative
+6,3,5,A,first,Do you hear that first sound we were discussing at all in the clip?,1,1,1,Hiss,Hiss,Hiss,ordinal
+6,3,6,B,after1,Is that second type of noise present in the audio clip?,1,1,1,Alarm,Alarm,Alarm,ordinal
+6,3,7,C,third,Can you detect that third distinct sound we mentioned?,0,1,1,Engine,Alarm,Engine,ordinal
+7,4,1,B,recent1,Did you hear it?,1,1,1,Bird,Bird,Bird,focus
+7,4,4,D,latest,Was it completely gone?,1,1,1,Glass,Glass,Glass,focus
+7,4,5,A,first,Is that initial sound present in the audio?,1,1,1,Speech,Speech,Speech,ordinal
+7,4,7,C,third,Can you detect that third sound we mentioned earlier in our discussion?,1,1,1,Water,Water,Water,ordinal
+7,4,8,B,after1,"Does that other thing we talked about, the one after the first sound, make an appearance?",0,1,1,Bird,Speech,Bird,relative
+8,4,1,B,recent1,Was that still present?,0,1,1,Chink_and_clink,,Chink_and_clink,focus
+8,4,4,D,latest,Was that entirely gone?,1,1,1,Speech,Speech,Speech,focus
+8,4,6,A,first,Was there any of that initial sound?,1,1,1,Hammer,Hammer,Hammer,ordinal
+8,4,7,C,third,Can you detect the third sound we were discussing anywhere within the audio?,0,1,1,Shatter,,Shatter,ordinal
+8,4,8,B,after1,Is that second kind of noise present in the recording?,0,1,1,Chink_and_clink,Speech,Chink_and_clink,ordinal
+8,4,9,D,fourth,Are you hearing that fourth sound at all within the audio?,1,1,1,Speech,Speech,Speech,ordinal
+9,4,1,B,recent1,Was that still there?,1,1,1,Explosion,Explosion,Explosion,focus
+9,4,4,D,latest,Was that completely gone?,1,1,1,Bird,Bird,Bird,focus
+9,4,5,A,first,"As for the initial sound I brought up, is there any sign of it being present?",1,1,1,Thunder,Thunder,Thunder,ordinal
+9,4,7,A,after1,Does it sound like you can hear that first thing we discussed at all?,1,1,1,Thunder,Thunder,Thunder,ordinal
+9,4,8,D,fourth,Is there any indication of that fourth sound making an appearance in the clip?,0,1,1,Bird,Thunder,Bird,ordinal
+9,4,9,C,third,Are you picking up on any trace of the third candidate noise?,0,1,1,Insect,,Insect,ordinal
+10,4,1,B,recent1,Was that still there?,1,1,1,Crack,Crack,Crack,focus
+10,4,4,D,latest,Was it completely gone?,1,1,1,Wood,Wood,Wood,focus
+10,4,5,B,anchor1,"Regarding that sound we were discussing just before we got to talk about crackle, do you hear it anywhere in the clip?",0,1,1,Crack,Crackle,Crack,relative
+10,4,6,A,first,Can you detect that specific noise we first brought up?,1,1,1,Fire,Fire,Fire,ordinal
+10,4,8,B,after1,Are you hearing the sound we brought up after the first one?,0,1,1,Crack,Fire,Crack,relative
+11,4,1,B,recent1,Did you hear that?,1,1,1,Bell,Bell,Bell,focus
+11,4,4,D,latest,Was that completely missing?,1,1,1,Bird,Bird,Bird,focus
+11,4,5,A,first,Did you hear the initial sound?,1,1,1,Wind,Wind,Wind,ordinal
+11,4,7,C,third,Is there any sign of that third sound we mentioned earlier?,1,1,1,Traffic_noise_and_roadway_noise,Traffic_noise_and_roadway_noise,Traffic_noise_and_roadway_noise,ordinal
+11,4,8,B,after1,Can you detect that noise we talked about after the first one?,0,1,1,Bell,Wind,Bell,relative
+12,4,1,B,recent1,Was it audible?,0,0,1,Rattle_(instrument),Rattle_(instrument),Rattle,focus
+12,4,4,D,latest,Was it completely absent?,1,1,1,Door,Door,Door,focus
+12,4,5,A,first,Do you hear that first sound we were discussing at all in the clip?,1,1,1,Keys_jangling,Keys_jangling,Keys_jangling,ordinal
+12,4,6,B,after1,Is that second type of noise audible anywhere?,0,0,1,Rattle_(instrument),Rattle_(instrument),Rattle,ordinal
+12,4,7,D,fourth,Does the clip contain any of that fourth kind of noise we identified?,0,1,1,Door,Rattle_(instrument),Door,ordinal
+12,4,8,C,third,Can you detect the presence of that third distinct sound?,0,1,1,Tap,Rattle_(instrument),Tap,ordinal
+13,4,1,B,recent1,Was it audible?,1,1,1,Car,Car,Car,focus
+13,4,4,D,latest,Was it completely absent?,1,1,1,Glass,Glass,Glass,focus
+13,4,5,A,first,Do you hear anything resembling the initial audio characteristic we brought up?,0,1,1,Thump_and_thud,,Thump_and_thud,ordinal
+13,4,6,B,anchor1,"Regarding that sound we discussed right before I mentioned the explosion, was it completely absent from the clip, or can you find even a trace of it?",0,1,1,Car,Explosion,Car,relative
+13,4,8,A,after1,Does that sound like the first thing we discussed at the start?,0,1,1,Thump_and_thud,,Thump_and_thud,ordinal
+13,4,9,C,fourth,Could that be the sound we mentioned third?,0,1,1,Explosion,,Explosion,ordinal
+14,4,1,B,recent1,Was it there?,1,1,1,Music,Music,Music,focus
+14,4,4,D,latest,Was that completely gone?,1,1,1,Microwave_oven,Microwave_oven,Microwave_oven,focus
+14,4,5,B,anchor1,"Regarding the sound just before I mentioned the alarm, was that sound audible at all in the clip?",0,1,1,Music,Alarm,Music,relative
+14,4,6,A,first,Are you picking up on the sound we first brought up in our discussion?,1,1,1,Bell,Bell,Bell,ordinal
+14,4,7,C,third,Does that sound like the third thing we discussed at the beginning of our analysis?,0,0,0,Bell,Bell,Alarm,ordinal
+14,4,8,B,after1,Can you detect that specific thing we started examining after the initial sound?,0,1,1,Music,Bell,Music,relative
+14,4,9,D,fourth,Do you hear anything resembling the fourth candidate noise in the clip?,0,1,1,Microwave_oven,,Microwave_oven,ordinal
+15,4,1,B,recent1,Was it present?,1,1,1,Water,Water,Water,focus
+15,4,4,D,latest,Was that entirely gone?,1,1,1,Bird,Bird,Bird,focus
+15,4,6,B,anchor1,Regarding that sound we discussed right before I mentioned the wind – was it completely absent from the recording after that point?,0,1,1,Water,Wind,Water,relative
+15,4,7,B,after1,"Regarding the sound we talked about just after the first one, is it present in the audio?",0,1,1,Water,Car,Water,relative
+16,4,1,B,recent1,Was it audible?,1,1,1,Door,Door,Door,focus
+16,4,4,D,latest,Was it completely absent?,1,1,1,Percussion,Percussion,Percussion,focus
+16,4,5,B,anchor1,"Regarding that sound we were discussing just before I mentioned ""rattle,"" was that sound audible at any point in the clip?",0,1,1,Door,Rattle_(instrument),Door,relative
+16,4,6,A,first,Does it sound like we can hear that first particular noise at all?,1,1,1,Alarm,Alarm,Alarm,ordinal
+16,4,7,C,third,Is there any sign of that third candidate noise present?,0,0,1,Rattle_(instrument),Alarm,Rattle,ordinal
+16,4,8,B,after1,Are we picking up on that second thing we discussed anywhere in the audio?,1,1,1,Door,Door,Door,ordinal
+16,4,9,D,fourth,Can you detect that fourth potential sound in the recording?,0,1,1,Percussion,Door,Percussion,ordinal

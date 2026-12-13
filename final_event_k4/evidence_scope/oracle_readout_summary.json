@@ -1,0 +1,305 @@
+{
+  "stages": {
+    "repeats": 25,
+    "rank1_covered": 17,
+    "rank2_covered": 20,
+    "selected": 10
+  },
+  "by_method": {
+    "opening/all": {
+      "n": 25,
+      "nonanswer": 8,
+      "fully": 8,
+      "binary_n": 18,
+      "literal_correct": 7,
+      "literal_missing": 7,
+      "literal_opposite": 4,
+      "incorrect": 7,
+      "partial": 1,
+      "ungradable": 1
+    },
+    "opening/conflict": {
+      "n": 1,
+      "nonanswer": 1
+    },
+    "opening/rank2_hit": {
+      "n": 20,
+      "nonanswer": 8,
+      "fully": 7,
+      "binary_n": 16,
+      "literal_correct": 6,
+      "literal_missing": 7,
+      "literal_opposite": 3,
+      "incorrect": 5
+    },
+    "rank1/all": {
+      "n": 25,
+      "incorrect": 5,
+      "fully": 11,
+      "binary_n": 18,
+      "literal_correct": 10,
+      "literal_missing": 6,
+      "literal_opposite": 2,
+      "nonanswer": 4,
+      "partial": 3,
+      "ungradable": 2
+    },
+    "rank1/conflict": {
+      "n": 1,
+      "incorrect": 1
+    },
+    "rank1/rank2_hit": {
+      "n": 20,
+      "incorrect": 5,
+      "fully": 9,
+      "binary_n": 16,
+      "literal_correct": 8,
+      "literal_missing": 6,
+      "literal_opposite": 2,
+      "nonanswer": 4,
+      "partial": 1,
+      "ungradable": 1
+    },
+    "rank2/all": {
+      "n": 25,
+      "nonanswer": 6,
+      "fully": 12,
+      "binary_n": 18,
+      "literal_correct": 10,
+      "literal_missing": 7,
+      "literal_opposite": 1,
+      "ungradable": 2,
+      "partial": 3,
+      "incorrect": 2
+    },
+    "rank2/conflict": {
+      "n": 1,
+      "nonanswer": 1
+    },
+    "rank2/rank2_hit": {
+      "n": 20,
+      "nonanswer": 6,
+      "fully": 10,
+      "binary_n": 16,
+      "literal_correct": 8,
+      "literal_missing": 7,
+      "literal_opposite": 1,
+      "ungradable": 1,
+      "partial": 1,
+      "incorrect": 2
+    },
+    "oracle/all": {
+      "n": 25,
+      "incorrect": 7,
+      "fully": 9,
+      "binary_n": 18,
+      "literal_correct": 8,
+      "literal_missing": 6,
+      "literal_opposite": 4,
+      "ungradable": 3,
+      "nonanswer": 4,
+      "partial": 2
+    },
+    "oracle/conflict": {
+      "n": 1,
+      "incorrect": 1
+    },
+    "oracle/rank2_hit": {
+      "n": 20,
+      "incorrect": 4,
+      "fully": 9,
+      "binary_n": 16,
+      "literal_correct": 8,
+      "literal_missing": 6,
+      "literal_opposite": 2,
+      "ungradable": 2,
+      "nonanswer": 4,
+      "partial": 1
+    },
+    "oracle_verbatim/all": {
+      "n": 25,
+      "incorrect": 1,
+      "partial": 15,
+      "binary_n": 18,
+      "literal_correct": 6,
+      "literal_missing": 10,
+      "literal_opposite": 2,
+      "fully": 8,
+      "ungradable": 1
+    },
+    "oracle_verbatim/conflict": {
+      "n": 1,
+      "incorrect": 1
+    },
+    "oracle_verbatim/rank2_hit": {
+      "n": 20,
+      "incorrect": 1,
+      "partial": 11,
+      "binary_n": 16,
+      "literal_correct": 6,
+      "literal_missing": 8,
+      "literal_opposite": 2,
+      "fully": 8
+    },
+    "opening/consistent": {
+      "n": 23,
+      "fully": 8,
+      "binary_n": 18,
+      "literal_correct": 7,
+      "literal_missing": 7,
+      "literal_opposite": 4,
+      "incorrect": 7,
+      "nonanswer": 7,
+      "partial": 1
+    },
+    "rank1/consistent": {
+      "n": 23,
+      "fully": 11,
+      "binary_n": 18,
+      "literal_correct": 10,
+      "literal_missing": 6,
+      "literal_opposite": 2,
+      "incorrect": 4,
+      "nonanswer": 4,
+      "partial": 3,
+      "ungradable": 1
+    },
+    "rank2/consistent": {
+      "n": 23,
+      "fully": 12,
+      "binary_n": 18,
+      "literal_correct": 10,
+      "literal_missing": 7,
+      "literal_opposite": 1,
+      "ungradable": 1,
+      "nonanswer": 5,
+      "partial": 3,
+      "incorrect": 2
+    },
+    "oracle/consistent": {
+      "n": 23,
+      "fully": 9,
+      "binary_n": 18,
+      "literal_correct": 8,
+      "literal_missing": 6,
+      "literal_opposite": 4,
+      "ungradable": 2,
+      "nonanswer": 4,
+      "partial": 2,
+      "incorrect": 6
+    },
+    "oracle_verbatim/consistent": {
+      "n": 23,
+      "partial": 15,
+      "binary_n": 18,
+      "literal_correct": 6,
+      "literal_missing": 10,
+      "literal_opposite": 2,
+      "fully": 8
+    },
+    "opening/rank2_miss": {
+      "n": 5,
+      "partial": 1,
+      "incorrect": 2,
+      "binary_n": 2,
+      "literal_correct": 1,
+      "literal_missing": 0,
+      "literal_opposite": 1,
+      "ungradable": 1,
+      "fully": 1
+    },
+    "rank1/rank2_miss": {
+      "n": 5,
+      "partial": 2,
+      "fully": 2,
+      "binary_n": 2,
+      "literal_correct": 2,
+      "literal_missing": 0,
+      "literal_opposite": 0,
+      "ungradable": 1
+    },
+    "rank2/rank2_miss": {
+      "n": 5,
+      "partial": 2,
+      "fully": 2,
+      "binary_n": 2,
+      "literal_correct": 2,
+      "literal_missing": 0,
+      "literal_opposite": 0,
+      "ungradable": 1
+    },
+    "oracle/rank2_miss": {
+      "n": 5,
+      "partial": 1,
+      "incorrect": 3,
+      "binary_n": 2,
+      "literal_correct": 0,
+      "literal_missing": 0,
+      "literal_opposite": 2,
+      "ungradable": 1
+    },
+    "oracle_verbatim/rank2_miss": {
+      "n": 5,
+      "partial": 4,
+      "binary_n": 2,
+      "literal_correct": 0,
+      "literal_missing": 2,
+      "literal_opposite": 0,
+      "ungradable": 1
+    },
+    "opening/indeterminate": {
+      "n": 1,
+      "ungradable": 1
+    },
+    "rank1/indeterminate": {
+      "n": 1,
+      "ungradable": 1
+    },
+    "rank2/indeterminate": {
+      "n": 1,
+      "ungradable": 1
+    },
+    "oracle/indeterminate": {
+      "n": 1,
+      "ungradable": 1
+    },
+    "oracle_verbatim/indeterminate": {
+      "n": 1,
+      "ungradable": 1
+    }
+  },
+  "paired_full": {
+    "opening": {
+      "oracle_only": 4,
+      "other_only": 3,
+      "both": 5,
+      "neither": 13
+    },
+    "rank1": {
+      "oracle_only": 0,
+      "other_only": 2,
+      "both": 9,
+      "neither": 14
+    },
+    "rank2": {
+      "oracle_only": 0,
+      "other_only": 3,
+      "both": 9,
+      "neither": 13
+    },
+    "oracle": {
+      "oracle_only": 0,
+      "other_only": 0,
+      "both": 9,
+      "neither": 16
+    },
+    "oracle_verbatim": {
+      "oracle_only": 3,
+      "other_only": 2,
+      "both": 6,
+      "neither": 14
+    }
+  },
+  "reviewed_unique": 69,
+  "reviewer": "Codex; blinded to method, selected support, route and source key"
+}

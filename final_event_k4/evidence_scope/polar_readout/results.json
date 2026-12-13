@@ -1,0 +1,8519 @@
+{
+  "reviewed_prefixes": 144,
+  "eligible": 21,
+  "distinct_answers": 89,
+  "source_coverage": {
+    "consistent/yes": 11,
+    "consistent/no": 9,
+    "uncertain/uncertain": 1
+  },
+  "inputs": {
+    "sample.json": "07f1c60c2401c256a746d46018bc5cb7df7ca7779e025649eadf0480a1d70ede",
+    "prefix_review.json": "545c845af77c9633a5e25c2905bcbde8fa339dc4e1431428ccafa92d5ad18aad",
+    "predictions.json": "34be8cce8cf314e6f2a4131c0afa6ceb4c3fa7a74b567426159682dd5a3b1428",
+    "source_review.csv": "5d8e4404a0215a461ce8e2fa2ee9d24c2e266aee4dbd2e0a57b01b1b66de8f8e",
+    "meaning_review.csv": "7ae5a24fdd23df11af8eddb48f7755b0f3efeee0c399d8a5d6b8ba8163cae431"
+  },
+  "summaries": [
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 0,
+        "losses": 0,
+        "abstains": 4
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 1,
+        "losses": 1,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": -0.15,
+      "hi": 0.15
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "counts": {
+        "n": 20,
+        "candidate": 12,
+        "free": 15,
+        "wins": 2,
+        "losses": 5,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.15,
+      "lo": -0.4,
+      "hi": 0.1
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.5,
+      "hi": -0.05
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "counts": {
+        "n": 20,
+        "candidate": 1,
+        "free": 15,
+        "wins": 1,
+        "losses": 15,
+        "abstains": 15
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.7,
+      "lo": -0.85,
+      "hi": -0.55
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 2,
+        "losses": 6,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 0
+      },
+      "delta": -0.2,
+      "lo": -0.45,
+      "hi": 0.05
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.5,
+      "hi": -0.05
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 0,
+        "losses": 0,
+        "abstains": 2
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "counts": {
+        "n": 20,
+        "candidate": 14,
+        "free": 15,
+        "wins": 0,
+        "losses": 1,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 5
+      },
+      "delta": -0.05,
+      "lo": -0.15,
+      "hi": 0.0
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "counts": {
+        "n": 20,
+        "candidate": 12,
+        "free": 15,
+        "wins": 1,
+        "losses": 4,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 10,
+        "no/n": 9,
+        "no/hits": 2
+      },
+      "delta": -0.15,
+      "lo": -0.3,
+      "hi": 0.05
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 3,
+        "losses": 7,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 2,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.2,
+      "lo": -0.4,
+      "hi": 0.05
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "counts": {
+        "n": 20,
+        "candidate": 1,
+        "free": 15,
+        "wins": 1,
+        "losses": 15,
+        "abstains": 16
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.7,
+      "lo": -0.85,
+      "hi": -0.5
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 2,
+        "losses": 6,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 0
+      },
+      "delta": -0.2,
+      "lo": -0.45,
+      "hi": 0.05
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.55,
+      "hi": -0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 0,
+        "losses": 0,
+        "abstains": 4
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 1,
+        "losses": 1,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": -0.15,
+      "hi": 0.15
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "counts": {
+        "n": 20,
+        "candidate": 12,
+        "free": 15,
+        "wins": 2,
+        "losses": 5,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.15,
+      "lo": -0.4,
+      "hi": 0.1
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.5,
+      "hi": -0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "counts": {
+        "n": 20,
+        "candidate": 1,
+        "free": 15,
+        "wins": 1,
+        "losses": 15,
+        "abstains": 15
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.7,
+      "lo": -0.85,
+      "hi": -0.55
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 2,
+        "losses": 6,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 0
+      },
+      "delta": -0.2,
+      "lo": -0.45,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.5,
+      "hi": -0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 0,
+        "losses": 0,
+        "abstains": 2
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "counts": {
+        "n": 20,
+        "candidate": 14,
+        "free": 15,
+        "wins": 0,
+        "losses": 1,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 5
+      },
+      "delta": -0.05,
+      "lo": -0.15,
+      "hi": 0.0
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "counts": {
+        "n": 20,
+        "candidate": 12,
+        "free": 15,
+        "wins": 1,
+        "losses": 4,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 10,
+        "no/n": 9,
+        "no/hits": 2
+      },
+      "delta": -0.15,
+      "lo": -0.3,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 3,
+        "losses": 7,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 2,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.2,
+      "lo": -0.4,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "counts": {
+        "n": 20,
+        "candidate": 1,
+        "free": 15,
+        "wins": 1,
+        "losses": 15,
+        "abstains": 16
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.7,
+      "lo": -0.85,
+      "hi": -0.5
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 2,
+        "losses": 6,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 0
+      },
+      "delta": -0.2,
+      "lo": -0.45,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.55,
+      "hi": -0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 0,
+        "losses": 0,
+        "abstains": 4,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 1,
+        "losses": 1,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": -0.15,
+      "hi": 0.15
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "counts": {
+        "n": 20,
+        "candidate": 12,
+        "free": 15,
+        "wins": 2,
+        "losses": 5,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.15,
+      "lo": -0.4,
+      "hi": 0.1
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.5,
+      "hi": -0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "counts": {
+        "n": 20,
+        "candidate": 1,
+        "free": 15,
+        "wins": 1,
+        "losses": 15,
+        "abstains": 15,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.7,
+      "lo": -0.85,
+      "hi": -0.55
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 2,
+        "losses": 6,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 0
+      },
+      "delta": -0.2,
+      "lo": -0.45,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.5,
+      "hi": -0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "counts": {
+        "n": 20,
+        "candidate": 15,
+        "free": 15,
+        "wins": 0,
+        "losses": 0,
+        "abstains": 2,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 6
+      },
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "counts": {
+        "n": 20,
+        "candidate": 14,
+        "free": 15,
+        "wins": 0,
+        "losses": 1,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 9,
+        "no/n": 9,
+        "no/hits": 5
+      },
+      "delta": -0.05,
+      "lo": -0.15,
+      "hi": 0.0
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "counts": {
+        "n": 20,
+        "candidate": 12,
+        "free": 15,
+        "wins": 1,
+        "losses": 4,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 10,
+        "no/n": 9,
+        "no/hits": 2
+      },
+      "delta": -0.15,
+      "lo": -0.3,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 3,
+        "losses": 7,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 2,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.2,
+      "lo": -0.4,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "counts": {
+        "n": 20,
+        "candidate": 1,
+        "free": 15,
+        "wins": 1,
+        "losses": 15,
+        "abstains": 16,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 1
+      },
+      "delta": -0.7,
+      "lo": -0.85,
+      "hi": -0.5
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "counts": {
+        "n": 20,
+        "candidate": 11,
+        "free": 15,
+        "wins": 2,
+        "losses": 6,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 11,
+        "no/n": 9,
+        "no/hits": 0
+      },
+      "delta": -0.2,
+      "lo": -0.45,
+      "hi": 0.05
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "counts": {
+        "n": 20,
+        "candidate": 9,
+        "free": 15,
+        "wins": 3,
+        "losses": 9,
+        "abstains": 0,
+        "ungradable": 1
+      },
+      "by_polarity": {
+        "yes/n": 11,
+        "yes/hits": 0,
+        "no/n": 9,
+        "no/hits": 9
+      },
+      "delta": -0.3,
+      "lo": -0.55,
+      "hi": -0.05
+    }
+  ],
+  "pairs": [
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "yes",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "oracle",
+      "method": "no",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "yes",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "consistent",
+      "support": "rank2",
+      "method": "no",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "yes",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "oracle",
+      "method": "no",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "yes",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_determinate",
+      "support": "rank2",
+      "method": "no",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "restricted",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "corrected",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "masked_free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "yes",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "oracle",
+      "method": "no",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "restricted",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "corrected",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "uncertain",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "masked_free",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "uncertain",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "yes",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "yes",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "yes",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "yes",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "YL612-6",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "SW8VM-5",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "7NXWU-3",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "ISHJ4-5",
+      "target": "yes",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "R025M-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "P4MBS-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "XZ0KV-5",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "UQVO7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "BZ4K7-1",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "CMZOB-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "MQXAJ-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "EGVGL-5",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "ANXB8-8",
+      "target": "no",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "5ZGRN-9",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "A7OCU-8",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "PLXUA-8",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "0Y8H0-9",
+      "target": "yes",
+      "output": "no",
+      "free": "yes"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "X00I8-7",
+      "target": "no",
+      "output": "no",
+      "free": "no"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "OWGPH-8",
+      "target": "no",
+      "output": "no",
+      "free": "uncertain"
+    },
+    {
+      "cohort": "all_eligible",
+      "support": "rank2",
+      "method": "no",
+      "key": "PHH49-2",
+      "target": "yes",
+      "output": "no",
+      "free": "uncertain"
+    }
+  ]
+}

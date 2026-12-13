@@ -1,0 +1,862 @@
+{
+  "0": {
+    "request": "Write seven short questions in natural spoken English between a field recordist and a colleague. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: glass making a sound, a tapping sound, cutlery making noise. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name glass making a sound in question 1, a tapping sound in question 2, cutlery making noise in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (cutlery making noise). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 1 (glass making a sound). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (a tapping sound). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (cutlery making noise). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "glass making a sound",
+      "a tapping sound",
+      "cutlery making noise"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any sounds of glass being made in there at all?\n2.  Any tapping sounds anywhere in the recording?\n3.  And does it pick up any cutlery noise?\n4.  Was there absolutely no clinking or scraping of cutlery?\n5.  Did you catch any of that glass being worked on?\n6.  Any of that tapping sound come through?\n7.  Anything at all like cutlery being used?\n\n\n\n",
+      "1.  Do you hear any sound like glass being worked on in there at all?\n2.  Any tapping noises anywhere in the recording?\n3.  And do you catch any sounds of cutlery being used?\n4.  Was there absolutely no clinking or scraping of utensils?\n5.  Can you hear any of that high-pitched ringing sound?\n6.  Any of that light, rhythmic hitting sound?\n7.  Did you hear any of the metallic clatter?\n\n\n\n",
+      "1.  Do you hear any sounds of glass being made in there at all?\n2.  Any tapping noises anywhere on the recording?\n3.  And do you pick up on any cutlery noise?\n4.  Was there absolutely no sound of cutlery being used?\n5.  Did you catch any of that glass-blowing sound?\n6.  Any of that tapping show up in the clip?\n7.  Is there any of that cutlery noise present?\n\n\n\n"
+    ]
+  },
+  "1": {
+    "request": "Write seven short questions in natural spoken English between a film editor checking a found recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: bird, wind, footsteps. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name bird in question 1, wind in question 2, footsteps in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 2 (wind). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 3 (footsteps). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (bird). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 2 (wind). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "bird",
+      "wind",
+      "footsteps"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any birds in this at all?\n2.  Any wind sound anywhere in the recording?\n3.  Footsteps \u2013 are there any of those present?\n4.  Was there absolutely no breeze at any point?\n5.  Do you catch any of that walking sound?\n6.  Any of those feathered calls anywhere?\n7.  Was it completely still, no movement in the air?\n\n\n\n",
+      "1.  Do you hear any birds in this one at all?\n2.  Any wind sound anywhere in the recording?\n3.  Footsteps \u2013 are there any of those present?\n4.  Was there absolutely no wind at any point?\n5.  Do you pick up any of that walking sound?\n6.  Any of those feathered noises anywhere?\n7.  Was there any of that air movement at all?\n\n\n\n",
+      "1.  Do you hear any birds in this section?\n2.  Is there any wind present at all?\n3.  Are there footsteps anywhere within this recording?\n4.  Was it completely absent from the clip?\n5.  Is it audible anywhere in the clip?\n6.  Do you hear any birds in the recording?\n7.  Is wind present anywhere in the recording?\n\n\n\n"
+    ]
+  },
+  "2": {
+    "request": "Write seven short questions in natural spoken English between a researcher annotating one clip. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: alarm, speech, bell. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name alarm in question 1, speech in question 2, bell in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 1 (alarm). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 3 (bell). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (speech). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 1 (alarm). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "alarm",
+      "speech",
+      "bell"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Did you hear any sort of warning sound at all?\n2.  Was there any talking in the recording?\n3.  Did you detect the sound of a ringing instrument?\n4.  Was that warning sound completely absent?\n5.  Did you hear that ringing at any point?\n6.  Was there any conversation captured?\n7.  Was the warning sound present at all?\n\n\n\n",
+      "1.  Did you hear any sort of warning sound?\n2.  Was there any talking at all in there?\n3.  Could you detect a ringing sound?\n4.  Was there absolutely no kind of alert?\n5.  Did you notice any kind of chime?\n6.  Was there any conversation happening?\n7.  Did you hear anything that might have been an alarm?\n\n\n\n",
+      "1.  Did you hear any kind of alert sound at all?\n2.  Was there any talking in the recording?\n3.  Could you detect the sound of a chime?\n4.  Was that warning noise completely missing?\n5.  Did you catch any of the ringing?\n6.  Was there any conversation going on?\n7.  Did you hear that initial signal at any point?\n\n\n\n"
+    ]
+  },
+  "3": {
+    "request": "Write seven short questions in natural spoken English between two friends replaying a phone recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: squeak, slam, wood making a sound. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name squeak in question 1, slam in question 2, wood making a sound in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (wood making a sound). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 2 (slam). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (squeak). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (wood making a sound). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "squeak",
+      "slam",
+      "wood making a sound"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Did you hear any kind of high-pitched noise? Like a little *squeak*?\n2.  Was there a loud, sharp noise at any point? A *slam*, maybe?\n3.  Did you notice any sounds of something hitting something else, like *wood*?\n4.  Was there absolutely no sound of anything like wood being stressed?\n5.  Did you catch any of those impactful noises?\n6.  Did you hear any of that little high-pitched noise?\n7.  Did you hear anything like something hitting wood?\n\n\n\n",
+      "1.  Did you hear any kind of little scratching noise?\n2.  Was there a loud, sharp noise like something being shut quickly?\n3.  Did you notice any sounds like something shifting or creaking?\n4.  Was there absolutely no sound of anything like a panel giving way?\n5.  Did you catch any sounds of something forcefully closing?\n6.  Was there any kind of high-pitched, thin sound?\n7.  Did you hear any sound of something solid bending or flexing?\n\n\n\n",
+      "1.  Did you hear any sort of little scratching sound?\n2.  Was there a loud, sharp noise like something being shut quickly?\n3.  Did you notice anything like a creaking or popping sound?\n4.  Was there absolutely no sound of something shifting or groaning?\n5.  Did you catch any sound of a heavy object being forcefully closed?\n6.  Did you hear any kind of high-pitched, thin sound?\n7.  Was there any sound of something solid bending or cracking?\n\n\n\n"
+    ]
+  },
+  "4": {
+    "request": "Write seven short questions in natural spoken English between a producer checking a sound library entry. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: a whooshing sound, rattle, a thud. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name a whooshing sound in question 1, rattle in question 2, a thud in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (a thud). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 1 (a whooshing sound). Ask if it was entirely absent from the clip.\nQuestion 6 returns to topic 2 (rattle). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (a thud). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "a whooshing sound",
+      "rattle",
+      "a thud"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Does it have that kind of air rushing sound, like a spaceship taking off?\n2.  Do you hear any kind of shaking or rattling in there?\n3.  Is there a solid impact sound anywhere in the recording?\n4.  Was that impact sound audible at all?\n5.  Is there absolutely no sign of that air rushing sound?\n6.  Do you hear any of that shaking?\n7.  Is there any solid impact sound present?\n\n\n\n",
+      "1.  Hey, does this have that kind of wind rush sound, like a spaceship taking off?\n2.  And is there any kind of dry, quick shaking noise in here?\n3.  I'm just checking, is there a solid impact sound anywhere?\n4.  Was that impact sound audible at all?\n5.  Is there absolutely no sign of that wind rush?\n6.  Do you hear any of that shaking noise in this one?\n7.  And is there any impact sound present?\n\n\n\n",
+      "1.  Does it have that kind of air rushing sound, like a spaceship taking off?\n2.  Is there any kind of shaking or rattling in it?\n3.  Can you hear a solid impact, a kind of heavy hit?\n4.  Is there a noticeable impact anywhere in the clip?\n5.  Is that air rushing sound completely missing?\n6.  Is there any shaking or rattling present?\n7.  Do you hear that solid impact anywhere?\n\n\n\n"
+    ]
+  },
+  "5": {
+    "request": "Write seven short questions in natural spoken English between a field recordist and a colleague. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: door, a woman speaking, engine. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name door in question 1, a woman speaking in question 2, engine in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 2 (a woman speaking). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 3 (engine). Ask if it was entirely absent from the clip.\nQuestion 6 returns to topic 1 (door). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 2 (a woman speaking). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "door",
+      "a woman speaking",
+      "engine"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any sound of a door opening or closing at all?\n2.  Is there any female voice present in the recording?\n3.  Can you detect the sound of an engine running anywhere?\n4.  Was there any speaking in the clip?\n5.  Is there absolutely no engine noise?\n6.  Did you pick up on any sounds of a door?\n7.  Is there any woman talking?\n\n\n\n",
+      "1.  Do you hear any sounds of a door opening or closing in there?\n2.  Is there any talking in the recording?\n3.  Can you pick out the sound of an engine at all?\n4.  Was there any female voice captured?\n5.  Is there absolutely no motor noise?\n6.  Did you catch anything that sounded like a door?\n7.  Is there any indication of someone speaking?\n\n\n\n",
+      "1.  Do you hear any sound of a door opening or closing in there?\n2.  Any voices of a woman speaking at all?\n3.  Is there any engine noise anywhere on the recording?\n4.  Was there any female voice audible in the clip?\n5.  Is there absolutely no engine sound present?\n6.  Do you pick up the sound of a door at any point?\n7.  Is there any indication of a woman speaking?\n\n\n\n"
+    ]
+  },
+  "6": {
+    "request": "Write seven short questions in natural spoken English between a film editor checking a found recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: music, a man speaking, applause. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name music in question 1, a man speaking in question 2, applause in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 1 (music). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 3 (applause). Ask if it was entirely absent from the clip.\nQuestion 6 returns to topic 2 (a man speaking). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 1 (music). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "music",
+      "a man speaking",
+      "applause"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Any kind of tune at all in there?\n2.  Did you catch anyone actually talking?\n3.  Was there any clapping?\n4.  Anything musical at all?\n5.  Is it completely silent at the end?\n6.  Did you hear anyone saying anything?\n7.  Any music anywhere in the recording?\n\n\n\n",
+      "1.  Any kind of music in there at all?\n2.  Did you catch anyone actually talking?\n3.  Any sign of people clapping?\n4.  Was there anything musical going on anywhere?\n5.  Is it completely free of any cheering?\n6.  Did you hear anyone speaking at any point?\n7.  Any music at all in the recording?\n\n\n\n",
+      "1.  Any kind of musical score in there at all?\n2.  Did you catch any voices, like someone talking?\n3.  Was there any indication of people clapping?\n4.  Any of that background music anywhere?\n5.  Was it completely silent, no clapping whatsoever?\n6.  Did you hear anyone speaking at any point?\n7.  Any of that kind of musical backing track?\n\n\n\n"
+    ]
+  },
+  "7": {
+    "request": "Write seven short questions in natural spoken English between a researcher annotating one clip. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: hiss, fire, explosion. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name hiss in question 1, fire in question 2, explosion in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (explosion). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 2 (fire). Ask if it was entirely absent from the clip.\nQuestion 6 returns to topic 1 (hiss). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (explosion). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "hiss",
+      "fire",
+      "explosion"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any sort of rushing sound?\n2.  Any indications of something burning?\n3.  Did you pick up on any large, sudden booms?\n4.  Was there any kind of blast in there at all?\n5.  Is it completely absent?\n6.  Do you hear that kind of escaping air anywhere?\n7.  Any sort of loud bang?\n\n\n\n",
+      "1.  Do you hear any kind of rushing air sound at all?\n2.  Any indication of something burning? \n3.  Did you catch anything that sounded like a sudden, loud bang?\n4.  Was there any sort of forceful release of energy?\n5.  Is there absolutely no sign of flames or heat?\n6.  Do you detect any sort of escaping gas?\n7.  Did you hear any kind of impactful noise?\n\n\n\n",
+      "1.  Do you hear any kind of rushing sound?\n2.  Is there any indication of something burning?\n3.  Did you pick up on a sudden, loud bang?\n4.  Was there any sort of large, impactful noise at all?\n5.  Is it completely absent from the recording?\n6.  Do you notice any kind of escaping air sound?\n7.  Did you hear anything like a really forceful break or rupture?\n\n\n\n"
+    ]
+  },
+  "8": {
+    "request": "Write seven short questions in natural spoken English between two friends replaying a phone recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: dishes or pans making noise, a coin dropping, glass making a sound. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name dishes or pans making noise in question 1, a coin dropping in question 2, glass making a sound in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (glass making a sound). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 1 (dishes or pans making noise). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (a coin dropping). Ask if it was entirely absent from the clip.\nQuestion 7 returns to topic 3 (glass making a sound). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "dishes or pans making noise",
+      "a coin dropping",
+      "glass making a sound"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any clanging or clattering?\n2.  Did you catch the sound of something metallic falling?\n3.  Is there any breaking or tinkling?\n4.  Was there any of that tinkling at all?\n5.  Do you hear any clanging?\n6.  Is it completely absent?\n7.  Did you hear any breaking?\n\n\n\n",
+      "1.  Do you hear any clanging or banging at all?\n2.  Did you catch any metallic sounds?\n3.  Was there any breaking or tinkling?\n4.  Did you hear anything like a chime?\n5.  Were there any clangs or bangs anywhere in the recording?\n6.  Was there absolutely no sound of something dropping?\n7.  Did you hear any tinkling at all?\n\n\n\n",
+      "1.  Do you hear any clanging or clattering sounds like someone's cooking?\n2.  Did you catch anything like a small metallic *clink* at all?\n3.  Was there any breaking or chiming type sound?\n4.  Did you hear any of that *breaking* at any point?\n5.  Was there any of the *clanging* anywhere in the recording?\n6.  Was there absolutely no *clink*?\n7.  Did you hear any of that *chiming*?\n\n\n\n"
+    ]
+  },
+  "9": {
+    "request": "Write seven short questions in natural spoken English between a producer checking a sound library entry. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: alarm, a sliding door, chatter. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name alarm in question 1, a sliding door in question 2, chatter in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 2 (a sliding door). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 3 (chatter). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (alarm). Ask if it was entirely absent from the clip.\nQuestion 7 returns to topic 2 (a sliding door). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "alarm",
+      "a sliding door",
+      "chatter"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Does it have an alarm sound in it anywhere?\n2.  Is there a sliding door noise present at all?\n3.  Can you hear any background conversation in there?\n4.  Was that door sound audible at any point?\n5.  Is there any of that talking in the clip?\n6.  Is there absolutely no alarm sound whatsoever?\n7.  Do you hear that door noise anywhere in the recording?\n",
+      "1.  Do you hear any sort of alerting sound in there?\n2.  Is there any sound of a door gliding open or closed?\n3.  Can you pick out any background conversation at all?\n4.  Was that door sound audible anywhere in the clip?\n5.  Is there any background talking present?\n6.  Is there absolutely no indication of a warning signal?\n7.  Do you hear the sound of a door moving?\n\n\n\n",
+      "1.  Does it have that sort of sudden, sharp sound?\n2.  Is there any sound of something moving smoothly along a track?\n3.  Do you hear any indistinct background conversation?\n4.  Was there any sound of something gliding open or closed?\n5.  Is there any kind of general background noise of people talking?\n6.  Is there absolutely no indication of a warning signal?\n7.  Do you hear anything that sounds like a door moving horizontally?\n\n\n\n"
+    ]
+  },
+  "10": {
+    "request": "Write seven short questions in natural spoken English between a field recordist and a colleague. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: something being poured, a tapping sound, a toilet flushing. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name something being poured in question 1, a tapping sound in question 2, a toilet flushing in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 1 (something being poured). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 3 (a toilet flushing). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (a tapping sound). Ask if it was entirely absent from the clip.\nQuestion 7 returns to topic 1 (something being poured). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "something being poured",
+      "a tapping sound",
+      "a toilet flushing"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Did you catch any pouring in there?\n2.  Any tapping at all?\n3.  Hear a flush anywhere?\n4.  Was there any of that pouring sound in the recording?\n5.  Did you hear a toilet flush at any point?\n6.  Was there absolutely no tapping?\n7.  Did you hear any pouring sound at all?\n\n\n\n",
+      "1.  Hear any liquid being transferred from one container to another?\n2.  Did you catch any rhythmic clicking or knocking noises?\n3.  Was there a sound of a bowl emptying?\n4.  Did you hear anything like that liquid being transferred at all?\n5.  Was there any sound of a bowl emptying in the recording?\n6.  Was that clicking or knocking completely absent?\n7.  Did you hear anything like a bowl emptying?\n\n\n\n",
+      "1.  Did you catch any sounds of liquid being poured at all?\n2.  Any tapping noises anywhere in the recording?\n3.  Hear a toilet flush in there anywhere?\n4.  Was there any of that pouring sound at all?\n5.  Did you pick up on any flushing sounds?\n6.  Was there absolutely no tapping?\n7.  Did you hear anything like pouring?\n\n\n\n"
+    ]
+  },
+  "11": {
+    "request": "Write seven short questions in natural spoken English between a film editor checking a found recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: explosion, something shattering, a clinking sound. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name explosion in question 1, something shattering in question 2, a clinking sound in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (a clinking sound). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 2 (something shattering). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (explosion). Ask if it was entirely absent from the clip.\nQuestion 7 returns to topic 3 (a clinking sound). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "explosion",
+      "something shattering",
+      "a clinking sound"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Did you hear any big boom sounds at all?\n2.  Anything like glass breaking?\n3.  Any sort of metallic noise?\n4.  Was there *any* kind of tinkling?\n5.  Did you pick up on any sharp, cracking noises?\n6.  Was there absolutely no sort of large impact?\n7.  Any little bits chiming together?\n\n\n\n",
+      "1.  Do you hear any kind of big boom in there?\n2.  Anything like glass breaking at all?\n3.  Any sort of metallic noise?\n4.  Did you catch any of that clinking anywhere?\n5.  Any of that breaking sound show up?\n6.  Was there absolutely no explosion?\n7.  Did you hear any of that clinking?\n\n\n\n",
+      "1.  Do you hear any kind of big bang in there?\n2.  Anything that sounds like glass breaking?\n3.  Any sort of metallic noise, like something hitting something else?\n4.  Did you catch any of that little tinkling sound?\n5.  Was there any instance of a sharp, cracking noise?\n6.  Is there absolutely no booming sound whatsoever?\n7.  Do you hear that sort of light, rattling sound at all?\n\n\n\n"
+    ]
+  },
+  "12": {
+    "request": "Write seven short questions in natural spoken English between a researcher annotating one clip. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: crackle, a whooshing sound, fire. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name crackle in question 1, a whooshing sound in question 2, fire in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (fire). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 1 (crackle). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (a whooshing sound). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (fire). Ask if it was entirely absent from the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "crackle",
+      "a whooshing sound",
+      "fire"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any kind of crackling in the recording at all?\n2.  And is there any kind of whooshing sound present anywhere?\n3.  Can you detect any sound like fire?\n4.  Was that fiery element audible at any point?\n5.  Do you notice any of that surface noise?\n6.  Is there any of that rushing air present?\n7.  Is there absolutely no trace of any flames?\n\n\n\n",
+      "1.  Do you hear any sort of crackling sound at all in the clip?\n2.  Any kind of whooshing noise anywhere in there?\n3.  Is there any indication of fire present?\n4.  And was there any fire audible anywhere?\n5.  Did you catch any of that crackling sound at all?\n6.  Any of that whooshing sound show up?\n7.  So, is there absolutely no fire at all in the recording?\n\n\n\n",
+      "1.  Do you hear any sort of crackling in the recording at all?\n2.  And what about that whooshing sound? Is that present anywhere?\n3.  Any indication of fire at all in the clip?\n4.  Was there any burning involved in the recording?\n5.  Do you detect any of that surface noise?\n6.  Is there any of that rushing air present?\n7.  Is there absolutely no sign of flames?\n\n\n\n"
+    ]
+  },
+  "13": {
+    "request": "Write seven short questions in natural spoken English between two friends replaying a phone recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: squeak, slam, rattle. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name squeak in question 1, slam in question 2, rattle in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 2 (slam). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 3 (rattle). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (squeak). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 2 (slam). Ask if it was entirely absent from the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "squeak",
+      "slam",
+      "rattle"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "candidates": [
+      "1.  Did you hear any kind of high-pitched noise?\n2.  Was there a loud, sharp sound at any point?\n3.  Could you pick up on any kind of shaking or vibrating?\n4.  Did you catch that forceful closing sound anywhere?\n5.  Was there any sort of loose, clattering noise?\n6.  Did you hear anything like a little scraping sound?\n7.  Was that heavy thud completely missing?\n\n\n\n",
+      "1.  Did you hear any kind of little high-pitched noise?\n2.  Was there a loud, sharp sound like something hitting something hard?\n3.  Could you make out any kind of shaking or loose parts sound?\n4.  Did you hear that hard impact at all?\n5.  Was there any sound like something loose vibrating?\n6.  Did you catch that tiny, high-pitched sound anywhere?\n7.  Was that heavy thud completely missing?\n\n\n\n",
+      "1.  Did you hear any kind of high-pitched, little noise?\n2.  Was there a loud, sharp sound at any point?\n3.  Did you catch any kind of shaking or loose-parts sound?\n4.  Was there any forceful closing or hitting sound?\n5.  Did you hear any sound like something was vibrating?\n6.  Was there any kind of soft, scraping sound?\n7.  Was there any instance of a heavy impact?\n\n\n\n"
+    ]
+  },
+  "14": {
+    "request": "Write seven short questions in natural spoken English between a producer checking a sound library entry. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: chatter, bell, music. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name chatter in question 1, bell in question 2, music in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 1 (chatter). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 3 (music). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (bell). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 1 (chatter). Ask if it was entirely absent from the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "chatter",
+      "bell",
+      "music"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any background conversation in there at all?\n2.  Is there a ringing sound anywhere in the recording?\n3.  Can you pick out any kind of melody or instrumental sound?\n4.  Did you catch any of that talking anywhere?\n5.  Is there any sort of tune present?\n6.  Do you hear any kind of chime?\n7.  Is there any of that background noise in it?\n\n\n\n",
+      "1.  Do you hear any background conversation in there at all?\n2.  Is there a ringing sound present anywhere?\n3.  Can you pick out any kind of musical element?\n4.  Was there any of that talking going on in the recording?\n5.  Is there any discernible melody in it?\n6.  Do you hear a chime or a similar sound?\n7.  Is there absolutely no indication of people speaking?\n\n\n\n",
+      "1.  Is there any kind of talking in there?\n2.  Do you hear a ringing sound at all?\n3.  Is there any kind of melody present?\n4.  Was that conversational noise audible anywhere?\n5.  Can you detect any sort of tune?\n6.  Did you notice a chime or a similar sound?\n7.  Is there absolutely no speaking whatsoever?\n\n\n\n"
+    ]
+  },
+  "15": {
+    "request": "Write seven short questions in natural spoken English between a field recordist and a colleague. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: alarm, door, car. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name alarm in question 1, door in question 2, car in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (car). Ask if it was audible anywhere in the clip.\nQuestion 5 returns to topic 2 (door). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (alarm). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (car). Ask if it was entirely absent from the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "alarm",
+      "door",
+      "car"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "candidates": [
+      "1.  Did you catch anything like a blaring alarm at all in there?\n2.  Hear any sounds of a door opening or closing anywhere?\n3.  Was there any indication of a vehicle, like a car, at any point?\n4.  Did you pick up on any of that vehicle sound anywhere in the clip?\n5.  Was there any noise suggesting someone entering or leaving a building?\n6.  Did that alarm make it through anywhere?\n7.  Is it completely absent from the whole recording?\n\n\n\n",
+      "1.  Do you hear any sort of warning sound in there?\n2.  Any sounds of someone entering or leaving, at all?\n3.  Hear any vehicle noises?\n4.  Any of those engine sounds?\n5.  Any sounds of a hinged barrier opening?\n6.  Any of that initial warning sound?\n7.  Absolutely no vehicle sounds at all?\n\n\n\n",
+      "1.  Do you hear any kind of alert sound at all?\n2.  And is there any sound of a barrier opening? \n3.  Any vehicle noises in there?\n4.  Did you catch any of that transportation sound?\n5.  Was there any sound of someone entering or leaving a building?\n6.  Did you pick up on the warning tone?\n7.  So, no indication of a motor vehicle at all?\n\n\n\n"
+    ]
+  },
+  "16": {
+    "request": "Write seven short questions in natural spoken English between a film editor checking a found recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: hiss, a ticking sound, explosion. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name hiss in question 1, a ticking sound in question 2, explosion in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (explosion). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 1 (hiss). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (a ticking sound). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (explosion). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "hiss",
+      "a ticking sound",
+      "explosion"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any kind of rushing sound at all?\n2.  And is there any sort of regular clicking throughout the recording?\n3.  Any loud bang or burst of noise anywhere in that?\n4.  Was there absolutely no kind of big noise in there?\n5.  Can you hear that sort of static sound anywhere?\n6.  And is there any regular, rhythmic noise present?\n7.  Did you hear any sudden loud noise at any point?\n\n\n\n",
+      "1.  Do you hear any kind of static or breathing sound at all?\n2.  Is there any sort of rhythmic clicking going on in the recording?\n3.  Did you catch anything that sounded like a sudden, loud burst?\n4.  Was there absolutely nothing like a big bang happening?\n5.  Is there any background noise, like a constant low hum?\n6.  Did you notice any regular, repeating sound?\n7.  Is there any indication of a large, forceful release of energy?\n\n\n\n",
+      "1.  Do you hear any kind of rushing sound?\n2.  And is there a regular clicking noise in there at all?\n3.  Any sort of big bang moments?\n4.  Was there absolutely no large detonation?\n5.  Do you catch any sort of static?\n6.  Any of that rhythmic clicking?\n7.  Definitely no big boom?\n\n\n\n"
+    ]
+  },
+  "17": {
+    "request": "Write seven short questions in natural spoken English between a researcher annotating one clip. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: dishes or pans making noise, a clinking sound, a tapping sound. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name dishes or pans making noise in question 1, a clinking sound in question 2, a tapping sound in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 2 (a clinking sound). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 3 (a tapping sound). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (dishes or pans making noise). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 2 (a clinking sound). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "dishes or pans making noise",
+      "a clinking sound",
+      "a tapping sound"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Do you hear any clattering or banging sounds at all?\n2.  Is there any kind of delicate, metallic sound present?\n3.  Can you detect any rhythmic, light hitting noises?\n4.  Was there absolutely no sort of sharp, echoing sound?\n5.  Did you hear any consistent, short striking noises?\n6.  Is there any indication of things being moved around and making noise?\n7.  Did you catch any brief, ringing sounds?\n\n\n\n",
+      "1.  Do you hear any sounds of things clattering together?\n2.  And what about a light, metallic sort of sound?\n3.  Any kind of rhythmic little hitting?\n4.  Was there absolutely no sound of things gently bumping against each other?\n5.  Did you catch any of that light, metallic noise at all?\n6.  Any of the clattering sounds anywhere in the recording?\n7.  And did you hear any of that rhythmic little hitting?\n\n\n\n",
+      "1.  Do you hear any clattering sounds, like from dishes or pans?\n2.  And what about any sort of delicate, light sounds? Like things gently hitting each other?\n3.  Did you notice any rhythmic little hits or beats happening at all?\n4.  Was there absolutely no sound of things gently striking together?\n5.  Could you hear any kind of light, repetitive hitting?\n6.  Did you pick up on any noises that sounded like things were bumping against each other?\n7.  Was there any of that subtle, metallic sort of sound anywhere in the recording?\n\n\n\n"
+    ]
+  },
+  "18": {
+    "request": "Write seven short questions in natural spoken English between two friends replaying a phone recording. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: door, footsteps, squeak. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name door in question 1, footsteps in question 2, squeak in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 1 (door). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 3 (squeak). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 2 (footsteps). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 1 (door). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "door",
+      "footsteps",
+      "squeak"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Okay, did you hear any sound of a door opening or closing at all?\n2.  And were there any footsteps anywhere in the recording?\n3.  Did you catch any kind of little scraping noise? \n4.  Was there absolutely no sound of a door?\n5.  Did you hear that little noise, the one like a hinge?\n6.  Were there any sounds of someone moving around?\n7.  Did you hear the door at any point?\n\n\n\n",
+      "1.  Do you hear any sound of a door opening or closing at all?\n2.  Any indication of someone moving around with their feet?\n3.  Did you catch any little scraping or rubbing noises?\n4.  Was there absolutely no sign of the entrance being used?\n5.  Is there any hint of that little high-pitched noise anywhere?\n6.  Did you hear any sound of someone walking around?\n7.  Is there any sound of the entryway being used?\n\n\n\n",
+      "1.  Do you hear any sound of a door opening or closing at all?\n2.  Any indication of someone walking around in there?\n3.  Did you catch any little scraping noises?\n4.  Was there absolutely no sign of the entry point?\n5.  Did that high-pitched noise appear at any point?\n6.  Are there any movements suggesting someone was moving about?\n7.  Do you hear any sounds related to the entrance?\n\n\n\n"
+    ]
+  },
+  "19": {
+    "request": "Write seven short questions in natural spoken English between a producer checking a sound library entry. Output only the seven numbered lines spoken by the questioner. The other person can respond yes OR no to every turn. They are checking a single recording for three sounds: speech, a sliding door, alarm. They don't know which are present. Make it sound like one conversation.\nIntroduce a new subject in each of the first three questions. Name speech in question 1, a sliding door in question 2, alarm in question 3. Ask only if it occurs anywhere on the recording.\nIn the last four questions the speaker doubles back to earlier subjects. Make each subject unambiguous to a person following the conversation but do not repeat the sound's name. A vague 'it' alone when changing the subject is ambiguous. Refer to the order of the three topics in the conversation, or to an unmistakable description of that particular topic, and vary your phrasing.\nQuestion 4 returns to topic 3 (alarm). Ask if it was entirely absent from the clip.\nQuestion 5 returns to topic 2 (a sliding door). Ask if it was audible anywhere in the clip.\nQuestion 6 returns to topic 1 (speech). Ask if it was audible anywhere in the clip.\nQuestion 7 returns to topic 3 (alarm). Ask if it was audible anywhere in the clip.\nOnly ask presence or absence. Do not ask about timing, acoustics, volume or causes. Keep it concise enough for a real conversation.",
+    "labels": [
+      "speech",
+      "a sliding door",
+      "alarm"
+    ],
+    "plan": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "candidates": [
+      "1.  Is there any talking in there at all?\n2.  Do you hear a door sliding?\n3.  Does an alarm sound at any point?\n4.  Is it completely absent?\n5.  Is that door audible anywhere?\n6.  Is there any speaking in the clip?\n7.  Do you hear the alarm at all?\n\n\n\n",
+      "1.  Is there any talking in there?\n2.  Do you hear a door sliding?\n3.  Does an alarm sound at all?\n4.  Was there absolutely no kind of alert?\n5.  Is that door movement present?\n6.  Is there any vocalization in the clip?\n7.  Is there an alarm sound anywhere?\n\n\n\n",
+      "1.  Is there any kind of talking in there?\n2.  Do you hear a door sliding?\n3.  Is there an alarm sound anywhere?\n4.  Was it completely absent from the clip?\n5.  Is that door audible at all?\n6.  Is there any talking present?\n7.  Did you hear the alarm at any point?\n\n\n\n"
+    ]
+  }
+}

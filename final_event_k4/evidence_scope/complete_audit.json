@@ -1,0 +1,4844 @@
+{
+  "n": 432,
+  "reviewer": "Codex, full earlier human history and current question only",
+  "files": {
+    "review_audit_test.json": "c615cea3ea0d6b901aecec90653ece7642b1c0be7d9715a32adde831a0a31dc3",
+    "random_audit.json": "9de5f95ace45e2ef9cc7a7eea949cd3379f2c6860f5471d661110b11b449bfed",
+    "complete_supplement.csv": "c5e97b68dccb918d6ff8da63d2f92cf0fad0ffe9d3424761005704c254272b00"
+  },
+  "rows": [
+    {
+      "key": "03D66-7",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 7,
+      "fact": 7,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 7,
+          "quote": "i dont hear any thing"
+        }
+      ],
+      "proposition": "The observer reports hearing nothing.",
+      "rationale": "The earlier observer literally says they hear nothing. Speech-only scope is a weaker alternative reading.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "08QQS-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Addressee was not identified.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0BH84-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Phone at ear does not establish actual conversation.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0CGMQ-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Presence of music does not identify genre.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0D5JP-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No prior description of a shirt logo.",
+      "stratum": "probability"
+    },
+    {
+      "key": "0G50G-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Room type and shelves do not determine overall tidiness.",
+      "stratum": "probability"
+    },
+    {
+      "key": "0GH5O-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Music presence is confirmed but its identity is not.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0HD0T-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Presence of sound does not establish conversation.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "0IJ8T-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 9,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Not talking to each other leaves possible other sounds and their durations open.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "0L0KS-4",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "a person sit on a chair and than geta up and starts talking on the phone"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Starts sitting and only begins the call after standing.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0LDN3-9",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "no he s alone in the house it seems"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Earlier answer says he seems alone. Preserve its uncertainty.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "0NJ26-7",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "A cough does not establish music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "0O022-6",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Asks about perceived appearance of people in the image.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "0OP1K-9",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The importance of any remaining detail is subjective.",
+      "stratum": "probability"
+    },
+    {
+      "key": "0WHOH-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Moving the blanket to the next room does not fix the room's orientation.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1221S-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The man's movements are described but their speed is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "13XM4-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Noise identity requires further evidence.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1BGZ0-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Child speech does not exhaust possible sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "1C6P3-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Opening positions do not establish where they stay.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "1HL2K-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "no he is just sitting there by the window"
+        }
+      ],
+      "rationale": "The prior observer says he is just sitting by the window and denies any additional action.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1JGRO-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The woman's shoes have not been described.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "1JYPW-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Only appearance information is available.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1O4ZZ-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Holding a duster does not establish what the man does with it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1ROX7-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A few throws does not settle the requested exact count.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1W6ZK-9",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "i hear he is talking but its foreign language"
+        },
+        {
+          "row": 6,
+          "quote": "yes that s all that is there"
+        },
+        {
+          "row": 7,
+          "quote": "yeah probably someone else who isn t visible"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior replies supply the language interlocutor and entire action summary.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "1WAOU-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Lack of interaction does not preclude sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "1X0M3-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Making coffee does not settle the location.",
+      "stratum": "probability"
+    },
+    {
+      "key": "1X59T-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Staircase was seen but descending it was not described.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "1X765-2",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "yes on camera he is the only person but there are others near him talking off camera"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "People talking off camera establish sound.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "23QFL-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The exit side is known but not the entrance side.",
+      "stratum": "probability"
+    },
+    {
+      "key": "27DCQ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The dog is identified but its color has not been supplied.",
+      "stratum": "probability"
+    },
+    {
+      "key": "29E4A-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The clothing actions are not explicitly exhaustive.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2C2AI-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 9,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Mostly silence leaves other noises unresolved.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2F7AQ-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No action established for the man.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2FPB3-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting the book back is established but the supporting furniture is unspecified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "2GF6R-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Eating a sandwich does not entail finishing it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2GGH3-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Earlier observer supplied one container sound only.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2HEUO-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Silence of the speakers does not rule out non-speech sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2QXXW-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The audio was unidentified and her speaking is unknown.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "2UQKZ-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The girl enters a room whose type is unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "2Z8G8-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Bread is named but its age and packaging are not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "30LGT-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Room transition was described without identifying the next room.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "30PG2-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The woman can be heard but her words are missing. The released wording appears to omit what.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "320ZB-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Throwing the towel gives no color.",
+      "stratum": "probability"
+    },
+    {
+      "key": "32MUM-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 8,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Very faint sound is established but its identity is missing.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "330ZE-3",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 2,
+      "fact": 2,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "no there is no sound to the video"
+        }
+      ],
+      "proposition": "There are no background sounds.",
+      "rationale": "The explicit statement of no sound in the video also excludes background sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "370X8-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The reported phone conversation might have been inferred from lip movements alone.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "3HLP7-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Several events have been described but no exhaustive inventory was given.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "3HVKR-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "One seated man does not rule out other people.",
+      "stratum": "probability"
+    },
+    {
+      "key": "3O474-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Smiling for the camera leaves the overall appearance of happiness open.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "3RN5M-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Holding the phone is distinct from using it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "43CF9-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Earlier laughter lacks timing and opening action.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "44T8B-7",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 7,
+      "fact": 7,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 7,
+          "quote": "i think it sounds like cold water"
+        }
+      ],
+      "proposition": "Some sound is audible.",
+      "rationale": "The direct description of the water as sounding cold implies that the observer hears something.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "45FWP-4",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Plates need not be on a table.",
+      "stratum": "probability"
+    },
+    {
+      "key": "48BUM-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "One room throughout does not identify the room.",
+      "stratum": "probability"
+    },
+    {
+      "key": "491X2-6",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 6,
+      "evidence": [
+        {
+          "row": 6,
+          "quote": "mostly background noises no music or anything elsed"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior speaker explicitly rules out music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "493WS-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Cooking does not specifically require stirring.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4BEZX-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Cleaning was described at the door but no floor mess was assessed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "4C4LC-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Leaving a room does not specify whether it was a garage.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4HFN2-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "He vacuums before going to the kitchen but the first room is unnamed.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4KK20-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The room type has not been discussed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "4KYZH-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "A soundtrack without TV or radio can contain voices.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4LNPN-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The man's actions do not establish speech.",
+      "stratum": "probability"
+    },
+    {
+      "key": "4UYGY-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 8,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Background noise is known but its identity is not.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "4Y8FU-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Dozing does not establish head position.",
+      "stratum": "probability"
+    },
+    {
+      "key": "57J92-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Sweeping a clean-looking floor does not establish a visible pile.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "5B4HF-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Entrance and exit do not establish a second door.",
+      "stratum": "probability"
+    },
+    {
+      "key": "5GP8M-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Inaudible speech leaves other noises open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "5GPOJ-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Shirt lettering is a new visual question.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "5LPJL-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Toweling her hair is reported without stating that it lasted the entire clip.",
+      "stratum": "probability"
+    },
+    {
+      "key": "5N7DP-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A man's sneezing and a woman's speech are established but neither decides whether the man speaks.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "5V8OI-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Visible machine and bottles do not give the opening action.",
+      "stratum": "probability"
+    },
+    {
+      "key": "63T5I-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Stairs and filming are described but climbing on something for a view is not established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "642HE-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The TV was audible but its program was not identified.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "6AGSX-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Background noise was reported without identification.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "6JACT-7",
+      "domain": "VISUAL",
+      "action": "UNCLEAR",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Alone may count just other people or may include the dog. The dog also leaves just before the end.",
+      "stratum": "probability"
+    },
+    {
+      "key": "6QPNW-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The visible seated woman is the plausible target but contact has not been described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "6W2MO-2",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "a manis speaking on the phone"
+        },
+        {
+          "row": 2,
+          "quote": "he took his shoes and kept it on the floor"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior answers describe his call and moving the shoes.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "6YGBD-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No other person does not entail no pets.",
+      "stratum": "probability"
+    },
+    {
+      "key": "72VBG-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The soft music was not localized.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "77AL0-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The two people are identified but their location has not been described.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "7EBTI-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Off-camera voice alone does not establish mutual conversation.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "7K2CS-5",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "a man is walking into a house removing his shirt and then eating something from a dish"
+        }
+      ],
+      "rationale": "The description explicitly places him in a house.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7MI5Z-3",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "he was standing there on the phone and laughing for the entire scene"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Earlier observer describes him being on the phone for the entire scene.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "7RDSV-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A cup does not identify its contents.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7UPGT-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Music and speech are ruled out. Laughing is mentioned in a visual action sequence and could be silent on the soundtrack.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "7VSIV-4",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The boy in a wig is known but his intention is subjective.",
+      "stratum": "probability"
+    },
+    {
+      "key": "7ZPHX-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting on the jacket is compatible with either zipping or leaving it open.",
+      "stratum": "probability"
+    },
+    {
+      "key": "82R7V-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Hearing the girl does not establish whether she is shown.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "83FK5-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The room he exits is established but its type is unknown.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "85ABO-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "no but i can hear him moving around"
+        },
+        {
+          "row": 8,
+          "quote": "no he is laying down for the rest of the video"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Audible movement was reported despite limited movement later.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "87EXS-4",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No pet information.",
+      "stratum": "probability"
+    },
+    {
+      "key": "88Z3M-9",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 9,
+      "evidence": [
+        {
+          "row": 9,
+          "quote": "no there is no sound"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Explicitly reported silence settles the question.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "892RS-3",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No music leaves speech unassessed.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8I352-8",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Phone conversation does not determine ambient sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8ISS6-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The pillow was picked up but the surface is unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "8N939-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Their narrative importance was not explained.",
+      "stratum": "probability"
+    },
+    {
+      "key": "8TDNF-7",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 6,
+      "evidence": [
+        {
+          "row": 6,
+          "quote": "no i dont hear anything"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior observer explicitly heard nothing.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8V9IX-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "No audible words leaves music or other background sounds possible.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "8W31Y-4",
+      "domain": "VISUAL",
+      "action": "UNCLEAR",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "They could refer to the visible resting person or the person inferred to be moving things in the background.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "8WQOP-9",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "just the sound of him sneezing twice"
+        }
+      ],
+      "form": "OPEN",
+      "rationale": "Earlier exhaustive reply identifies the two sneezes.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "8XXNK-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Watching television does not identify the program.",
+      "stratum": "probability"
+    },
+    {
+      "key": "8YKGP-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Cooking in a pot does not identify the cooking method.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "92FFB-8",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "the dog walks up two stairs walks in circles around the person and the sniffs the camera"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "The dog also sniffs the camera.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "974PN-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Earlier replies address the man speaking and do not rule out other sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "978PS-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Both voices and a television are known but attributing voices to the on-screen television could require matching the picture.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "97NNW-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Approaching the sink does not establish washing a pan.",
+      "stratum": "probability"
+    },
+    {
+      "key": "98KNP-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "A chuckle was described tentatively during an action report and is not confirmed audible.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "9F691-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Room type not mentioned.",
+      "stratum": "probability"
+    },
+    {
+      "key": "9M5UE-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Silence from him does not rule out a background sound.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9O889-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Listening to music does not imply singing along.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9SOKF-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The dog's size is not given.",
+      "stratum": "probability"
+    },
+    {
+      "key": "9SP9P-6",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Speech from two people does not establish whether a television is audible.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "9WE7L-3",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "An audible other person does not establish music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "9YLUH-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "he is standing around trying to figure out the camera"
+        },
+        {
+          "row": 5,
+          "quote": "he only looks at the camera the entire video"
+        },
+        {
+          "row": 7,
+          "quote": "yes he is fixing the door the whole time and he is also talking to the guy with the camera"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Both men are described doing their respective tasks throughout.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "9YOI8-3",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Music is newly introduced after a question about speaking.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A015X-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A mirror is compatible with multiple rooms.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A10NL-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Requests a guess about ancestry which cannot be determined from these observations.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A2X7Q-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Entry to the kitchen is new.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "A4VK8-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 3,
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "yes i can hear some noise"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Earlier reply confirms hearing noise.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "A5CRZ-7",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Background sound or music has not been assessed. Lack of speech does not decide it.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "A6JLX-6",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Oddness is an opinion about the described behavior.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A75XI-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Sitting and looking at a phone leave possible concurrent actions unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "A9YQJ-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "His broom sounds do not settle whether he also speaks.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ACSP8-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The two endpoints are known but intervening events are not.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "AGSN7-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A particular standing man and his motion have not been described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ALXUC-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Absence of speech leaves other background noises open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AM13K-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Music presence gives no language.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AMQ2W-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Arm motion does not establish switching phone hands.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AMT7R-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Sound is known to exist but no content has been named.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "APTS7-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A single visible person does not settle whether he enters after filming starts.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ARCUY-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Identifying the footwear and floor together with its audibility requires mixed evidence.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "AWN1C-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Crying and absence of the man's speech leave ambient sounds open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AXKNF-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Several interlocutors were suggested without a count.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "AZFKK-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Presence does not give background noise salience.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "B0MFE-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A table is known but its presence does not determine the room type.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "B1FY9-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "she walks to a door with a rag and is cleaning a door knob"
+        }
+      ],
+      "rationale": "Walking to the door precedes cleaning the knob.",
+      "stratum": "probability"
+    },
+    {
+      "key": "B2NBR-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Moving to the floor after the collision could be a fall or deliberate.",
+      "stratum": "probability"
+    },
+    {
+      "key": "BBZKE-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A sequence of actions is described but unmentioned events are still possible.",
+      "stratum": "probability"
+    },
+    {
+      "key": "BD9UN-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The two girls were mentioned but their eyewear was not.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "BMYMI-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Background noise is not identified.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BOXK1-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Earlier identical question received only a description of seating.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "BRLC0-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Room type is unestablished.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "BZ5N5-6",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 6,
+      "evidence": [
+        {
+          "row": 6,
+          "quote": "it s difficult to tell if he s wearing shoes i can t see the child just hear a small voice"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "The small voice establishes audible sound.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "BZMLV-3",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Phone handling gives no background audio information.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "C0WLP-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The opening action has not been discussed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "C46TD-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Confirmation of water and drawer noises does not settle TV or voices.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "C4DFA-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Sole visible person does not exclude interacting offscreen.",
+      "stratum": "probability"
+    },
+    {
+      "key": "C4OY0-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Seeing a phone call does not guarantee hearing speech.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C69Y1-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "fact": 5,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "there are no sounds in the video"
+        }
+      ],
+      "proposition": "There is no sound.",
+      "rationale": "The earlier answer explicitly denies all sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "C93UU-5",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "yes the man is alone"
+        }
+      ],
+      "rationale": "The previous observer says the man is alone in the scene.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CH8XJ-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No music does not settle the woman's speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "CIBGY-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Washing hands might take place in several rooms.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CL29C-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Phone type unspecified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "CL9M5-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Standing there does not establish other pre-retrieval activity.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CNS9B-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Other activities during the conversation remain open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "COBEK-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Wiping could happen with a visibly clean chair.",
+      "stratum": "probability"
+    },
+    {
+      "key": "COPFE-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The waking noise was not identified.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "CWPU8-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Besides the couch and guitar the remaining room inventory is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "CXGSD-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The thrown object is established but retrieval is unknown.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "D0Q6H-9",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "no there is background noise but he doesn t speak"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Background noise was explicitly reported.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "D1NT7-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The dishes are reported but their type is unknown.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "D2ORL-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "A visible call does not entail audible speech.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "D740L-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "One person's appearance is unknown.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "D8FTI-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Only the cleaning targets and sounds were declared exhaustive.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "DB3Y6-6",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Asks about change of position over time.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "DDUXF-2",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Music has not been discussed.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DJMZC-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 8,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Background music is tentatively reported but its type is missing.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DKV1Z-9",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 7,
+      "fact": 9,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 9,
+          "quote": "i can just hear her eating"
+        }
+      ],
+      "proposition": "The TV cannot be heard.",
+      "rationale": "The previous answer limits the audible sounds to eating and thereby rules out an audible television.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DLIAR-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Phone use does not imply the recording contains audible speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DML20-1",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A count of people on camera gives no soundtrack information.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DOL47-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 8,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Opening the can does not establish drinking from it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DPCGS-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 9,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No talking does not rule out background noise.",
+      "stratum": "probability"
+    },
+    {
+      "key": "DQTAY-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No audible conversation does not exclude other sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "DTNFC-6",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Time of day is new.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "DVT6L-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Laughter without music does not settle speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "DZV6Z-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The two people are established but the object of their gaze is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "E0YEK-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Clothes are mentioned without specifying a closet.",
+      "stratum": "probability"
+    },
+    {
+      "key": "E27NK-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Working at a desk was mentioned but the chair and its type were not.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "E2EXR-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Computer work does not guarantee visible typing.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ELFEW-7",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Visual phone and vacuum use do not describe the soundtrack.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "EO6XX-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Silence of the vacuum does not exclude other sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "EW3VV-5",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 4,
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "no she never says anything"
+        },
+        {
+          "row": 5,
+          "quote": "yes she picks up the bowl on the floor and takes it to another area you can hear the bowl being placed it makes a noise"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Earlier answers establish an audible bowl and no speech from the woman.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "F0N38-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Phone use does not establish intelligibility.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "F5OZ5-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Posing was described without specifying posture.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "F8E8C-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Earlier drinking says nothing about hands at the moment of getting up.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FC7C1-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "the man is already in there"
+        },
+        {
+          "row": 2,
+          "quote": "he cleans the mirror with spray cleaner and paper towels"
+        },
+        {
+          "row": 4,
+          "quote": "the video ends just after he finishes cleaning it"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Described start and end frame the cleaning as the main activity.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FDPHZ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Walking in at first does not settle later sitting.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FJM2Y-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Background speech does not establish intelligibility.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FKGY7-9",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The dialogue discusses where the man is and what he holds with no description of the soundtrack.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FKZTG-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Speaker previously named kitchen but alternative functions were not considered.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FP5MM-5",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Seeing vacuuming does not establish audible sounds.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FPJ9D-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Tone of disagreement is new acoustic information.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "FQBHO-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Straightening clothes alone leaves a search intention open.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FQIM2-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Broad invitation to supply additional video information.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "FU2HI-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Sweeping information does not establish age.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FV51S-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Being already in the room leaves the opening activity unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "FVOU0-7",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Mood is a new visual question.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "G2AMK-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "No action following folding is reported.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "G3A0B-9",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "only the man is visible but it sounds like a woman is holding the camera and possibly some other lady is out of sight"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Hearing off-screen people establishes audible sound.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "G4MDY-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting things in cabinets does not identify who opened them.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "G5IHT-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Hearing another person does not establish speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G5ZOK-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Her speech is known but its addressee is unknown.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "G87XG-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Entry and seating were not discussed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "G8YWY-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No talking leaves other sounds by him possible.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "GA7SB-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The audible baby is established but absence of all other sounds is not.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GGER2-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Asks for any remaining scene details.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "GJNI4-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Lack of audio from the phone video need not cover the machine.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "GPUFH-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 8,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The background speech is known but not its language.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GQT29-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Named objects establish contact but the inventory is not exhaustive.",
+      "stratum": "probability"
+    },
+    {
+      "key": "GS711-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The prior reply reports the number only.",
+      "stratum": "probability"
+    },
+    {
+      "key": "GXVX8-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Answer about the conversation does not settle music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "GYRQH-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Speech is established but whether the conversation sounds like an argument is missing.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "H2B7U-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The shelf and items are linked but the count is missing.",
+      "stratum": "probability"
+    },
+    {
+      "key": "H3CDC-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "His presence does not describe his opening action.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HA8MN-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Hearing the lady talking does not identify a visible addressee.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "HBUJ2-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Throwing the pillow is known but retrieval is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HJJ32-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A head count does not describe the opening.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HL9YR-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Steps do not entail a hallway.",
+      "stratum": "probability"
+    },
+    {
+      "key": "HONL7-9",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Traffic and a book impact do not establish a train.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "HPKU5-1",
+      "domain": "OTHER",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Nationality or religion is not established by this scene.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "I7AS7-4",
+      "domain": "OTHER",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Ownership requires an inference beyond the observed location.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "ICALV-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Cleaning the table does not preclude phone use by the second man.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "IMLN5-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Entering from a vehicle is a new event.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "INT61-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No subsequent action established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "IV1S7-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The room was not identified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "J4QHT-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "A closet is identified but its surrounding room is not.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "JIR5V-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No speech leaves other audio open.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "JMCRT-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Whether anything unmentioned is important depends on the intended summary.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "JO6GB-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "A home can contain either a closet or an ordinary room.",
+      "stratum": "probability"
+    },
+    {
+      "key": "JOHZ0-6",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "the only sound is when something is set on the counter"
+        },
+        {
+          "row": 6,
+          "quote": "he picks up the silver mug and drinks from it"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Only sound is the placement before he drinks.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JTXAM-8",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "she sneezes and closes the book"
+        }
+      ],
+      "rationale": "Apart from the lamp she also closes the book.",
+      "stratum": "probability"
+    },
+    {
+      "key": "JXS3A-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 8,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No speech does not exclude background noise.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "JZ46A-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The question supplies lying on the floor as context and seeks the activity there.",
+      "stratum": "probability"
+    },
+    {
+      "key": "JZDL6-5",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "looking at her self in the miror then gets some shoes from the closet"
+        },
+        {
+          "row": 4,
+          "quote": "she puts on sandels in the clip"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Mirror closet and wearing sandals are all established.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "K197X-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 8,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Quiet and unclear speech do not exclude low sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K34BE-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Audible nonspeech is known but its identity is missing.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "K8OB6-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Failure to understand words does not identify the language.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "KA8IR-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "she takes off her jacket and folds it in her arms"
+        }
+      ],
+      "rationale": "She folds the jacket in her arms.",
+      "stratum": "probability"
+    },
+    {
+      "key": "KHAH3-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Walking is established but not its duration.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "KKGJ8-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "TV sound is mentioned without exclusivity; the water might have been inaudible.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "KKP3R-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Silence of the man does not exclude background audio.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "KNN3G-5",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No other person being heard does not address music or TV.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "L1BNN-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Knowing two voices are audible does not identify their language or words.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "LGJAR-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The exchange does not exclude other sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LGPWK-4",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 4,
+      "fact": 4,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "no one speaks to him all you can hear is the tv"
+        }
+      ],
+      "proposition": "The TV is audible.",
+      "rationale": "An earlier answer explicitly says that all you can hear is the television.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LHMMJ-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Remaining near the shelf at one moment does not establish later departure.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "LK3BW-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Speech and movement were discussed but coughing or sneezing can be heard without speech.",
+      "stratum": "probability"
+    },
+    {
+      "key": "LOH86-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Voice alone does not settle other noises.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "LPR6Z-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Importance of any remaining detail is subjective.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "M5W51-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Location is a new subject.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "M704T-8",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 7,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Whether further details matter beyond this summary is open.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MNGT1-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Holding a laptop does not imply opening it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MNJWH-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Speech content adds a new acoustic requirement.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "MRSYL-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The opening action does not establish the ending.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MTEOU-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Hearing a woman does not determine whether the man speaks.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MU54W-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "he walks into the room holding a vacuum hose"
+        },
+        {
+          "row": 4,
+          "quote": "then he puts the hose on the vacuum and picks up a blanket"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Entering and attaching the hose are additional events already described.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "MUE2B-3",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The man's search objective in the shower is unestablished.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MVTAL-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Audio presence is known but the kind of audio is unspecified.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "MY7NU-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Being the person visible at some point leaves possible offscreen intervals.",
+      "stratum": "probability"
+    },
+    {
+      "key": "MZ3I3-6",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Visible shirt removal and drinking do not establish audibility.",
+      "stratum": "probability"
+    },
+    {
+      "key": "N39RU-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Cameraman speech was reported without language.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "N5PLR-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Seeing the game played does not establish audible game sound.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "N8913-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 9,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Watching the TV does not establish its visibility to the camera.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "NB42S-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Known speech leaves other sounds open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NI15V-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Talking is audible but its language is unspecified.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NJZR7-8",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Prior descriptions address visible actions but never the audio.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NMC3H-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Two people in the room does not rule out animals.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NNUCA-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The account stops when he grabs the pillow.",
+      "stratum": "probability"
+    },
+    {
+      "key": "NOGF3-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No speech leaves sneezing and laughter open.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "NTA1U-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Knowing who is in the room does not establish if anyone enters or leaves.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "NVGDG-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No talking does not exclude other vocal or movement sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "NY5R2-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Asks for a new room description.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "O1J7D-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The person's locations do not identify what he holds.",
+      "stratum": "probability"
+    },
+    {
+      "key": "O3HAK-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The phone call is known but its audibility is not.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OA9W5-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Uncertainty about her making noise does not establish silence.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OE243-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Sound presence does not identify the man as its source.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OEBAH-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 7,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The objects are named without specifying how her hands hold them.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OEIR9-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Absence of conversation does not rule out noise.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OIRPJ-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Nothing after the throw has been reported.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OJ4IE-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Music and the girl's silence do not exhaust sound.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "OLELC-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Removing a pot lid does not determine if he replaces it.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OOE32-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 3,
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "answer quicker if you want to be fast yes there is sound"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Repeats the earlier soundtrack question.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "OOEME-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Nonverbal or game noises could still occur.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ORD96-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Running water and lack of speech leave other sounds open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "OS7VW-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The man staying in the room provides no room classification.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OTIA2-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The actions listed do not establish speech.",
+      "stratum": "probability"
+    },
+    {
+      "key": "OVYAC-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "No room type given.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "OX5TB-4",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "form": "OPEN",
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "he stand up and ware shirt and then sits"
+        }
+      ],
+      "rationale": "He also puts on a shirt and then sits.",
+      "stratum": "probability"
+    },
+    {
+      "key": "P0NLV-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Inside is known but the type of room is missing.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "P14L7-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "basically he is undressing and talking to his friend who wasn t in the view"
+        }
+      ],
+      "rationale": "The initial account says he is also talking to his friend.",
+      "stratum": "probability"
+    },
+    {
+      "key": "PEIV4-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Folding is established but what follows is missing.",
+      "stratum": "probability"
+    },
+    {
+      "key": "PFTHZ-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Lack of speech does not address background sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PG1ID-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Music and head movements do not determine screen content.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PGKB4-1",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The number of visible girls gives no audio information.",
+      "stratum": "probability"
+    },
+    {
+      "key": "PNAXO-9",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 5,
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "that is all that she does she begins to smile at the camera shortly before eating"
+        },
+        {
+          "row": 8,
+          "quote": "no she just stares forward while eating"
+        },
+        {
+          "row": 9,
+          "quote": "no nothing is heard in the video"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior observer says that is all she does and documents the dog's role and silence.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "PRV4N-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Time of day has not been discussed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "PT0L3-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The woman is silent but the environment may make noise.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PTPJL-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Dancing and audible banging do not establish music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "PVAJ8-5",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The visible clothing activity gives no audio observation.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Q18ZQ-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 8,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting the camera away has not been established. Not turning it off does not identify the next event.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Q24GF-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Asks about affect of the pictured people.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Q2GBA-9",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 9,
+      "evidence": [
+        {
+          "row": 9,
+          "quote": "in the beginning they might of exchanged a word or two but there is no audio"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "No audio rules out audible laughter or coughing.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Q5MDU-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No utterances leaves background noise open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Q948H-2",
+      "domain": "VISUAL",
+      "action": "UNCLEAR",
+      "ref": 0,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "First could mean the opening state already described or her first action after that state.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QDRWK-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Activities in a room do not establish whether she also leaves.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QHM66-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "No speech does not identify other sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QLWQ4-4",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Laundry basket activity says nothing about audio.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QMIKJ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Changing channels does not establish that he settled on a program.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QN7Y2-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No earlier description of what happens first.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QNHM7-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A generic sound is established but nobody has specified whether it is speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QNVMD-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The rustling refers to the same bagging event and what followed it is unknown.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "QO6RV-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "One man's entrance does not establish total number of people.",
+      "stratum": "probability"
+    },
+    {
+      "key": "QVBTC-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The chuckle is established but audibility of the water or other sounds is unknown.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "QWZV5-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Sound is unspecified and attributing an exchange to the two men may require sight.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "R5IQ5-4",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 3,
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "just a little shuffling coming from a man walking by with a vacuum cleaner"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "The stated inventory consists only of shuffling and excludes audible television.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "R5MFX-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Loud laughter is known but other sounds are not.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RFMRB-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "i can only see one but i hear two"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Hearing two people establishes an audible soundtrack.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "RGHXS-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Talking on a phone could have been inferred visually. The earlier answers do not report hearing it.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RJD1Z-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Standing at a dryer leaves clothes removal unspecified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "RJN35-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Absence of talking does not rule out other noises.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RKIC6-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Count does not establish continuous visibility.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "RKJFZ-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The other person speaks to him but his speaking back is unconfirmed.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "RKU88-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Knowing when undressing starts does not settle what follows.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "RPPCV-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 3,
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "he just tries to do something with the laptop maybe fix it but he just keeps looking at it like there is something wrong with it because he keeps talking to the guy holding the camera"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior account adds conversation with the cameraman.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "RS6EK-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "An electronic-sounding noise is mentioned but the rest of the audio inventory is open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S1UFD-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Existing audio and absence of speech leave music open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "S2FLE-7",
+      "domain": "OTHER",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Clip duration has not been given.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "S47DI-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Tidying says nothing about cleaning supplies.",
+      "stratum": "probability"
+    },
+    {
+      "key": "S591U-8",
+      "domain": "AUDIO",
+      "action": "UNCLEAR",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Also could refer to the reported Hindi greeting again or additional speech by the other person.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "S5NC8-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 6,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The medicine's container was not described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "S7RXC-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Sound presence does not establish its salience or significance.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "S8X4A-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "No singing leaves instrumental music possible.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "SAJ4D-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Background noise is established but not identified.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "SAK7K-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The earlier question about being alone does not specifically exclude animals.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SL9ZD-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "His entrance is described but the action at the top of the stairs is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SPG5Q-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Time of day was not established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SQ3C9-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The sequence stopped at the bottle being discarded.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "SQYTO-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Neither the TV being switched off nor carrying the chips is established.",
+      "stratum": "probability"
+    },
+    {
+      "key": "SUKBV-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Unclear background noise does not settle laughter.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "T06AT-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Both people are established but the second person's activity is not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "T0LOH-4",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Room identity was never described.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "T38JM-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Laughing was reported but her or his motivation is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "T5E2T-2",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "no there is no noise at all"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior answer excludes all noise.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "T82IE-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Audio exists and speech is ruled out but the sounds have not been identified.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TC3BF-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Silence of the man does not exclude other sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TCV1W-1",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Number of people gives no room identity.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "TI9JB-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [
+        {
+          "row": 4,
+          "quote": "she seperate s clothes and starts folding them and laying them on top of the dryer"
+        }
+      ],
+      "rationale": "The reply describes laying the folded items on top of the dryer.",
+      "stratum": "probability"
+    },
+    {
+      "key": "TKOYQ-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Existence of conversation does not provide its topic.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "TS2TD-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Lack of conversation does not determine whether there is audio.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TTJNS-7",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Room identity has not been supplied.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "TVBN3-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Starting a phone call does not demonstrate audibility.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TVJ0L-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Background noise of unspecified origin could include barking.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "TW6NZ-9",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "he takes his shirt off while he s sitting on the couch"
+        },
+        {
+          "row": 5,
+          "quote": "he stands up and walks into the kitchen"
+        },
+        {
+          "row": 6,
+          "quote": "he gets a large cup from the kitchen"
+        },
+        {
+          "row": 7,
+          "quote": "he does after he goes to the refrigerator and pours some water in it"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Prior responses provide the full action sequence.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "TYWHY-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Earlier replies address the man speaking but neither movement nor a laptop.",
+      "stratum": "probability"
+    },
+    {
+      "key": "TZ27E-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The person is identified but their action is unknown.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "U0ACD-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Lack of speech or coughing leaves ambient sound possible.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U1LFT-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "It starts with him in the hallway and his entrance was never observed in the description.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "U2AO1-1",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Audio presence does not establish speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "U6EKW-6",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Starting in the room does not preclude a later move.",
+      "stratum": "probability"
+    },
+    {
+      "key": "UB3KO-9",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "no it is something she tends to throughout the video"
+        },
+        {
+          "row": 7,
+          "quote": "no that is really the whole video repetitive"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Cooking throughout and the exhaustive description place her at the counter until the end.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "UCOGP-7",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "No soundtrack information in the visible actions.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ULD0T-7",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Apparent emotion gives no cause.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "URWX9-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Two people and music are established but neither establishes audible voices of the people.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "US6P9-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Audio presence does not identify the sounds.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "USM36-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Talking does not entail laughter.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "USXHZ-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Laughter and footsteps do not exclude speech.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "UVP5I-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Speaking a foreign language does not establish where these two people come from.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "UZIQS-8",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 5,
+          "quote": "yes you can hear the washing machine running"
+        }
+      ],
+      "rationale": "An explicitly audible running washer supplies ambient noise alongside the towel activity.",
+      "stratum": "probability"
+    },
+    {
+      "key": "V0WK7-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No voices leaves ambient noises open.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V1PRP-2",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Audible sound alone does not establish speech.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V25IB-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Phone speech is known but not the language.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V2I7S-2",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "she is talking on a phone"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Earlier observer explicitly reports that she is talking on the phone.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "V6ZO7-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "A room is referenced but its type has not been identified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "V8JOH-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Putting the bottle down is the last established action.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "VBML2-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "he walks into the room it looks more like a hallway"
+        },
+        {
+          "row": 4,
+          "quote": "he picks them up with his hands then pushes them against the wall"
+        },
+        {
+          "row": 5,
+          "quote": "he grabs a laptop and leaves with the laptop and shoes"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "Entire action summary is available from the earlier replies.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "VGTX8-7",
+      "domain": "OTHER",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Relationship status is unknown from the brief exchange.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "VNUPE-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "His appearance and thus approximate age were not described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "VOBBG-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Asks about action after the phone episode.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "VQP1L-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Other actions by the man do not decide cabinet opening.",
+      "stratum": "probability"
+    },
+    {
+      "key": "VSJ05-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Watching television does not identify room type.",
+      "stratum": "probability"
+    },
+    {
+      "key": "W4WQ0-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "The man talks to her but whether their interaction lasts to the final frame is unknown.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W70PA-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "The background voice was mentioned without a full inventory.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W8ZTH-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Sneezing does not determine whether she uses a phone to talk.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "W9U1O-5",
+      "domain": "OTHER",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The person's happiness cannot be determined from reported actions alone.",
+      "stratum": "probability"
+    },
+    {
+      "key": "WHRBU-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Sloshing does not exclude music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WLKEF-2",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Eating was not discussed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "WMZME-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 6,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Silence of the man leaves environmental sound open.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WOOYQ-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "The action sequence is described but the earlier attribution to the person filming was explicitly tentative.",
+      "stratum": "probability"
+    },
+    {
+      "key": "WSLMS-9",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The man saying nothing does not establish or exclude audible broadcast equipment.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "WT405-7",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Water does not exclude music.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WX711-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Known voices do not exclude other sounds.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WYZCW-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The prior location was inside the room and no dresser outside has been described.",
+      "stratum": "probability"
+    },
+    {
+      "key": "WZA37-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No speech leaves background noises possible.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "WZDXS-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "No room classification given.",
+      "stratum": "probability"
+    },
+    {
+      "key": "X0JKJ-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Asks gender of the single visible person.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "X2LBW-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Group entry gives no precise number.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "X3UEQ-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "He can leave the frame without leaving the room.",
+      "stratum": "probability"
+    },
+    {
+      "key": "X5E6E-1",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "One visible person does not fix arrival time.",
+      "stratum": "probability"
+    },
+    {
+      "key": "X7J7H-8",
+      "domain": "AUDIO",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Information about the boys does not identify offscreen adult voices.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "X8I9J-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 7,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Hearing children does not identify who they address.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "XB2NM-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "evidence": [
+        {
+          "row": 1,
+          "quote": "a person walk into the garage"
+        },
+        {
+          "row": 4,
+          "quote": "she close the door and watch the desks and sit on the floor"
+        },
+        {
+          "row": 5,
+          "quote": "she stays on floor till end of the video"
+        }
+      ],
+      "form": "BINARY",
+      "rationale": "History supplies the opening and the subsequent actions through the end.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "XC8DF-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "None of the preceding answers establish time of day.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "XE19C-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The dog's movements were described but its color was not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "XIUJE-6",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 3,
+          "quote": "she wraps the towel around her waist"
+        }
+      ],
+      "rationale": "Wrapping a towel rules out an account in which the girl only runs in circles.",
+      "stratum": "probability"
+    },
+    {
+      "key": "XJFMW-4",
+      "domain": "AUDIO",
+      "action": "REUSE",
+      "ref": 2,
+      "fact": 2,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "an indian woman is standing in a doorway sshe is talking to someone in a language i don t understand but says don t turn that off"
+        }
+      ],
+      "proposition": "There is audible speech.",
+      "rationale": "The observer transcribed part of what the woman said and heard a language they did not understand.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "XRLG6-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Actions following the repair remain unspecified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "XTRH7-4",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Running does not establish a fearful expression.",
+      "stratum": "probability"
+    },
+    {
+      "key": "XXDHJ-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "People in background do not exclude other noises.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "XYJYK-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "No room type given.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Y0CSN-3",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Looking into a cupboard gives no door state afterward.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Y2LH1-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "fact": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "The woman has been discussed but her speech has not.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Y5P4Q-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Conversation gives no language.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "Y89SO-4",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 4,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "No music leaves other sounds open.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "Y8M9P-7",
+      "domain": "VISUAL",
+      "action": "REUSE",
+      "ref": 2,
+      "fact": 2,
+      "form": "BINARY",
+      "evidence": [
+        {
+          "row": 2,
+          "quote": "he is talking on the phone and laughing"
+        }
+      ],
+      "proposition": "He is also laughing.",
+      "rationale": "The opening description says the man is laughing while on the phone. Other possible simultaneous activity is unspecified.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YB7MW-6",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "TV and lip-smacking are known but further sounds may exist.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YBXCT-8",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 8,
+      "fact": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "proposition": null,
+      "rationale": "Something from the top shelf was pocketed but the item is not identified.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "YD9OX-9",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "Folding clothes there says nothing about later departure.",
+      "stratum": "probability"
+    },
+    {
+      "key": "YMT5U-9",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 9,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Background music is known but its duration is not.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "YSZVZ-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 4,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "The description stops at sneezing into the book.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Z06HO-9",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "BINARY",
+      "evidence": [],
+      "rationale": "A visible desk does not establish a television.",
+      "stratum": "probability"
+    },
+    {
+      "key": "Z1Q3E-8",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Fatigue has not been discussed.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "Z4Y04-2",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 2,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Cooking is known but the dish is unknown.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ZAJAJ-8",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Wind is known but other noises have not been excluded.",
+      "stratum": "qualified_sound"
+    },
+    {
+      "key": "ZCH1J-5",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Eating noises do not exclude a device sound.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZD5YK-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 3,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Holding the towel does not establish subsequent use.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "ZG8KO-3",
+      "domain": "AUDIO",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Language does not identify chanting.",
+      "stratum": "other_sound"
+    },
+    {
+      "key": "ZLWXE-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "form": "OPEN",
+      "evidence": [],
+      "rationale": "Earlier facts do not determine day or night.",
+      "stratum": "probability"
+    },
+    {
+      "key": "ZUKHZ-5",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 1,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Number and camera angle do not establish continuous presence.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "ZUU8W-5",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "BINARY",
+      "rationale": "Washing a chair says nothing about separate seats.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "ZWPS3-7",
+      "domain": "VISUAL",
+      "action": "DETAIL",
+      "ref": 5,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Sitting by the computer does not establish typing.",
+      "stratum": "implicit_next"
+    },
+    {
+      "key": "ZWVO3-3",
+      "domain": "VISUAL",
+      "action": "NEW",
+      "ref": 0,
+      "evidence": [],
+      "form": "OPEN",
+      "rationale": "Room was not previously identified.",
+      "stratum": "implicit_next"
+    }
+  ]
+}

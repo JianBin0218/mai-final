@@ -1,0 +1,128 @@
+{
+  "models": {
+    "qwen": {
+      "coef": [
+        0.12093978389521094,
+        -0.13421498365154064,
+        -0.24195777510117536,
+        -0.24593208725367194,
+        -0.01678913714156784,
+        0.020971224371549916,
+        -0.01650426690499544,
+        0.1719240389971654,
+        0.661921439428962,
+        0.018704000203608986
+      ],
+      "bias": 0.15195685193884828,
+      "scale": {
+        "17": 25.875,
+        "23": 18.0,
+        "41": 13.6875
+      },
+      "development_rows": 24348
+    },
+    "dasheng": {
+      "coef": [
+        0.1502761506704903,
+        -0.1539486539302703,
+        -0.029898166163634065,
+        -0.20704846769001656,
+        0.009174572582828422,
+        0.03160984748164597,
+        0.021197020696617695,
+        0.07616451375674566,
+        0.4228949193713347,
+        0.0054136349119884575
+      ],
+      "bias": -0.055802834737234415,
+      "scale": {
+        "17": 44.5,
+        "23": 21.125,
+        "41": 43.5
+      },
+      "development_rows": 24348
+    },
+    "voxtral": {
+      "coef": [
+        -0.03348694602490529,
+        -0.0020989940911106462,
+        -0.06321245795876312,
+        -0.2515113751682639,
+        -0.000747354576995306,
+        0.15517344866531527,
+        0.029899690653598474,
+        -0.0336249491627219,
+        0.6318564407540342,
+        -0.06941818484820776
+      ],
+      "bias": 0.1096150347057771,
+      "scale": {
+        "17": 0.90625,
+        "23": 1.71875,
+        "41": 1.3125
+      },
+      "development_rows": 24348
+    }
+  },
+  "development_hashes": {
+    "final_event_k4/route_replication/qwen/acoustic.csv": "fb0058230ba43fda7461885ddceaa4ff17ab8e4501bb8cd8e3ebba305f655b89",
+    "final_event_k4/route_replication/qwen/headers.csv": "5a4e3084e69632c4cb0a724daf32addc35f638ea06ff7bb50e8e40e672947897",
+    "final_event_k4/route_replication/manifest.json": "29e4cffd472c7fe8fce0c6b174b620343560ddde2323336c44424fb432afb133",
+    "final_event_k4/polarity_transfer/qwen/acoustic.csv": "16de7338f602d3b0846f9cfac733c151d7e7c018f6de0db3843254b0b7b39706",
+    "final_event_k4/polarity_transfer/qwen/headers.csv": "d7d0510cf6a11fc1d544cec37112c83dc8acd032ab8e3713ef4c2e91299951cd",
+    "final_event_k4/polarity_transfer/manifest.json": "ad1b4dff2834a7b7c57e8cdc672abbbab2147e47d5e43931a08d977b2d48443a",
+    "final_event_k4/route_replication/dasheng/acoustic.csv": "29e387b5b0f9a0073e0211b463cca0a419e671b63226db33ed5bc6800f5dfb0f",
+    "final_event_k4/route_replication/dasheng/headers.csv": "9710543e8074ba379d6aa06eecf799683e4eff6ccde3c5ce30e0e35d1ed04959",
+    "final_event_k4/polarity_transfer/dasheng/acoustic.csv": "83c18c4651107e68e6b21caf72c17b6969758227b1a859709ca9b496243093a1",
+    "final_event_k4/polarity_transfer/dasheng/headers.csv": "f9e469e951de58638bec8df33498da4c7b730172ddc4adcbe928bf137dc6f691",
+    "final_event_k4/route_replication/voxtral/acoustic.csv": "ce860f2ed4ae05a79bbb13999500ca1aab60a9b532477516ee72c4ead2fa0540",
+    "final_event_k4/route_replication/voxtral/headers.csv": "b1f8d0e6097037469a9cc04955bda07d8ae9140ad962ac05f86fbcadeca15a99",
+    "final_event_k4/polarity_transfer/voxtral/acoustic.csv": "ed71d11929e722b232609f6d9474730ce619438ce09d24c574d25a56137f247c",
+    "final_event_k4/polarity_transfer/voxtral/headers.csv": "d2376ad0b6bf0f0febb76774d691db7a17dc688db6b30f329dfa84fed56e5a53"
+  },
+  "relation": {
+    "coef": [
+      [
+        -0.14517882298802817,
+        -1.940644170382823,
+        -3.836288863565847,
+        1.6485940100656888,
+        -0.5116179260975143,
+        0.5531644861963767,
+        -0.40624769892283574,
+        -1.5299879056770123,
+        1.3256041002510575
+      ],
+      [
+        -0.07053554541592678,
+        0.26974938525434594,
+        1.3371048469623192,
+        -1.5707144978217733,
+        2.381178161197231,
+        1.097256237054354,
+        1.1685421794091313,
+        2.5499778160598443,
+        -0.2432240242059066
+      ],
+      [
+        0.2157143684039543,
+        1.6708947851284666,
+        2.4991840166035155,
+        -0.07787951224392797,
+        -1.8695602350996865,
+        -1.650420723250705,
+        -0.7622944804863002,
+        -1.0199899103828398,
+        -1.0823800760451567
+      ]
+    ],
+    "bias": [
+      2.31454144721187,
+      -2.799649429190791,
+      0.4851079819791206
+    ]
+  },
+  "protocol": "547e1b5acd3a442e4708f6f29558d2ac409bb453dee75a54d3a3b3d795191c59",
+  "implementation": "d8ebe4d679c2541195d668810d6990a0452233de439f09a68cfd6c826caf77a0",
+  "fit": "89e57bd2d01a22bcd92cdca0b4b92633d6df6b23eae2cc18f4d7646a77000625"
+}

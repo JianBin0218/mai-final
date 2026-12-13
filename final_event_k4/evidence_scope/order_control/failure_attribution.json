@@ -1,0 +1,3037 @@
+{
+  "inputs": {
+    "archives": {
+      "qwen": "1283a14be5c5f23607bed325e93a1b09b6e4df5da2fbd0a8a2a0314c7a432a2a",
+      "dasheng": "5631a43c702ce8a8a3936d34765cd3626845cbfdfc24025ec8dec90f64a771d8",
+      "voxtral": "45a9065d3ca1d6e5b1083ff736daf014fb95611c00212fe0c1e6b4f8d5a3733b"
+    },
+    "language": "ca98c414d33bfff4e3365e03406f8243058a5b34caed2fac852fafdb6e4b5b5f",
+    "grades": "a7b2512bd515b5aca8c347ebf89e9169ee328764241304ca7e41068cc678bd87"
+  },
+  "models": {
+    "qwen": {
+      "rows": {
+        "ee122512c439": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix029-118": {
+                "id": "60f78b0cd5c0732b541848db997329bee80a4e68227db50e8023a3b0f5f7b562",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix029-144": {
+                "id": "60f78b0cd5c0732b541848db997329bee80a4e68227db50e8023a3b0f5f7b562",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix029-118": {
+                "id": "60f78b0cd5c0732b541848db997329bee80a4e68227db50e8023a3b0f5f7b562",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix029-144": {
+                "id": "60f78b0cd5c0732b541848db997329bee80a4e68227db50e8023a3b0f5f7b562",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "dee779d3f246": {
+          "room": 10,
+          "arms": {
+            "listen": {
+              "fold4_room10_mix008-068": {
+                "id": "a41fb0525d5e9bba466198ef232ebfeab61fab6e95f3d726ece38e06990bc122",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room10_mix008-040": {
+                "id": "a41fb0525d5e9bba466198ef232ebfeab61fab6e95f3d726ece38e06990bc122",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room10_mix008-068": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room10_mix008-040": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "ac3aa356e378": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix028-004": {
+                "id": "d5f280066e2c6bdab83f007a94289c8db90034ee3b186d7a3f3530e22b10dfff",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix028-016": {
+                "id": "d5f280066e2c6bdab83f007a94289c8db90034ee3b186d7a3f3530e22b10dfff",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room21_mix028-004": {
+                "id": "9ed52c5f9f17367109903e870058569c72b2da739459f4c6c2094ab76dee5bce",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room21_mix028-016": {
+                "id": "9ed52c5f9f17367109903e870058569c72b2da739459f4c6c2094ab76dee5bce",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "37ef9f210da5": {
+          "room": 2,
+          "arms": {
+            "listen": {
+              "fold4_room2_mix002-194": {
+                "id": "1d7aaf5a8672449649d59057fb96cb6947c421c5f3a91016d76b0e771154a644",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room2_mix002-062": {
+                "id": "1d7aaf5a8672449649d59057fb96cb6947c421c5f3a91016d76b0e771154a644",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room2_mix002-194": {
+                "id": "eb8a6fc4171190ae904feedc9cad12f5556ed582889a96345f1ce02bddb4629d",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room2_mix002-062": {
+                "id": "eb8a6fc4171190ae904feedc9cad12f5556ed582889a96345f1ce02bddb4629d",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "285fa91bc88b": {
+          "room": 12,
+          "arms": {
+            "listen": {
+              "fold3_room12_mix008-094": {
+                "id": "cfc3199ab411b18b2caf58c67ac308ee7229c870f7be4a6855572f4554656117",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room12_mix008-196": {
+                "id": "cfc3199ab411b18b2caf58c67ac308ee7229c870f7be4a6855572f4554656117",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room12_mix008-094": {
+                "id": "6ad4921cae5470851748e8852ad20a93201e74bcb4d63f2b3f4e8a40db39445f",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix008-196": {
+                "id": "6ad4921cae5470851748e8852ad20a93201e74bcb4d63f2b3f4e8a40db39445f",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c44a43986485": {
+          "room": 15,
+          "arms": {
+            "listen": {
+              "fold4_room15_mix009-072": {
+                "id": "3e714f1d5e484c6f0230002ce26edec66b1f186287166a322c62ec7afbcfb89c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room15_mix009-006": {
+                "id": "3e714f1d5e484c6f0230002ce26edec66b1f186287166a322c62ec7afbcfb89c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room15_mix009-072": {
+                "id": "99ddc5c565ec6465886208d800303ee6dbe74853f7a7673e7973b5fc3328de5a",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room15_mix009-006": {
+                "id": "99ddc5c565ec6465886208d800303ee6dbe74853f7a7673e7973b5fc3328de5a",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "566cb0599f6e": {
+          "room": 15,
+          "arms": {
+            "listen": {
+              "fold4_room15_mix007-036": {
+                "id": "45bf58ec406f35f45b7352f8c931255c54919f6a738c11cecc800313b0bfd7f1",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room15_mix007-070": {
+                "id": "45bf58ec406f35f45b7352f8c931255c54919f6a738c11cecc800313b0bfd7f1",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room15_mix007-036": {
+                "id": "d24a4a87933753ad6a77e270bf2078f2b45d1ad5de1f75e28f67fbb7c54e0a2c",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room15_mix007-070": {
+                "id": "d24a4a87933753ad6a77e270bf2078f2b45d1ad5de1f75e28f67fbb7c54e0a2c",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "174d4e6b74bb": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix014-104": {
+                "id": "741dda8ff1f1c8470889f84a49440ed076d29af40b2a6b6312711e62c8d84386",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix014-070": {
+                "id": "741dda8ff1f1c8470889f84a49440ed076d29af40b2a6b6312711e62c8d84386",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix014-104": {
+                "id": "bb4fb7ca0ca2643406cd5e59418b2414383bcc981ac903f794fd344652597054",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix014-070": {
+                "id": "bb4fb7ca0ca2643406cd5e59418b2414383bcc981ac903f794fd344652597054",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "438f29a3f6e7": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix005-004": {
+                "id": "7aa92583340accfe8256b7ed01dbfb0c8023c39116ecbb24a0522ec3adff88ba",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix005-072": {
+                "id": "7aa92583340accfe8256b7ed01dbfb0c8023c39116ecbb24a0522ec3adff88ba",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room24_mix005-004": {
+                "id": "1c89a2346588eb77bbf39f57f614e4d9c0f288199c833b3bfb114f20e8b17e0a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix005-072": {
+                "id": "1c89a2346588eb77bbf39f57f614e4d9c0f288199c833b3bfb114f20e8b17e0a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "77db66f460f2": {
+          "room": 8,
+          "arms": {
+            "listen": {
+              "fold4_room8_mix003-196": {
+                "id": "603f1fab587daa2be1c42c830f986bcca114184c16a93503c1a1f7e93d4efdd3",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room8_mix003-170": {
+                "id": "603f1fab587daa2be1c42c830f986bcca114184c16a93503c1a1f7e93d4efdd3",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room8_mix003-196": {
+                "id": "3538844ba2f939513372a634caa2b393d5169d9c9c9a013e4f8653361710f9a1",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room8_mix003-170": {
+                "id": "3538844ba2f939513372a634caa2b393d5169d9c9c9a013e4f8653361710f9a1",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "2349af50cdaa": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix001-078": {
+                "id": "dc4ec47b8e080eee949cfb0f3f5a312b54017d93059cc5fb4826d2bc609df992",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix001-094": {
+                "id": "9b50a7dbf5d5703ab461351618aa1b9f71103dcf458d0d042bb83cee268ef051",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room24_mix001-078": {
+                "id": "dc4ec47b8e080eee949cfb0f3f5a312b54017d93059cc5fb4826d2bc609df992",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix001-094": {
+                "id": "9b50a7dbf5d5703ab461351618aa1b9f71103dcf458d0d042bb83cee268ef051",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "d180b8df74a9": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix013-038": {
+                "id": "3ba46f66ec690166cdd48243e5535b5a21593f2724c13724229996e6f81f8225",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room24_mix013-008": {
+                "id": "3ba46f66ec690166cdd48243e5535b5a21593f2724c13724229996e6f81f8225",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix013-038": {
+                "id": "caa6d0e12562949bdd0de06f3c921cc218cbaa4f0d55998d1204cee8752b57c7",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room24_mix013-008": {
+                "id": "caa6d0e12562949bdd0de06f3c921cc218cbaa4f0d55998d1204cee8752b57c7",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "6ce3eea8898d": {
+          "room": 14,
+          "arms": {
+            "listen": {
+              "fold3_room14_mix004-000": {
+                "id": "434cb2fa1e42ca03006f8cdcf7f20721e81857c1051df1a4a0999d4829eeb8e9",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room14_mix004-040": {
+                "id": "d43d4d3e9742fb73c98c705932010eeda17dd57868026259ec6460565f8cea6f",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room14_mix004-000": {
+                "id": "b80667f4cc569c398d9aa0c59d52d49603e27012b8f98133005ee98a070c5331",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room14_mix004-040": {
+                "id": "b80667f4cc569c398d9aa0c59d52d49603e27012b8f98133005ee98a070c5331",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "eaa46bcbad27": {
+          "room": 12,
+          "arms": {
+            "listen": {
+              "fold3_room12_mix009-070": {
+                "id": "d35cc35be4f042675854a8f4f29cb7efc7b7d167fdc14ee7d809381ebd9a7c4b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix009-056": {
+                "id": "3b127c61c195f3abffb9f226ad8ebe7e7d9ae56f20657eff727c5f783a403ed8",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room12_mix009-070": {
+                "id": "85d70a2a1e39ba01c74554edca687c2cc35f4af81fbd542cff022c7eb9edacaf",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix009-056": {
+                "id": "85d70a2a1e39ba01c74554edca687c2cc35f4af81fbd542cff022c7eb9edacaf",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "501884461f12": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix003-082": {
+                "id": "7cb238a7eed9b516cfdda0592b8f6749c964582eb7da946f4a837ec192e1e7e7",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix003-094": {
+                "id": "7cb238a7eed9b516cfdda0592b8f6749c964582eb7da946f4a837ec192e1e7e7",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room13_mix003-082": {
+                "id": "e646cd9fed469dd9942ff47f2ee55f665448da2b3afdd206572b92577b1ce68a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix003-094": {
+                "id": "e646cd9fed469dd9942ff47f2ee55f665448da2b3afdd206572b92577b1ce68a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "5cd9ee6cf82a": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix012-132": {
+                "id": "98f33c5ef03c08e0d803b5a71bd51453a52ac0399b8e1b06255547098f930064",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room21_mix012-068": {
+                "id": "98f33c5ef03c08e0d803b5a71bd51453a52ac0399b8e1b06255547098f930064",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix012-132": {
+                "id": "cc82001923ba9711e604b178b7ddc207f6735af1a9e9bc215f1b94d681f339bc",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix012-068": {
+                "id": "cc82001923ba9711e604b178b7ddc207f6735af1a9e9bc215f1b94d681f339bc",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c9cd7e6aed08": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix004-026": {
+                "id": "5c01673a63f6f74edfa26f6448becb55baa25d87924794bc87f02c620b429fc4",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix004-050": {
+                "id": "5c01673a63f6f74edfa26f6448becb55baa25d87924794bc87f02c620b429fc4",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room13_mix004-026": {
+                "id": "c6f94a072362317e97d236ea7e93ccd8e06883594d5920fbcac879862cdd51c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix004-050": {
+                "id": "c6f94a072362317e97d236ea7e93ccd8e06883594d5920fbcac879862cdd51c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "d78860771407": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix008-172": {
+                "id": "16c1ba7896614b4f1ce12587889d56ab9e89cd936e7906dd02f14618ae732b8a",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room13_mix008-120": {
+                "id": "ea54511de0abd9a42dbfcdc1de36d7214fc97ba57eeb07a2f7c53f325b1e4e68",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room13_mix008-172": {
+                "id": "e5b5c6b3f26786fc00d50ef4fee9d415422534aa748b4b11c4efea118a539f3e",
+                "label": "no",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room13_mix008-120": {
+                "id": "e5b5c6b3f26786fc00d50ef4fee9d415422534aa748b4b11c4efea118a539f3e",
+                "label": "no",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c1977ecf2dd9": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix011-114": {
+                "id": "7b6202aee2a7c6b2e15d8f0d22d9827f61d0eef09c1a7d4cd1ee4e89b010eb54",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix011-150": {
+                "id": "7b6202aee2a7c6b2e15d8f0d22d9827f61d0eef09c1a7d4cd1ee4e89b010eb54",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room16_mix011-114": {
+                "id": "a0091e4414e37f80fb83b0f2867284295b1c52ea1e784ee8a8d68b78e972c47e",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix011-150": {
+                "id": "a0091e4414e37f80fb83b0f2867284295b1c52ea1e784ee8a8d68b78e972c47e",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "9d4e0d4b4c4e": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix009-026": {
+                "id": "7a57e1de9c47bee638ebb1a097383eeaa1c38190c58e8231365ce347ff4ab08b",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix009-008": {
+                "id": "7a57e1de9c47bee638ebb1a097383eeaa1c38190c58e8231365ce347ff4ab08b",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room16_mix009-026": {
+                "id": "8d8cae075d06a483ebbeb080bb732f069eece9a93148fa28101f2f98baea7284",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix009-008": {
+                "id": "8d8cae075d06a483ebbeb080bb732f069eece9a93148fa28101f2f98baea7284",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "7e820ef0d93e": {
+          "room": 8,
+          "arms": {
+            "listen": {
+              "fold4_room8_mix004-058": {
+                "id": "e3aa6f4b7dede1f3700f8647f2423ed72ba95fd731812e48350606d14a4d9489",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room8_mix004-078": {
+                "id": "e3aa6f4b7dede1f3700f8647f2423ed72ba95fd731812e48350606d14a4d9489",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room8_mix004-058": {
+                "id": "04c64a3ca703decd91629a3facda406781e1709201a388366ccecf2f84e19c0f",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room8_mix004-078": {
+                "id": "04c64a3ca703decd91629a3facda406781e1709201a388366ccecf2f84e19c0f",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "a253170a509c": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix013-072": {
+                "id": "939ef03245989ede9f530ebdaa033d7a2bb1bbea8486e0bb7702731e6f38d189",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix013-012": {
+                "id": "17abf28cfcc258a68d8b075fa328bdfa84f99e34931756e575aa15a99f35a7f0",
+                "label": "abstain",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room16_mix013-072": {
+                "id": "6e11b3bea2eaea833d1bed57d1967ac7e032d9b17e24c78d001668852af137c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix013-012": {
+                "id": "6e11b3bea2eaea833d1bed57d1967ac7e032d9b17e24c78d001668852af137c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "a83ea4fa67f8": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix025-158": {
+                "id": "1cff94f4ecd81ba0b7d9c180b2b2edfcacdcb670534256fa5c292904f8c91f90",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix025-220": {
+                "id": "1cff94f4ecd81ba0b7d9c180b2b2edfcacdcb670534256fa5c292904f8c91f90",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix025-158": {
+                "id": "0e7ce5d24b70e0779ee4c6e5f18e48acbd78df8d1b4ee063143c113e3946f700",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix025-220": {
+                "id": "0e7ce5d24b70e0779ee4c6e5f18e48acbd78df8d1b4ee063143c113e3946f700",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "8bb00cc1aa11": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix002-074": {
+                "id": "2b9456594cbcb44a484c29747160d68694d7c897db4237bd51279422ed42f5f8",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix002-020": {
+                "id": "2b9456594cbcb44a484c29747160d68694d7c897db4237bd51279422ed42f5f8",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room24_mix002-074": {
+                "id": "2b9456594cbcb44a484c29747160d68694d7c897db4237bd51279422ed42f5f8",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix002-020": {
+                "id": "2b9456594cbcb44a484c29747160d68694d7c897db4237bd51279422ed42f5f8",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        }
+      },
+      "cells": [
+        {
+          "actions": "read+read",
+          "direct_both": false,
+          "routed_both": false,
+          "n": 3
+        },
+        {
+          "actions": "reuse+reuse",
+          "direct_both": false,
+          "routed_both": false,
+          "n": 20
+        },
+        {
+          "actions": "reuse+reuse",
+          "direct_both": true,
+          "routed_both": false,
+          "n": 1
+        }
+      ]
+    },
+    "dasheng": {
+      "rows": {
+        "ee122512c439": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix029-118": {
+                "id": "31c4f82632e97467b797531362de0f3a6c848d9ba3c571170f775c53f0807be2",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix029-144": {
+                "id": "31c4f82632e97467b797531362de0f3a6c848d9ba3c571170f775c53f0807be2",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix029-118": {
+                "id": "31c4f82632e97467b797531362de0f3a6c848d9ba3c571170f775c53f0807be2",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix029-144": {
+                "id": "31c4f82632e97467b797531362de0f3a6c848d9ba3c571170f775c53f0807be2",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "dee779d3f246": {
+          "room": 10,
+          "arms": {
+            "listen": {
+              "fold4_room10_mix008-068": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room10_mix008-040": {
+                "id": "adbcd640ab6336d36cade8aed25437c11faf78fa49cd09cb78dfa5011af69091",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room10_mix008-068": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room10_mix008-040": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "ac3aa356e378": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix028-004": {
+                "id": "421391c5b0fcf4492da2e35d91ae04d14a194e436b927b0e4d312721ce98ca3f",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix028-016": {
+                "id": "fe8aeb3634b8cc59a880606168835a3891ea000585596550dd79e7e4e562b33c",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room21_mix028-004": {
+                "id": "9ed52c5f9f17367109903e870058569c72b2da739459f4c6c2094ab76dee5bce",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room21_mix028-016": {
+                "id": "9ed52c5f9f17367109903e870058569c72b2da739459f4c6c2094ab76dee5bce",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "37ef9f210da5": {
+          "room": 2,
+          "arms": {
+            "listen": {
+              "fold4_room2_mix002-194": {
+                "id": "3649e642a02a3100bc2f5c04b59d7cc56cebebfb24b666d9858d2085712ba7ec",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room2_mix002-062": {
+                "id": "3649e642a02a3100bc2f5c04b59d7cc56cebebfb24b666d9858d2085712ba7ec",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room2_mix002-194": {
+                "id": "eb8a6fc4171190ae904feedc9cad12f5556ed582889a96345f1ce02bddb4629d",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room2_mix002-062": {
+                "id": "eb8a6fc4171190ae904feedc9cad12f5556ed582889a96345f1ce02bddb4629d",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "285fa91bc88b": {
+          "room": 12,
+          "arms": {
+            "listen": {
+              "fold3_room12_mix008-094": {
+                "id": "456bd4c573dbf4aab4e621380dc1ea22b1cdb284c7a9d38ecfa43486523ca754",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix008-196": {
+                "id": "456bd4c573dbf4aab4e621380dc1ea22b1cdb284c7a9d38ecfa43486523ca754",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room12_mix008-094": {
+                "id": "6ad4921cae5470851748e8852ad20a93201e74bcb4d63f2b3f4e8a40db39445f",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix008-196": {
+                "id": "6ad4921cae5470851748e8852ad20a93201e74bcb4d63f2b3f4e8a40db39445f",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c44a43986485": {
+          "room": 15,
+          "arms": {
+            "listen": {
+              "fold4_room15_mix009-072": {
+                "id": "241619b15d248cbdf61fce0648ecf961b9dd94b3442600e4f3a9d60adec2ab34",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room15_mix009-006": {
+                "id": "241619b15d248cbdf61fce0648ecf961b9dd94b3442600e4f3a9d60adec2ab34",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room15_mix009-072": {
+                "id": "99ddc5c565ec6465886208d800303ee6dbe74853f7a7673e7973b5fc3328de5a",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room15_mix009-006": {
+                "id": "99ddc5c565ec6465886208d800303ee6dbe74853f7a7673e7973b5fc3328de5a",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "566cb0599f6e": {
+          "room": 15,
+          "arms": {
+            "listen": {
+              "fold4_room15_mix007-036": {
+                "id": "6ce726293f657893ba6237fe75ac4a31835fab1839228e0563c43d81dd1a8e54",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room15_mix007-070": {
+                "id": "6ce726293f657893ba6237fe75ac4a31835fab1839228e0563c43d81dd1a8e54",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room15_mix007-036": {
+                "id": "d24a4a87933753ad6a77e270bf2078f2b45d1ad5de1f75e28f67fbb7c54e0a2c",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room15_mix007-070": {
+                "id": "d24a4a87933753ad6a77e270bf2078f2b45d1ad5de1f75e28f67fbb7c54e0a2c",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "174d4e6b74bb": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix014-104": {
+                "id": "8fb97575ca0adfa60c19ca47c566dfc43230895ba12ce3989a42b1121b2fd252",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix014-070": {
+                "id": "2f7aa38f6b102676a3403c9400c2e0d237d65cf3a2f9e2f382fde20279be3a27",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix014-104": {
+                "id": "bb4fb7ca0ca2643406cd5e59418b2414383bcc981ac903f794fd344652597054",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix014-070": {
+                "id": "bb4fb7ca0ca2643406cd5e59418b2414383bcc981ac903f794fd344652597054",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "438f29a3f6e7": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix005-004": {
+                "id": "40f5719198369a800b180550e427bddf29ba40a0a70e74a1f729de7dfcdd4d20",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix005-072": {
+                "id": "6ee0427b2b7dd7cceac01197af71e04e22f1cfd23a3b357d2ccc16b3f6b1dc04",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix005-004": {
+                "id": "1c89a2346588eb77bbf39f57f614e4d9c0f288199c833b3bfb114f20e8b17e0a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix005-072": {
+                "id": "1c89a2346588eb77bbf39f57f614e4d9c0f288199c833b3bfb114f20e8b17e0a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "77db66f460f2": {
+          "room": 8,
+          "arms": {
+            "listen": {
+              "fold4_room8_mix003-196": {
+                "id": "2bc1fb0eafed2480f85be2fa2cfb2b3d75e88059e86a54ea5943a6f88d9b041b",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room8_mix003-170": {
+                "id": "ccc8194ed1cc02b1e50c56051319e49c7f0295547552282a6fabb96d2f791cfc",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room8_mix003-196": {
+                "id": "3538844ba2f939513372a634caa2b393d5169d9c9c9a013e4f8653361710f9a1",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room8_mix003-170": {
+                "id": "3538844ba2f939513372a634caa2b393d5169d9c9c9a013e4f8653361710f9a1",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "2349af50cdaa": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix001-078": {
+                "id": "8650aa3a8ee5acab2a8f95f5c4499759d8fb21289f93f5ed93cafef3fb69147f",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix001-094": {
+                "id": "724176ba893689608d93a240982d9ec7a8cc890cc68fea7c478b38a0b5bcda29",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix001-078": {
+                "id": "8650aa3a8ee5acab2a8f95f5c4499759d8fb21289f93f5ed93cafef3fb69147f",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix001-094": {
+                "id": "724176ba893689608d93a240982d9ec7a8cc890cc68fea7c478b38a0b5bcda29",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "d180b8df74a9": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix013-038": {
+                "id": "7f13036e6c50161f6122f927641ba2bcf2fd9ab6f111c70305e8bf784d544641",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room24_mix013-008": {
+                "id": "59a251da0765fd04ba5ba3b9ba6b6a93a6c6a9605b8480c4fa7a30cd6941a2d5",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix013-038": {
+                "id": "caa6d0e12562949bdd0de06f3c921cc218cbaa4f0d55998d1204cee8752b57c7",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room24_mix013-008": {
+                "id": "caa6d0e12562949bdd0de06f3c921cc218cbaa4f0d55998d1204cee8752b57c7",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "6ce3eea8898d": {
+          "room": 14,
+          "arms": {
+            "listen": {
+              "fold3_room14_mix004-000": {
+                "id": "434cb2fa1e42ca03006f8cdcf7f20721e81857c1051df1a4a0999d4829eeb8e9",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room14_mix004-040": {
+                "id": "146198f1aa56649331efe74d91c0d228f93a627223236341731ddf10ef36ab30",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room14_mix004-000": {
+                "id": "b80667f4cc569c398d9aa0c59d52d49603e27012b8f98133005ee98a070c5331",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room14_mix004-040": {
+                "id": "b80667f4cc569c398d9aa0c59d52d49603e27012b8f98133005ee98a070c5331",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "eaa46bcbad27": {
+          "room": 12,
+          "arms": {
+            "listen": {
+              "fold3_room12_mix009-070": {
+                "id": "d35cc35be4f042675854a8f4f29cb7efc7b7d167fdc14ee7d809381ebd9a7c4b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix009-056": {
+                "id": "d35cc35be4f042675854a8f4f29cb7efc7b7d167fdc14ee7d809381ebd9a7c4b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room12_mix009-070": {
+                "id": "85d70a2a1e39ba01c74554edca687c2cc35f4af81fbd542cff022c7eb9edacaf",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix009-056": {
+                "id": "85d70a2a1e39ba01c74554edca687c2cc35f4af81fbd542cff022c7eb9edacaf",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "501884461f12": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix003-082": {
+                "id": "3d06fb4bc61b467eb2bed5e921cfc56a29121aa2ac3fd143f01af4f0b3be9c35",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room13_mix003-094": {
+                "id": "3d06fb4bc61b467eb2bed5e921cfc56a29121aa2ac3fd143f01af4f0b3be9c35",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room13_mix003-082": {
+                "id": "e646cd9fed469dd9942ff47f2ee55f665448da2b3afdd206572b92577b1ce68a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix003-094": {
+                "id": "e646cd9fed469dd9942ff47f2ee55f665448da2b3afdd206572b92577b1ce68a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "5cd9ee6cf82a": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix012-132": {
+                "id": "27c6e11110b0e94de9c554fa5c71a186c2ee0de098d47e634f6600f2ace4fd23",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix012-068": {
+                "id": "75c7e7ea098b4d08bc132cdbca1e111fd23cc0cebf0ad856f4de1d0e15054866",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix012-132": {
+                "id": "cc82001923ba9711e604b178b7ddc207f6735af1a9e9bc215f1b94d681f339bc",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix012-068": {
+                "id": "cc82001923ba9711e604b178b7ddc207f6735af1a9e9bc215f1b94d681f339bc",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c9cd7e6aed08": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix004-026": {
+                "id": "f3ab7fc63490a8f2fca056a71ab12541498996de8288c6b7e073d12d09bf4b10",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room13_mix004-050": {
+                "id": "f3ab7fc63490a8f2fca056a71ab12541498996de8288c6b7e073d12d09bf4b10",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room13_mix004-026": {
+                "id": "c6f94a072362317e97d236ea7e93ccd8e06883594d5920fbcac879862cdd51c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix004-050": {
+                "id": "c6f94a072362317e97d236ea7e93ccd8e06883594d5920fbcac879862cdd51c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "d78860771407": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix008-172": {
+                "id": "16c1ba7896614b4f1ce12587889d56ab9e89cd936e7906dd02f14618ae732b8a",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room13_mix008-120": {
+                "id": "16c1ba7896614b4f1ce12587889d56ab9e89cd936e7906dd02f14618ae732b8a",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room13_mix008-172": {
+                "id": "e5b5c6b3f26786fc00d50ef4fee9d415422534aa748b4b11c4efea118a539f3e",
+                "label": "no",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room13_mix008-120": {
+                "id": "e5b5c6b3f26786fc00d50ef4fee9d415422534aa748b4b11c4efea118a539f3e",
+                "label": "no",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c1977ecf2dd9": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix011-114": {
+                "id": "70764a4bc8fb08416dd6c54523915bd2fedb8d420da6c54ce6fc1ed5c39adfed",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix011-150": {
+                "id": "7d7eefbb0031f476452df4286cac9b82a801dc1ba294f6f9fd783f5476390384",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room16_mix011-114": {
+                "id": "a0091e4414e37f80fb83b0f2867284295b1c52ea1e784ee8a8d68b78e972c47e",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix011-150": {
+                "id": "a0091e4414e37f80fb83b0f2867284295b1c52ea1e784ee8a8d68b78e972c47e",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "9d4e0d4b4c4e": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix009-026": {
+                "id": "05241607036b878733001765c9b7c01582082a40a15d652b64b574a568a1b89c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix009-008": {
+                "id": "05241607036b878733001765c9b7c01582082a40a15d652b64b574a568a1b89c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room16_mix009-026": {
+                "id": "8d8cae075d06a483ebbeb080bb732f069eece9a93148fa28101f2f98baea7284",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix009-008": {
+                "id": "8d8cae075d06a483ebbeb080bb732f069eece9a93148fa28101f2f98baea7284",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "7e820ef0d93e": {
+          "room": 8,
+          "arms": {
+            "listen": {
+              "fold4_room8_mix004-058": {
+                "id": "c07a7a8491e79e74abe4677d3d5c2aab4f6662d46e4c4b646639aa78ce45532f",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room8_mix004-078": {
+                "id": "49b33176495f5ec8066dd86384e76aeceaca8fb3c34e6aab18cb64fd0cc46dd4",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room8_mix004-058": {
+                "id": "04c64a3ca703decd91629a3facda406781e1709201a388366ccecf2f84e19c0f",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room8_mix004-078": {
+                "id": "04c64a3ca703decd91629a3facda406781e1709201a388366ccecf2f84e19c0f",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "a253170a509c": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix013-072": {
+                "id": "3ff469eb8a1e04ed7a6adb62abb984fb2b2b0360b9308fbdb6129e4164519944",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix013-012": {
+                "id": "3ff469eb8a1e04ed7a6adb62abb984fb2b2b0360b9308fbdb6129e4164519944",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room16_mix013-072": {
+                "id": "6e11b3bea2eaea833d1bed57d1967ac7e032d9b17e24c78d001668852af137c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix013-012": {
+                "id": "6e11b3bea2eaea833d1bed57d1967ac7e032d9b17e24c78d001668852af137c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "a83ea4fa67f8": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix025-158": {
+                "id": "f29723432545949e0c23361dfee2073a44a825938cda82fc450fefcef855bbfc",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix025-220": {
+                "id": "f29723432545949e0c23361dfee2073a44a825938cda82fc450fefcef855bbfc",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix025-158": {
+                "id": "0e7ce5d24b70e0779ee4c6e5f18e48acbd78df8d1b4ee063143c113e3946f700",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix025-220": {
+                "id": "0e7ce5d24b70e0779ee4c6e5f18e48acbd78df8d1b4ee063143c113e3946f700",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "8bb00cc1aa11": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix002-074": {
+                "id": "ea3ee66b00f3f9a6a907d47c419f664a97e807fc32a85f408e003bb938c7bf7c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix002-020": {
+                "id": "ea3ee66b00f3f9a6a907d47c419f664a97e807fc32a85f408e003bb938c7bf7c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room24_mix002-074": {
+                "id": "ea3ee66b00f3f9a6a907d47c419f664a97e807fc32a85f408e003bb938c7bf7c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              },
+              "fold4_room24_mix002-020": {
+                "id": "ea3ee66b00f3f9a6a907d47c419f664a97e807fc32a85f408e003bb938c7bf7c",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        }
+      },
+      "cells": [
+        {
+          "actions": "read+read",
+          "direct_both": false,
+          "routed_both": false,
+          "n": 2
+        },
+        {
+          "actions": "read+read",
+          "direct_both": true,
+          "routed_both": true,
+          "n": 1
+        },
+        {
+          "actions": "reuse+reuse",
+          "direct_both": false,
+          "routed_both": false,
+          "n": 15
+        },
+        {
+          "actions": "reuse+reuse",
+          "direct_both": true,
+          "routed_both": false,
+          "n": 6
+        }
+      ]
+    },
+    "voxtral": {
+      "rows": {
+        "ee122512c439": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix029-118": {
+                "id": "b5c37fa52b6fe89632ba6bcb3daf43145d8c74ae5692484c66c7afd65528501a",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix029-144": {
+                "id": "05a20ebcf577f177fdae648ea104c00fbfb96f416c7db73799cf041e63a3bf23",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix029-118": {
+                "id": "b5c37fa52b6fe89632ba6bcb3daf43145d8c74ae5692484c66c7afd65528501a",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix029-144": {
+                "id": "05a20ebcf577f177fdae648ea104c00fbfb96f416c7db73799cf041e63a3bf23",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "dee779d3f246": {
+          "room": 10,
+          "arms": {
+            "listen": {
+              "fold4_room10_mix008-068": {
+                "id": "ad1be44b081b8807267e1d4d853c2226caca3ba88f27aab29e65b05144b80501",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room10_mix008-040": {
+                "id": "ad1be44b081b8807267e1d4d853c2226caca3ba88f27aab29e65b05144b80501",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room10_mix008-068": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room10_mix008-040": {
+                "id": "b47331662c807939e2522bd2d262bc597bf909396a5c8b77962a1fb12d2fcef0",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "ac3aa356e378": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix028-004": {
+                "id": "5a9c16938e7ff8dc2266b09da7c4c811befcc10f3790670b0d97cdcae691aa7e",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix028-016": {
+                "id": "5a9c16938e7ff8dc2266b09da7c4c811befcc10f3790670b0d97cdcae691aa7e",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room21_mix028-004": {
+                "id": "9ed52c5f9f17367109903e870058569c72b2da739459f4c6c2094ab76dee5bce",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room21_mix028-016": {
+                "id": "9ed52c5f9f17367109903e870058569c72b2da739459f4c6c2094ab76dee5bce",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "37ef9f210da5": {
+          "room": 2,
+          "arms": {
+            "listen": {
+              "fold4_room2_mix002-194": {
+                "id": "278e92bd77e413432a7da345fdb387723efae13fa418d909f7a4f3bed342c07b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room2_mix002-062": {
+                "id": "278e92bd77e413432a7da345fdb387723efae13fa418d909f7a4f3bed342c07b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room2_mix002-194": {
+                "id": "eb8a6fc4171190ae904feedc9cad12f5556ed582889a96345f1ce02bddb4629d",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room2_mix002-062": {
+                "id": "eb8a6fc4171190ae904feedc9cad12f5556ed582889a96345f1ce02bddb4629d",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "285fa91bc88b": {
+          "room": 12,
+          "arms": {
+            "listen": {
+              "fold3_room12_mix008-094": {
+                "id": "2d118ef5cc501eeece78c51cf881ebf7c628c1b51db0797f9e1dfb4d8468f48b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix008-196": {
+                "id": "2d118ef5cc501eeece78c51cf881ebf7c628c1b51db0797f9e1dfb4d8468f48b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room12_mix008-094": {
+                "id": "6ad4921cae5470851748e8852ad20a93201e74bcb4d63f2b3f4e8a40db39445f",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix008-196": {
+                "id": "6ad4921cae5470851748e8852ad20a93201e74bcb4d63f2b3f4e8a40db39445f",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c44a43986485": {
+          "room": 15,
+          "arms": {
+            "listen": {
+              "fold4_room15_mix009-072": {
+                "id": "051de21f045e1a740a325bad9e12c1be346c5ca79391c3283781cb6c21348df8",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room15_mix009-006": {
+                "id": "051de21f045e1a740a325bad9e12c1be346c5ca79391c3283781cb6c21348df8",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room15_mix009-072": {
+                "id": "99ddc5c565ec6465886208d800303ee6dbe74853f7a7673e7973b5fc3328de5a",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room15_mix009-006": {
+                "id": "99ddc5c565ec6465886208d800303ee6dbe74853f7a7673e7973b5fc3328de5a",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "566cb0599f6e": {
+          "room": 15,
+          "arms": {
+            "listen": {
+              "fold4_room15_mix007-036": {
+                "id": "67de7ffcccaec6d65560cf4f0e72eae79372a23db866c3a8cacd487a0e645262",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room15_mix007-070": {
+                "id": "a0a9dd6c47799db38c9acea839f04482371781b7fd7a9e4143de9d7f1581a894",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room15_mix007-036": {
+                "id": "d24a4a87933753ad6a77e270bf2078f2b45d1ad5de1f75e28f67fbb7c54e0a2c",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room15_mix007-070": {
+                "id": "d24a4a87933753ad6a77e270bf2078f2b45d1ad5de1f75e28f67fbb7c54e0a2c",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "174d4e6b74bb": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix014-104": {
+                "id": "dc2901a5f851e599cc84111127f62073c93acbe2de60866175863ea7e19afaef",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix014-070": {
+                "id": "dc2901a5f851e599cc84111127f62073c93acbe2de60866175863ea7e19afaef",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix014-104": {
+                "id": "bb4fb7ca0ca2643406cd5e59418b2414383bcc981ac903f794fd344652597054",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix014-070": {
+                "id": "bb4fb7ca0ca2643406cd5e59418b2414383bcc981ac903f794fd344652597054",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "438f29a3f6e7": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix005-004": {
+                "id": "5bfa9ffb9f813fd329a7b1724af4467292d6d6836abf3c86304485dae920e3f6",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix005-072": {
+                "id": "5bfa9ffb9f813fd329a7b1724af4467292d6d6836abf3c86304485dae920e3f6",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix005-004": {
+                "id": "1c89a2346588eb77bbf39f57f614e4d9c0f288199c833b3bfb114f20e8b17e0a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix005-072": {
+                "id": "1c89a2346588eb77bbf39f57f614e4d9c0f288199c833b3bfb114f20e8b17e0a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "77db66f460f2": {
+          "room": 8,
+          "arms": {
+            "listen": {
+              "fold4_room8_mix003-196": {
+                "id": "6b7fccb72a7e522963cde0f08d65408be897833681966eac5421cf704beec1cb",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room8_mix003-170": {
+                "id": "b981931dad39c8bc104323c0d9c59e442b77858c306a99fa894ef0d98d070a1d",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room8_mix003-196": {
+                "id": "3538844ba2f939513372a634caa2b393d5169d9c9c9a013e4f8653361710f9a1",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room8_mix003-170": {
+                "id": "3538844ba2f939513372a634caa2b393d5169d9c9c9a013e4f8653361710f9a1",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "2349af50cdaa": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix001-078": {
+                "id": "724176ba893689608d93a240982d9ec7a8cc890cc68fea7c478b38a0b5bcda29",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix001-094": {
+                "id": "724176ba893689608d93a240982d9ec7a8cc890cc68fea7c478b38a0b5bcda29",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix001-078": {
+                "id": "724176ba893689608d93a240982d9ec7a8cc890cc68fea7c478b38a0b5bcda29",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix001-094": {
+                "id": "724176ba893689608d93a240982d9ec7a8cc890cc68fea7c478b38a0b5bcda29",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        },
+        "d180b8df74a9": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix013-038": {
+                "id": "1a90d8bb3a1c178b89a02597ce6b61dfe0995a9ec7528798a281b896ceb2f2de",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room24_mix013-008": {
+                "id": "1a90d8bb3a1c178b89a02597ce6b61dfe0995a9ec7528798a281b896ceb2f2de",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room24_mix013-038": {
+                "id": "caa6d0e12562949bdd0de06f3c921cc218cbaa4f0d55998d1204cee8752b57c7",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room24_mix013-008": {
+                "id": "caa6d0e12562949bdd0de06f3c921cc218cbaa4f0d55998d1204cee8752b57c7",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "6ce3eea8898d": {
+          "room": 14,
+          "arms": {
+            "listen": {
+              "fold3_room14_mix004-000": {
+                "id": "146198f1aa56649331efe74d91c0d228f93a627223236341731ddf10ef36ab30",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room14_mix004-040": {
+                "id": "146198f1aa56649331efe74d91c0d228f93a627223236341731ddf10ef36ab30",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room14_mix004-000": {
+                "id": "b80667f4cc569c398d9aa0c59d52d49603e27012b8f98133005ee98a070c5331",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room14_mix004-040": {
+                "id": "b80667f4cc569c398d9aa0c59d52d49603e27012b8f98133005ee98a070c5331",
+                "label": "abstain",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "eaa46bcbad27": {
+          "room": 12,
+          "arms": {
+            "listen": {
+              "fold3_room12_mix009-070": {
+                "id": "d35cc35be4f042675854a8f4f29cb7efc7b7d167fdc14ee7d809381ebd9a7c4b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix009-056": {
+                "id": "d35cc35be4f042675854a8f4f29cb7efc7b7d167fdc14ee7d809381ebd9a7c4b",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room12_mix009-070": {
+                "id": "85d70a2a1e39ba01c74554edca687c2cc35f4af81fbd542cff022c7eb9edacaf",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room12_mix009-056": {
+                "id": "85d70a2a1e39ba01c74554edca687c2cc35f4af81fbd542cff022c7eb9edacaf",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "501884461f12": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix003-082": {
+                "id": "3d06fb4bc61b467eb2bed5e921cfc56a29121aa2ac3fd143f01af4f0b3be9c35",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room13_mix003-094": {
+                "id": "3d06fb4bc61b467eb2bed5e921cfc56a29121aa2ac3fd143f01af4f0b3be9c35",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room13_mix003-082": {
+                "id": "e646cd9fed469dd9942ff47f2ee55f665448da2b3afdd206572b92577b1ce68a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix003-094": {
+                "id": "e646cd9fed469dd9942ff47f2ee55f665448da2b3afdd206572b92577b1ce68a",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "5cd9ee6cf82a": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix012-132": {
+                "id": "55fa6771c2a67c467ecef3fc9dae45ad994b34d0c43b096713d7e3ba53880951",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix012-068": {
+                "id": "21a45758d74486127167fcdf56ecef7fb911a1e34b7b815f01c8054c73c9e588",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room21_mix012-132": {
+                "id": "cc82001923ba9711e604b178b7ddc207f6735af1a9e9bc215f1b94d681f339bc",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room21_mix012-068": {
+                "id": "cc82001923ba9711e604b178b7ddc207f6735af1a9e9bc215f1b94d681f339bc",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c9cd7e6aed08": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix004-026": {
+                "id": "c1f59bd647c27e9148c7c41386580244154135bcec76908e1d29e3734c4e4ddb",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold3_room13_mix004-050": {
+                "id": "f3ab7fc63490a8f2fca056a71ab12541498996de8288c6b7e073d12d09bf4b10",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold3_room13_mix004-026": {
+                "id": "c6f94a072362317e97d236ea7e93ccd8e06883594d5920fbcac879862cdd51c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold3_room13_mix004-050": {
+                "id": "c6f94a072362317e97d236ea7e93ccd8e06883594d5920fbcac879862cdd51c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "d78860771407": {
+          "room": 13,
+          "arms": {
+            "listen": {
+              "fold3_room13_mix008-172": {
+                "id": "cf179ab0e5182d5a5bb8bbe46ec0b0e0c914df1c4160b43606b499caad234b72",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room13_mix008-120": {
+                "id": "cf179ab0e5182d5a5bb8bbe46ec0b0e0c914df1c4160b43606b499caad234b72",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room13_mix008-172": {
+                "id": "e5b5c6b3f26786fc00d50ef4fee9d415422534aa748b4b11c4efea118a539f3e",
+                "label": "no",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": true
+              },
+              "fold3_room13_mix008-120": {
+                "id": "e5b5c6b3f26786fc00d50ef4fee9d415422534aa748b4b11c4efea118a539f3e",
+                "label": "no",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "c1977ecf2dd9": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix011-114": {
+                "id": "cbd65f46ce9469cce6a969c9e9558189b196a5cad943d0244c9cac81ae74a92e",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix011-150": {
+                "id": "cbd65f46ce9469cce6a969c9e9558189b196a5cad943d0244c9cac81ae74a92e",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room16_mix011-114": {
+                "id": "a0091e4414e37f80fb83b0f2867284295b1c52ea1e784ee8a8d68b78e972c47e",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix011-150": {
+                "id": "a0091e4414e37f80fb83b0f2867284295b1c52ea1e784ee8a8d68b78e972c47e",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "9d4e0d4b4c4e": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix009-026": {
+                "id": "18f3c8cdebfbd2572fb150e96af21b9b9320b24aa7ac9ce49ffe10f2cd5a604e",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix009-008": {
+                "id": "18f3c8cdebfbd2572fb150e96af21b9b9320b24aa7ac9ce49ffe10f2cd5a604e",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room16_mix009-026": {
+                "id": "8d8cae075d06a483ebbeb080bb732f069eece9a93148fa28101f2f98baea7284",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room16_mix009-008": {
+                "id": "8d8cae075d06a483ebbeb080bb732f069eece9a93148fa28101f2f98baea7284",
+                "label": "yes",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "7e820ef0d93e": {
+          "room": 8,
+          "arms": {
+            "listen": {
+              "fold4_room8_mix004-058": {
+                "id": "296885da87b86d3ce03f9575ba12daca9ff0a2ef3082a2a59b767808d4aa0662",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              },
+              "fold4_room8_mix004-078": {
+                "id": "296885da87b86d3ce03f9575ba12daca9ff0a2ef3082a2a59b767808d4aa0662",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              }
+            },
+            "fact": {
+              "fold4_room8_mix004-058": {
+                "id": "04c64a3ca703decd91629a3facda406781e1709201a388366ccecf2f84e19c0f",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room8_mix004-078": {
+                "id": "04c64a3ca703decd91629a3facda406781e1709201a388366ccecf2f84e19c0f",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "a253170a509c": {
+          "room": 16,
+          "arms": {
+            "listen": {
+              "fold4_room16_mix013-072": {
+                "id": "3f8bcee78d2b47f89b170009c963593965dbfbed1595f16fda09ee293d5466a7",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix013-012": {
+                "id": "3f8bcee78d2b47f89b170009c963593965dbfbed1595f16fda09ee293d5466a7",
+                "label": "no",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room16_mix013-072": {
+                "id": "6e11b3bea2eaea833d1bed57d1967ac7e032d9b17e24c78d001668852af137c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              },
+              "fold4_room16_mix013-012": {
+                "id": "6e11b3bea2eaea833d1bed57d1967ac7e032d9b17e24c78d001668852af137c5",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              }
+            }
+          }
+        },
+        "a83ea4fa67f8": {
+          "room": 21,
+          "arms": {
+            "listen": {
+              "fold3_room21_mix025-158": {
+                "id": "f29723432545949e0c23361dfee2073a44a825938cda82fc450fefcef855bbfc",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix025-220": {
+                "id": "f29723432545949e0c23361dfee2073a44a825938cda82fc450fefcef855bbfc",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold3_room21_mix025-158": {
+                "id": "0e7ce5d24b70e0779ee4c6e5f18e48acbd78df8d1b4ee063143c113e3946f700",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": false,
+                "correct": false
+              },
+              "fold3_room21_mix025-220": {
+                "id": "0e7ce5d24b70e0779ee4c6e5f18e48acbd78df8d1b4ee063143c113e3946f700",
+                "label": "other",
+                "action": "reuse",
+                "encoded": false,
+                "truth": true,
+                "correct": false
+              }
+            }
+          }
+        },
+        "8bb00cc1aa11": {
+          "room": 24,
+          "arms": {
+            "listen": {
+              "fold4_room24_mix002-074": {
+                "id": "fe276274b1cb330786996164a89efe0755bb1c9b9dba84126b7890b28a113457",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix002-020": {
+                "id": "1b36d9bbb91a1f11699ef31d8c13c978d3f98e14731c32b4d39106764a6deaf3",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            },
+            "fact": {
+              "fold4_room24_mix002-074": {
+                "id": "fe276274b1cb330786996164a89efe0755bb1c9b9dba84126b7890b28a113457",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": false,
+                "correct": false
+              },
+              "fold4_room24_mix002-020": {
+                "id": "1b36d9bbb91a1f11699ef31d8c13c978d3f98e14731c32b4d39106764a6deaf3",
+                "label": "yes",
+                "action": "read",
+                "encoded": true,
+                "truth": true,
+                "correct": true
+              }
+            }
+          }
+        }
+      },
+      "cells": [
+        {
+          "actions": "read+read",
+          "direct_both": false,
+          "routed_both": false,
+          "n": 3
+        },
+        {
+          "actions": "reuse+reuse",
+          "direct_both": false,
+          "routed_both": false,
+          "n": 21
+        }
+      ]
+    }
+  }
+}

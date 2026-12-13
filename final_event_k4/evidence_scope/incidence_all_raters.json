@@ -1,0 +1,265 @@
+{
+  "n": 144,
+  "unit": "uniform test-pool video, one random noninitial question",
+  "interval": "Wilson, conditional on this reader's determinate labels; missing-label ranges separately",
+  "endpoints": {
+    "independent_model_review": {
+      "audio": {
+        "n": 15,
+        "assessed": 144,
+        "rate": 0.10416666666666667,
+        "wilson95": [
+          0.06414804449479507,
+          0.16475566824344234
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.10416666666666667,
+          0.10416666666666667
+        ]
+      },
+      "audio_reuse": {
+        "n": 1,
+        "assessed": 144,
+        "rate": 0.006944444444444444,
+        "wilson95": [
+          0.001226918607059712,
+          0.038284723575657084
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.006944444444444444,
+          0.006944444444444444
+        ]
+      },
+      "reuse_given_audio": {
+        "n": 1,
+        "assessed": 15,
+        "rate": 0.06666666666666667,
+        "wilson95": [
+          0.011866895493268553,
+          0.2981652987378003
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.06666666666666667,
+          0.06666666666666667
+        ]
+      },
+      "new_property_given_audio": {
+        "n": 6,
+        "assessed": 15,
+        "rate": 0.4,
+        "wilson95": [
+          0.1982449614134158,
+          0.6425316987937539
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.4,
+          0.4
+        ]
+      },
+      "new_subject_given_audio": {
+        "n": 8,
+        "assessed": 15,
+        "rate": 0.5333333333333333,
+        "wilson95": [
+          0.30116980025498397,
+          0.7519046463426261
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.5333333333333333,
+          0.5333333333333333
+        ]
+      },
+      "unclear_given_audio": {
+        "n": 0,
+        "assessed": 15,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.20388330103584862
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "validated_certificates": {
+      "audio": {
+        "n": 14,
+        "assessed": 141,
+        "rate": 0.09929078014184398,
+        "wilson95": [
+          0.06007007758610477,
+          0.1597665567584314
+        ],
+        "missing_upper_bound": 3,
+        "possible_fraction": [
+          0.09722222222222222,
+          0.11805555555555555
+        ]
+      },
+      "audio_reuse": {
+        "n": 0,
+        "assessed": 141,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.026521818075925647
+        ],
+        "missing_upper_bound": 3,
+        "possible_fraction": [
+          0.0,
+          0.020833333333333332
+        ]
+      },
+      "reuse_given_audio": {
+        "n": 0,
+        "assessed": 14,
+        "rate": 0.0,
+        "wilson95": [
+          1.3877787807814457e-17,
+          0.2153108027376358
+        ],
+        "missing_upper_bound": 3,
+        "possible_fraction": [
+          0.0,
+          0.17647058823529413
+        ]
+      },
+      "new_property_given_audio": {
+        "n": 13,
+        "assessed": 14,
+        "rate": 0.9285714285714286,
+        "wilson95": [
+          0.6853129557584889,
+          0.9872777847521093
+        ],
+        "missing_upper_bound": 3,
+        "possible_fraction": [
+          0.7647058823529411,
+          0.9411764705882353
+        ]
+      },
+      "new_subject_given_audio": {
+        "n": 1,
+        "assessed": 14,
+        "rate": 0.07142857142857142,
+        "wilson95": [
+          0.012722215247890939,
+          0.31468704424151117
+        ],
+        "missing_upper_bound": 3,
+        "possible_fraction": [
+          0.058823529411764705,
+          0.23529411764705882
+        ]
+      },
+      "unclear_given_audio": {
+        "n": 0,
+        "assessed": 14,
+        "rate": 0.0,
+        "wilson95": [
+          1.3877787807814457e-17,
+          0.2153108027376358
+        ],
+        "missing_upper_bound": 3,
+        "possible_fraction": [
+          0.0,
+          0.17647058823529413
+        ]
+      }
+    },
+    "agreed_domain_and_route": {
+      "audio": {
+        "n": 7,
+        "assessed": 97,
+        "rate": 0.07216494845360824,
+        "wilson95": [
+          0.03539415830866491,
+          0.1415316718939501
+        ],
+        "missing_upper_bound": 47,
+        "possible_fraction": [
+          0.04861111111111111,
+          0.375
+        ]
+      },
+      "audio_reuse": {
+        "n": 0,
+        "assessed": 97,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.03809404252594769
+        ],
+        "missing_upper_bound": 47,
+        "possible_fraction": [
+          0.0,
+          0.3263888888888889
+        ]
+      },
+      "reuse_given_audio": {
+        "n": 0,
+        "assessed": 7,
+        "rate": 0.0,
+        "wilson95": [
+          5.551115123125783e-17,
+          0.35433043506668743
+        ],
+        "missing_upper_bound": 47,
+        "possible_fraction": [
+          0.0,
+          0.8703703703703703
+        ]
+      },
+      "new_property_given_audio": {
+        "n": 6,
+        "assessed": 7,
+        "rate": 0.8571428571428571,
+        "wilson95": [
+          0.4868721707256811,
+          0.9743203756552565
+        ],
+        "missing_upper_bound": 47,
+        "possible_fraction": [
+          0.1111111111111111,
+          0.9814814814814815
+        ]
+      },
+      "new_subject_given_audio": {
+        "n": 1,
+        "assessed": 7,
+        "rate": 0.14285714285714285,
+        "wilson95": [
+          0.02567962434474355,
+          0.5131278292743189
+        ],
+        "missing_upper_bound": 47,
+        "possible_fraction": [
+          0.018518518518518517,
+          0.8888888888888888
+        ]
+      },
+      "unclear_given_audio": {
+        "n": 0,
+        "assessed": 7,
+        "rate": 0.0,
+        "wilson95": [
+          5.551115123125783e-17,
+          0.35433043506668743
+        ],
+        "missing_upper_bound": 47,
+        "possible_fraction": [
+          0.0,
+          0.8703703703703703
+        ]
+      }
+    }
+  }
+}

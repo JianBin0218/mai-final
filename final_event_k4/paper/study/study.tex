@@ -1,0 +1,53 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{balance}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{slate}{HTML}{17334A}
+\definecolor{warm}{HTML}{B24724}
+\definecolor{ochre}{HTML}{89630A}
+\definecolor{cool}{HTML}{006D71}
+\definecolor{quiet}{HTML}{576775}
+\definecolor{ink}{HTML}{233749}
+\usepackage[colorlinks,breaklinks,allcolors=cool]{hyperref}
+\input{identity}
+\hypersetup{pdftitle={Is a Decision in Audio Memory Bound to the Sound It Describes?},
+ pdfauthor={\projectauthor},pdfsubject={A controlled test of training assignments in four-vector audio memory}}
+\def\confName{Multimodal AI Final Project}
+\def\confYear{2026}
+\makeatletter
+\newcommand{\rows}[1]{\@@input #1.tex }
+\makeatother
+\newcommand{\yes}{\ensuremath{\mathsf{Y}}}
+\newcommand{\no}{\ensuremath{\mathsf{N}}}
+\newcommand{\pp}{\text{ pp}}
+\newcommand{\arm}[1]{\textsc{#1}}
+\newcommand{\midtab}{\centering\small\setlength{\tabcolsep}{3.4pt}}
+\newcommand{\widehead}[1]{\multicolumn{1}{c}{#1}}
+\newcommand{\gap}{\hspace{0.3em}}
+\input{numbers}
+\title{Is a Decision in Audio Memory Bound to the Sound It Describes?}
+\author{\projectauthor}
+\begin{document}
+\maketitle
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+\input{introduction}
+\input{related}
+\input{training}
+\input{design}
+\input{behavior}
+\input{mechanism}
+\input{external}
+\input{discussion}
+{\small\interlinepenalty=10000\bibliographystyle{ieeenat_fullname}\bibliography{study}}
+\balance
+\clearpage
+\nobalance
+\appendix
+\setcounter{dbltopnumber}{3}
+\input{appendix}
+\end{document}

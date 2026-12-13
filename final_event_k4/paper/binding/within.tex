@@ -1,0 +1,20 @@
+\input{binding_plot}
+\section{Changing the question on the same signal}
+\label{sec:within}
+
+An across-recording transplant still takes a coordinate from acoustically different evidence. In the controlled mixtures each source slot offers two alternatives. This lets us obtain an opposite-label donor without substituting any sound.
+
+\paragraph{Within a recording.}
+Let $A_0,A_1$ be the two candidates for one slot and $B_0,B_1$ the candidates for the other. We write $z=Z(x,q_{A_i})$ and $z'=Z(x,q_{A_{1-i}})$ on \emph{the same} $x$. Both writing questions start with \emph{Can you hear} and contain no choices. We apply Eq.~\ref{eq:edit} and its equal-length sham to $z$. Only the scalar comes from $z'$. The recipient retains all orthogonal components. Every candidate serves as the writing target. Swapping the roles of the slots balances source order and the direction of the label change.
+
+\paragraph{A joint prediction.}
+For a given option order, let $Y(z)$ be the two yes/no decisions from independent reads about $B_0$ and $B_1$, and let $a$ be the truth of the writing question. For intervention $T$ we score
+\begin{equation}
+ J_T=\mathbf{1}\{Y(z)=(a,a),\ Y(Tz)=(1-a,1-a)\}.
+ \label{eq:joint}
+\end{equation}
+The denominator includes all states, including those with two different original answers. We average $J_{\rm edit}-J_{\rm sham}$ within source quartet. The primary criterion is a positive lower paired 95\% bound for both models on ESC. We check sensitivity to reversing the option layout across reads. We also count a stricter outcome requiring success under both layouts.
+
+A fixed preference for yes cannot produce this transition. A correct switch from one candidate to the other cannot produce it either. Exactly one source was used from each slot. This constraint applies to the mixture labels, without assuming that the reader knows the design or that each background is silent.
+
+\input{within_results}

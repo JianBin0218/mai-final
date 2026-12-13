@@ -1,0 +1,216 @@
+{
+  "0": {
+    "kinds": [
+      "first",
+      "after1",
+      "third"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the very first point I asked about.\nLine 2 asks about the topic I raised directly after my opening question.\nLine 3 asks about the third topic on my original list.",
+    "text": [
+      "1.  Do you hear that first kind of sound at all in the clip?\n2.  Is that second type of noise present in the audio?\n3.  Can you detect that third distinct sound anywhere within the recording?\n\n\n\n",
+      "1.  Do you hear anything that sounds like that first potential noise at all?\n2.  Is there any sign of the second sound we were discussing present in the clip?\n3.  Can you detect the third possible noise anywhere within the audio?\n"
+    ]
+  },
+  "1": {
+    "kinds": [
+      "after1",
+      "third",
+      "first"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the subject I introduced between the opening subject and the third one.\nLine 2 asks about the third topic on my original list.\nLine 3 asks about the very first point I asked about.",
+    "text": [
+      "1.  Do you hear that first thing we mentioned anywhere in the recording?\n2.  Is that third candidate noise present at all in the audio?\n3.  Can you detect the presence of that initial sound we were discussing?\n\n\n\n",
+      "1. Do you hear any of that first sound at all in the recording?\n2. Is that third distinct noise present in the clip?\n3. Can you detect the presence of the initial sound we were discussing?\n"
+    ]
+  },
+  "2": {
+    "kinds": [
+      "third",
+      "first",
+      "after1"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the third topic on my original list.\nLine 2 asks about the very first point I asked about.\nLine 3 asks about the subject I moved to as soon as we finished the initial question.",
+    "text": [
+      "1.  Do you hear that last sound at all in the recording?\n2.  Is the initial noise we discussed present in the clip?\n3.  Can you detect that other thing we were looking at earlier?\n\n\n\n",
+      "1.  Do you hear that last sound at all in the clip?\n2.  Is that initial noise still present?\n3.  Can you detect that other sound we discussed earlier?\n\n\n\n"
+    ]
+  },
+  "3": {
+    "kinds": [
+      "first",
+      "after1",
+      "third"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the very first point I asked about.\nLine 2 asks about the topic I raised directly after my opening question.\nLine 3 asks about the third topic on my original list.",
+    "text": [
+      "1. Do you hear that first type of sound we discussed at the beginning?\n2. Is that second kind of noise audible in the recording?\n3. Can you detect the presence of that third noise we were looking for?\n",
+      "1. Do you hear that first potential sound at all in the clip?\n2. Is the second of those possible noises present anywhere?\n3. Can you detect that third candidate sound within the audio?\n"
+    ]
+  },
+  "4": {
+    "kinds": [
+      "after1",
+      "third",
+      "first"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the subject I introduced between the opening subject and the third one.\nLine 2 asks about the third topic on my original list.\nLine 3 asks about the very first point I asked about.",
+    "text": [
+      "1.  Does that sound like the first of the noises we discussed at the beginning?\n2.  Is that the sound we were considering as the third possible candidate?\n3.  Are you hearing anything that resembles the initial sound we brought up?\n\n\n\n",
+      "1.  Do you hear anything that might be related to the first sound we discussed?\n2.  Is there any trace of the third potential noise present in the clip?\n3.  Can you detect the earlier sound we initially brought up anywhere in the recording?\n\n\n\n"
+    ]
+  },
+  "5": {
+    "kinds": [
+      "third",
+      "first",
+      "after1"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the third topic on my original list.\nLine 2 asks about the very first point I asked about.\nLine 3 asks about the subject I moved to as soon as we finished the initial question.",
+    "text": [
+      "1.  Do you hear that last thing we discussed anywhere in the clip?\n2.  Is the initial noise we were looking for present at all?\n3.  Can you detect that other sound we examined earlier?\n\n\n\n",
+      "1.  Do you hear that third thing we discussed anywhere in the audio?\n2.  Is that first noise we were looking for present at all?\n3.  Can you detect that second sound we were checking for in the clip?\n\n\n\n"
+    ]
+  },
+  "6": {
+    "kinds": [
+      "first",
+      "after1",
+      "third"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 3 distinct candidate noises. Neither you nor I know any of the sound names. Write 3 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the very first point I asked about.\nLine 2 asks about the topic I raised directly after my opening question.\nLine 3 asks about the third topic on my original list.",
+    "text": [
+      "1. Do you hear that first sound we were discussing at all in the clip?\n2. Is that second noise we identified audible anywhere?\n3. Can you detect that third distinct sound we mentioned?\n\n\n\n",
+      "1. Do you hear that first kind of sound at all in the recording?\n2. Is that second type of noise present in the audio clip?\n3. Can you detect the third sound we were discussing anywhere in the file?\n\n\n\n"
+    ]
+  },
+  "7": {
+    "kinds": [
+      "fourth",
+      "first",
+      "after1",
+      "third"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the fourth topic on my original list.\nLine 2 asks about the very first point I asked about.\nLine 3 asks about the subject I introduced between the opening subject and the third one.\nLine 4 asks about the third topic on my original list.",
+    "text": [
+      "1.  Do you hear that last sound we discussed at the end of the clip?\n2.  Is that initial noise we brought up at the beginning of the audio present at all?\n3.  Does that other thing we talked about, the one after the first sound, make an appearance?\n4.  Can you detect that third sound we mentioned earlier in our discussion?\n\n\n\n",
+      "1.  Do you hear that last sound at all in the clip?\n2.  Is that initial sound present in the audio?\n3.  Can you detect that middle thing I brought up anywhere?\n4.  Is that first noise audible in the recording?\n\n\n\n"
+    ]
+  },
+  "8": {
+    "kinds": [
+      "first",
+      "after1",
+      "third",
+      "fourth"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the very first point I asked about.\nLine 2 asks about the subject I moved to as soon as we finished the initial question.\nLine 3 asks about the third topic on my original list.\nLine 4 asks about the fourth topic on my original list.",
+    "text": [
+      "1.  Do you hear that first type of sound at all in the clip?\n2.  Is that second kind of noise present in the recording?\n3.  Can you detect the third sound we were discussing anywhere within the audio?\n4.  Does the clip contain that fourth distinct noise we identified?\n",
+      "1.  Do you hear that first sound at all in the recording?\n2.  Is that second kind of noise present in the clip?\n3.  Can you detect that third type of sound anywhere?\n4.  Are you hearing that fourth sound at all within the audio?\n\n\n\n"
+    ]
+  },
+  "9": {
+    "kinds": [
+      "after1",
+      "third",
+      "fourth",
+      "first"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the topic I raised directly after my opening question.\nLine 2 asks about the third topic on my original list.\nLine 3 asks about the fourth topic on my original list.\nLine 4 asks about the very first point I asked about.",
+    "text": [
+      "1.  Does it sound like you can hear that first thing we discussed at all?\n2.  Are you picking up on any trace of the third candidate noise?\n3.  Is there any indication of that fourth sound making an appearance in the clip?\n4.  Can you detect the presence of the initial candidate noise anywhere?\n\n\n\n",
+      "1.  Regarding the first sound we discussed, do you hear anything that sounds like it?\n2.  With respect to the third candidate noise, is there any indication of that present in the clip?\n3.  Considering the fourth sound we mentioned earlier, can you detect it at all?\n4.  As for the initial sound I brought up, is there any sign of it being present?\n\n\n\n"
+    ]
+  },
+  "10": {
+    "kinds": [
+      "third",
+      "fourth",
+      "first",
+      "after1"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the third topic on my original list.\nLine 2 asks about the fourth topic on my original list.\nLine 3 asks about the very first point I asked about.\nLine 4 asks about the subject I introduced between the opening subject and the third one.",
+    "text": [
+      "1. Do you hear that particular sound we were discussing earlier?\n2. Is that distinct element present in the recording at all?\n3. Can you detect that specific noise we first brought up?\n4. Is that other thing we talked about audible in the clip?\n",
+      "1.  Do you hear that particular sound we discussed earlier?\n2.  Is that other thing we mentioned present in the audio?\n3.  Can you identify the initial sound we were focusing on?\n4.  Are you hearing the sound we brought up after the first one?\n\n\n\n"
+    ]
+  },
+  "11": {
+    "kinds": [
+      "fourth",
+      "first",
+      "after1",
+      "third"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the fourth topic on my original list.\nLine 2 asks about the very first point I asked about.\nLine 3 asks about the subject I moved to as soon as we finished the initial question.\nLine 4 asks about the third topic on my original list.",
+    "text": [
+      "1. Do you hear that particular sound we discussed earlier?\n2. Is that initial noise still present in the clip?\n3. Are you detecting the sound we looked at right after that?\n4. Can you identify that specific noise from the list?\n",
+      "1.  Do you hear that last thing we discussed at all in the clip?\n2.  Is that initial sound we were looking for present anywhere?\n3.  Can you detect that noise we talked about after the first one?\n4.  Is there any sign of that third sound we mentioned earlier?\n\n\n\n"
+    ]
+  },
+  "12": {
+    "kinds": [
+      "first",
+      "after1",
+      "third",
+      "fourth"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the very first point I asked about.\nLine 2 asks about the topic I raised directly after my opening question.\nLine 3 asks about the third topic on my original list.\nLine 4 asks about the fourth topic on my original list.",
+    "text": [
+      "1.  Do you hear that first sound we were discussing at all in the clip?\n2.  Is that second type of noise audible anywhere?\n3.  Can you detect the presence of that third distinct sound?\n4.  Does the clip contain any of that fourth kind of noise we identified?\n\n\n\n",
+      "1. Do you hear that first sound at all in the clip?\n2. Is that second noise present anywhere in the recording?\n3. Can you detect that third distinct sound in the audio?\n4. Does that fourth sound make an appearance in the clip?\n"
+    ]
+  },
+  "13": {
+    "kinds": [
+      "after1",
+      "third",
+      "fourth",
+      "first"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the subject I introduced between the opening subject and the third one.\nLine 2 asks about the third topic on my original list.\nLine 3 asks about the fourth topic on my original list.\nLine 4 asks about the very first point I asked about.",
+    "text": [
+      "1.  Do you hear anything that sounds like a metallic scraping?\n2.  Is there any indication of a rushing liquid sound present?\n3.  Can you detect the presence of a high-pitched buzzing?\n4.  Do you notice any sounds resembling someone clearing their throat?\n\n\n\n",
+      "1.  Does that sound like the first thing we discussed at the start?\n2.  Is that the noise we were talking about after that?\n3.  Could that be the sound we mentioned third?\n4.  Do you hear anything resembling the initial audio characteristic we brought up?\n\n\n\n"
+    ]
+  },
+  "14": {
+    "kinds": [
+      "third",
+      "fourth",
+      "first",
+      "after1"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the third topic on my original list.\nLine 2 asks about the fourth topic on my original list.\nLine 3 asks about the very first point I asked about.\nLine 4 asks about the subject I moved to as soon as we finished the initial question.",
+    "text": [
+      "1. Do you hear that particular sound we were discussing earlier?\n2. Is that the distinct noise we identified as the fourth possibility present in the clip?\n3. Are you picking up on the sound we first brought up in our discussion?\n4. Can you detect that specific thing we started examining after the initial sound?\n\n\n\n",
+      "1.  Does that sound like the third thing we discussed at the beginning of our analysis?\n2.  Do you hear anything resembling the fourth candidate noise in the clip?\n3.  Is there any trace of the initial noise we were focusing on present here?\n4.  Can you detect anything that relates to the topic we started discussing after the first sound?\n\n\n\n"
+    ]
+  },
+  "15": {
+    "kinds": [
+      "fourth",
+      "first",
+      "after1",
+      "third"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the fourth topic on my original list.\nLine 2 asks about the very first point I asked about.\nLine 3 asks about the topic I raised directly after my opening question.\nLine 4 asks about the third topic on my original list.",
+    "text": [
+      "1. Do you hear that last sound we were discussing at the end of the clip?\n2. Is that initial sound at the beginning of the recording noticeable at all?\n3. Regarding the sound we talked about just after the first one, is it present in the audio?\n4. Can you detect that sound we mentioned earlier in the conversation?\n",
+      "1. Do you hear that last sound we were discussing at the end of the clip?\n2. Is that initial sound at the beginning of the clip noticeable at all?\n3. Are you picking up on that sound we talked about right after the first one?\n4. Is there any sign of that sound from earlier in the recording present?\n"
+    ]
+  },
+  "16": {
+    "kinds": [
+      "first",
+      "after1",
+      "third",
+      "fourth"
+    ],
+    "prompt": "Two people are checking one audio clip. Their conversation has already introduced 4 distinct candidate noises. Neither you nor I know any of the sound names. Write 4 different short yes/no follow-up questions, one numbered line each. Ask only if a particular noise is audible anywhere in the clip. Each question must explicitly describe its antecedent by the order of the QUESTIONS in the conversation. A reader should be able to tell which numbered topic is intended. Do not describe an acoustic property, guess a sound, or refer to when the sound occurs on the recording. Use natural conversational wording. The four words 'topic', 'point', 'thing' and 'question' can be varied freely. Write no answers.\nLine 1 asks about the very first point I asked about.\nLine 2 asks about the subject I introduced between the opening subject and the third one.\nLine 3 asks about the third topic on my original list.\nLine 4 asks about the fourth topic on my original list.",
+    "text": [
+      "1.  Does it sound like we can hear that first particular noise at all?\n2.  Are we picking up on that second thing we discussed anywhere in the audio?\n3.  Is there any sign of that third candidate noise present?\n4.  Can you detect that fourth potential sound in the recording?\n\n\n\n",
+      "1.  Do you hear that first distinct sound at all in the clip?\n2.  Is there any trace of the second type of noise present?\n3.  Can you detect the presence of that third candidate sound?\n4.  Is the fourth possible noise audible in the recording?\n\n\n\n"
+    ]
+  }
+}

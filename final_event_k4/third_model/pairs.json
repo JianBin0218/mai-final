@@ -1,0 +1,3586 @@
+[
+  {
+    "group": 0,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-y-1.wav",
+      "final_pair_pilot/clips/g00-z-1.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-z-1.wav",
+      "final_pair_pilot/clips/g00-y-1.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-y-0.wav",
+      "final_pair_pilot/clips/g00-z-0.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-z-0.wav",
+      "final_pair_pilot/clips/g00-y-0.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear insects buzzing before you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-y-1.wav",
+      "final_pair_pilot/clips/g00-y-0.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear insects buzzing before you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-y-0.wav",
+      "final_pair_pilot/clips/g00-y-1.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear insects buzzing before you hear a train?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-z-1.wav",
+      "final_pair_pilot/clips/g00-z-0.wav"
+    ]
+  },
+  {
+    "group": 0,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear insects buzzing before you hear a train?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g00-z-0.wav",
+      "final_pair_pilot/clips/g00-z-1.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear typing on a keyboard?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-y-1.wav",
+      "final_pair_pilot/clips/g01-z-1.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear typing on a keyboard?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-z-1.wav",
+      "final_pair_pilot/clips/g01-y-1.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear typing on a keyboard?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-y-0.wav",
+      "final_pair_pilot/clips/g01-z-0.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear typing on a keyboard?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-z-0.wav",
+      "final_pair_pilot/clips/g01-y-0.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a hen clucking before you hear typing on a keyboard?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-y-1.wav",
+      "final_pair_pilot/clips/g01-y-0.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a hen clucking before you hear typing on a keyboard?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-y-0.wav",
+      "final_pair_pilot/clips/g01-y-1.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a hen clucking before you hear a crackling fire?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-z-1.wav",
+      "final_pair_pilot/clips/g01-z-0.wav"
+    ]
+  },
+  {
+    "group": 1,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a hen clucking before you hear a crackling fire?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g01-z-0.wav",
+      "final_pair_pilot/clips/g01-z-1.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear rain?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-y-1.wav",
+      "final_pair_pilot/clips/g02-z-1.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear rain?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-z-1.wav",
+      "final_pair_pilot/clips/g02-y-1.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear rain?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-y-0.wav",
+      "final_pair_pilot/clips/g02-z-0.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear rain?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-z-0.wav",
+      "final_pair_pilot/clips/g02-y-0.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a crow cawing before you hear rain?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-y-1.wav",
+      "final_pair_pilot/clips/g02-y-0.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a crow cawing before you hear rain?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-y-0.wav",
+      "final_pair_pilot/clips/g02-y-1.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a crow cawing before you hear church bells?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-z-1.wav",
+      "final_pair_pilot/clips/g02-z-0.wav"
+    ]
+  },
+  {
+    "group": 2,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a crow cawing before you hear church bells?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g02-z-0.wav",
+      "final_pair_pilot/clips/g02-z-1.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-y-1.wav",
+      "final_pair_pilot/clips/g03-z-1.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-z-1.wav",
+      "final_pair_pilot/clips/g03-y-1.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-y-0.wav",
+      "final_pair_pilot/clips/g03-z-0.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-z-0.wav",
+      "final_pair_pilot/clips/g03-y-0.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a siren before you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-y-1.wav",
+      "final_pair_pilot/clips/g03-y-0.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a siren before you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-y-0.wav",
+      "final_pair_pilot/clips/g03-y-1.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a siren before you hear a pig oinking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-z-1.wav",
+      "final_pair_pilot/clips/g03-z-0.wav"
+    ]
+  },
+  {
+    "group": 3,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a siren before you hear a pig oinking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g03-z-0.wav",
+      "final_pair_pilot/clips/g03-z-1.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a helicopter?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-y-1.wav",
+      "final_pair_pilot/clips/g04-z-1.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a helicopter?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-z-1.wav",
+      "final_pair_pilot/clips/g04-y-1.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a helicopter?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-y-0.wav",
+      "final_pair_pilot/clips/g04-z-0.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a helicopter?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-z-0.wav",
+      "final_pair_pilot/clips/g04-y-0.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a toilet flushing before you hear a helicopter?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-y-1.wav",
+      "final_pair_pilot/clips/g04-y-0.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a toilet flushing before you hear a helicopter?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-y-0.wav",
+      "final_pair_pilot/clips/g04-y-1.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a toilet flushing before you hear people clapping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-z-1.wav",
+      "final_pair_pilot/clips/g04-z-0.wav"
+    ]
+  },
+  {
+    "group": 4,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a toilet flushing before you hear people clapping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g04-z-0.wav",
+      "final_pair_pilot/clips/g04-z-1.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a frog croaking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-y-1.wav",
+      "final_pair_pilot/clips/g05-z-1.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a frog croaking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-z-1.wav",
+      "final_pair_pilot/clips/g05-y-1.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a frog croaking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-y-0.wav",
+      "final_pair_pilot/clips/g05-z-0.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a frog croaking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-z-0.wav",
+      "final_pair_pilot/clips/g05-y-0.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear wind blowing before you hear a frog croaking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-y-1.wav",
+      "final_pair_pilot/clips/g05-y-0.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear wind blowing before you hear a frog croaking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-y-0.wav",
+      "final_pair_pilot/clips/g05-y-1.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear wind blowing before you hear a car horn?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-z-1.wav",
+      "final_pair_pilot/clips/g05-z-0.wav"
+    ]
+  },
+  {
+    "group": 5,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear wind blowing before you hear a car horn?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g05-z-0.wav",
+      "final_pair_pilot/clips/g05-z-1.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-y-1.wav",
+      "final_pair_pilot/clips/g06-z-1.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-z-1.wav",
+      "final_pair_pilot/clips/g06-y-1.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-y-0.wav",
+      "final_pair_pilot/clips/g06-z-0.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-z-0.wav",
+      "final_pair_pilot/clips/g06-y-0.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a train before you hear sea waves?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-y-1.wav",
+      "final_pair_pilot/clips/g06-y-0.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a train before you hear sea waves?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-y-0.wav",
+      "final_pair_pilot/clips/g06-y-1.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a train before you hear a can being opened?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-z-1.wav",
+      "final_pair_pilot/clips/g06-z-0.wav"
+    ]
+  },
+  {
+    "group": 6,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a train before you hear a can being opened?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g06-z-0.wav",
+      "final_pair_pilot/clips/g06-z-1.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a toilet flushing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-y-1.wav",
+      "final_pair_pilot/clips/g07-z-1.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a toilet flushing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-z-1.wav",
+      "final_pair_pilot/clips/g07-y-1.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a toilet flushing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-y-0.wav",
+      "final_pair_pilot/clips/g07-z-0.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a toilet flushing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-z-0.wav",
+      "final_pair_pilot/clips/g07-y-0.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a train before you hear a toilet flushing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-y-1.wav",
+      "final_pair_pilot/clips/g07-y-0.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a train before you hear a toilet flushing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-y-0.wav",
+      "final_pair_pilot/clips/g07-y-1.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a train before you hear a frog croaking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-z-1.wav",
+      "final_pair_pilot/clips/g07-z-0.wav"
+    ]
+  },
+  {
+    "group": 7,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a train before you hear a frog croaking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g07-z-0.wav",
+      "final_pair_pilot/clips/g07-z-1.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-y-1.wav",
+      "final_pair_pilot/clips/g08-z-1.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-z-1.wav",
+      "final_pair_pilot/clips/g08-y-1.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-y-0.wav",
+      "final_pair_pilot/clips/g08-z-0.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-z-0.wav",
+      "final_pair_pilot/clips/g08-y-0.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a chainsaw before you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-y-1.wav",
+      "final_pair_pilot/clips/g08-y-0.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a chainsaw before you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-y-0.wav",
+      "final_pair_pilot/clips/g08-y-1.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a chainsaw before you hear someone coughing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-z-1.wav",
+      "final_pair_pilot/clips/g08-z-0.wav"
+    ]
+  },
+  {
+    "group": 8,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a chainsaw before you hear someone coughing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g08-z-0.wav",
+      "final_pair_pilot/clips/g08-z-1.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a cow mooing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-y-1.wav",
+      "final_pair_pilot/clips/g09-z-1.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a cow mooing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-z-1.wav",
+      "final_pair_pilot/clips/g09-y-1.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a cow mooing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-y-0.wav",
+      "final_pair_pilot/clips/g09-z-0.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a cow mooing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-z-0.wav",
+      "final_pair_pilot/clips/g09-y-0.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear an airplane before you hear a cow mooing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-y-1.wav",
+      "final_pair_pilot/clips/g09-y-0.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear an airplane before you hear a cow mooing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-y-0.wav",
+      "final_pair_pilot/clips/g09-y-1.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear an airplane before you hear a washing machine?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-z-1.wav",
+      "final_pair_pilot/clips/g09-z-0.wav"
+    ]
+  },
+  {
+    "group": 9,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear an airplane before you hear a washing machine?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g09-z-0.wav",
+      "final_pair_pilot/clips/g09-z-1.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-y-1.wav",
+      "final_pair_pilot/clips/g10-z-1.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-z-1.wav",
+      "final_pair_pilot/clips/g10-y-1.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-y-0.wav",
+      "final_pair_pilot/clips/g10-z-0.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-z-0.wav",
+      "final_pair_pilot/clips/g10-y-0.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a cow mooing before you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-y-1.wav",
+      "final_pair_pilot/clips/g10-y-0.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a cow mooing before you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-y-0.wav",
+      "final_pair_pilot/clips/g10-y-1.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a cow mooing before you hear a hand saw?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-z-1.wav",
+      "final_pair_pilot/clips/g10-z-0.wav"
+    ]
+  },
+  {
+    "group": 10,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a cow mooing before you hear a hand saw?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g10-z-0.wav",
+      "final_pair_pilot/clips/g10-z-1.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone laughing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-y-1.wav",
+      "final_pair_pilot/clips/g11-z-1.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone laughing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-z-1.wav",
+      "final_pair_pilot/clips/g11-y-1.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone laughing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-y-0.wav",
+      "final_pair_pilot/clips/g11-z-0.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone laughing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-z-0.wav",
+      "final_pair_pilot/clips/g11-y-0.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a clock ticking before you hear someone laughing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-y-1.wav",
+      "final_pair_pilot/clips/g11-y-0.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a clock ticking before you hear someone laughing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-y-0.wav",
+      "final_pair_pilot/clips/g11-y-1.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a clock ticking before you hear an airplane?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-z-1.wav",
+      "final_pair_pilot/clips/g11-z-0.wav"
+    ]
+  },
+  {
+    "group": 11,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a clock ticking before you hear an airplane?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g11-z-0.wav",
+      "final_pair_pilot/clips/g11-z-1.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a rooster crowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-y-1.wav",
+      "final_pair_pilot/clips/g12-z-1.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a rooster crowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-z-1.wav",
+      "final_pair_pilot/clips/g12-y-1.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a rooster crowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-y-0.wav",
+      "final_pair_pilot/clips/g12-z-0.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a rooster crowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-z-0.wav",
+      "final_pair_pilot/clips/g12-y-0.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a vacuum cleaner before you hear a rooster crowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-y-1.wav",
+      "final_pair_pilot/clips/g12-y-0.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a vacuum cleaner before you hear a rooster crowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-y-0.wav",
+      "final_pair_pilot/clips/g12-y-1.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a vacuum cleaner before you hear someone coughing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-z-1.wav",
+      "final_pair_pilot/clips/g12-z-0.wav"
+    ]
+  },
+  {
+    "group": 12,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a vacuum cleaner before you hear someone coughing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g12-z-0.wav",
+      "final_pair_pilot/clips/g12-z-1.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone snoring?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-y-1.wav",
+      "final_pair_pilot/clips/g13-z-1.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone snoring?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-z-1.wav",
+      "final_pair_pilot/clips/g13-y-1.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone snoring?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-y-0.wav",
+      "final_pair_pilot/clips/g13-z-0.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone snoring?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-z-0.wav",
+      "final_pair_pilot/clips/g13-y-0.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a can being opened before you hear someone snoring?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-y-1.wav",
+      "final_pair_pilot/clips/g13-y-0.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a can being opened before you hear someone snoring?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-y-0.wav",
+      "final_pair_pilot/clips/g13-y-1.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a can being opened before you hear a cow mooing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-z-1.wav",
+      "final_pair_pilot/clips/g13-z-0.wav"
+    ]
+  },
+  {
+    "group": 13,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a can being opened before you hear a cow mooing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g13-z-0.wav",
+      "final_pair_pilot/clips/g13-z-1.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-y-1.wav",
+      "final_pair_pilot/clips/g14-z-1.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-z-1.wav",
+      "final_pair_pilot/clips/g14-y-1.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-y-0.wav",
+      "final_pair_pilot/clips/g14-z-0.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-z-0.wav",
+      "final_pair_pilot/clips/g14-y-0.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a computer mouse clicking before you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-y-1.wav",
+      "final_pair_pilot/clips/g14-y-0.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a computer mouse clicking before you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-y-0.wav",
+      "final_pair_pilot/clips/g14-y-1.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a computer mouse clicking before you hear a siren?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-z-1.wav",
+      "final_pair_pilot/clips/g14-z-0.wav"
+    ]
+  },
+  {
+    "group": 14,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a computer mouse clicking before you hear a siren?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g14-z-0.wav",
+      "final_pair_pilot/clips/g14-z-1.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a crackling fire?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-y-1.wav",
+      "final_pair_pilot/clips/g15-z-1.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a crackling fire?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-z-1.wav",
+      "final_pair_pilot/clips/g15-y-1.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a crackling fire?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-y-0.wav",
+      "final_pair_pilot/clips/g15-z-0.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a crackling fire?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-z-0.wav",
+      "final_pair_pilot/clips/g15-y-0.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear glass breaking before you hear a crackling fire?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-y-1.wav",
+      "final_pair_pilot/clips/g15-y-0.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear glass breaking before you hear a crackling fire?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-y-0.wav",
+      "final_pair_pilot/clips/g15-y-1.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear glass breaking before you hear a car horn?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-z-1.wav",
+      "final_pair_pilot/clips/g15-z-0.wav"
+    ]
+  },
+  {
+    "group": 15,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear glass breaking before you hear a car horn?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g15-z-0.wav",
+      "final_pair_pilot/clips/g15-z-1.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a computer mouse clicking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-y-1.wav",
+      "final_pair_pilot/clips/g16-z-1.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a computer mouse clicking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-z-1.wav",
+      "final_pair_pilot/clips/g16-y-1.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a computer mouse clicking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-y-0.wav",
+      "final_pair_pilot/clips/g16-z-0.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a computer mouse clicking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-z-0.wav",
+      "final_pair_pilot/clips/g16-y-0.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear birds chirping before you hear a computer mouse clicking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-y-1.wav",
+      "final_pair_pilot/clips/g16-y-0.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear birds chirping before you hear a computer mouse clicking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-y-0.wav",
+      "final_pair_pilot/clips/g16-y-1.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear birds chirping before you hear someone coughing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-z-1.wav",
+      "final_pair_pilot/clips/g16-z-0.wav"
+    ]
+  },
+  {
+    "group": 16,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear birds chirping before you hear someone coughing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g16-z-0.wav",
+      "final_pair_pilot/clips/g16-z-1.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-y-1.wav",
+      "final_pair_pilot/clips/g17-z-1.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-z-1.wav",
+      "final_pair_pilot/clips/g17-y-1.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-y-0.wav",
+      "final_pair_pilot/clips/g17-z-0.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-z-0.wav",
+      "final_pair_pilot/clips/g17-y-0.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear typing on a keyboard before you hear someone brushing their teeth?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-y-1.wav",
+      "final_pair_pilot/clips/g17-y-0.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear typing on a keyboard before you hear someone brushing their teeth?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-y-0.wav",
+      "final_pair_pilot/clips/g17-y-1.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear typing on a keyboard before you hear wind blowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-z-1.wav",
+      "final_pair_pilot/clips/g17-z-0.wav"
+    ]
+  },
+  {
+    "group": 17,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear typing on a keyboard before you hear wind blowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g17-z-0.wav",
+      "final_pair_pilot/clips/g17-z-1.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-y-1.wav",
+      "final_pair_pilot/clips/g18-z-1.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-z-1.wav",
+      "final_pair_pilot/clips/g18-y-1.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-y-0.wav",
+      "final_pair_pilot/clips/g18-z-0.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear sea waves?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-z-0.wav",
+      "final_pair_pilot/clips/g18-y-0.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear glass breaking before you hear sea waves?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-y-1.wav",
+      "final_pair_pilot/clips/g18-y-0.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear glass breaking before you hear sea waves?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-y-0.wav",
+      "final_pair_pilot/clips/g18-y-1.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear glass breaking before you hear a hen clucking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-z-1.wav",
+      "final_pair_pilot/clips/g18-z-0.wav"
+    ]
+  },
+  {
+    "group": 18,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear glass breaking before you hear a hen clucking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g18-z-0.wav",
+      "final_pair_pilot/clips/g18-z-1.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear birds chirping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-y-1.wav",
+      "final_pair_pilot/clips/g19-z-1.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear birds chirping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-z-1.wav",
+      "final_pair_pilot/clips/g19-y-1.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear birds chirping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-y-0.wav",
+      "final_pair_pilot/clips/g19-z-0.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear birds chirping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-z-0.wav",
+      "final_pair_pilot/clips/g19-y-0.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a clock ticking before you hear birds chirping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-y-1.wav",
+      "final_pair_pilot/clips/g19-y-0.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a clock ticking before you hear birds chirping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-y-0.wav",
+      "final_pair_pilot/clips/g19-y-1.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a clock ticking before you hear a dog barking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-z-1.wav",
+      "final_pair_pilot/clips/g19-z-0.wav"
+    ]
+  },
+  {
+    "group": 19,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a clock ticking before you hear a dog barking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g19-z-0.wav",
+      "final_pair_pilot/clips/g19-z-1.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-y-1.wav",
+      "final_pair_pilot/clips/g20-z-1.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-z-1.wav",
+      "final_pair_pilot/clips/g20-y-1.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-y-0.wav",
+      "final_pair_pilot/clips/g20-z-0.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-z-0.wav",
+      "final_pair_pilot/clips/g20-y-0.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear an alarm clock before you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-y-1.wav",
+      "final_pair_pilot/clips/g20-y-0.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear an alarm clock before you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-y-0.wav",
+      "final_pair_pilot/clips/g20-y-1.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear an alarm clock before you hear a sheep bleating?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-z-1.wav",
+      "final_pair_pilot/clips/g20-z-0.wav"
+    ]
+  },
+  {
+    "group": 20,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear an alarm clock before you hear a sheep bleating?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g20-z-0.wav",
+      "final_pair_pilot/clips/g20-z-1.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-y-1.wav",
+      "final_pair_pilot/clips/g21-z-1.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-z-1.wav",
+      "final_pair_pilot/clips/g21-y-1.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-y-0.wav",
+      "final_pair_pilot/clips/g21-z-0.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone brushing their teeth?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-z-0.wav",
+      "final_pair_pilot/clips/g21-y-0.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a creaking door before you hear someone brushing their teeth?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-y-1.wav",
+      "final_pair_pilot/clips/g21-y-0.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a creaking door before you hear someone brushing their teeth?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-y-0.wav",
+      "final_pair_pilot/clips/g21-y-1.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a creaking door before you hear a toilet flushing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-z-1.wav",
+      "final_pair_pilot/clips/g21-z-0.wav"
+    ]
+  },
+  {
+    "group": 21,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a creaking door before you hear a toilet flushing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g21-z-0.wav",
+      "final_pair_pilot/clips/g21-z-1.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear people clapping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-y-1.wav",
+      "final_pair_pilot/clips/g22-z-1.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear people clapping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-z-1.wav",
+      "final_pair_pilot/clips/g22-y-1.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear people clapping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-y-0.wav",
+      "final_pair_pilot/clips/g22-z-0.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear people clapping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-z-0.wav",
+      "final_pair_pilot/clips/g22-y-0.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a creaking door before you hear people clapping?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-y-1.wav",
+      "final_pair_pilot/clips/g22-y-0.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a creaking door before you hear people clapping?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-y-0.wav",
+      "final_pair_pilot/clips/g22-y-1.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a creaking door before you hear an engine running?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-z-1.wav",
+      "final_pair_pilot/clips/g22-z-0.wav"
+    ]
+  },
+  {
+    "group": 22,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a creaking door before you hear an engine running?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g22-z-0.wav",
+      "final_pair_pilot/clips/g22-z-1.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-y-1.wav",
+      "final_pair_pilot/clips/g23-z-1.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-z-1.wav",
+      "final_pair_pilot/clips/g23-y-1.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-y-0.wav",
+      "final_pair_pilot/clips/g23-z-0.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-z-0.wav",
+      "final_pair_pilot/clips/g23-y-0.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a car horn before you hear an alarm clock?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-y-1.wav",
+      "final_pair_pilot/clips/g23-y-0.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a car horn before you hear an alarm clock?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-y-0.wav",
+      "final_pair_pilot/clips/g23-y-1.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a car horn before you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-z-1.wav",
+      "final_pair_pilot/clips/g23-z-0.wav"
+    ]
+  },
+  {
+    "group": 23,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a car horn before you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g23-z-0.wav",
+      "final_pair_pilot/clips/g23-z-1.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear knocking on a door?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-y-1.wav",
+      "final_pair_pilot/clips/g24-z-1.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear knocking on a door?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-z-1.wav",
+      "final_pair_pilot/clips/g24-y-1.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear knocking on a door?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-y-0.wav",
+      "final_pair_pilot/clips/g24-z-0.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear knocking on a door?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-z-0.wav",
+      "final_pair_pilot/clips/g24-y-0.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear an airplane before you hear knocking on a door?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-y-1.wav",
+      "final_pair_pilot/clips/g24-y-0.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear an airplane before you hear knocking on a door?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-y-0.wav",
+      "final_pair_pilot/clips/g24-y-1.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear an airplane before you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-z-1.wav",
+      "final_pair_pilot/clips/g24-z-0.wav"
+    ]
+  },
+  {
+    "group": 24,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear an airplane before you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g24-z-0.wav",
+      "final_pair_pilot/clips/g24-z-1.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-y-1.wav",
+      "final_pair_pilot/clips/g25-z-1.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-z-1.wav",
+      "final_pair_pilot/clips/g25-y-1.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-y-0.wav",
+      "final_pair_pilot/clips/g25-z-0.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear an alarm clock?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-z-0.wav",
+      "final_pair_pilot/clips/g25-y-0.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a chainsaw before you hear an alarm clock?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-y-1.wav",
+      "final_pair_pilot/clips/g25-y-0.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a chainsaw before you hear an alarm clock?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-y-0.wav",
+      "final_pair_pilot/clips/g25-y-1.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a chainsaw before you hear a sheep bleating?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-z-1.wav",
+      "final_pair_pilot/clips/g25-z-0.wav"
+    ]
+  },
+  {
+    "group": 25,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a chainsaw before you hear a sheep bleating?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g25-z-0.wav",
+      "final_pair_pilot/clips/g25-z-1.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-y-1.wav",
+      "final_pair_pilot/clips/g26-z-1.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-z-1.wav",
+      "final_pair_pilot/clips/g26-y-1.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-y-0.wav",
+      "final_pair_pilot/clips/g26-z-0.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-z-0.wav",
+      "final_pair_pilot/clips/g26-y-0.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a car horn before you hear someone sneezing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-y-1.wav",
+      "final_pair_pilot/clips/g26-y-0.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a car horn before you hear someone sneezing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-y-0.wav",
+      "final_pair_pilot/clips/g26-y-1.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a car horn before you hear a vacuum cleaner?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-z-1.wav",
+      "final_pair_pilot/clips/g26-z-0.wav"
+    ]
+  },
+  {
+    "group": 26,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a car horn before you hear a vacuum cleaner?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g26-z-0.wav",
+      "final_pair_pilot/clips/g26-z-1.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-y-1.wav",
+      "final_pair_pilot/clips/g27-z-1.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-z-1.wav",
+      "final_pair_pilot/clips/g27-y-1.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-y-0.wav",
+      "final_pair_pilot/clips/g27-z-0.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-z-0.wav",
+      "final_pair_pilot/clips/g27-y-0.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear crickets before you hear someone breathing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-y-1.wav",
+      "final_pair_pilot/clips/g27-y-0.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear crickets before you hear someone breathing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-y-0.wav",
+      "final_pair_pilot/clips/g27-y-1.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear crickets before you hear a computer mouse clicking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-z-1.wav",
+      "final_pair_pilot/clips/g27-z-0.wav"
+    ]
+  },
+  {
+    "group": 27,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear crickets before you hear a computer mouse clicking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g27-z-0.wav",
+      "final_pair_pilot/clips/g27-z-1.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a car horn?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-y-1.wav",
+      "final_pair_pilot/clips/g28-z-1.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a car horn?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-z-1.wav",
+      "final_pair_pilot/clips/g28-y-1.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a car horn?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-y-0.wav",
+      "final_pair_pilot/clips/g28-z-0.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a car horn?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-z-0.wav",
+      "final_pair_pilot/clips/g28-y-0.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear thunder before you hear a car horn?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-y-1.wav",
+      "final_pair_pilot/clips/g28-y-0.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear thunder before you hear a car horn?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-y-0.wav",
+      "final_pair_pilot/clips/g28-y-1.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear thunder before you hear a cat meowing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-z-1.wav",
+      "final_pair_pilot/clips/g28-z-0.wav"
+    ]
+  },
+  {
+    "group": 28,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear thunder before you hear a cat meowing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g28-z-0.wav",
+      "final_pair_pilot/clips/g28-z-1.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a clock ticking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-y-1.wav",
+      "final_pair_pilot/clips/g29-z-1.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear a clock ticking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-z-1.wav",
+      "final_pair_pilot/clips/g29-y-1.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a clock ticking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-y-0.wav",
+      "final_pair_pilot/clips/g29-z-0.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear a clock ticking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-z-0.wav",
+      "final_pair_pilot/clips/g29-y-0.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear crickets before you hear a clock ticking?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-y-1.wav",
+      "final_pair_pilot/clips/g29-y-0.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear crickets before you hear a clock ticking?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-y-0.wav",
+      "final_pair_pilot/clips/g29-y-1.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear crickets before you hear an engine running?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-z-1.wav",
+      "final_pair_pilot/clips/g29-z-0.wav"
+    ]
+  },
+  {
+    "group": 29,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear crickets before you hear an engine running?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g29-z-0.wav",
+      "final_pair_pilot/clips/g29-z-1.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-y-1.wav",
+      "final_pair_pilot/clips/g30-z-1.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-z-1.wav",
+      "final_pair_pilot/clips/g30-y-1.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-y-0.wav",
+      "final_pair_pilot/clips/g30-z-0.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-z-0.wav",
+      "final_pair_pilot/clips/g30-y-0.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear glass breaking before you hear footsteps?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-y-1.wav",
+      "final_pair_pilot/clips/g30-y-0.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear glass breaking before you hear footsteps?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-y-0.wav",
+      "final_pair_pilot/clips/g30-y-1.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear glass breaking before you hear a hand saw?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-z-1.wav",
+      "final_pair_pilot/clips/g30-z-0.wav"
+    ]
+  },
+  {
+    "group": 30,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear glass breaking before you hear a hand saw?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g30-z-0.wav",
+      "final_pair_pilot/clips/g30-z-1.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear thunder?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-y-1.wav",
+      "final_pair_pilot/clips/g31-z-1.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "event",
+    "kind": "anchor_first=True",
+    "question": "Can you hear thunder?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-z-1.wav",
+      "final_pair_pilot/clips/g31-y-1.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear thunder?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-y-0.wav",
+      "final_pair_pilot/clips/g31-z-0.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "event",
+    "kind": "anchor_first=False",
+    "question": "Can you hear thunder?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-z-0.wav",
+      "final_pair_pilot/clips/g31-y-0.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a creaking door before you hear thunder?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-y-1.wav",
+      "final_pair_pilot/clips/g31-y-0.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "order",
+    "kind": "y",
+    "question": "Do you hear a creaking door before you hear thunder?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-y-0.wav",
+      "final_pair_pilot/clips/g31-y-1.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a creaking door before you hear a cow mooing?",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-z-1.wav",
+      "final_pair_pilot/clips/g31-z-0.wav"
+    ]
+  },
+  {
+    "group": 31,
+    "task": "order",
+    "kind": "z",
+    "question": "Do you hear a creaking door before you hear a cow mooing?",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "clips": [
+      "final_pair_pilot/clips/g31-z-0.wav",
+      "final_pair_pilot/clips/g31-z-1.wav"
+    ]
+  }
+]

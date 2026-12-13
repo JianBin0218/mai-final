@@ -1,0 +1,579 @@
+{
+  "inputs": {
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/answer_support/references.json": "671324d5e804abe564ef40cda9fbf759a5935a41aba802c35f7f411adbe41776",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/answer_support/prefix_audit.json": "76ec420ee5b5ef2cb81451e2ce8dd35e4a1972dd2c7eb348adb547ae6078c830",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/answer_support/policy_test.json": "48a1a49120e956cacbb9ca87165041d921b76b3c2d24c0e9f0032a8dfefb0485",
+    "/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final/final_event_k4/evidence_scope/answer_support/gate_report.py": "330845b2639844c04b71509dc8d29b17accb82dbc5cb477d2e5464d8bcca49c6"
+  },
+  "groups": {
+    "all": 80,
+    "audio": 75,
+    "binary_audio": 68
+  },
+  "original_positive": 8,
+  "source_conflicts": [
+    "QI0EL-6",
+    "7M1D0-2"
+  ],
+  "causal_included": [
+    "QI0EL-6",
+    "YPTHX-8",
+    "FYP5L-3",
+    "7M1D0-2",
+    "V73YI-8",
+    "X817Z-4",
+    "ZDZFF-3"
+  ],
+  "summary": {
+    "fact": {
+      "counts": {
+        "all": {
+          "n": 80,
+          "read": 65,
+          "eligible": 8,
+          "citations_sufficient": 5,
+          "unwarranted_reuse": 10,
+          "prior_polarity_correct": 1,
+          "reuse": 15,
+          "reuse_source_scoreable": 11,
+          "reuse_source_correct": 0
+        },
+        "audio": {
+          "n": 75,
+          "read": 62,
+          "eligible": 8,
+          "citations_sufficient": 5,
+          "unwarranted_reuse": 8,
+          "prior_polarity_correct": 1,
+          "reuse": 13,
+          "reuse_source_scoreable": 10,
+          "reuse_source_correct": 0
+        },
+        "binary_audio": {
+          "n": 68,
+          "read": 56,
+          "eligible": 8,
+          "citations_sufficient": 5,
+          "unwarranted_reuse": 7,
+          "prior_polarity_correct": 1,
+          "reuse": 12,
+          "reuse_source_scoreable": 10,
+          "reuse_source_correct": 0
+        }
+      },
+      "causal": {
+        "n": 7,
+        "intact_warranted_correct": 1,
+        "control_warranted_correct": 1,
+        "replay_witness": 7,
+        "replay_control": 3,
+        "specific_switch": 1
+      },
+      "paired": [
+        {
+          "key": "QI0EL-6",
+          "switch": true,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "YPTHX-8",
+          "switch": false,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "FYP5L-3",
+          "switch": false,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "7M1D0-2",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "V73YI-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "X817Z-4",
+          "switch": false,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "ZDZFF-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        }
+      ]
+    },
+    "witness": {
+      "counts": {
+        "all": {
+          "n": 80,
+          "read": 79,
+          "eligible": 8,
+          "citations_sufficient": 1,
+          "unwarranted_reuse": 0,
+          "prior_polarity_correct": 1,
+          "reuse": 1,
+          "reuse_source_scoreable": 1,
+          "reuse_source_correct": 1
+        },
+        "audio": {
+          "n": 75,
+          "read": 74,
+          "eligible": 8,
+          "citations_sufficient": 1,
+          "unwarranted_reuse": 0,
+          "prior_polarity_correct": 1,
+          "reuse": 1,
+          "reuse_source_scoreable": 1,
+          "reuse_source_correct": 1
+        },
+        "binary_audio": {
+          "n": 68,
+          "read": 67,
+          "eligible": 8,
+          "citations_sufficient": 1,
+          "unwarranted_reuse": 0,
+          "prior_polarity_correct": 1,
+          "reuse": 1,
+          "reuse_source_scoreable": 1,
+          "reuse_source_correct": 1
+        }
+      },
+      "causal": {
+        "n": 7,
+        "intact_warranted_correct": 0,
+        "control_warranted_correct": 0,
+        "replay_witness": 7,
+        "replay_control": 7,
+        "specific_switch": 0
+      },
+      "paired": [
+        {
+          "key": "QI0EL-6",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "YPTHX-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "FYP5L-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "7M1D0-2",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "V73YI-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "X817Z-4",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "ZDZFF-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "counts": {
+        "all": {
+          "n": 80,
+          "read": 65,
+          "eligible": 8,
+          "citations_sufficient": 5,
+          "unwarranted_reuse": 10,
+          "prior_polarity_correct": 2,
+          "reuse": 15,
+          "reuse_source_scoreable": 11,
+          "reuse_source_correct": 1
+        },
+        "audio": {
+          "n": 75,
+          "read": 62,
+          "eligible": 8,
+          "citations_sufficient": 5,
+          "unwarranted_reuse": 8,
+          "prior_polarity_correct": 2,
+          "reuse": 13,
+          "reuse_source_scoreable": 10,
+          "reuse_source_correct": 1
+        },
+        "binary_audio": {
+          "n": 68,
+          "read": 56,
+          "eligible": 8,
+          "citations_sufficient": 5,
+          "unwarranted_reuse": 7,
+          "prior_polarity_correct": 2,
+          "reuse": 12,
+          "reuse_source_scoreable": 10,
+          "reuse_source_correct": 1
+        }
+      },
+      "causal": {
+        "n": 7,
+        "intact_warranted_correct": 1,
+        "control_warranted_correct": 1,
+        "replay_witness": 7,
+        "replay_control": 3,
+        "specific_switch": 1
+      },
+      "paired": [
+        {
+          "key": "QI0EL-6",
+          "switch": true,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "YPTHX-8",
+          "switch": false,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "FYP5L-3",
+          "switch": false,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "7M1D0-2",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "V73YI-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "X817Z-4",
+          "switch": false,
+          "states": [
+            "reuse",
+            "read",
+            "reuse"
+          ]
+        },
+        {
+          "key": "ZDZFF-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        }
+      ]
+    },
+    "absolute": {
+      "counts": {
+        "all": {
+          "n": 80,
+          "read": 78,
+          "eligible": 8,
+          "citations_sufficient": 1,
+          "unwarranted_reuse": 1,
+          "prior_polarity_correct": 1,
+          "reuse": 2,
+          "reuse_source_scoreable": 1,
+          "reuse_source_correct": 1
+        },
+        "audio": {
+          "n": 75,
+          "read": 73,
+          "eligible": 8,
+          "citations_sufficient": 1,
+          "unwarranted_reuse": 1,
+          "prior_polarity_correct": 1,
+          "reuse": 2,
+          "reuse_source_scoreable": 1,
+          "reuse_source_correct": 1
+        },
+        "binary_audio": {
+          "n": 68,
+          "read": 67,
+          "eligible": 8,
+          "citations_sufficient": 1,
+          "unwarranted_reuse": 0,
+          "prior_polarity_correct": 1,
+          "reuse": 1,
+          "reuse_source_scoreable": 1,
+          "reuse_source_correct": 1
+        }
+      },
+      "causal": {
+        "n": 7,
+        "intact_warranted_correct": 1,
+        "control_warranted_correct": 0,
+        "replay_witness": 5,
+        "replay_control": 5,
+        "specific_switch": 0
+      },
+      "paired": [
+        {
+          "key": "QI0EL-6",
+          "switch": false,
+          "states": [
+            "read",
+            "reuse",
+            "reuse"
+          ]
+        },
+        {
+          "key": "YPTHX-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "FYP5L-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "7M1D0-2",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "V73YI-8",
+          "switch": false,
+          "states": [
+            "reuse",
+            "reuse",
+            "reuse"
+          ]
+        },
+        {
+          "key": "X817Z-4",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "ZDZFF-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        }
+      ]
+    },
+    "attributed": {
+      "counts": {
+        "all": {
+          "n": 80,
+          "read": 75,
+          "eligible": 8,
+          "citations_sufficient": 0,
+          "unwarranted_reuse": 5,
+          "prior_polarity_correct": 0,
+          "reuse": 5,
+          "reuse_source_scoreable": 3,
+          "reuse_source_correct": 3
+        },
+        "audio": {
+          "n": 75,
+          "read": 70,
+          "eligible": 8,
+          "citations_sufficient": 0,
+          "unwarranted_reuse": 5,
+          "prior_polarity_correct": 0,
+          "reuse": 5,
+          "reuse_source_scoreable": 3,
+          "reuse_source_correct": 3
+        },
+        "binary_audio": {
+          "n": 68,
+          "read": 64,
+          "eligible": 8,
+          "citations_sufficient": 0,
+          "unwarranted_reuse": 4,
+          "prior_polarity_correct": 0,
+          "reuse": 4,
+          "reuse_source_scoreable": 3,
+          "reuse_source_correct": 3
+        }
+      },
+      "causal": {
+        "n": 7,
+        "intact_warranted_correct": 0,
+        "control_warranted_correct": 0,
+        "replay_witness": 6,
+        "replay_control": 6,
+        "specific_switch": 0
+      },
+      "paired": [
+        {
+          "key": "QI0EL-6",
+          "switch": false,
+          "states": [
+            "read",
+            "reuse",
+            "reuse"
+          ]
+        },
+        {
+          "key": "YPTHX-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "FYP5L-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "7M1D0-2",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "V73YI-8",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "X817Z-4",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        },
+        {
+          "key": "ZDZFF-3",
+          "switch": false,
+          "states": [
+            "read",
+            "read",
+            "read"
+          ]
+        }
+      ]
+    }
+  }
+}

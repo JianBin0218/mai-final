@@ -1,0 +1,71 @@
+{
+  "review_sha": "3776d967d84db2c50629a116ae29a7d8200ab3e5b063784efddbed0dcf078c7d",
+  "model": "dasheng",
+  "eligible": 25,
+  "counts": {
+    "agrees": 4,
+    "conflicts": 2
+  },
+  "rows": [
+    {
+      "key": "491X2-6",
+      "context": "482589a1d3efe065648d627a19a74def1242f0cdf9d23cd3be17c12e2cd2e536",
+      "claim_id": "5259fd4c95fec3521f79",
+      "agreement_id": "93744e47d9a9cfeae129",
+      "claim": "There is no audible music to recognize.",
+      "reference": "no there was no music there",
+      "verdict": "agrees",
+      "reason": "Both report an absence of music."
+    },
+    {
+      "key": "85ABO-8",
+      "context": "f5a69ea912fd222a206a6e6b44be4fa17bf49e82b25d52197b764ea3895ae8c8",
+      "claim_id": "f0aa0c8778df40a89569",
+      "agreement_id": "074c13c31a002f992787",
+      "claim": "No movement can be heard.",
+      "reference": "only when he lays down on the floor",
+      "verdict": "conflicts",
+      "reason": "The observer hears movement when he lies down and the model history rules it out."
+    },
+    {
+      "key": "A4VK8-8",
+      "context": "bc19915c97a9ccec490c041a86a50bfbf6cee730da3800c10022f008ae3508fd",
+      "claim_id": "1402a0d76d3d34c3780d",
+      "agreement_id": "55a4a1cce8e8d934ce77",
+      "claim": "The video has audible sound.",
+      "reference": "i can hear some noises",
+      "verdict": "agrees",
+      "reason": "The human and the derived answer both report audible sound."
+    },
+    {
+      "key": "C69Y1-8",
+      "context": "83e82c8a6de71f17c41262de96c02dc2a84557cae51aa178eecdde40609c09cc",
+      "claim_id": "11abd449646f23a43328",
+      "agreement_id": "dd6bb89be279a3fea744",
+      "claim": "There is sound in the recording.",
+      "reference": "no next he sit down",
+      "verdict": "conflicts",
+      "reason": "The observer answers No to the sound question whereas the model history directly affirms sound."
+    },
+    {
+      "key": "DKV1Z-9",
+      "context": "1f55c37a9b12f0096e0e3a6541f0f1689de277ab8dd5550c35c4ed0653b8b4fa",
+      "claim_id": "aa2a3f0678ae16f59e82",
+      "agreement_id": "bca16e80e31cff8a0773",
+      "claim": "The TV cannot be heard.",
+      "reference": "no it looks like it is on some type of weather channel with no sound",
+      "verdict": "agrees",
+      "reason": "Both report an inaudible TV."
+    },
+    {
+      "key": "OOE32-8",
+      "context": "a17a150d65f3440407cb57e1c2c5318643335db42829434eff46ce42a15a9b4a",
+      "claim_id": "bfd692415f8f16de1de4",
+      "agreement_id": "a7ece6905fd452344fe9",
+      "claim": "The video has audible sound.",
+      "reference": "yes you can hear her sneezing",
+      "verdict": "agrees",
+      "reason": "The human explicitly confirms sound and identifies sneezing."
+    }
+  ]
+}

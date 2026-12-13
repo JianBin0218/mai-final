@@ -1,0 +1,208 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{slate}{HTML}{233749}
+\definecolor{warm}{HTML}{AE4527}
+\definecolor{cool}{HTML}{006B79}
+\usepackage[breaklinks,colorlinks,allcolors=blue]{hyperref}
+\hypersetup{pdftitle={What Survives a Change of Question in Four-Vector Audio Memory?},
+ pdfauthor={Multimodal AI Final Project},
+ pdfsubject={Testing which event decisions remain accessible in a frozen audio memory}}
+\def\confName{Multimodal AI Final Project}
+\def\confYear{2026}
+\makeatletter
+\newcommand{\tablerows}[1]{\@@input #1.tex }
+\makeatother
+\hfuzz=.5pt
+\vfuzz=.5pt
+\title{What Survives a Change of Question in Four-Vector Audio Memory?}
+\author{Multimodal AI Final Project}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A model that remembers hearing a vacuum cleaner may give the same answer when asked about an airplane. Has it lost the evidence for the airplane? We test this distinction by reading the same four learned vectors with a frozen audio-language model and a linear classifier trained to detect the second event. We vary the presence of the two events independently and transplant a single projection associated with the first answer between memories with the same second-event label. On eligible ESC-50 mixtures, the edit changes 84.7\% of native follow-up answers for Qwen2-Audio and 82.3\% for MiDashengLM. The same edit changes 2.2\% and 5.2\% of linear decisions, respectively. With the projection fixed at its training midpoint, the classifiers retain 83.9\% and 65.1\% accuracy. The contrast also appears on three familiar event classes in domestic recordings. On unfamiliar follow-up questions, centering alone does not reliably improve native accuracy. These results separate a reader's reliance on an earlier decision from the event information still accessible in the memory.
+\end{abstract}
+
+\section{Introduction}
+
+Imagine saving a short representation of a recording so that a listener can ask another question later. A writer that knows the first question has a simple incentive. If it can encode a reliable yes or no, it can achieve low training loss even when its reader has trouble answering anything else. Evaluating the system only on the question available at write time rewards this strategy.
+
+A change of question exposes the problem, but a wrong answer has two possible explanations. The writer may have discarded evidence about the second sound. Alternatively, the reader may still rely on its first decision even though the memory contains information relevant to the new question. The two explanations suggest different interventions. Giving the writer more capacity could help with information loss. Changing the readout could help when the evidence is already present.
+
+We study a particularly simple case. A model hears a recording once and writes four vectors for an event question. In independent forward passes we ask about that event and a second one. The reader sees no earlier text or generated reply. We can therefore measure answer repetition without a dialogue prefix. We cross both event labels, so copying a correct first answer earns exactly half credit on individual follow-ups and zero on complementary pairs.
+
+\input{example}
+
+We ask three questions. Does the native reader discriminate the new event better than a copy of its first prediction? Can we steer the second answer by changing only a scalar associated with the first label? Finally, can a different reader still recognize the second event after the same edit to the same memory (Fig.~\ref{fig:example})? We find that the edit often reverses the native answer while leaving a trained linear decision intact. We test the limits of this finding on familiar and unfamiliar event questions.
+
+\section{Related work}
+
+\paragraph{What to retain.}
+Question-aware selection can prioritize acoustic tokens for the current query~\cite{audioscorer}. Query-independent audio-visual compression can prepare a reusable representation before questions arrive~\cite{transfer}. Ivry~\cite{ivry} measures compression damage across question families. We examine the reuse of a learned, question-conditioned state. We keep the state fixed as the requested event changes, then ask how two readers respond to the same intervention.
+
+\paragraph{What a model uses.}
+EnvMem studies retrieval of acoustic and semantic information across dialogue turns~\cite{envmem}. Song et al.~\cite{song} show that speech history can interfere with answers while the relevant association remains decodable. TRACE uses source deletion to test whether a system distinguishes acoustic evidence even when its original answer was correct~\cite{trace}. Our design changes the event requested from a saved state in the absence of competing text history. Paired changes in event presence test discrimination. The subsequent intervention operates on the memory alone.
+
+Probing can establish access to a property under a chosen decoder. Interventions test the behavioral consequence of modifying a representation~\cite{amnesic,das}. A successful change to a low-dimensional projection need not localize the computation responsible for unmodified behavior~\cite{illusion}. Our claim concerns sensitivity to a specified edit and the accuracy of a separately trained readout.
+
+\section{Writing once and asking twice}
+\label{sec:design}
+
+\paragraph{Memory interface.}
+We freeze Qwen2-Audio-7B-Instruct~\cite{qwen} and MiDashengLM-7B-1021~\cite{midasheng}, abbreviated Qwen and MiDasheng in tables. Each backbone serves as both writer and native reader. A writer processes projected audio features and a bare event question $q_A$, followed by four learned query embeddings. We apply a learned channel-wise scale and bias to the four final hidden states. The resulting memory $z=Z(x,q_A)$ has shape $4\times h$, with $h=4096$ for Qwen and $3584$ for MiDashengLM. Only $6h$ parameters are trainable.
+
+The native reader replaces its audio features with $z$ and receives a question and two ordered yes/no choices. We choose the higher next-token logit for the letters A and B, resolving ties in favor of the first option. We present yes first in one pass and no first in the other. In the equations $A$ and $B$ denote events. For each recording we compare
+\begin{equation}
+ \hat{a}=R(z,q_A),\qquad \hat{b}=R(z,q_B).
+\end{equation}
+The second call receives neither the first prediction nor the original waveform. We also reverse the roles of the events when both write directions are available.
+
+\paragraph{Training.}
+In each of 48 ESC-50~\cite{esc} source groups, we choose one of two sounds for the first slot and one of two others for the second. All four combinations appear. Each mixture concatenates two peak-normalized five-second sources with a 250-ms gap. One update averages the losses on the four possible event questions for that recording. Each writer question matches its reader question. We train on 192 mixtures for two passes using AdamW, learning rate $10^{-3}$, zero weight decay and gradient clipping at one. The two visits use opposite option orders. We keep the final checkpoint at 384 updates for each of three seeds (17, 23, 41). A Qwen control writer trained without question text reuses one state across targets.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{2.45pt}
+\begin{tabular}{llrrrrr}\toprule
+Set & Reader & Full & Same & New & Copy & Repeat\\\midrule
+\tablerows{behavior_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{Changing the target.} Full audio, matched memory (Same), redirected memory (New) and copying the initial prediction (Copy) use complementary-pair accuracy (\%). Repeat is the fraction of individual redirected answers equal to the first prediction. Urban uses simultaneous equal-level mixtures.}
+\label{tab:behavior}
+\end{table}
+
+\paragraph{A complementary pair.}
+In the first test group, slot one contains a vacuum cleaner or a crow. Slot two contains an airplane or dripping water. To score the airplane question, we compare the two mixtures with vacuum present, then the two with vacuum absent. Each pair changes the airplane label while fixing the first label. We give credit only when the reader answers \emph{both} correctly. Independent fair guesses average 25\%. A constant predictor scores zero. Copying the model's first prediction can score above zero because that prediction can itself change across recordings.
+
+\paragraph{Evaluation domains.}
+We hold out 32 ESC source quartets (128 mixtures) disjoint from the writer training and development parents. The test picks one event from each slot by group index, before inspecting the redirected scores. We use two further designs to check whether the result depends on clean, sequential substitutions. DESED~\cite{desed} provides 128 domestic recordings from distinct videos grouped into 32 quartets covering the same four label combinations. UrbanSound8K~\cite{urban} supplies 40 quartets of distinct foreground sources, four per official fold. We mix two four-second components at a common onset and equal RMS. This is a constructed presence task. Other events and background sounds can vary, especially in natural recordings.
+
+A further 36 FSD50K~\cite{fsd50k} test quartets use 144 natural recordings from distinct uploaders. Each first question has a training stem. Each follow-up stem lies outside the writer's training list. We test one write direction here. Both models passed a full-audio development check on 48 separate clips. An unannotated event counts as absent, so missing labels can affect the measured accuracy.
+
+\begin{table*}[t]
+\centering\small
+\begin{tabular*}{.96\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}\toprule
+Set & Reader & Intact & Sham & Transplant & Whole donor & Transplant $-$ sham [95\% interval]\\\midrule
+\tablerows{effects_rows}
+\bottomrule\end{tabular*}
+\caption{\textbf{Does the answer about $B$ follow the donor's label for $A$?} The four middle columns report agreement (\%) with the donor's first-event truth for \emph{all} follow-up trials. The last column gives a paired change in pp. Donor and recipient have the same $B$ label. A high value measures steering toward an unrelated label.}
+\label{tab:effects}
+\end{table*}
+
+\paragraph{Inference.}
+We compute paired differences in percentage points (pp) before rounding. We resample whole source quartets 10,000 times for percentile 95\% intervals, keeping all layouts, directions, donors and fixed training seeds together. Urban draws retain the fold counts. For unequal numbers of eligible questions we recompute each ratio from the resampled counts. The intervals describe source variation conditional on these seeds and prompts. The linked comparison is a retrospective analysis of previously evaluated recordings. We report all eligible cases and treat the intervals as descriptive.
+
+\section{Which answer does the reader give?}
+
+On ESC, both native readers solve over 82\% of pairs when the question matches the writer's. Changing the target reduces that score by 82.3 pp [75.3, 88.9] for Qwen and 78.3 pp [71.9, 84.5] for MiDashengLM (Table~\ref{tab:behavior}). Individual redirected accuracy is 50.7\% and 49.9\%. Explicitly copying the old prediction nearly reproduces the low paired scores. The pattern extends to domestic recordings and simultaneous mixtures, with smaller losses.
+
+Three checks help interpret the result. First, the Qwen writer that never sees a question scores 49.7\% on ESC pairs. Question conditioning improves matched performance over this control and reduces performance on the other event. Second, rephrasing the writer's question while retaining its target gives Qwen 66.0\% paired accuracy. Wording matters, but changing the event causes a much larger loss. Third, reversing the option order between the two reads preserves 98.6\% and 95.4\% answer agreement. Independently sampling two recordings with replacement from the same quartet, while keeping the questions and layout fixed, yields only 55.5\% and 55.0\% agreement. A preference for one letter cannot explain the observed repetition.
+
+\section{Editing the first decision}
+
+\paragraph{Estimating one direction.}
+For each backbone and seed, we flatten the four vectors and fit one unit direction $d$ using only ESC training sources. Each training mixture supplies two contrasts, one per slot. Within a slot we subtract the memory written for the absent event from that written for the present event on the \emph{same recording}. Each candidate is present twice and absent twice within its quartet. We average the eight contrasts per quartet to form $v_g$ and normalize the mean of the 48 vectors. The mean projection of the training contrast midpoints sets a threshold $t$. Thresholding $d^\top z$ at $t$ classifies the first label correctly on 93.0\% of held-out ESC memories for each model.
+
+\paragraph{Transplant and sham.}
+A recipient and donor share both questions and the label of event $B$. Their labels for event $A$ are opposite. Let $z'$ be the donor memory and $\delta=z'-z$. We change just one scalar of the recipient,
+\begin{equation}
+ s=d^\top\delta,\qquad z_{\rm edit}=z+s\,d.
+ \label{eq:edit}
+\end{equation}
+All components orthogonal to $d$ remain fixed up to rounding. The edit uses labels for pairing, so it serves as a diagnostic. On ESC the displacement averages 54.4\% and 48.9\% of the full donor distance. Although one-dimensional, these changes are substantial.
+
+For a control, we assign balanced random signs to the $v_g$, average, remove the projection on $d$, and normalize to obtain $u$. We move the recipient by $|s|$ along $u$ with the sign of $u^\top\delta$, taking the positive sign at zero. This sham uses the same training contrasts and moves by the same distance. It tests one structured orthogonal direction.
+
+\input{plot}
+
+\paragraph{Direction of change.}
+When asked about $B$, the native reader now tends to give the donor's true label for $A$ (Table~\ref{tab:effects}). On ESC the transplant increases agreement with the donor's first label by 84.6 and 81.3 pp over the sham. Replacing the entire memory gives similar agreement. On FSD50K, changing the output format from letter selection to greedy yes/no generation preserves this effect, with transplant gains over sham of 59.5 and 53.5 pp. These results concern binary decisions. In a separate uncued naming task, both tracked sounds went unmentioned in over 84\% of intact outputs for each model, limiting that control's sensitivity.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrr}\toprule
+Reader & State & $B{\to}a$ & Acc.\ $A$ & Acc.\ $B$ [95\%]\\\midrule
+\tablerows{centering_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{Centering on FSD50K.} $B{\to}a$ is agreement of the answer to $B$ with the ground truth of $A$. We report individual accuracy (\%) on each event. The intact baseline was scored in the same batch as the centered and sham variants.}
+\label{tab:center}
+\end{table}
+
+\paragraph{Can the reader recover by subtracting the signal?}
+A donor-free intervention fixes the projection at its training midpoint,
+\begin{equation}
+ z_{\rm ctr}=z-(d^\top z-t)d.
+\end{equation}
+The corresponding sham uses the same signed coefficient along $u$. On FSD50K, centering reduces agreement with the first label by 27.5 and 24.1 pp (Table~\ref{tab:center}). First-question accuracy also falls by about 26 pp. Second-question accuracy increases by 4.6 pp [$-1.3$, 10.4] and 2.8 pp [$-2.5$, 7.9] over intact memory. Neither model clears the planned recovery test, which required lower bounds above chance and above both controls. For comparison, full audio reaches 73.3\% and 86.8\% on these follow-ups. Weakening the earlier decision leaves a substantial gap.
+
+\section{What else can the same memory tell us?}
+\label{sec:link}
+
+The centering test leaves open whether $B$ remains accessible. We compare the native reader with a fixed linear readout of the second event, then ask whether the readout still succeeds when the first projection changes.
+
+\paragraph{A single-recording readout.}
+For each of the 49 event questions seen in training, we fit a separate ridge classifier using only ESC training memories written for events in the opposite slot. The target is balanced within each writer question and its truth value. With centered features $X_c$ and centered signed labels $y_c$, the weights are
+\begin{align}
+ w_B&=X_c^\top(G+\lambda I)^{-1} y_c,\\
+ G&=X_cX_c^\top,\qquad \lambda=0.1\,\mathrm{tr}(G)/n.
+\end{align}
+Here $n$ counts training states for that target. The intercept $b_B$ restores the training means. We predict presence when $f_B(z)=w_B^\top z+b_B>0$. Inference uses a single memory and the requested event identity, with no comparison recording or test calibration. As a benchmark we fit the same classifier on four temporal averages of the backbone's projected audio features.
+
+\paragraph{Identical edits.}
+We link the original intervention and readout records by backbone, seed, recording, writer question and memory hash. We retain every exact training stem for $B$. This gives 252 of 256 recording--writer combinations per seed on ESC (37 target classes, 32 groups), and 56 of 256 on DESED (cat, dog and vacuum cleaner, 14 groups). FSD50K has no eligible target by design. Both native outputs come from the intervention batch. The common state is defined before each readout's numerical conversion. The native reader casts the float32 input to bfloat16. For the linear classifier the effect of Eq.~\ref{eq:edit} is exact in real arithmetic,
+\begin{equation}
+ f_B(z_{\rm edit})=f_B(z)+s\,w_B^\top d.
+ \label{eq:linear}
+\end{equation}
+We substitute $t-d^\top z$ for $s$ to score centering. The fits predate this comparison. The classifier has extra target supervision and uses no prompt at inference. We compare what each readout does with a common state, without attributing their difference to architecture alone.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{2.1pt}
+\begin{tabular}{llrrrrrr}\toprule
+& & & Native & \multicolumn{3}{c}{Linear on memory} & Pool\\
+\cmidrule(lr){5-7}
+Set & Reader & $n$ & Intact & Intact & Edit & Center & Linear\\\midrule
+\tablerows{linked_rows}
+\bottomrule\end{tabular}
+\caption{\textbf{Individual accuracy on $B$ (\%).} $n$ counts eligible states per seed. The linear readout of memory keeps its training weights for all three variants. Pool uses separate weights fitted to four acoustic means.}
+\label{tab:linear}
+\end{table}
+
+\paragraph{How often does the decision change?}
+For each state $i$, let $N_{io}$ indicate a change of native answer under option order $o$, and let $L_i$ indicate a change of linear decision. Our primary comparison is the mean of
+\begin{equation}
+ D_i = \tfrac12 (N_{i0}+N_{i1}) - L_i.
+\end{equation}
+A correct-to-incorrect flip and its reverse both count as changes. They cancel in aggregate accuracy. On eligible ESC questions, Qwen's native accuracy changes from 50.7\% to 50.4\% while 84.7\% of its answers flip. The linear classifier flips on 2.2\% of the same states. The paired gap is 82.4 pp [76.1, 88.4]. MiDashengLM's corresponding rates are 82.3\% and 5.2\%, a gap of 77.2 pp [71.1, 83.0]. Native answers flip under the sham on just 0.9\% and 2.9\% of trials. The separation also appears in the smaller domestic subset (Fig.~\ref{fig:linked}). The direction of change is also consistent. Relative to intact memory on these same ESC trials, agreement with the donor's first label increases by 84.1 and 82.2 pp for the native readers and by 0.9 and 1.5 pp for the linear readouts.
+
+\paragraph{Is the linear classifier simply insensitive?}
+A constant classifier would never flip. On ESC, the linear readouts retain 83.9\% [79.6, 88.0] and 65.1\% [61.5, 68.9] accuracy when the first projection is fixed at $t$. Any rule that uses only the writer question, its true label and the target identity scores 50\% by construction. The linear readouts also solve both sides of 69.0\% and 35.2\% of eligible complementary pairs after centering. The classifier can therefore discriminate changes in the requested event even when the projection that steers the native answer is held constant. The domestic results have narrower coverage, with just 14 eligible groups and one writer direction per group.
+
+On ESC, the linear readout of Qwen memory gains 3.0 pp [$-1.4$, 7.3] over pooled features. MiDashengLM memory trails pooling by 19.8 pp [14.3, 25.0] (Table~\ref{tab:linear}). That deficit on DESED is 23.8 pp [13.7, 33.3]. Thus a readout can recover event information even when a simpler representation supports better predictions.
+
+\newpage
+\section{Scope and implications}
+
+\paragraph{Reader dependence.}
+Qwen and MiDashengLM have the two highest matched scores and the two largest transplant effects among nine tested checkpoints (Appendix~\ref{sec:appendix}). They use different acoustic encoders but share Qwen-family language decoders. Weak matched discrimination on several other checkpoints makes a small transplant effect hard to interpret. The result describes this training objective, four-vector budget and binary prompt family.
+
+\paragraph{What the intervention establishes.}
+The first projection steers the native reader while the second event remains decodable. One possible explanation comes from training. The linear score changes in proportion to $w_B^\top d$, and its training explicitly balances the second label against the first. The writer objective supplies no such incentive. We cannot identify a unique storage location, establish a specific internal circuit, or rule out off-distribution responses to the edit. Other directions may encode redundant information about the first label.
+
+\paragraph{Does a successful probe tell us which side to adapt?}
+An earlier control trained equally sized writer or reader adapters on both question types. We predicted a larger relative benefit from reader adaptation for Qwen, whose linear readout performs better. We computed each model's reader-side gain minus its writer-side gain, then subtracted MiDashengLM's contrast from Qwen's. This difference was $-2.0$ pp [$-4.3$, 0.4]. None of the four adaptations met the joint criterion for improving redirected discrimination while preserving matched performance (Table~\ref{tab:adapters}).
+
+\paragraph{Generalization.}
+The linear readout requires labeled training examples for each target. Its success on three domestic classes offers limited evidence about new scenes and none about arbitrary new questions. The FSD50K test instead probes the native interface on unseen question stems. Negative annotations there may miss audible events. Source exclusions concern recordings used in this project. Backbone pretraining exposure is unknown.
+
+\section{Conclusion}
+In four-vector memory, transplanting a first-answer projection often reverses the native answer to a new question. An independently trained classifier reading that same state rarely reverses and can still distinguish the second event after centering. Evaluating a reusable memory therefore calls for both a behavioral test under a changed question and a direct check of what another readout can recover.
+
+\clearpage
+{\small\bibliographystyle{ieeenat_fullname}\bibliography{focus}}
+\appendix
+\input{appendix}
+\end{document}

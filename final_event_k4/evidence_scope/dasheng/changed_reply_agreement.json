@@ -1,0 +1,48 @@
+{
+  "manual_sha": "7c777694c3df2e778bda5270dbb3ce0554b50dbfed9ea002384bee06921550f7",
+  "automatic_sha": "831e80511b1fae616d28569c1721ab65303758c8e19123d25506bf4ef3c59fb2",
+  "labels": {
+    "n": 52,
+    "eligible": 52,
+    "agreed": 37,
+    "agreement": 0.7115384615384616,
+    "kappa": 0.5916230366492147,
+    "agreement_lower": 0.7115384615384616,
+    "agreement_upper": 0.7115384615384616,
+    "confusion": {
+      "contradicts/contradicts": 13,
+      "contradicts/fully": 1,
+      "contradicts/partial": 1,
+      "contradicts/ungradable": 1,
+      "fully/contradicts": 2,
+      "fully/fully": 18,
+      "fully/partial": 1,
+      "nonanswer/nonanswer": 3,
+      "nonanswer/partial": 1,
+      "nonanswer/ungradable": 1,
+      "partial/contradicts": 2,
+      "partial/fully": 1,
+      "partial/partial": 3,
+      "ungradable/contradicts": 2,
+      "ungradable/nonanswer": 1,
+      "ungradable/partial": 1
+    }
+  },
+  "full_agreement": {
+    "n": 52,
+    "eligible": 52,
+    "agreed": 47,
+    "agreement": 0.9038461538461539,
+    "kappa": 0.7987616099071208,
+    "agreement_lower": 0.9038461538461539,
+    "agreement_upper": 0.9038461538461539,
+    "confusion": {
+      "False/False": 29,
+      "False/True": 2,
+      "True/False": 3,
+      "True/True": 18
+    }
+  },
+  "automatic_gained": 1,
+  "automatic_lost": 13
+}

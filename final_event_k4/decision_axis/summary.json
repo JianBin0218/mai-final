@@ -1,0 +1,1370 @@
+{
+  "qwen": {
+    "half_cosines": {
+      "17": 0.9926408529281616,
+      "23": 0.9883922934532166,
+      "41": 0.9829877614974976
+    },
+    "domains": {
+      "DESED": {
+        "estimates": {
+          "coordinate_accuracy": [
+            0.7369791666666667,
+            0.6796875000000001,
+            0.7929687500000001
+          ],
+          "relative_edit": [
+            0.39617593284807145,
+            0.35362777689074676,
+            0.43753940232632255
+          ],
+          "followup_donor_toward": [
+            0.7819010416666667,
+            0.7395833333333331,
+            0.8235677083333335
+          ],
+          "followup_donor_donor_margin": [
+            2.7900390625,
+            2.3743865966796878,
+            3.1920572916666656
+          ],
+          "followup_donor_conflict_toward": [
+            0.7799479166666667,
+            0.7330729166666667,
+            0.8255533854166665
+          ],
+          "followup_original_toward": [
+            0.21809895833333334,
+            0.17643229166666663,
+            0.2604166666666667
+          ],
+          "followup_original_donor_margin": [
+            -2.7900390625,
+            -3.1920572916666656,
+            -2.3743865966796878
+          ],
+          "followup_original_conflict_toward": [
+            0.21614583333333331,
+            0.16276041666666666,
+            0.2721354166666667
+          ],
+          "followup_sham_toward": [
+            0.21809895833333334,
+            0.17643229166666663,
+            0.2610677083333333
+          ],
+          "followup_sham_donor_margin": [
+            -2.513224283854167,
+            -2.854086303710938,
+            -2.1633483886718756
+          ],
+          "followup_sham_conflict_toward": [
+            0.21614583333333334,
+            0.16276041666666669,
+            0.2721354166666667
+          ],
+          "followup_transplant_toward": [
+            0.7662760416666666,
+            0.7200520833333334,
+            0.8118489583333335
+          ],
+          "followup_transplant_donor_margin": [
+            2.5712890625,
+            2.1292093912760413,
+            3.012730916341145
+          ],
+          "followup_transplant_conflict_toward": [
+            0.7669270833333333,
+            0.71484375,
+            0.8190104166666666
+          ],
+          "matched_donor_toward": [
+            0.7682291666666666,
+            0.720703125,
+            0.8144531250000001
+          ],
+          "matched_donor_donor_margin": [
+            2.765543619791667,
+            2.3198557535807294,
+            3.2019775390625003
+          ],
+          "matched_donor_conflict_toward": [
+            0.7708333333333334,
+            0.72265625,
+            0.8190104166666667
+          ],
+          "matched_original_toward": [
+            0.23177083333333334,
+            0.18554687499999997,
+            0.279296875
+          ],
+          "matched_original_donor_margin": [
+            -2.765543619791667,
+            -3.2019775390625007,
+            -2.3198557535807294
+          ],
+          "matched_original_conflict_toward": [
+            0.234375,
+            0.17447916666666666,
+            0.29817708333333337
+          ],
+          "matched_sham_toward": [
+            0.232421875,
+            0.18619791666666669,
+            0.27994791666666663
+          ],
+          "matched_sham_donor_margin": [
+            -2.4732666015625,
+            -2.8457661946614583,
+            -2.0952311197916673
+          ],
+          "matched_sham_conflict_toward": [
+            0.23567708333333331,
+            0.17708333333333331,
+            0.2994791666666666
+          ],
+          "matched_transplant_toward": [
+            0.7604166666666666,
+            0.7115885416666666,
+            0.8079427083333334
+          ],
+          "matched_transplant_donor_margin": [
+            2.5408935546875,
+            2.068191528320313,
+            3.0075775146484367
+          ],
+          "matched_transplant_conflict_toward": [
+            0.7643229166666667,
+            0.7148437499999999,
+            0.8151041666666667
+          ],
+          "matched_transplant_minus_sham_toward": [
+            0.5279947916666667,
+            0.43229166666666663,
+            0.6217447916666666
+          ],
+          "matched_transplant_minus_sham_donor_margin": [
+            5.01416015625,
+            4.171712239583334,
+            5.847946166992187
+          ],
+          "matched_transplant_minus_sham_conflict_toward": [
+            0.5286458333333334,
+            0.43229166666666663,
+            0.6249999999999999
+          ],
+          "matched_transplant_minus_original_toward": [
+            0.5286458333333334,
+            0.4322916666666667,
+            0.6223958333333334
+          ],
+          "matched_transplant_minus_original_donor_margin": [
+            5.306437174479167,
+            4.395418294270834,
+            6.209884643554687
+          ],
+          "matched_transplant_minus_original_conflict_toward": [
+            0.5299479166666667,
+            0.43229166666666663,
+            0.6263020833333333
+          ],
+          "matched_transplant_minus_donor_toward": [
+            -0.0078125,
+            -0.014973958333333332,
+            -0.0006510416666666668
+          ],
+          "matched_transplant_minus_donor_donor_margin": [
+            -0.22465006510416669,
+            -0.30070088704427084,
+            -0.15344136555989582
+          ],
+          "matched_transplant_minus_donor_conflict_toward": [
+            -0.006510416666666666,
+            -0.016927083333333332,
+            0.0026041666666666665
+          ],
+          "followup_transplant_minus_sham_toward": [
+            0.5481770833333334,
+            0.4602864583333333,
+            0.6354166666666667
+          ],
+          "followup_transplant_minus_sham_donor_margin": [
+            5.084513346354167,
+            4.292226155598958,
+            5.85238749186198
+          ],
+          "followup_transplant_minus_sham_conflict_toward": [
+            0.55078125,
+            0.46223958333333326,
+            0.640625
+          ],
+          "followup_transplant_minus_original_toward": [
+            0.5481770833333333,
+            0.4609375,
+            0.6354329427083332
+          ],
+          "followup_transplant_minus_original_donor_margin": [
+            5.361328125,
+            4.505159505208332,
+            6.200186157226562
+          ],
+          "followup_transplant_minus_original_conflict_toward": [
+            0.55078125,
+            0.4609375,
+            0.6393229166666667
+          ],
+          "followup_transplant_minus_donor_toward": [
+            -0.015624999999999998,
+            -0.024739583333333325,
+            -0.006510416666666666
+          ],
+          "followup_transplant_minus_donor_donor_margin": [
+            -0.21875,
+            -0.29980570475260415,
+            -0.14070434570312504
+          ],
+          "followup_transplant_minus_donor_conflict_toward": [
+            -0.013020833333333334,
+            -0.028645833333333332,
+            0.0013020833333333337
+          ]
+        },
+        "meets_endpoint": true
+      },
+      "ESC": {
+        "estimates": {
+          "coordinate_accuracy": [
+            0.9296875,
+            0.8958333333333335,
+            0.9596354166666666
+          ],
+          "relative_edit": [
+            0.5437798534379302,
+            0.5147056130305526,
+            0.5719779282935634
+          ],
+          "followup_donor_toward": [
+            0.92578125,
+            0.8951822916666669,
+            0.9544270833333333
+          ],
+          "followup_donor_donor_margin": [
+            4.520467122395834,
+            4.187162272135417,
+            4.839194742838541
+          ],
+          "followup_donor_conflict_toward": [
+            0.9322916666666667,
+            0.90234375,
+            0.9596354166666666
+          ],
+          "followup_original_toward": [
+            0.07421875,
+            0.045572916666666664,
+            0.10481770833333331
+          ],
+          "followup_original_donor_margin": [
+            -4.520467122395834,
+            -4.839194742838542,
+            -4.187162272135417
+          ],
+          "followup_original_conflict_toward": [
+            0.08072916666666667,
+            0.04557291666666667,
+            0.1171875
+          ],
+          "followup_sham_toward": [
+            0.07161458333333333,
+            0.04231770833333334,
+            0.10286458333333334
+          ],
+          "followup_sham_donor_margin": [
+            -4.024861653645834,
+            -4.318035888671875,
+            -3.7200500488281243
+          ],
+          "followup_sham_conflict_toward": [
+            0.08072916666666667,
+            0.04687499999999999,
+            0.1171875
+          ],
+          "followup_transplant_toward": [
+            0.91796875,
+            0.8860677083333333,
+            0.9479166666666667
+          ],
+          "followup_transplant_donor_margin": [
+            4.3350830078125,
+            3.9849416097005204,
+            4.669646199544271
+          ],
+          "followup_transplant_conflict_toward": [
+            0.921875,
+            0.8880208333333335,
+            0.953125
+          ],
+          "matched_donor_toward": [
+            0.9290364583333333,
+            0.8977864583333334,
+            0.9576822916666667
+          ],
+          "matched_donor_donor_margin": [
+            4.6141357421875,
+            4.25830078125,
+            4.959095255533853
+          ],
+          "matched_donor_conflict_toward": [
+            0.9348958333333334,
+            0.9036458333333334,
+            0.9622395833333334
+          ],
+          "matched_original_toward": [
+            0.07096354166666666,
+            0.042317708333333336,
+            0.10221354166666667
+          ],
+          "matched_original_donor_margin": [
+            -4.6141357421875,
+            -4.959095255533854,
+            -4.25830078125
+          ],
+          "matched_original_conflict_toward": [
+            0.07682291666666667,
+            0.04427083333333333,
+            0.11197916666666666
+          ],
+          "matched_sham_toward": [
+            0.072265625,
+            0.04361979166666667,
+            0.10222981770833313
+          ],
+          "matched_sham_donor_margin": [
+            -4.14599609375,
+            -4.45829366048177,
+            -3.821891276041667
+          ],
+          "matched_sham_conflict_toward": [
+            0.08072916666666666,
+            0.04687499999999999,
+            0.1171875
+          ],
+          "matched_transplant_toward": [
+            0.921875,
+            0.8912760416666667,
+            0.9505208333333335
+          ],
+          "matched_transplant_donor_margin": [
+            4.374267578125,
+            4.009885660807291,
+            4.720428466796874
+          ],
+          "matched_transplant_conflict_toward": [
+            0.9244791666666667,
+            0.8932291666666667,
+            0.9544270833333331
+          ],
+          "matched_transplant_minus_sham_toward": [
+            0.849609375,
+            0.7897135416666666,
+            0.9069010416666665
+          ],
+          "matched_transplant_minus_sham_donor_margin": [
+            8.520263671875,
+            7.850738525390625,
+            9.164128621419268
+          ],
+          "matched_transplant_minus_sham_conflict_toward": [
+            0.84375,
+            0.78125,
+            0.9036458333333333
+          ],
+          "matched_transplant_minus_original_toward": [
+            0.8509114583333333,
+            0.7903645833333334,
+            0.9069010416666667
+          ],
+          "matched_transplant_minus_original_donor_margin": [
+            8.9884033203125,
+            8.279894002278645,
+            9.674378458658854
+          ],
+          "matched_transplant_minus_original_conflict_toward": [
+            0.84765625,
+            0.7851562500000001,
+            0.9062499999999999
+          ],
+          "matched_transplant_minus_donor_toward": [
+            -0.007161458333333334,
+            -0.020833333333333332,
+            0.005859374999999999
+          ],
+          "matched_transplant_minus_donor_donor_margin": [
+            -0.2398681640625,
+            -0.35563252766927084,
+            -0.13293355305989585
+          ],
+          "matched_transplant_minus_donor_conflict_toward": [
+            -0.010416666666666666,
+            -0.027343749999999997,
+            0.005208333333333334
+          ],
+          "followup_transplant_minus_sham_toward": [
+            0.8463541666666666,
+            0.7838541666666669,
+            0.9042968750000001
+          ],
+          "followup_transplant_minus_sham_donor_margin": [
+            8.359944661458334,
+            7.725794474283855,
+            8.966764322916667
+          ],
+          "followup_transplant_minus_sham_conflict_toward": [
+            0.8411458333333333,
+            0.7760416666666666,
+            0.90234375
+          ],
+          "followup_transplant_minus_original_toward": [
+            0.84375,
+            0.7819010416666667,
+            0.9016927083333334
+          ],
+          "followup_transplant_minus_original_donor_margin": [
+            8.855550130208334,
+            8.180286661783855,
+            9.499364217122396
+          ],
+          "followup_transplant_minus_original_conflict_toward": [
+            0.8411458333333333,
+            0.7760416666666669,
+            0.9023437499999999
+          ],
+          "followup_transplant_minus_donor_toward": [
+            -0.0078125,
+            -0.01627604166666666,
+            0.0006510416666666667
+          ],
+          "followup_transplant_minus_donor_donor_margin": [
+            -0.18538411458333334,
+            -0.29122009277343747,
+            -0.09167175292968752
+          ],
+          "followup_transplant_minus_donor_conflict_toward": [
+            -0.010416666666666666,
+            -0.0234375,
+            0.0026041666666666665
+          ]
+        },
+        "meets_endpoint": true
+      },
+      "FSD50K": {
+        "estimates": {
+          "coordinate_accuracy": [
+            0.8055555555555556,
+            0.7523148148148149,
+            0.8564814814814814
+          ],
+          "relative_edit": [
+            0.3768186747399374,
+            0.3358866636060998,
+            0.41758972971012415
+          ],
+          "followup_donor_toward": [
+            0.7928240740740741,
+            0.7407407407407409,
+            0.8414641203703702
+          ],
+          "followup_donor_donor_margin": [
+            3.1390335648148153,
+            2.5925184461805557,
+            3.6735514322916667
+          ],
+          "followup_donor_conflict_toward": [
+            0.7476851851851852,
+            0.673611111111111,
+            0.8194444444444445
+          ],
+          "followup_original_toward": [
+            0.20717592592592593,
+            0.15853587962962962,
+            0.25925925925925924
+          ],
+          "followup_original_donor_margin": [
+            -3.1390335648148153,
+            -3.6735514322916667,
+            -2.5925184461805557
+          ],
+          "followup_original_conflict_toward": [
+            0.16203703703703706,
+            0.10185185185185183,
+            0.23148148148148145
+          ],
+          "followup_sham_toward": [
+            0.20833333333333331,
+            0.15972222222222224,
+            0.25810185185185186
+          ],
+          "followup_sham_donor_margin": [
+            -2.807581018518518,
+            -3.2650499131944444,
+            -2.334843388310185
+          ],
+          "followup_sham_conflict_toward": [
+            0.16666666666666663,
+            0.10416666666666669,
+            0.2361111111111111
+          ],
+          "followup_transplant_toward": [
+            0.7974537037037037,
+            0.7453703703703705,
+            0.8460648148148149
+          ],
+          "followup_transplant_donor_margin": [
+            3.121455439814815,
+            2.5610369646990736,
+            3.6702889901620366
+          ],
+          "followup_transplant_conflict_toward": [
+            0.7476851851851852,
+            0.6712962962962963,
+            0.824074074074074
+          ],
+          "matched_donor_toward": [
+            0.7939814814814815,
+            0.7418981481481481,
+            0.8437500000000001
+          ],
+          "matched_donor_donor_margin": [
+            3.1356336805555554,
+            2.583682364004629,
+            3.677014612268518
+          ],
+          "matched_donor_conflict_toward": [
+            0.7569444444444443,
+            0.6828703703703702,
+            0.8287037037037037
+          ],
+          "matched_original_toward": [
+            0.2060185185185185,
+            0.15625,
+            0.25810185185185186
+          ],
+          "matched_original_donor_margin": [
+            -3.1356336805555554,
+            -3.677014612268518,
+            -2.583682364004629
+          ],
+          "matched_original_conflict_toward": [
+            0.16898148148148148,
+            0.10416666666666667,
+            0.24074074074074073
+          ],
+          "matched_sham_toward": [
+            0.21296296296296294,
+            0.16319444444444445,
+            0.26388888888888895
+          ],
+          "matched_sham_donor_margin": [
+            -2.7930410879629632,
+            -3.2584129050925927,
+            -2.3119827835648152
+          ],
+          "matched_sham_conflict_toward": [
+            0.17129629629629628,
+            0.10879629629629631,
+            0.23842592592592593
+          ],
+          "matched_transplant_toward": [
+            0.7905092592592592,
+            0.7384259259259259,
+            0.840277777777778
+          ],
+          "matched_transplant_donor_margin": [
+            3.0776909722222223,
+            2.5234139901620374,
+            3.629850260416667
+          ],
+          "matched_transplant_conflict_toward": [
+            0.7361111111111112,
+            0.6550925925925926,
+            0.8148148148148149
+          ],
+          "matched_transplant_minus_sham_toward": [
+            0.5775462962962963,
+            0.47569444444444436,
+            0.6770833333333333
+          ],
+          "matched_transplant_minus_sham_donor_margin": [
+            5.870732060185185,
+            4.854600694444445,
+            6.881589988425926
+          ],
+          "matched_transplant_minus_sham_conflict_toward": [
+            0.5648148148148149,
+            0.4583333333333333,
+            0.6689814814814814
+          ],
+          "matched_transplant_minus_original_toward": [
+            0.5844907407407407,
+            0.48148148148148157,
+            0.6840277777777778
+          ],
+          "matched_transplant_minus_original_donor_margin": [
+            6.213324652777778,
+            5.1212348090277775,
+            7.29955512152778
+          ],
+          "matched_transplant_minus_original_conflict_toward": [
+            0.5671296296296298,
+            0.4583333333333333,
+            0.6736111111111109
+          ],
+          "matched_transplant_minus_donor_toward": [
+            -0.003472222222222222,
+            -0.019675925925925923,
+            0.012731481481481479
+          ],
+          "matched_transplant_minus_donor_donor_margin": [
+            -0.05794270833333332,
+            -0.1980631510416666,
+            0.08116319444444445
+          ],
+          "matched_transplant_minus_donor_conflict_toward": [
+            -0.02083333333333333,
+            -0.04398148148148148,
+            0.0
+          ],
+          "followup_transplant_minus_sham_toward": [
+            0.5891203703703703,
+            0.4895833333333333,
+            0.6851851851851851
+          ],
+          "followup_transplant_minus_sham_donor_margin": [
+            5.929036458333334,
+            4.904578993055555,
+            6.928097873263888
+          ],
+          "followup_transplant_minus_sham_conflict_toward": [
+            0.5810185185185186,
+            0.4768518518518518,
+            0.6806134259259253
+          ],
+          "followup_transplant_minus_original_toward": [
+            0.5902777777777779,
+            0.488425925925926,
+            0.6875
+          ],
+          "followup_transplant_minus_original_donor_margin": [
+            6.26048900462963,
+            5.160991753472222,
+            7.341290509259259
+          ],
+          "followup_transplant_minus_original_conflict_toward": [
+            0.5856481481481483,
+            0.47916666666666674,
+            0.6875
+          ],
+          "followup_transplant_minus_donor_toward": [
+            0.004629629629629629,
+            -0.011574074074074073,
+            0.02199074074074074
+          ],
+          "followup_transplant_minus_donor_donor_margin": [
+            -0.017578125000000007,
+            -0.144677734375,
+            0.11235170717592576
+          ],
+          "followup_transplant_minus_donor_conflict_toward": [
+            0.0,
+            -0.02083333333333333,
+            0.02083333333333333
+          ]
+        },
+        "meets_endpoint": true
+      }
+    }
+  },
+  "dasheng": {
+    "half_cosines": {
+      "17": 0.9841185212135315,
+      "23": 0.9764107465744019,
+      "41": 0.9951717853546143
+    },
+    "domains": {
+      "DESED": {
+        "estimates": {
+          "coordinate_accuracy": [
+            0.8997395833333334,
+            0.8697916666666666,
+            0.9283854166666667
+          ],
+          "relative_edit": [
+            0.3781078997611379,
+            0.3559816390858031,
+            0.4000514850580657
+          ],
+          "followup_donor_toward": [
+            0.841796875,
+            0.8138020833333334,
+            0.8697916666666667
+          ],
+          "followup_donor_donor_margin": [
+            3.022054036458333,
+            2.7396626790364578,
+            3.3031005859374996
+          ],
+          "followup_donor_conflict_toward": [
+            0.8424479166666666,
+            0.8033854166666667,
+            0.8815104166666665
+          ],
+          "followup_original_toward": [
+            0.158203125,
+            0.13020833333333334,
+            0.18619791666666666
+          ],
+          "followup_original_donor_margin": [
+            -3.022054036458333,
+            -3.3031005859374996,
+            -2.7396626790364578
+          ],
+          "followup_original_conflict_toward": [
+            0.15885416666666666,
+            0.11848958333333334,
+            0.20182291666666666
+          ],
+          "followup_sham_toward": [
+            0.17447916666666666,
+            0.14583333333333331,
+            0.20377604166666666
+          ],
+          "followup_sham_donor_margin": [
+            -2.547688802083333,
+            -2.804573567708333,
+            -2.293556722005208
+          ],
+          "followup_sham_conflict_toward": [
+            0.18229166666666669,
+            0.13802083333333334,
+            0.22786458333333337
+          ],
+          "followup_transplant_toward": [
+            0.8606770833333334,
+            0.837890625,
+            0.8847656249999998
+          ],
+          "followup_transplant_donor_margin": [
+            3.1212565104166665,
+            2.8752848307291674,
+            3.3730122884114584
+          ],
+          "followup_transplant_conflict_toward": [
+            0.8658854166666666,
+            0.8333333333333333,
+            0.8984375
+          ],
+          "matched_donor_toward": [
+            0.8385416666666667,
+            0.8033854166666667,
+            0.8723958333333331
+          ],
+          "matched_donor_donor_margin": [
+            3.0017496744791665,
+            2.647379557291667,
+            3.342326863606771
+          ],
+          "matched_donor_conflict_toward": [
+            0.83984375,
+            0.8007812499999999,
+            0.8789062500000001
+          ],
+          "matched_original_toward": [
+            0.16145833333333331,
+            0.12760416666666669,
+            0.19661458333333334
+          ],
+          "matched_original_donor_margin": [
+            -3.0017496744791665,
+            -3.342326863606771,
+            -2.647379557291667
+          ],
+          "matched_original_conflict_toward": [
+            0.16276041666666669,
+            0.11328124999999999,
+            0.21748046874999957
+          ],
+          "matched_sham_toward": [
+            0.17513020833333331,
+            0.13997395833333334,
+            0.2109375
+          ],
+          "matched_sham_donor_margin": [
+            -2.5845540364583335,
+            -2.8777272542317713,
+            -2.2840565999348956
+          ],
+          "matched_sham_conflict_toward": [
+            0.17838541666666669,
+            0.13020833333333334,
+            0.23046875
+          ],
+          "matched_transplant_toward": [
+            0.8372395833333333,
+            0.8040364583333333,
+            0.8691406250000001
+          ],
+          "matched_transplant_donor_margin": [
+            2.96484375,
+            2.6441558837890624,
+            3.282147216796875
+          ],
+          "matched_transplant_conflict_toward": [
+            0.8424479166666667,
+            0.8072916666666666,
+            0.8789062499999999
+          ],
+          "matched_transplant_minus_sham_toward": [
+            0.662109375,
+            0.5950520833333331,
+            0.7272135416666665
+          ],
+          "matched_transplant_minus_sham_donor_margin": [
+            5.549397786458333,
+            4.947422281901042,
+            6.138000488281249
+          ],
+          "matched_transplant_minus_sham_conflict_toward": [
+            0.6640625,
+            0.5950520833333331,
+            0.73046875
+          ],
+          "matched_transplant_minus_original_toward": [
+            0.67578125,
+            0.609375,
+            0.739583333333333
+          ],
+          "matched_transplant_minus_original_donor_margin": [
+            5.966593424479166,
+            5.300645955403646,
+            6.605598958333332
+          ],
+          "matched_transplant_minus_original_conflict_toward": [
+            0.6796875,
+            0.6080729166666666,
+            0.7473958333333334
+          ],
+          "matched_transplant_minus_donor_toward": [
+            -0.0013020833333333335,
+            -0.01953125,
+            0.016276041666666664
+          ],
+          "matched_transplant_minus_donor_donor_margin": [
+            -0.036905924479166664,
+            -0.17647705078125,
+            0.10026245117187498
+          ],
+          "matched_transplant_minus_donor_conflict_toward": [
+            0.0026041666666666665,
+            -0.020833333333333336,
+            0.027343750000000003
+          ],
+          "followup_transplant_minus_sham_toward": [
+            0.6861979166666667,
+            0.6393229166666666,
+            0.7337239583333335
+          ],
+          "followup_transplant_minus_sham_donor_margin": [
+            5.6689453125,
+            5.194498697916669,
+            6.143202718098957
+          ],
+          "followup_transplant_minus_sham_conflict_toward": [
+            0.68359375,
+            0.6328124999999999,
+            0.7369791666666665
+          ],
+          "followup_transplant_minus_original_toward": [
+            0.7024739583333334,
+            0.6555989583333334,
+            0.75
+          ],
+          "followup_transplant_minus_original_donor_margin": [
+            6.143310546875,
+            5.6311625162760395,
+            6.650838216145832
+          ],
+          "followup_transplant_minus_original_conflict_toward": [
+            0.70703125,
+            0.6575520833333333,
+            0.7578125
+          ],
+          "followup_transplant_minus_donor_toward": [
+            0.018880208333333332,
+            -0.0026041666666666665,
+            0.03971354166666666
+          ],
+          "followup_transplant_minus_donor_donor_margin": [
+            0.09920247395833334,
+            -0.05110982259114584,
+            0.25394694010416663
+          ],
+          "followup_transplant_minus_donor_conflict_toward": [
+            0.0234375,
+            -0.005208333333333336,
+            0.05338541666666668
+          ]
+        },
+        "meets_endpoint": true
+      },
+      "ESC": {
+        "estimates": {
+          "coordinate_accuracy": [
+            0.9296875,
+            0.8984375000000001,
+            0.9583333333333334
+          ],
+          "relative_edit": [
+            0.48866223378111806,
+            0.4558204233724002,
+            0.519820758270574
+          ],
+          "followup_donor_toward": [
+            0.9095052083333334,
+            0.8802083333333333,
+            0.9375
+          ],
+          "followup_donor_donor_margin": [
+            4.064900716145834,
+            3.745598347981771,
+            4.380458577473958
+          ],
+          "followup_donor_conflict_toward": [
+            0.9075520833333334,
+            0.8697916666666666,
+            0.942708333333333
+          ],
+          "followup_original_toward": [
+            0.09049479166666667,
+            0.0625,
+            0.11979166666666669
+          ],
+          "followup_original_donor_margin": [
+            -4.064900716145834,
+            -4.380458577473958,
+            -3.745598347981771
+          ],
+          "followup_original_conflict_toward": [
+            0.08854166666666666,
+            0.057291666666666664,
+            0.12109375000000001
+          ],
+          "followup_sham_toward": [
+            0.09765625,
+            0.07096354166666667,
+            0.12565104166666663
+          ],
+          "followup_sham_donor_margin": [
+            -3.402058919270833,
+            -3.624839274088542,
+            -3.1803792317708335
+          ],
+          "followup_sham_conflict_toward": [
+            0.10026041666666666,
+            0.06901041666666667,
+            0.13411458333333334
+          ],
+          "followup_transplant_toward": [
+            0.9108072916666667,
+            0.8802083333333331,
+            0.9414062499999999
+          ],
+          "followup_transplant_donor_margin": [
+            3.9842122395833335,
+            3.6462748209635416,
+            4.321861775716145
+          ],
+          "followup_transplant_conflict_toward": [
+            0.91796875,
+            0.8776041666666667,
+            0.9544270833333333
+          ],
+          "matched_donor_toward": [
+            0.912109375,
+            0.8828125,
+            0.9401041666666669
+          ],
+          "matched_donor_donor_margin": [
+            4.111572265625,
+            3.7929626464843746,
+            4.425009155273436
+          ],
+          "matched_donor_conflict_toward": [
+            0.9075520833333334,
+            0.8710937499999999,
+            0.94140625
+          ],
+          "matched_original_toward": [
+            0.087890625,
+            0.05989583333333332,
+            0.11718750000000003
+          ],
+          "matched_original_donor_margin": [
+            -4.111572265625,
+            -4.425009155273436,
+            -3.7929626464843746
+          ],
+          "matched_original_conflict_toward": [
+            0.08333333333333333,
+            0.05338541666666666,
+            0.1158854166666667
+          ],
+          "matched_sham_toward": [
+            0.10546875,
+            0.07812499999999999,
+            0.13411458333333331
+          ],
+          "matched_sham_donor_margin": [
+            -3.419759114583333,
+            -3.6615865071614584,
+            -3.178546142578125
+          ],
+          "matched_sham_conflict_toward": [
+            0.10677083333333333,
+            0.07682291666666666,
+            0.140625
+          ],
+          "matched_transplant_toward": [
+            0.91015625,
+            0.880859375,
+            0.9381510416666665
+          ],
+          "matched_transplant_donor_margin": [
+            4.047098795572916,
+            3.7081558227539064,
+            4.377993774414063
+          ],
+          "matched_transplant_conflict_toward": [
+            0.9127604166666667,
+            0.8736979166666665,
+            0.9479166666666666
+          ],
+          "matched_transplant_minus_sham_toward": [
+            0.8046875,
+            0.7493489583333333,
+            0.8574218750000001
+          ],
+          "matched_transplant_minus_sham_donor_margin": [
+            7.46685791015625,
+            6.898088073730468,
+            8.024742126464842
+          ],
+          "matched_transplant_minus_sham_conflict_toward": [
+            0.8059895833333333,
+            0.7460937500000001,
+            0.8619791666666665
+          ],
+          "matched_transplant_minus_original_toward": [
+            0.822265625,
+            0.7643066406249999,
+            0.876953125
+          ],
+          "matched_transplant_minus_original_donor_margin": [
+            8.158671061197916,
+            7.5024658203125,
+            8.794923909505206
+          ],
+          "matched_transplant_minus_original_conflict_toward": [
+            0.8294270833333334,
+            0.7682291666666665,
+            0.8867187499999999
+          ],
+          "matched_transplant_minus_donor_toward": [
+            -0.001953125,
+            -0.013671874999999997,
+            0.009765624999999998
+          ],
+          "matched_transplant_minus_donor_donor_margin": [
+            -0.06447347005208334,
+            -0.14795125325520836,
+            0.016480000813802083
+          ],
+          "matched_transplant_minus_donor_conflict_toward": [
+            0.005208333333333334,
+            -0.014322916666666663,
+            0.024739583333333332
+          ],
+          "followup_transplant_minus_sham_toward": [
+            0.8131510416666667,
+            0.7571614583333333,
+            0.8678385416666666
+          ],
+          "followup_transplant_minus_sham_donor_margin": [
+            7.386271158854166,
+            6.83662109375,
+            7.93274129231771
+          ],
+          "followup_transplant_minus_sham_conflict_toward": [
+            0.8177083333333333,
+            0.7617187500000001,
+            0.87109375
+          ],
+          "followup_transplant_minus_original_toward": [
+            0.8203125,
+            0.76171875,
+            0.876953125
+          ],
+          "followup_transplant_minus_original_donor_margin": [
+            8.049112955729166,
+            7.392999267578125,
+            8.690321858723959
+          ],
+          "followup_transplant_minus_original_conflict_toward": [
+            0.8294270833333334,
+            0.7708333333333334,
+            0.8854166666666665
+          ],
+          "followup_transplant_minus_donor_toward": [
+            0.001302083333333333,
+            -0.009765624999999998,
+            0.013020833333333332
+          ],
+          "followup_transplant_minus_donor_donor_margin": [
+            -0.0806884765625,
+            -0.1534423828125,
+            -0.009602864583333329
+          ],
+          "followup_transplant_minus_donor_conflict_toward": [
+            0.010416666666666664,
+            -0.002604166666666667,
+            0.026041666666666668
+          ]
+        },
+        "meets_endpoint": true
+      },
+      "FSD50K": {
+        "estimates": {
+          "coordinate_accuracy": [
+            0.837962962962963,
+            0.7847222222222221,
+            0.8888888888888888
+          ],
+          "relative_edit": [
+            0.29678071142448226,
+            0.2549299014335693,
+            0.3386179779131916
+          ],
+          "followup_donor_toward": [
+            0.7893518518518519,
+            0.738425925925926,
+            0.8379629629629628
+          ],
+          "followup_donor_donor_margin": [
+            2.433955439814815,
+            1.992532913773148,
+            2.8634349681712963
+          ],
+          "followup_donor_conflict_toward": [
+            0.773148148148148,
+            0.7060185185185185,
+            0.837962962962963
+          ],
+          "followup_original_toward": [
+            0.21064814814814817,
+            0.1620370370370371,
+            0.26157407407407407
+          ],
+          "followup_original_donor_margin": [
+            -2.433955439814815,
+            -2.8634349681712963,
+            -1.9925329137731482
+          ],
+          "followup_original_conflict_toward": [
+            0.19444444444444442,
+            0.11805555555555555,
+            0.2777777777777777
+          ],
+          "followup_sham_toward": [
+            0.2268518518518519,
+            0.1759259259259259,
+            0.2800925925925926
+          ],
+          "followup_sham_donor_margin": [
+            -1.9245515046296289,
+            -2.2660590277777777,
+            -1.5630768952546295
+          ],
+          "followup_sham_conflict_toward": [
+            0.2152777777777778,
+            0.13657407407407407,
+            0.2986111111111111
+          ],
+          "followup_transplant_toward": [
+            0.7789351851851852,
+            0.7245370370370369,
+            0.832175925925926
+          ],
+          "followup_transplant_donor_margin": [
+            2.351707175925926,
+            1.8997287326388888,
+            2.793565538194444
+          ],
+          "followup_transplant_conflict_toward": [
+            0.7685185185185186,
+            0.6921296296296298,
+            0.8380208333333328
+          ],
+          "matched_donor_toward": [
+            0.7962962962962963,
+            0.7395833333333334,
+            0.8506944444444442
+          ],
+          "matched_donor_donor_margin": [
+            2.656611689814815,
+            2.1707863136574073,
+            3.120764612268518
+          ],
+          "matched_donor_conflict_toward": [
+            0.7800925925925926,
+            0.7106481481481481,
+            0.8472222222222222
+          ],
+          "matched_original_toward": [
+            0.20370370370370372,
+            0.1493055555555556,
+            0.2604166666666667
+          ],
+          "matched_original_donor_margin": [
+            -2.656611689814815,
+            -3.1207646122685184,
+            -2.1707863136574073
+          ],
+          "matched_original_conflict_toward": [
+            0.1875,
+            0.1087962962962963,
+            0.27777777777777773
+          ],
+          "matched_sham_toward": [
+            0.2071759259259259,
+            0.15625,
+            0.2604166666666667
+          ],
+          "matched_sham_donor_margin": [
+            -2.152705439814815,
+            -2.5247432002314816,
+            -1.764321108217593
+          ],
+          "matched_sham_conflict_toward": [
+            0.19444444444444448,
+            0.11805555555555555,
+            0.28009259259259256
+          ],
+          "matched_transplant_toward": [
+            0.7951388888888888,
+            0.7395833333333335,
+            0.84837962962963
+          ],
+          "matched_transplant_donor_margin": [
+            2.6085069444444446,
+            2.119869429976853,
+            3.091518373842592
+          ],
+          "matched_transplant_conflict_toward": [
+            0.7893518518518517,
+            0.7152777777777778,
+            0.8564814814814815
+          ],
+          "matched_transplant_minus_sham_toward": [
+            0.587962962962963,
+            0.48148148148148145,
+            0.6909722222222221
+          ],
+          "matched_transplant_minus_sham_donor_margin": [
+            4.76121238425926,
+            3.896258318865742,
+            5.595562065972221
+          ],
+          "matched_transplant_minus_sham_conflict_toward": [
+            0.5949074074074073,
+            0.48148148148148157,
+            0.7060185185185184
+          ],
+          "matched_transplant_minus_original_toward": [
+            0.5914351851851851,
+            0.4826388888888888,
+            0.6956018518518519
+          ],
+          "matched_transplant_minus_original_donor_margin": [
+            5.2651186342592595,
+            4.289048032407408,
+            6.204578993055555
+          ],
+          "matched_transplant_minus_original_conflict_toward": [
+            0.6018518518518517,
+            0.4884259259259258,
+            0.7129629629629629
+          ],
+          "matched_transplant_minus_donor_toward": [
+            -0.0011574074074074063,
+            -0.028935185185185175,
+            0.025462962962962965
+          ],
+          "matched_transplant_minus_donor_donor_margin": [
+            -0.04810474537037037,
+            -0.21593243634259254,
+            0.12826244212962953
+          ],
+          "matched_transplant_minus_donor_conflict_toward": [
+            0.009259259259259259,
+            -0.025462962962962965,
+            0.046296296296296294
+          ],
+          "followup_transplant_minus_sham_toward": [
+            0.5520833333333335,
+            0.449074074074074,
+            0.6527777777777779
+          ],
+          "followup_transplant_minus_sham_donor_margin": [
+            4.276258680555555,
+            3.49628002025463,
+            5.026128472222222
+          ],
+          "followup_transplant_minus_sham_conflict_toward": [
+            0.5532407407407408,
+            0.44212962962962965,
+            0.662037037037037
+          ],
+          "followup_transplant_minus_original_toward": [
+            0.568287037037037,
+            0.46643518518518523,
+            0.6655092592592593
+          ],
+          "followup_transplant_minus_original_donor_margin": [
+            4.785662615740742,
+            3.9094437210648154,
+            5.622260199652777
+          ],
+          "followup_transplant_minus_original_conflict_toward": [
+            0.5740740740740741,
+            0.46759259259259267,
+            0.6759259259259259
+          ],
+          "followup_transplant_minus_donor_toward": [
+            -0.010416666666666664,
+            -0.037037037037037035,
+            0.0173611111111111
+          ],
+          "followup_transplant_minus_donor_donor_margin": [
+            -0.08224826388888887,
+            -0.28053385416666665,
+            0.12167245370370369
+          ],
+          "followup_transplant_minus_donor_conflict_toward": [
+            -0.0046296296296296285,
+            -0.041666666666666664,
+            0.03472222222222223
+          ]
+        },
+        "meets_endpoint": true
+      }
+    }
+  }
+}

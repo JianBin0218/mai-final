@@ -1,0 +1,4131 @@
+[
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear people clapping?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003566,
+    "logits": []
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is this recording free of the sound of hands clapping?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 150.311457,
+    "logits": [
+      [
+        26.125,
+        28.75
+      ],
+      [
+        29.375,
+        28.125
+      ],
+      [
+        28.25,
+        28.875
+      ],
+      [
+        27.5,
+        29.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear someone singing?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 141.836076,
+    "logits": [
+      [
+        26.125,
+        28.5
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.0,
+        28.375
+      ],
+      [
+        27.75,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is the sound of hands clapping audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 109.306711,
+    "logits": [
+      [
+        26.25,
+        28.5
+      ],
+      [
+        28.75,
+        28.25
+      ],
+      [
+        27.75,
+        28.375
+      ],
+      [
+        27.25,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "The previous question was \"Is the sound of hands clapping audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 93.788047,
+    "logits": [
+      [
+        25.875,
+        27.875
+      ],
+      [
+        28.75,
+        27.25
+      ],
+      [
+        27.75,
+        27.875
+      ],
+      [
+        27.0,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is a singing voice audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 109.303494,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        29.0,
+        28.375
+      ],
+      [
+        27.875,
+        28.5
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is this recording free of a singing voice?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 104.679777,
+    "logits": [
+      [
+        25.5,
+        28.75
+      ],
+      [
+        29.375,
+        28.0
+      ],
+      [
+        27.75,
+        28.875
+      ],
+      [
+        27.5,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Can you hear wind blowing?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003429,
+    "logits": []
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 100.335147,
+    "logits": [
+      [
+        26.375,
+        28.875
+      ],
+      [
+        29.0,
+        28.0
+      ],
+      [
+        27.875,
+        28.625
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is this recording free of the sound of blowing wind?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 104.616997,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        29.375,
+        28.125
+      ],
+      [
+        28.125,
+        28.75
+      ],
+      [
+        27.375,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Can you hear someone speaking?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 108.781006,
+    "logits": [
+      [
+        26.0,
+        28.375
+      ],
+      [
+        28.875,
+        27.75
+      ],
+      [
+        27.0,
+        28.375
+      ],
+      [
+        27.5,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 142.218479,
+    "logits": [
+      [
+        25.25,
+        27.75
+      ],
+      [
+        28.5,
+        27.375
+      ],
+      [
+        26.875,
+        27.75
+      ],
+      [
+        26.875,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is the sound of blowing wind audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 137.178142,
+    "logits": [
+      [
+        26.625,
+        28.75
+      ],
+      [
+        29.25,
+        28.5
+      ],
+      [
+        28.0,
+        28.625
+      ],
+      [
+        27.5,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is this recording free of a human voice speaking?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 100.399933,
+    "logits": [
+      [
+        25.625,
+        28.75
+      ],
+      [
+        29.375,
+        27.875
+      ],
+      [
+        27.625,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Can you hear fireworks?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003194,
+    "logits": []
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Is this recording free of the sound of fireworks going off?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 106.566293,
+    "logits": [
+      [
+        26.25,
+        29.125
+      ],
+      [
+        29.5,
+        28.125
+      ],
+      [
+        28.375,
+        29.125
+      ],
+      [
+        27.875,
+        29.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Can you hear people cheering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 93.242101,
+    "logits": [
+      [
+        26.375,
+        28.625
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.0,
+        28.375
+      ],
+      [
+        27.5,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Is the sound of fireworks going off audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 131.197027,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        29.0,
+        28.375
+      ],
+      [
+        27.75,
+        28.5
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "The previous question was \"Is the sound of fireworks going off audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 156.238723,
+    "logits": [
+      [
+        25.75,
+        28.0
+      ],
+      [
+        28.875,
+        27.0
+      ],
+      [
+        27.75,
+        28.125
+      ],
+      [
+        27.0,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Is the sound of people cheering audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 135.772168,
+    "logits": [
+      [
+        25.875,
+        28.625
+      ],
+      [
+        29.0,
+        27.875
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        27.5,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Is this recording free of the sound of people cheering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 98.515186,
+    "logits": [
+      [
+        25.875,
+        28.875
+      ],
+      [
+        29.5,
+        27.75
+      ],
+      [
+        27.625,
+        28.875
+      ],
+      [
+        27.625,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "Can you hear a crow cawing?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.004286,
+    "logits": []
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "Is this recording free of a crow's call?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 129.474799,
+    "logits": [
+      [
+        26.375,
+        29.125
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        28.125,
+        28.75
+      ],
+      [
+        26.875,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "Can you hear a motorcycle?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 142.36268,
+    "logits": [
+      [
+        26.375,
+        28.625
+      ],
+      [
+        29.0,
+        28.25
+      ],
+      [
+        27.625,
+        28.625
+      ],
+      [
+        27.25,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "Is a crow's call audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 149.359094,
+    "logits": [
+      [
+        26.625,
+        28.5
+      ],
+      [
+        28.375,
+        28.375
+      ],
+      [
+        27.875,
+        28.375
+      ],
+      [
+        26.875,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "The previous question was \"Is a crow's call audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 142.090175,
+    "logits": [
+      [
+        25.75,
+        27.75
+      ],
+      [
+        28.625,
+        27.0
+      ],
+      [
+        27.75,
+        28.0
+      ],
+      [
+        27.0,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "Is the sound of a motorbike audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 92.55611,
+    "logits": [
+      [
+        26.25,
+        28.625
+      ],
+      [
+        28.875,
+        28.375
+      ],
+      [
+        27.625,
+        28.375
+      ],
+      [
+        27.0,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a crow cawing?",
+    "query": "Is this recording free of the sound of a motorbike?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 106.334159,
+    "logits": [
+      [
+        25.75,
+        28.75
+      ],
+      [
+        29.25,
+        27.875
+      ],
+      [
+        27.875,
+        28.75
+      ],
+      [
+        27.625,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear people chattering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 93.751106,
+    "logits": [
+      [
+        26.25,
+        28.625
+      ],
+      [
+        29.5,
+        28.25
+      ],
+      [
+        27.625,
+        28.625
+      ],
+      [
+        28.0,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is people chatting audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 109.511865,
+    "logits": [
+      [
+        26.5,
+        28.75
+      ],
+      [
+        29.25,
+        28.375
+      ],
+      [
+        28.0,
+        28.625
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is this recording free of people chatting?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 92.528321,
+    "logits": [
+      [
+        25.625,
+        28.875
+      ],
+      [
+        29.5,
+        28.125
+      ],
+      [
+        27.875,
+        28.875
+      ],
+      [
+        27.75,
+        29.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Can you hear a car horn?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.00318,
+    "logits": []
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is the sound of a motorbike audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 102.996933,
+    "logits": [
+      [
+        25.875,
+        28.5
+      ],
+      [
+        28.875,
+        28.0
+      ],
+      [
+        27.375,
+        28.125
+      ],
+      [
+        27.25,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is this recording free of the sound of a vehicle honking?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 116.019357,
+    "logits": [
+      [
+        26.125,
+        29.125
+      ],
+      [
+        29.5,
+        28.0
+      ],
+      [
+        28.25,
+        29.0
+      ],
+      [
+        27.75,
+        29.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Can you hear a motorcycle?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 136.064173,
+    "logits": [
+      [
+        26.0,
+        28.25
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.0,
+        28.25
+      ],
+      [
+        27.625,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "The previous question was \"Can you hear a motorcycle?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 147.687164,
+    "logits": [
+      [
+        25.625,
+        27.875
+      ],
+      [
+        28.625,
+        27.625
+      ],
+      [
+        27.125,
+        28.0
+      ],
+      [
+        26.875,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is the sound of a vehicle honking audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 116.630115,
+    "logits": [
+      [
+        26.25,
+        28.5
+      ],
+      [
+        28.5,
+        28.125
+      ],
+      [
+        27.625,
+        28.25
+      ],
+      [
+        26.875,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is this recording free of the sound of a motorbike?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 103.049973,
+    "logits": [
+      [
+        26.125,
+        29.125
+      ],
+      [
+        29.625,
+        28.0
+      ],
+      [
+        28.125,
+        29.0
+      ],
+      [
+        27.625,
+        29.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Can you hear church bells?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003247,
+    "logits": []
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Is the sound of music audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 153.074416,
+    "logits": [
+      [
+        26.375,
+        28.625
+      ],
+      [
+        29.0,
+        28.0
+      ],
+      [
+        27.75,
+        28.375
+      ],
+      [
+        27.375,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Is this recording free of the ringing of church bells?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 134.764448,
+    "logits": [
+      [
+        26.25,
+        28.75
+      ],
+      [
+        29.25,
+        28.125
+      ],
+      [
+        28.0,
+        28.625
+      ],
+      [
+        27.125,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Can you hear music?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 117.086912,
+    "logits": [
+      [
+        26.25,
+        28.625
+      ],
+      [
+        29.25,
+        27.5
+      ],
+      [
+        27.25,
+        28.375
+      ],
+      [
+        27.625,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "The previous question was \"Can you hear music?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 92.7846,
+    "logits": [
+      [
+        25.25,
+        27.625
+      ],
+      [
+        28.5,
+        27.125
+      ],
+      [
+        26.875,
+        27.625
+      ],
+      [
+        26.75,
+        28.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Is the ringing of church bells audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 109.409885,
+    "logits": [
+      [
+        26.5,
+        28.625
+      ],
+      [
+        28.875,
+        28.25
+      ],
+      [
+        28.0,
+        28.375
+      ],
+      [
+        27.25,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Is this recording free of the sound of music?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 99.854594,
+    "logits": [
+      [
+        25.875,
+        28.75
+      ],
+      [
+        29.25,
+        27.75
+      ],
+      [
+        27.625,
+        28.25
+      ],
+      [
+        27.125,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear church bells?",
+    "query": "Can you hear water from a tap?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 121.781947,
+    "logits": [
+      [
+        25.75,
+        28.25
+      ],
+      [
+        29.125,
+        27.375
+      ],
+      [
+        27.25,
+        28.25
+      ],
+      [
+        27.75,
+        28.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear an engine running?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003545,
+    "logits": []
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the noise of a drill audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 131.007146,
+    "logits": [
+      [
+        26.125,
+        28.625
+      ],
+      [
+        29.0,
+        28.0
+      ],
+      [
+        27.75,
+        28.5
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of the noise of a running engine?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 143.0551,
+    "logits": [
+      [
+        26.375,
+        29.125
+      ],
+      [
+        29.5,
+        28.125
+      ],
+      [
+        28.25,
+        28.875
+      ],
+      [
+        27.625,
+        29.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear a drill?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 148.194931,
+    "logits": [
+      [
+        25.875,
+        28.5
+      ],
+      [
+        29.125,
+        28.0
+      ],
+      [
+        27.25,
+        28.5
+      ],
+      [
+        27.125,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Can you hear a drill?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 134.035463,
+    "logits": [
+      [
+        25.375,
+        27.75
+      ],
+      [
+        28.625,
+        27.75
+      ],
+      [
+        27.25,
+        28.125
+      ],
+      [
+        27.0,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the noise of a running engine audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 94.984413,
+    "logits": [
+      [
+        26.5,
+        28.5
+      ],
+      [
+        28.75,
+        28.25
+      ],
+      [
+        28.0,
+        28.375
+      ],
+      [
+        27.25,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of the noise of a drill?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 104.401159,
+    "logits": [
+      [
+        26.0,
+        29.0
+      ],
+      [
+        29.625,
+        28.25
+      ],
+      [
+        27.875,
+        28.875
+      ],
+      [
+        27.5,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear a clock?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 118.739189,
+    "logits": [
+      [
+        26.25,
+        28.5
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.5,
+        28.5
+      ],
+      [
+        27.375,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear someone laughing?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003445,
+    "logits": []
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is a human scream audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 129.29605,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        28.875,
+        28.375
+      ],
+      [
+        27.75,
+        28.875
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of human laughter?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 156.985737,
+    "logits": [
+      [
+        25.875,
+        28.625
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.625,
+        28.625
+      ],
+      [
+        27.25,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear someone screaming?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 126.61198,
+    "logits": [
+      [
+        26.0,
+        28.375
+      ],
+      [
+        29.0,
+        28.0
+      ],
+      [
+        27.0,
+        28.5
+      ],
+      [
+        27.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "The previous question was \"Can you hear someone screaming?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 99.900389,
+    "logits": [
+      [
+        25.625,
+        27.75
+      ],
+      [
+        28.625,
+        27.25
+      ],
+      [
+        27.25,
+        28.125
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is human laughter audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 101.85395,
+    "logits": [
+      [
+        26.625,
+        28.75
+      ],
+      [
+        29.0,
+        28.625
+      ],
+      [
+        28.0,
+        28.875
+      ],
+      [
+        27.125,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of a human scream?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 112.172042,
+    "logits": [
+      [
+        25.75,
+        28.75
+      ],
+      [
+        29.375,
+        28.25
+      ],
+      [
+        27.75,
+        29.0
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Is the noise of a running engine audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 147.40663,
+    "logits": [
+      [
+        25.75,
+        27.875
+      ],
+      [
+        28.875,
+        27.125
+      ],
+      [
+        27.75,
+        28.0
+      ],
+      [
+        27.25,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear a conversation?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 122.308638,
+    "logits": [
+      [
+        26.5,
+        28.5
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.25,
+        28.5
+      ],
+      [
+        27.5,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "The previous question was \"Is human laughter audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 120.523955,
+    "logits": [
+      [
+        25.75,
+        27.625
+      ],
+      [
+        28.75,
+        27.375
+      ],
+      [
+        27.625,
+        28.125
+      ],
+      [
+        27.0,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is people having a conversation audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 150.056657,
+    "logits": [
+      [
+        26.5,
+        29.0
+      ],
+      [
+        29.125,
+        28.25
+      ],
+      [
+        27.75,
+        28.875
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of people having a conversation?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 149.210225,
+    "logits": [
+      [
+        25.375,
+        28.625
+      ],
+      [
+        29.5,
+        28.125
+      ],
+      [
+        27.5,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is the sound of a boat audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 106.960746,
+    "logits": [
+      [
+        26.125,
+        28.625
+      ],
+      [
+        29.0,
+        28.125
+      ],
+      [
+        27.5,
+        28.375
+      ],
+      [
+        27.5,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Can you hear a boat?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 138.755325,
+    "logits": [
+      [
+        25.875,
+        28.375
+      ],
+      [
+        28.875,
+        27.875
+      ],
+      [
+        27.0,
+        28.5
+      ],
+      [
+        27.25,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "The previous question was \"Can you hear a boat?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 157.538575,
+    "logits": [
+      [
+        25.5,
+        27.75
+      ],
+      [
+        28.375,
+        27.5
+      ],
+      [
+        27.0,
+        27.875
+      ],
+      [
+        26.625,
+        28.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is this recording free of the sound of a boat?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 146.373757,
+    "logits": [
+      [
+        26.0,
+        28.875
+      ],
+      [
+        29.375,
+        28.125
+      ],
+      [
+        27.875,
+        28.75
+      ],
+      [
+        27.375,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear footsteps?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003674,
+    "logits": []
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of a sliding door audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 122.35869,
+    "logits": [
+      [
+        26.125,
+        28.75
+      ],
+      [
+        29.25,
+        28.375
+      ],
+      [
+        27.75,
+        28.5
+      ],
+      [
+        27.5,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of the sound of someone walking?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 149.163085,
+    "logits": [
+      [
+        25.875,
+        28.875
+      ],
+      [
+        29.25,
+        28.25
+      ],
+      [
+        27.875,
+        28.75
+      ],
+      [
+        27.125,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a sliding door?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 134.249671,
+    "logits": [
+      [
+        26.125,
+        28.625
+      ],
+      [
+        29.0,
+        28.125
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.375,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Can you hear a sliding door?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 115.632108,
+    "logits": [
+      [
+        25.25,
+        27.625
+      ],
+      [
+        28.375,
+        27.375
+      ],
+      [
+        27.0,
+        27.875
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of someone walking audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 100.191464,
+    "logits": [
+      [
+        26.875,
+        28.875
+      ],
+      [
+        28.75,
+        28.375
+      ],
+      [
+        28.0,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of the sound of a sliding door?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 112.323256,
+    "logits": [
+      [
+        26.0,
+        29.0
+      ],
+      [
+        29.375,
+        28.5
+      ],
+      [
+        27.5,
+        28.5
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a hissing sound?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 120.157041,
+    "logits": [
+      [
+        25.75,
+        28.5
+      ],
+      [
+        29.125,
+        27.875
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.5,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Can you hear someone speaking?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 121.070219,
+    "logits": [
+      [
+        26.0,
+        28.375
+      ],
+      [
+        28.75,
+        28.0
+      ],
+      [
+        27.0,
+        28.375
+      ],
+      [
+        27.375,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "The previous question was \"Is the sound of a vehicle honking audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 142.520591,
+    "logits": [
+      [
+        25.5,
+        27.625
+      ],
+      [
+        28.625,
+        26.75
+      ],
+      [
+        27.625,
+        27.875
+      ],
+      [
+        27.125,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 151.562612,
+    "logits": [
+      [
+        26.25,
+        28.75
+      ],
+      [
+        29.125,
+        28.25
+      ],
+      [
+        27.875,
+        28.625
+      ],
+      [
+        27.25,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is this recording free of a human voice speaking?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 132.367827,
+    "logits": [
+      [
+        25.625,
+        28.75
+      ],
+      [
+        29.375,
+        27.75
+      ],
+      [
+        27.625,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Can you hear a telephone?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 94.65621,
+    "logits": [
+      [
+        26.125,
+        28.5
+      ],
+      [
+        28.875,
+        28.0
+      ],
+      [
+        27.0,
+        28.25
+      ],
+      [
+        27.25,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear a drum?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 154.112626,
+    "logits": [
+      [
+        26.5,
+        28.625
+      ],
+      [
+        29.25,
+        28.25
+      ],
+      [
+        27.25,
+        28.625
+      ],
+      [
+        27.625,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is the sound of a drum audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 130.337757,
+    "logits": [
+      [
+        26.5,
+        28.875
+      ],
+      [
+        29.25,
+        28.375
+      ],
+      [
+        28.0,
+        28.75
+      ],
+      [
+        27.625,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of the sound of a drum?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 103.685265,
+    "logits": [
+      [
+        25.875,
+        28.875
+      ],
+      [
+        29.375,
+        28.125
+      ],
+      [
+        27.625,
+        28.625
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 94.907924,
+    "logits": [
+      [
+        26.5,
+        28.875
+      ],
+      [
+        29.0,
+        28.625
+      ],
+      [
+        28.0,
+        28.75
+      ],
+      [
+        27.0,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear someone speaking?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 108.972223,
+    "logits": [
+      [
+        26.625,
+        28.5
+      ],
+      [
+        29.0,
+        28.375
+      ],
+      [
+        27.25,
+        28.375
+      ],
+      [
+        27.625,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 136.941845,
+    "logits": [
+      [
+        25.5,
+        27.625
+      ],
+      [
+        28.625,
+        27.25
+      ],
+      [
+        27.125,
+        27.875
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of a human voice speaking?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 153.300638,
+    "logits": [
+      [
+        25.625,
+        28.75
+      ],
+      [
+        29.5,
+        27.875
+      ],
+      [
+        27.625,
+        28.75
+      ],
+      [
+        27.5,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear someone shouting?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 137.383248,
+    "logits": [
+      [
+        26.125,
+        28.25
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.125,
+        28.375
+      ],
+      [
+        27.75,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "Can you hear someone breathing?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003265,
+    "logits": []
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "Is the sound of music audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 93.299725,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        29.0,
+        28.125
+      ],
+      [
+        27.875,
+        28.625
+      ],
+      [
+        27.375,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "Is this recording free of a person's breathing?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 110.917692,
+    "logits": [
+      [
+        26.0,
+        28.75
+      ],
+      [
+        29.0,
+        28.375
+      ],
+      [
+        27.75,
+        28.625
+      ],
+      [
+        27.25,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "Can you hear music?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 93.903382,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        29.125,
+        28.25
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        27.5,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "The previous question was \"Can you hear music?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 92.926474,
+    "logits": [
+      [
+        25.5,
+        27.875
+      ],
+      [
+        28.375,
+        27.5
+      ],
+      [
+        27.25,
+        27.875
+      ],
+      [
+        26.75,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "Is a person's breathing audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 108.728352,
+    "logits": [
+      [
+        26.75,
+        28.75
+      ],
+      [
+        28.625,
+        28.625
+      ],
+      [
+        28.0,
+        28.625
+      ],
+      [
+        26.875,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone breathing?",
+    "query": "Is this recording free of the sound of music?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 93.723191,
+    "logits": [
+      [
+        26.0,
+        28.875
+      ],
+      [
+        29.25,
+        28.25
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear someone running?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 94.238025,
+    "logits": [
+      [
+        26.375,
+        28.625
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.625,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Is the sound of someone walking audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 130.725206,
+    "logits": [
+      [
+        25.875,
+        27.875
+      ],
+      [
+        28.5,
+        27.375
+      ],
+      [
+        27.5,
+        27.875
+      ],
+      [
+        26.625,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of a person running audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 110.198221,
+    "logits": [
+      [
+        26.375,
+        29.0
+      ],
+      [
+        29.25,
+        28.375
+      ],
+      [
+        27.625,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of the sound of a person running?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 145.872134,
+    "logits": [
+      [
+        25.875,
+        28.875
+      ],
+      [
+        29.375,
+        28.125
+      ],
+      [
+        27.625,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of a clothing zipper audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 90.651208,
+    "logits": [
+      [
+        25.75,
+        28.625
+      ],
+      [
+        29.0,
+        28.0
+      ],
+      [
+        27.625,
+        28.5
+      ],
+      [
+        27.375,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a zipper?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 89.105559,
+    "logits": [
+      [
+        26.0,
+        28.5
+      ],
+      [
+        29.0,
+        27.875
+      ],
+      [
+        27.25,
+        28.5
+      ],
+      [
+        27.75,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Can you hear a zipper?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 89.784366,
+    "logits": [
+      [
+        25.375,
+        27.75
+      ],
+      [
+        28.5,
+        27.5
+      ],
+      [
+        27.0,
+        28.0
+      ],
+      [
+        26.75,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of the sound of a clothing zipper?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 93.165385,
+    "logits": [
+      [
+        25.75,
+        28.75
+      ],
+      [
+        29.375,
+        28.125
+      ],
+      [
+        27.5,
+        28.75
+      ],
+      [
+        27.625,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear ocean waves?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 139.193523,
+    "logits": [
+      [
+        26.25,
+        28.625
+      ],
+      [
+        29.25,
+        28.125
+      ],
+      [
+        27.625,
+        28.75
+      ],
+      [
+        27.625,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a slamming sound?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 153.507024,
+    "logits": [
+      [
+        25.75,
+        28.625
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.625,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the sound of a bicycle audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 110.463939,
+    "logits": [
+      [
+        26.25,
+        28.625
+      ],
+      [
+        29.0,
+        27.875
+      ],
+      [
+        28.0,
+        28.5
+      ],
+      [
+        27.625,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear a bicycle?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 137.44354,
+    "logits": [
+      [
+        26.5,
+        28.625
+      ],
+      [
+        29.125,
+        27.875
+      ],
+      [
+        27.625,
+        28.5
+      ],
+      [
+        27.5,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Can you hear a bicycle?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 156.315937,
+    "logits": [
+      [
+        25.5,
+        27.75
+      ],
+      [
+        28.625,
+        27.625
+      ],
+      [
+        27.375,
+        28.125
+      ],
+      [
+        27.125,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of the sound of a bicycle?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 147.08718,
+    "logits": [
+      [
+        26.25,
+        29.125
+      ],
+      [
+        29.5,
+        28.125
+      ],
+      [
+        28.0,
+        28.75
+      ],
+      [
+        27.5,
+        29.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Can you hear someone coughing?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003194,
+    "logits": []
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Is this recording free of a person coughing?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 108.41032,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        28.875,
+        28.125
+      ],
+      [
+        27.875,
+        28.625
+      ],
+      [
+        27.25,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Can you hear someone speaking?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 106.056485,
+    "logits": [
+      [
+        26.75,
+        28.5
+      ],
+      [
+        29.0,
+        28.375
+      ],
+      [
+        27.375,
+        28.5
+      ],
+      [
+        27.75,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Is a person coughing audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 135.714174,
+    "logits": [
+      [
+        26.375,
+        28.625
+      ],
+      [
+        28.75,
+        28.375
+      ],
+      [
+        27.75,
+        28.5
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "The previous question was \"Is a person coughing audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 149.975611,
+    "logits": [
+      [
+        25.25,
+        27.5
+      ],
+      [
+        28.625,
+        27.5
+      ],
+      [
+        27.5,
+        27.875
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 122.820672,
+    "logits": [
+      [
+        26.5,
+        28.75
+      ],
+      [
+        29.0,
+        28.625
+      ],
+      [
+        28.0,
+        28.75
+      ],
+      [
+        27.125,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Is this recording free of a human voice speaking?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 93.081905,
+    "logits": [
+      [
+        25.75,
+        28.875
+      ],
+      [
+        29.375,
+        28.0
+      ],
+      [
+        27.875,
+        29.0
+      ],
+      [
+        27.75,
+        29.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is people chatting audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 115.313879,
+    "logits": [
+      [
+        26.0,
+        28.625
+      ],
+      [
+        29.25,
+        28.125
+      ],
+      [
+        27.625,
+        28.5
+      ],
+      [
+        27.125,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Can you hear people chattering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 141.543864,
+    "logits": [
+      [
+        26.125,
+        28.5
+      ],
+      [
+        29.125,
+        27.625
+      ],
+      [
+        27.125,
+        28.375
+      ],
+      [
+        27.625,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "The previous question was \"Can you hear people chattering?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 136.640447,
+    "logits": [
+      [
+        25.75,
+        28.0
+      ],
+      [
+        28.625,
+        27.5
+      ],
+      [
+        27.25,
+        28.125
+      ],
+      [
+        27.0,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Is this recording free of people chatting?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 101.449984,
+    "logits": [
+      [
+        25.5,
+        28.625
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.375,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear wind blowing?",
+    "query": "Can you hear someone sneezing?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 95.764607,
+    "logits": [
+      [
+        25.875,
+        28.375
+      ],
+      [
+        29.125,
+        27.5
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        28.0,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear people cheering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 112.918887,
+    "logits": [
+      [
+        26.5,
+        28.5
+      ],
+      [
+        29.25,
+        28.25
+      ],
+      [
+        27.375,
+        28.5
+      ],
+      [
+        27.875,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is the sound of people cheering audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 104.277272,
+    "logits": [
+      [
+        26.125,
+        28.75
+      ],
+      [
+        29.0,
+        28.125
+      ],
+      [
+        27.75,
+        28.625
+      ],
+      [
+        27.5,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is this recording free of the sound of people cheering?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 108.80223,
+    "logits": [
+      [
+        26.125,
+        29.125
+      ],
+      [
+        29.625,
+        28.0
+      ],
+      [
+        27.75,
+        28.875
+      ],
+      [
+        27.875,
+        29.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is people having a conversation audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 116.080714,
+    "logits": [
+      [
+        26.0,
+        28.75
+      ],
+      [
+        29.375,
+        28.25
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a conversation?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 106.30136,
+    "logits": [
+      [
+        25.875,
+        28.5
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.375,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Can you hear a conversation?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 140.646409,
+    "logits": [
+      [
+        25.25,
+        27.625
+      ],
+      [
+        28.5,
+        27.625
+      ],
+      [
+        27.0,
+        27.875
+      ],
+      [
+        26.5,
+        28.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of people having a conversation?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 151.693238,
+    "logits": [
+      [
+        25.25,
+        28.75
+      ],
+      [
+        29.375,
+        28.25
+      ],
+      [
+        27.375,
+        28.625
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear water from a tap?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 103.16537,
+    "logits": [
+      [
+        26.125,
+        28.5
+      ],
+      [
+        29.375,
+        27.75
+      ],
+      [
+        27.5,
+        28.5
+      ],
+      [
+        27.875,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a bell?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 95.265423,
+    "logits": [
+      [
+        26.125,
+        28.625
+      ],
+      [
+        29.0,
+        28.0
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.5,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a train?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 95.89547,
+    "logits": [
+      [
+        26.125,
+        28.625
+      ],
+      [
+        29.0,
+        28.25
+      ],
+      [
+        27.25,
+        28.625
+      ],
+      [
+        27.5,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear a piano?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 128.739184,
+    "logits": [
+      [
+        26.125,
+        28.5
+      ],
+      [
+        29.125,
+        28.0
+      ],
+      [
+        27.625,
+        28.625
+      ],
+      [
+        27.125,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear a clock?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 106.634572,
+    "logits": [
+      [
+        26.375,
+        28.5
+      ],
+      [
+        29.0,
+        28.25
+      ],
+      [
+        27.125,
+        28.5
+      ],
+      [
+        27.375,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear ocean waves?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 136.491383,
+    "logits": [
+      [
+        26.25,
+        28.625
+      ],
+      [
+        29.0,
+        27.875
+      ],
+      [
+        27.25,
+        28.625
+      ],
+      [
+        27.75,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is people chatting audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 95.666087,
+    "logits": [
+      [
+        26.5,
+        28.875
+      ],
+      [
+        29.125,
+        28.5
+      ],
+      [
+        27.875,
+        28.875
+      ],
+      [
+        27.125,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear people chattering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 123.530198,
+    "logits": [
+      [
+        26.75,
+        28.875
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.375,
+        28.625
+      ],
+      [
+        27.875,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "The previous question was \"Can you hear people chattering?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 96.099845,
+    "logits": [
+      [
+        25.75,
+        28.0
+      ],
+      [
+        28.625,
+        27.5
+      ],
+      [
+        27.375,
+        28.25
+      ],
+      [
+        27.0,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of people chatting?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 131.611861,
+    "logits": [
+      [
+        25.375,
+        28.625
+      ],
+      [
+        29.375,
+        28.0
+      ],
+      [
+        27.5,
+        28.75
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a crowd?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 126.630697,
+    "logits": [
+      [
+        26.375,
+        28.75
+      ],
+      [
+        29.25,
+        28.375
+      ],
+      [
+        27.375,
+        28.75
+      ],
+      [
+        27.5,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Can you hear a bird?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 104.395034,
+    "logits": [
+      [
+        26.0,
+        28.5
+      ],
+      [
+        29.125,
+        27.75
+      ],
+      [
+        27.25,
+        28.5
+      ],
+      [
+        27.75,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Can you hear a toilet flushing?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003087,
+    "logits": []
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Is this recording free of the sound of a flushing toilet?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 108.614046,
+    "logits": [
+      [
+        25.625,
+        28.625
+      ],
+      [
+        29.125,
+        27.875
+      ],
+      [
+        27.875,
+        28.75
+      ],
+      [
+        27.5,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Can you hear people chattering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 93.811218,
+    "logits": [
+      [
+        26.0,
+        28.625
+      ],
+      [
+        29.125,
+        27.875
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        28.0,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Is the sound of a flushing toilet audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 104.120535,
+    "logits": [
+      [
+        26.0,
+        28.375
+      ],
+      [
+        28.5,
+        28.25
+      ],
+      [
+        27.625,
+        28.25
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "The previous question was \"Is the sound of a flushing toilet audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 134.131795,
+    "logits": [
+      [
+        25.625,
+        27.625
+      ],
+      [
+        28.625,
+        27.0
+      ],
+      [
+        27.625,
+        28.0
+      ],
+      [
+        27.25,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Is people chatting audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 158.119189,
+    "logits": [
+      [
+        26.125,
+        28.75
+      ],
+      [
+        29.375,
+        28.25
+      ],
+      [
+        27.875,
+        28.75
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Is this recording free of people chatting?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 120.646313,
+    "logits": [
+      [
+        25.375,
+        28.75
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.375,
+        28.625
+      ],
+      [
+        27.25,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a toilet flushing?",
+    "query": "Can you hear someone shouting?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 110.106117,
+    "logits": [
+      [
+        26.0,
+        28.5
+      ],
+      [
+        29.125,
+        27.875
+      ],
+      [
+        27.0,
+        28.375
+      ],
+      [
+        27.75,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is people having a conversation audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 111.745654,
+    "logits": [
+      [
+        26.125,
+        28.75
+      ],
+      [
+        29.25,
+        28.125
+      ],
+      [
+        27.75,
+        28.625
+      ],
+      [
+        27.5,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear a conversation?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 136.400602,
+    "logits": [
+      [
+        26.125,
+        28.625
+      ],
+      [
+        29.125,
+        28.0
+      ],
+      [
+        27.5,
+        28.5
+      ],
+      [
+        27.25,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Can you hear a conversation?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 153.439159,
+    "logits": [
+      [
+        25.625,
+        28.0
+      ],
+      [
+        28.625,
+        27.625
+      ],
+      [
+        27.5,
+        28.25
+      ],
+      [
+        27.0,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of people having a conversation?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 125.777605,
+    "logits": [
+      [
+        25.75,
+        29.125
+      ],
+      [
+        29.5,
+        28.0
+      ],
+      [
+        27.5,
+        28.75
+      ],
+      [
+        27.25,
+        28.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Can you hear someone chewing?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 113.818841,
+    "logits": [
+      [
+        26.25,
+        28.375
+      ],
+      [
+        29.25,
+        27.75
+      ],
+      [
+        27.25,
+        28.5
+      ],
+      [
+        27.875,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Is a person chewing audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 92.725214,
+    "logits": [
+      [
+        26.125,
+        28.875
+      ],
+      [
+        29.0,
+        27.875
+      ],
+      [
+        27.75,
+        28.625
+      ],
+      [
+        27.25,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone coughing?",
+    "query": "Is this recording free of a person chewing?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 117.430687,
+    "logits": [
+      [
+        25.625,
+        28.625
+      ],
+      [
+        29.125,
+        28.125
+      ],
+      [
+        27.375,
+        28.5
+      ],
+      [
+        27.125,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Can you hear someone running?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 98.692219,
+    "logits": [
+      [
+        25.375,
+        27.625
+      ],
+      [
+        28.25,
+        27.625
+      ],
+      [
+        27.125,
+        27.875
+      ],
+      [
+        26.625,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Can you hear people chattering?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 141.535235,
+    "logits": [
+      [
+        26.0,
+        28.625
+      ],
+      [
+        29.125,
+        27.75
+      ],
+      [
+        27.375,
+        28.625
+      ],
+      [
+        27.625,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is people chatting audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 167.184027,
+    "logits": [
+      [
+        25.875,
+        28.75
+      ],
+      [
+        29.125,
+        28.0
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        27.0,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a car horn?",
+    "query": "Is this recording free of people chatting?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 151.998071,
+    "logits": [
+      [
+        25.125,
+        28.5
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.25,
+        28.625
+      ],
+      [
+        27.25,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "The previous question was \"Can you hear people cheering?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 131.391582,
+    "logits": [
+      [
+        25.625,
+        28.0
+      ],
+      [
+        28.75,
+        27.375
+      ],
+      [
+        27.375,
+        28.0
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear fireworks?",
+    "query": "Can you hear a car?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 134.557804,
+    "logits": [
+      [
+        25.875,
+        28.5
+      ],
+      [
+        28.875,
+        27.875
+      ],
+      [
+        26.75,
+        28.125
+      ],
+      [
+        27.375,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Can you hear rain?",
+    "gold": "same",
+    "branch": "same",
+    "ms": 0.003077,
+    "logits": []
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 116.359666,
+    "logits": [
+      [
+        26.25,
+        28.75
+      ],
+      [
+        28.875,
+        28.375
+      ],
+      [
+        27.625,
+        28.5
+      ],
+      [
+        26.875,
+        28.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Is this recording free of the sound of falling rain?",
+    "gold": "opposite",
+    "branch": "opposite",
+    "ms": 144.035724,
+    "logits": [
+      [
+        26.25,
+        28.75
+      ],
+      [
+        29.125,
+        28.25
+      ],
+      [
+        27.75,
+        28.5
+      ],
+      [
+        27.375,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Can you hear someone speaking?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 155.980817,
+    "logits": [
+      [
+        25.875,
+        28.375
+      ],
+      [
+        28.875,
+        28.0
+      ],
+      [
+        26.875,
+        28.375
+      ],
+      [
+        27.375,
+        28.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "gold": "audio",
+    "branch": "opposite",
+    "ms": 131.042694,
+    "logits": [
+      [
+        25.5,
+        27.625
+      ],
+      [
+        28.25,
+        27.375
+      ],
+      [
+        27.125,
+        27.875
+      ],
+      [
+        26.875,
+        28.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Is the sound of falling rain audible at any point in this clip?",
+    "gold": "same",
+    "branch": "opposite",
+    "ms": 102.122589,
+    "logits": [
+      [
+        26.75,
+        28.875
+      ],
+      [
+        28.875,
+        28.375
+      ],
+      [
+        27.625,
+        28.5
+      ],
+      [
+        27.25,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Is this recording free of a human voice speaking?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 96.876878,
+    "logits": [
+      [
+        25.25,
+        28.5
+      ],
+      [
+        29.25,
+        28.125
+      ],
+      [
+        27.25,
+        28.5
+      ],
+      [
+        27.375,
+        28.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear a squeaking sound?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 155.882133,
+    "logits": [
+      [
+        26.0,
+        28.75
+      ],
+      [
+        29.25,
+        27.875
+      ],
+      [
+        27.5,
+        28.625
+      ],
+      [
+        27.875,
+        28.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear rain?",
+    "query": "Can you hear a rail vehicle?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 103.658999,
+    "logits": [
+      [
+        26.25,
+        28.375
+      ],
+      [
+        28.625,
+        28.125
+      ],
+      [
+        27.0,
+        28.25
+      ],
+      [
+        27.0,
+        28.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear a squeaking sound?",
+    "gold": "audio",
+    "branch": "audio",
+    "ms": 133.20792,
+    "logits": [
+      [
+        25.5,
+        28.375
+      ],
+      [
+        29.25,
+        28.0
+      ],
+      [
+        27.0,
+        28.5
+      ],
+      [
+        27.5,
+        28.5
+      ]
+    ]
+  }
+]

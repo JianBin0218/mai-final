@@ -1,0 +1,561 @@
+{
+  "inputs": {
+    "transfer_results.json": "056f1306318e1dc4593aa6f97b9d158295b06aa3db8820c9266b6c693d5857ce",
+    "transfer_grades.csv": "5140fcb6fbe1c138177202cb836a8257c930171af4393ace20f7d9359f7e91ee",
+    "pcm_media.json": "cbc53d86b335116dde7427e24c58f50ec4b1dc07a74d867dce2624c9aff839f9",
+    "pcm_qwen.json": "59bd16f8534e47c58fdccadaa64e5a72e3b9ed5cfa3f0114f740c43fa2e49923",
+    "recovery.py": "bdeef356ed57efd4fcd0a3e21e36ed8531c489f6a6c7ac960da9748d8e88ea2f"
+  },
+  "acoustic_grades": {
+    "044146ef444f4d63": "full",
+    "049a2b7445e1e7b7": "abstain",
+    "0ad517532546eb32": "wrong",
+    "0cf970c3c1ca1d54": "partial",
+    "0e4178d9dfaf1b03": "wrong",
+    "0e8d702ad3cab2fc": "partial",
+    "102194b858a9fb0e": "wrong",
+    "1123e1bc3902909d": "partial",
+    "11c71b1b9d2f6399": "abstain",
+    "13b722286f4d70f3": "abstain",
+    "14f1085a7054a093": "wrong",
+    "19c02c95bab9ca57": "full",
+    "1a206a9e94715485": "partial",
+    "1b756e39249ca0d0": "full",
+    "1b9067ab0db76d72": "abstain",
+    "1c1526cc5584600c": "partial",
+    "1cfc5b0921c1d104": "full",
+    "1d04bf3df0d1a97d": "abstain",
+    "1e0be819881ed0ee": "partial",
+    "227614d933887c99": "partial",
+    "2506d590c9ef25b0": "abstain",
+    "2641577175454756": "wrong",
+    "286b5150b7ff64d2": "abstain",
+    "2bef044b783088ca": "partial",
+    "2e5bf86f924b098f": "wrong",
+    "34f03a28a268d9cd": "wrong",
+    "3c338813aec6fa10": "wrong",
+    "403b6b85b5fcf6e4": "partial",
+    "44e6e0349f4dd554": "wrong",
+    "46ed846ebe0791f0": "partial",
+    "4f2339b55ea172bb": "partial",
+    "51041d8594c6d95d": "abstain",
+    "519d96bc97f5f2cb": "abstain",
+    "53941487822d7e8a": "wrong",
+    "5bf6f06ebc80f629": "wrong",
+    "5e6a712020e9af54": "wrong",
+    "60fa3e0b2511e913": "partial",
+    "62bf8db053c2ed1f": "full",
+    "66134f632132ada6": "partial",
+    "68887bd89a351d39": "partial",
+    "692b901be3b17dcb": "wrong",
+    "6b77ac4e8681e48f": "wrong",
+    "6cd6a19df48d749a": "partial",
+    "71292c45d198e452": "partial",
+    "712a54c115089d81": "partial",
+    "71b33291203a3273": "partial",
+    "723f964e723b7981": "partial",
+    "7603c2b86dc208eb": "partial",
+    "763d7a4f98fadc93": "full",
+    "76ec7af9f2b52f03": "abstain",
+    "796230388cba9a89": "partial",
+    "7aa8369d9de29f89": "abstain",
+    "7acc928c1a3bc978": "abstain",
+    "7fd5caa79999e2a1": "abstain",
+    "813f80375659ce6e": "abstain",
+    "82f6b1929d11fb2a": "partial",
+    "833875b71f4ce416": "partial",
+    "8496f1a527b705c2": "abstain",
+    "852a228216f34637": "wrong",
+    "85559ae037b0c8a2": "wrong",
+    "86f5c364e22dbd81": "full",
+    "8868b50fdf9bb179": "wrong",
+    "8ad561d4e2ad4933": "abstain",
+    "8e94f18a51b57763": "partial",
+    "908a7cfb92c2fcfe": "wrong",
+    "91c156aa4303a9b0": "full",
+    "9ab21657ea9ed991": "abstain",
+    "9cd12492f571f664": "partial",
+    "9f058f82f1a63c72": "partial",
+    "a00a59c293b72739": "partial",
+    "a35f8f4e4ccbe835": "partial",
+    "aadc9bdb9fc2e1ea": "wrong",
+    "abe45ded0e6ee0c7": "partial",
+    "adcf954d8c6243c9": "abstain",
+    "b56010daf712ff9d": "wrong",
+    "b62ed91945aaac84": "full",
+    "b903a6fcb9fd91bf": "partial",
+    "b912d45611aa6d20": "partial",
+    "babb2dae1bb4bed6": "wrong",
+    "c362cda3704b68a7": "wrong",
+    "c9b23813e8dfecdb": "abstain",
+    "cbc4d663531b6c7f": "wrong",
+    "cc553be1bff10f36": "partial",
+    "cd8a935efe79451b": "partial",
+    "dfe461d197a62357": "abstain",
+    "e2c58d7b35c68068": "wrong",
+    "e2df6f0993fa92fc": "abstain",
+    "e65574b91e66e5dc": "full",
+    "ed9f2a9866de621b": "full",
+    "f2ebd1a849da1957": "wrong",
+    "f597701436e233f5": "partial",
+    "f7073c9ccb82ce0a": "abstain",
+    "fa105a768c8ae2f3": "partial",
+    "fb68afd3cdd4aaba": "abstain",
+    "ff3ea8ff6eb2cdf5": "abstain"
+  },
+  "note": "Observed first response to the original human request. The transcript quotes that speaker; the waveform can include overlapping voices. The audio reader also sees earlier conversation.",
+  "groups": {
+    "all": {
+      "counts": {
+        "n": 26,
+        "both_full": 5,
+        "quote_only_full": 13,
+        "reader_only_full": 0,
+        "neither_full": 8,
+        "acquisition_gains": 3,
+        "gains_selected": 0,
+        "acquisition_losses": 1,
+        "losses_selected": 0,
+        "full_without_waveform_and_with_response": 2,
+        "full_routed": 3,
+        "full_previous": 3,
+        "full_actual": 5
+      },
+      "meetings": 16,
+      "quote_minus_reader": 0.5,
+      "meeting_bootstrap_ci": [
+        0.3333333333333333,
+        0.6551724137931034
+      ]
+    },
+    "reference": {
+      "counts": {
+        "n": 18,
+        "both_full": 3,
+        "quote_only_full": 9,
+        "reader_only_full": 0,
+        "neither_full": 6,
+        "acquisition_gains": 3,
+        "gains_selected": 0,
+        "acquisition_losses": 0,
+        "losses_selected": 0,
+        "full_without_waveform_and_with_response": 1,
+        "full_routed": 0,
+        "full_previous": 0,
+        "full_actual": 3
+      },
+      "meetings": 14,
+      "quote_minus_reader": 0.5,
+      "meeting_bootstrap_ci": [
+        0.29411764705882354,
+        0.6875
+      ]
+    },
+    "repetition": {
+      "counts": {
+        "n": 8,
+        "both_full": 2,
+        "quote_only_full": 4,
+        "reader_only_full": 0,
+        "neither_full": 2,
+        "acquisition_gains": 0,
+        "gains_selected": 0,
+        "acquisition_losses": 1,
+        "losses_selected": 0,
+        "full_without_waveform_and_with_response": 1,
+        "full_routed": 3,
+        "full_previous": 3,
+        "full_actual": 2
+      },
+      "meetings": 7,
+      "quote_minus_reader": 0.5,
+      "meeting_bootstrap_ci": [
+        0.14285714285714285,
+        0.8571428571428571
+      ]
+    }
+  },
+  "quota_control": {
+    "n": 26,
+    "quotas": {
+      "reference": 6,
+      "repetition": 3
+    },
+    "observed": 3,
+    "reference_previous": 3,
+    "mean_random": 3.625,
+    "attainable_min": 2,
+    "attainable_max": 6,
+    "tail_at_least": 0.8988970588235294,
+    "tail_at_most": 0.45159313725490197,
+    "number_of_allocations": 1039584,
+    "random_full_counts": {
+      "2": 105105,
+      "3": 364364,
+      "4": 401310,
+      "5": 152880,
+      "6": 15925
+    }
+  },
+  "requests": {
+    "Bed004-213": {
+      "kind": "reference",
+      "meeting": "Bed004",
+      "segments": [
+        214,
+        215,
+        216,
+        217
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bed011-1038": {
+      "kind": "reference",
+      "meeting": "Bed011",
+      "segments": [
+        1039
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bed017-724": {
+      "kind": "reference",
+      "meeting": "Bed017",
+      "segments": [
+        725,
+        726
+      ],
+      "quote": true,
+      "actual": true,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bmr015-1517": {
+      "kind": "reference",
+      "meeting": "Bmr015",
+      "segments": [
+        1518
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bmr016-1368": {
+      "kind": "reference",
+      "meeting": "Bmr016",
+      "segments": [
+        1369,
+        1370
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bmr016-1918": {
+      "kind": "reference",
+      "meeting": "Bmr016",
+      "segments": [
+        1919
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bmr016-886": {
+      "kind": "reference",
+      "meeting": "Bmr016",
+      "segments": [
+        887,
+        888
+      ],
+      "quote": true,
+      "actual": true,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bmr020-50": {
+      "kind": "reference",
+      "meeting": "Bmr020",
+      "segments": [
+        51,
+        53,
+        54,
+        56,
+        58
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bmr020-506": {
+      "kind": "repetition",
+      "meeting": "Bmr020",
+      "segments": [
+        508
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bmr027-1265": {
+      "kind": "reference",
+      "meeting": "Bmr027",
+      "segments": [
+        1267,
+        1268
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bmr028-1440": {
+      "kind": "repetition",
+      "meeting": "Bmr028",
+      "segments": [
+        1441
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bmr028-670": {
+      "kind": "reference",
+      "meeting": "Bmr028",
+      "segments": [
+        671,
+        673,
+        674
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bmr030-174": {
+      "kind": "repetition",
+      "meeting": "Bmr030",
+      "segments": [
+        175,
+        176
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bns002-1430": {
+      "kind": "reference",
+      "meeting": "Bns002",
+      "segments": [
+        1431,
+        1432
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bns002-2191": {
+      "kind": "repetition",
+      "meeting": "Bns002",
+      "segments": [
+        2192
+      ],
+      "quote": true,
+      "actual": true,
+      "previous": true,
+      "prefix": false,
+      "ask": false,
+      "routed": true
+    },
+    "Bro011-1226": {
+      "kind": "repetition",
+      "meeting": "Bro011",
+      "segments": [
+        1228
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bro011-1745": {
+      "kind": "repetition",
+      "meeting": "Bro011",
+      "segments": [
+        1746
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    },
+    "Bro012-184": {
+      "kind": "reference",
+      "meeting": "Bro012",
+      "segments": [
+        186,
+        187
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bro015-157": {
+      "kind": "reference",
+      "meeting": "Bro015",
+      "segments": [
+        158
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bro015-248": {
+      "kind": "reference",
+      "meeting": "Bro015",
+      "segments": [
+        249
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bro019-1198": {
+      "kind": "repetition",
+      "meeting": "Bro019",
+      "segments": [
+        1199,
+        1200
+      ],
+      "quote": true,
+      "actual": true,
+      "previous": true,
+      "prefix": true,
+      "ask": false,
+      "routed": true
+    },
+    "Bro019-680": {
+      "kind": "reference",
+      "meeting": "Bro019",
+      "segments": [
+        681
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bro022-278": {
+      "kind": "repetition",
+      "meeting": "Bro022",
+      "segments": [
+        279
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": true,
+      "prefix": false,
+      "ask": false,
+      "routed": true
+    },
+    "Bro022-63": {
+      "kind": "reference",
+      "meeting": "Bro022",
+      "segments": [
+        64,
+        65,
+        66
+      ],
+      "quote": true,
+      "actual": true,
+      "previous": false,
+      "prefix": true,
+      "ask": false,
+      "routed": false
+    },
+    "Bro022-82": {
+      "kind": "reference",
+      "meeting": "Bro022",
+      "segments": [
+        83,
+        84
+      ],
+      "quote": true,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": false,
+      "routed": false
+    },
+    "Bro024-1544": {
+      "kind": "reference",
+      "meeting": "Bro024",
+      "segments": [
+        1545,
+        1546
+      ],
+      "quote": false,
+      "actual": false,
+      "previous": false,
+      "prefix": false,
+      "ask": true,
+      "routed": false
+    }
+  }
+}

@@ -1,0 +1,161 @@
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{xfp}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[unicode]{hyperref}
+\setmainfont{Lato}
+\newfontfamily\heavy{Lato Black}
+\newfontfamily\medium{Lato Semibold}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\input{identity}
+\input{numbers}
+\input{poster_results}
+\hypersetup{pdftitle={Is a Decision in Audio Memory Bound to the Sound It Describes?},
+pdfauthor={\projectauthor}}
+\definecolor{slate}{HTML}{112E44}
+\definecolor{ink}{HTML}{192F40}
+\definecolor{cool}{HTML}{006D70}
+\definecolor{warm}{HTML}{AA4024}
+\definecolor{ochre}{HTML}{846009}
+\definecolor{quiet}{HTML}{536878}
+\definecolor{paper}{HTML}{F5F6F2}
+\definecolor{line}{HTML}{CFDAD8}
+\definecolor{mint}{HTML}{87DED0}
+\definecolor{accent}{HTML}{E0F2EB}
+\definecolor{rose}{HTML}{F6E9DF}
+\newcommand{\sizep}[1]{\fontsize{#1pt}{\fpeval{1.2*#1}pt}\selectfont}
+\newcommand{\txt}[5]{\node[anchor=west,text=#3,font=\sizep{#4}] at (#1,#2) {#5};}
+\newcommand{\cent}[5]{\node[text=#3,font=\sizep{#4}] at (#1,#2) {#5};}
+\newcommand{\righttxt}[5]{\node[anchor=east,text=#3,font=\sizep{#4}] at (#1,#2) {#5};}
+\newcommand{\paragraphat}[6]{\node[anchor=north west,text=#4,text width=#3mm,font=\sizep{#5},align=left] at (#1,#2) {#6};}
+\newcommand{\parthead}[4]{\txt{#1}{#2}{cool}{28}{\heavy #3}\txt{#1+24}{#2}{slate}{43}{\heavy #4}}
+\newcommand{\pulse}[3]{\draw[#3,line width=3.6pt] ({1.98*#1},{-17*#2})--({1.98*#1},{17*#2});}
+\newcommand{\yesbox}[3]{\fill[accent,rounded corners=2mm] (#1-23,#2-10) rectangle (#1+23,#2+10);
+\cent{#1}{#2}{cool}{30}{\heavy #3}}
+\newcommand{\nobox}[3]{\fill[rose,rounded corners=2mm] (#1-23,#2-10) rectangle (#1+23,#2+10);
+\cent{#1}{#2}{warm}{30}{\heavy #3}}
+\newcommand{\axes}[1]{
+ \txt{0}{0}{slate}{37}{\heavy #1}
+ \foreach \x/\n in {116/−100,167/−50,218/0,269/50,320/100}{
+    \cent{\x}{25}{quiet}{24}{\n}
+    \draw[line,line width=1.3pt] (\x,36)--(\x,168);}
+ \draw[quiet,line width=1.8pt] (218,36)--(218,168);
+ \draw[line,line width=1.3pt] (0,114)--(369,114);
+ \righttxt{369}{25}{quiet}{24}{100\,S}}
+\newcommand{\pointline}[7]{
+  \pgfmathsetmacro{\yy}{46+27*#1+ifthenelse(#1>2,4,0)}
+  \txt{0}{\yy}{slate}{30}{\medium #2}
+  \draw[#3,line width=2.5mm] (#6,\yy)--(#7,\yy);
+  \draw[#3,line width=2.4pt] (#6,\yy-4)--(#6,\yy+4);
+  \draw[#3,line width=2.4pt] (#7,\yy-4)--(#7,\yy+4);
+  \filldraw[fill=#3,draw=white,line width=1.8pt] (#5,\yy) circle[radius=4mm];
+  \righttxt{369}{\yy}{#3}{32}{\heavy #4}}
+\newcommand{\pairheat}[7]{
+ \cent{#1+49}{#2}{#4}{31}{\heavy #3}
+ \cent{#1+33}{#2+23}{quiet}{23}{No}
+ \cent{#1+74}{#2+23}{quiet}{23}{Yes}
+ \righttxt{#1+8}{#2+43}{quiet}{23}{No}
+ \righttxt{#1+8}{#2+69}{quiet}{23}{Yes}
+ \foreach \x/\y/\v in {33/43/#5,74/43/#6,33/69/#6,74/69/#5}{
+  \ifnum\v=0
+   \fill[white] (#1+\x-19,#2+\y-12) rectangle (#1+\x+19,#2+\y+12);
+   \cent{#1+\x}{#2+\y}{quiet}{27}{\v}
+  \else
+   \fill[#4] (#1+\x-19,#2+\y-12) rectangle (#1+\x+19,#2+\y+12);
+   \cent{#1+\x}{#2+\y}{white}{27}{\heavy\v}
+  \fi}
+ \cent{#1+49}{#2+98}{slate}{25}{\medium #7}}
+\begin{document}
+\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,
+      every node/.style={inner sep=0pt,outer sep=0pt},line cap=round]
+\begin{scope}[shift={(current page.north west)}]
+\fill[paper] (0,0) rectangle (841,1189);
+\fill[slate] (0,0) rectangle (841,175);
+\fill[mint] (36,28) rectangle (53,31);
+\txt{62}{29}{mint}{29}{\heavy \projectauthor}
+\righttxt{805}{29}{mint}{27}{\medium AUDIO MEMORY \enspace /\enspace 2026}
+\txt{34}{73}{white}{98}{\heavy Is a Decision in Audio Memory}
+\txt{34}{111}{white}{98}{\heavy Bound to the Sound It Describes?}
+\txt{36}{150}{mint}{35}{\medium Two answers can change together while accuracy stays at 50\%.}
+\foreach \x/\tones in {646/{100,50,30,70,40,65},690/{35,70,95,45,65,30},
+734/{65,45,30,90,40,80},778/{45,90,50,40,80,45}}{
+ \foreach \v [count=\r from 0] in \tones{
+    \fill[mint!\v!slate,rounded corners=.7mm] (\x,{59+10*\r}) rectangle ++(26,8);}}
+\cent{725}{137}{mint}{25}{\medium Four memory vectors}
+\parthead{36}{209}{01}{What does accuracy miss?}
+\parthead{434}{209}{02}{Change only the pairing}
+\draw[line,line width=1.7pt] (419,201)--(419,487);
+\paragraphat{36}{233}{364}{ink}{32}{Write twice for the same recording, once for a sound we included (+), once for its alternative (−). Each memory holds four vectors.}
+\begin{scope}[shift={(49,302)}]
+\input{envelope_rows}
+\end{scope}
+\cent{126}{330}{cool}{27}{\medium Vacuum cleaner}
+\cent{295}{330}{slate}{27}{\medium Airplane}
+\draw[line,line width=1.7pt] (36,349)--(400,349);
+\txt{36}{365}{quiet}{24}{Read question}
+\cent{204}{365}{quiet}{24}{Truth}
+\cent{283}{365}{cool}{24}{\heavy Vacuum? (+)}
+\cent{369}{365}{warm}{24}{\heavy Crow? (−)}
+\foreach \y/\q/\truth in {395/Airplane?/Yes,426/Water dripping?/No}{
+ \txt{36}{\y}{slate}{30}{\medium\q}
+ \cent{204}{\y}{slate}{29}{\truth}
+ \yesbox{283}{\y}{Yes}
+ \nobox{369}{\y}{No}}
+\draw[line,line width=1.7pt] (36,447)--(400,447);
+\paragraphat{36}{458}{365}{quiet}{25}{Archived Qwen2-Audio example, ESC-50 group 0, seed 17. Both option orders give these answers. No earlier reply enters the memory.}
+\paragraphat{434}{233}{371}{ink}{32}{Train on 192 mixtures. Give the reader a memory about the other source. Keep the audio, questions and all 1,536 correct targets fixed.}
+\txt{434}{292}{quiet}{25}{Rows give writer truth. Columns give reader truth.}
+\pairheat{444}{323}{Agree}{cool}{768}{0}{Same answers}
+\pairheat{573}{323}{Balanced}{ochre}{384}{384}{Both pairings}
+\pairheat{700}{323}{Oppose}{warm}{0}{768}{Opposites}
+\draw[line,line width=1.7pt] (434,447)--(805,447);
+\paragraphat{434}{458}{371}{quiet}{25}{Matched uses the same question twice. Blind hides it from the writer. Both models are frozen. We train four queries and a scale and bias per channel.}
+
+\fill[white] (0,512) rectangle (841,860);
+\parthead{36}{542}{03}{\posterHeadline}
+\paragraphat{36}{565}{767}{ink}{32}{\textbf{S = F − R.} In each trial, four replies can all follow the writing label (F), all oppose it (R), or do neither. Subtract the two rates over all trials using unedited memories.}
+\begin{scope}[shift={(36,630)}]
+\input{posterplot_rows}
+\end{scope}
+\paragraphat{36}{815}{769}{quiet}{25}{Sequential FSD50K · 256 new source clips from distinct uploaders · 6 paired seeds per arm · 6,144 trials per row. Bars show 95\% intervals from 20,000 resamples of 64 whole source groups.}
+
+\paragraphat{36}{835}{769}{slate}{26}{\medium\posterNatural}
+\parthead{36}{894}{04}{Can one scalar move both?}
+\parthead{434}{894}{05}{Does recognition improve?}
+\draw[line,line width=1.7pt] (419,886)--(419,1085);
+\paragraphat{36}{918}{364}{ink}{29}{Swap one projection between memories of the same recording. Both replies must switch from the recipient label to the donor label. Compare an equal-length orthogonal edit.}
+\foreach \x/\name in {36/Model,201/Swap,276/Sham,351/Gain}{
+  \txt{\x}{982}{quiet}{25}{\medium\name}}
+\draw[line,line width=1.6pt] (36,994)--(400,994);
+\txt{36}{1011}{ink}{28}{Qwen2-Audio}
+\txt{36}{1039}{ink}{28}{MiDashengLM}
+\txt{201}{1011}{ink}{28}{\post{Q/reference/edit_joint}}
+\txt{201}{1039}{ink}{28}{\post{M/reference/edit_joint}}
+\txt{276}{1011}{ink}{28}{\post{Q/reference/sham_joint}}
+\txt{276}{1039}{ink}{28}{\post{M/reference/sham_joint}}
+\txt{351}{1011}{cool}{30}{\heavy\post{Q/reference/gain_joint}}
+\txt{351}{1039}{cool}{30}{\heavy\post{M/reference/gain_joint}}
+\paragraphat{36}{1061}{368}{quiet}{25}{Same FSD50K clips, three earlier checkpoints per model. Rates (\%) and gains in points rounded separately.}
+\paragraphat{434}{918}{371}{ink}{29}{Keep a question fixed. Replace its sound. Require both answers correct. How does Balanced change this rate relative to Matched?}
+\txt{434}{982}{quiet}{25}{\medium Model}
+\cent{597}{982}{quiet}{25}{\medium New query [95\%]}
+\cent{733}{982}{quiet}{25}{\medium Same query [95\%]}
+\draw[line,line width=1.6pt] (434,994)--(805,994);
+\txt{434}{1011}{ink}{28}{Qwen2-Audio}
+\txt{434}{1039}{ink}{28}{MiDashengLM}
+\cent{597}{1011}{cool}{26}{\medium\postci{Q/balanced_minus_matched/redirect_pair}}
+\cent{597}{1039}{ink}{26}{\medium\postci{M/balanced_minus_matched/redirect_pair}}
+\cent{733}{1011}{warm}{26}{\medium\postci{Q/balanced_minus_matched/match_pair}}
+\cent{733}{1039}{warm}{26}{\medium\postci{M/balanced_minus_matched/match_pair}}
+\paragraphat{434}{1061}{371}{quiet}{25}{Changes in points with paired intervals. The required limit on the original question was a loss of at most five points.}
+\fill[slate] (0,1110) rectangle (841,1189);
+\fill[mint] (36,1129) rectangle (39,1170);
+\paragraphat{55}{1129}{746}{white}{36}{\heavy\posterTakeaway}
+\end{scope}
+\end{tikzpicture}
+\end{document}

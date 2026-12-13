@@ -1,0 +1,67 @@
+{
+  "arms": [
+    "matched",
+    "agree",
+    "balanced",
+    "oppose",
+    "blind"
+  ],
+  "inputs": {
+    "b2_mixtures.py": "959424b1ab8435cc76e3d42db0b8c59046059a459e02b5a937e09422e6e8bdaa",
+    "b3_latent.py": "06fabfbda61742ed1e005be02955e11544304953ea214ce0e4e1eb4c4bea742a",
+    "baseline.py": "cba30e6f9952bedcaba2b87f06f1a91beceebfe189ee9b9d19dcc82f0e76aa70",
+    "final_event_k4/clips.json": "c17647e84f420361c5c1d420b92b6007a6f3d4a529aee0f040277393f96bea9d",
+    "final_event_k4/coupling/exclusions.json": "045ff38a0fea954b6570709325a6dbc3cc3b0f144597c895cc976b581a2cb68e",
+    "final_event_k4/coupling/fetch.py": "d910252fed04b4918b50922cab2ddb44071066e0fc3c285f8ccd8ab9bcbe0f9b",
+    "final_event_k4/coupling/mixtures.json": "4c0e97f48eb7c00ccc3066c75e8abc9fba2c48b74d1ba2a201f993de13f675e5",
+    "final_event_k4/coupling/pairing.py": "3ac7ece6d29e22213773e0287b55d9e92b0109ac605663691439167ac39c2fba",
+    "final_event_k4/coupling/prior_pcm.json": "a4dcb582deb1a7b9ee165f30d6344867bdd936bef60e24830c1d99673b43ef77",
+    "final_event_k4/coupling/render.py": "08bcbdea8ea01f53cdd01c3d0e9a90ec04f7a19de7ae235e7aa95a718f376f5c",
+    "final_event_k4/coupling/schedules.json": "ec8070909359e6da05318a44b532f750eac9478e3e9a09ceea92aedc14fb521c",
+    "final_event_k4/coupling/sources.json": "360370fa434f0ba307e0ad78d0bf2e93f08df383c325d100e5f9aa297c24ea70",
+    "final_event_k4/coupling/sources.py": "a2cd4d82e43a22d072a52176ec0473f0540f30bd762ee14259e053b9cc44a2c8",
+    "final_event_k4/coupling/train.py": "5b674cab4303979e2f1ec0918e358cb257d24a4da207fcfa0d48dd7af74ba8e0",
+    "final_event_k4/coupling/training.json": "2e07875ece0317fe3db041017367342c6218a4bd1215b444e73556a0c538c05a",
+    "final_event_k4/cross_model/transfer.py": "359ee38ca6b5d14951c9210fb938e22fef807b5a989054dbd5f6a55e9685b4d4",
+    "final_event_k4/decision_axis/dasheng/17/axis.pt": "a32b4d71af490000e302bb7ab8a06005bef07202f7dd45471d0cd56debfb9c5a",
+    "final_event_k4/decision_axis/dasheng/23/axis.pt": "78b663326606525d209894ac7ed8a88987d9f29240428cade29d51fe5263400e",
+    "final_event_k4/decision_axis/dasheng/41/axis.pt": "f0d3325c261b572b9a28ffdc3918771ecf3c729d5ebc2163a24d14a1475e348a",
+    "final_event_k4/decision_axis/qwen/17/axis.pt": "0783ade6f5eaddf2bbacf7870d3e0fbbd4cdb7b2018e5cc681e4f5a34c7ffca9",
+    "final_event_k4/decision_axis/qwen/23/axis.pt": "0ac86681c5b97951eb9471929b926b431bee96bcb90e60493bc5bb8af90d1896",
+    "final_event_k4/decision_axis/qwen/41/axis.pt": "099c81dfb21ccb2f5dae19035b8fba9b303fed7c45f9b6ae775379e2b350d2fb",
+    "final_event_k4/groups.json": "d71524dd1e7ceddc0c12dcd837a13861f2cff283e6fbd4a926f517dd48858e8c",
+    "final_event_k4/query_transfer/single_clip/17/decoder.npz": "96fb7b5f301c6527be3f8f24b3bd44d85e7c3fce09ac29caf6d231f0eb86509c",
+    "final_event_k4/query_transfer/single_clip/23/decoder.npz": "9261d632e0930bbc8116a516ce988367148e4730ad2bb13ee77988a22764a1f3",
+    "final_event_k4/query_transfer/single_clip/41/decoder.npz": "6d1b702b3bab88cab98bb609c7053d236acc737a7de41fef73c82471c47dff47",
+    "final_event_k4/question.pt": "b382ee5fe12f0f1c3758261add8dddfcf94a04561e50b5a39486951908af843f",
+    "final_event_k4/repair/experiment.py": "23a6fefe5b56189c4839732ab69bdb07f9a5a5bee23a02ca999958a12a855b05",
+    "final_event_k4/run.py": "4ee34567038fd918678d3077bad26f7791a4f6b9109863af05bd790f00c844c3",
+    "final_event_k4/seed-23/question.pt": "c12a8d09f2a6db1ac8567e7f4cfc09d13715b5c6306870e6a77b5e48005a17ca",
+    "final_event_k4/seed-41/question.pt": "efee72269f620a92ffe76986c27587e42048f03d2ffde56ac945d7bfae45f2b8",
+    "final_event_k4/third_model/17/question.pt": "4810351474acd75a42a2765bb0a7f30d8cb0c9284fb2843258bccf06e9e27d28",
+    "final_event_k4/third_model/23/question.pt": "3dd849863fb878f0012959efd5ff6d1f859b0b144e442070a4bf4113710e0082",
+    "final_event_k4/third_model/41/question.pt": "6920dfad0be6d75003bf08b39125a2bf1409446f34e3fbfa1a8441f7b753b150",
+    "final_event_k4/third_model/readout/17/decoder.npz": "7a8b90a3b07494e7b389d68de4b07fed391baf1d76f0ceb27a04b88248ccf245",
+    "final_event_k4/third_model/readout/23/decoder.npz": "41eab5daed024f6c1ee635e7382ab04c7ee15367b3a4997de272cc25c0f0e949",
+    "final_event_k4/third_model/readout/41/decoder.npz": "0ba15ace6cc5a88ae1c03c06da48f0329b612a74e0dc34418ac2589247c46364",
+    "final_event_k4/third_model/run_dasheng.py": "32737e91a84a64feb3a3c237765555fcb92dcca0ed2cdb57ba0eb632f241b74c",
+    "final_event_k4/waveform_sha256.json": "9ddfa9e119ddff2d6ad1d048823204e00ffb972aeea092978e19e0ac2ef622b8"
+  },
+  "models": [
+    "qwen",
+    "dasheng"
+  ],
+  "protocol": "7d07b07ff64d0f6fc6d0021f13a5761735e1465cdbb8bd2ba95d592c4d5d5ff4",
+  "revisions": {
+    "dasheng": "f7b0fdb745fc7997a62443007191b50f1c94702b",
+    "qwen": "0a095220c30b7b31434169c3086508ef3ea5bf0a"
+  },
+  "seeds": [
+    17,
+    23,
+    41,
+    53,
+    67,
+    79
+  ]
+}

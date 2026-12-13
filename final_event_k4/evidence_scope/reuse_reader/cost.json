@@ -1,0 +1,213 @@
+{
+  "inputs": {
+    "frozen.json": "225f12a70344069666a40f90c08de90987b1b0fe18f2880f21dded8560ef7b7d",
+    "flan.json": "d5163a5a9ac9312d298f2cdf232aea2e5e7fb98efb9ca9f988273d57d5ecc045",
+    "qwen.json": "c0703ff585b5a2d9a4b1f90fcbe45943f34d50f7f8fd369636a51dd6b714e5cd",
+    "dasheng.json": "154dc5df10891cfeb9dd39e031cd8ce10dcf3ccdd24f64a974b62ad96fb48419",
+    "voxtral.json": "7ac3e3d947c61afc3bfb2a689750f6ba047c43f66a29d942b3415db1b3dfb1f8"
+  },
+  "models": {
+    "qwen": {
+      "intact": {
+        "recordings": 80,
+        "hits": 15,
+        "encodes": 65,
+        "chunks": 120,
+        "pcm_bytes": 61788174,
+        "on_hits": {
+          "cited": {
+            "gate_turns": 5.333333333333333,
+            "gate_cpu_ms": 3772.2838119448475,
+            "decoder_turns": 1.2666666666666666,
+            "decoder_history_bytes": 101.4,
+            "native_input_tokens": 93.6,
+            "native_gpu_ms": 592.1009288790325,
+            "flan_cpu_ms": 473.71778883971274
+          },
+          "full": {
+            "gate_turns": 5.333333333333333,
+            "gate_cpu_ms": 3772.2838119448475,
+            "decoder_turns": 5.333333333333333,
+            "decoder_history_bytes": 411.73333333333335,
+            "native_input_tokens": 187.26666666666668,
+            "native_gpu_ms": 489.56859420674544,
+            "flan_cpu_ms": 718.211396317929
+          }
+        }
+      },
+      "witness": {
+        "recordings": 8,
+        "hits": 0,
+        "encodes": 8,
+        "chunks": 13,
+        "pcm_bytes": 6811044,
+        "on_hits": {
+          "cited": {},
+          "full": {}
+        }
+      },
+      "control": {
+        "recordings": 8,
+        "hits": 5,
+        "encodes": 3,
+        "chunks": 4,
+        "pcm_bytes": 1931290,
+        "on_hits": {
+          "cited": {
+            "gate_turns": 4.6,
+            "gate_cpu_ms": 3218.157812161371,
+            "decoder_turns": 1,
+            "decoder_history_bytes": 62.8,
+            "native_input_tokens": 82.8,
+            "native_gpu_ms": 465.7821658067405,
+            "flan_cpu_ms": 502.2353502456099
+          },
+          "full": {
+            "gate_turns": 4.6,
+            "gate_cpu_ms": 3218.157812161371,
+            "decoder_turns": 4.6,
+            "decoder_history_bytes": 325.6,
+            "native_input_tokens": 164.4,
+            "native_gpu_ms": 429.54223742708564,
+            "flan_cpu_ms": 685.20133998245
+          }
+        }
+      }
+    },
+    "dasheng": {
+      "intact": {
+        "recordings": 80,
+        "hits": 15,
+        "encodes": 65,
+        "chunks": 120,
+        "pcm_bytes": 61788174,
+        "on_hits": {
+          "cited": {
+            "gate_turns": 5.333333333333333,
+            "gate_cpu_ms": 3772.2838119448475,
+            "decoder_turns": 1.2666666666666666,
+            "decoder_history_bytes": 101.4,
+            "native_input_tokens": 122.6,
+            "native_gpu_ms": 138.67773946064213,
+            "flan_cpu_ms": 473.71778883971274
+          },
+          "full": {
+            "gate_turns": 5.333333333333333,
+            "gate_cpu_ms": 3772.2838119448475,
+            "decoder_turns": 5.333333333333333,
+            "decoder_history_bytes": 411.73333333333335,
+            "native_input_tokens": 216.26666666666668,
+            "native_gpu_ms": 108.47886425132553,
+            "flan_cpu_ms": 718.211396317929
+          }
+        }
+      },
+      "witness": {
+        "recordings": 8,
+        "hits": 0,
+        "encodes": 8,
+        "chunks": 13,
+        "pcm_bytes": 6811044,
+        "on_hits": {
+          "cited": {},
+          "full": {}
+        }
+      },
+      "control": {
+        "recordings": 8,
+        "hits": 5,
+        "encodes": 3,
+        "chunks": 4,
+        "pcm_bytes": 1931290,
+        "on_hits": {
+          "cited": {
+            "gate_turns": 4.6,
+            "gate_cpu_ms": 3218.157812161371,
+            "decoder_turns": 1,
+            "decoder_history_bytes": 62.8,
+            "native_input_tokens": 111.8,
+            "native_gpu_ms": 124.47748300619423,
+            "flan_cpu_ms": 502.2353502456099
+          },
+          "full": {
+            "gate_turns": 4.6,
+            "gate_cpu_ms": 3218.157812161371,
+            "decoder_turns": 4.6,
+            "decoder_history_bytes": 325.6,
+            "native_input_tokens": 193.4,
+            "native_gpu_ms": 79.83092153444886,
+            "flan_cpu_ms": 685.20133998245
+          }
+        }
+      }
+    },
+    "voxtral": {
+      "intact": {
+        "recordings": 80,
+        "hits": 15,
+        "encodes": 65,
+        "chunks": 120,
+        "pcm_bytes": 61788174,
+        "on_hits": {
+          "cited": {
+            "gate_turns": 5.333333333333333,
+            "gate_cpu_ms": 3772.2838119448475,
+            "decoder_turns": 1.2666666666666666,
+            "decoder_history_bytes": 101.4,
+            "native_input_tokens": 77.8,
+            "native_gpu_ms": 254.08262042328715,
+            "flan_cpu_ms": 473.71778883971274
+          },
+          "full": {
+            "gate_turns": 5.333333333333333,
+            "gate_cpu_ms": 3772.2838119448475,
+            "decoder_turns": 5.333333333333333,
+            "decoder_history_bytes": 411.73333333333335,
+            "native_input_tokens": 171.73333333333332,
+            "native_gpu_ms": 320.1724346571912,
+            "flan_cpu_ms": 718.211396317929
+          }
+        }
+      },
+      "witness": {
+        "recordings": 8,
+        "hits": 0,
+        "encodes": 8,
+        "chunks": 13,
+        "pcm_bytes": 6811044,
+        "on_hits": {
+          "cited": {},
+          "full": {}
+        }
+      },
+      "control": {
+        "recordings": 8,
+        "hits": 5,
+        "encodes": 3,
+        "chunks": 4,
+        "pcm_bytes": 1931290,
+        "on_hits": {
+          "cited": {
+            "gate_turns": 4.6,
+            "gate_cpu_ms": 3218.157812161371,
+            "decoder_turns": 1,
+            "decoder_history_bytes": 62.8,
+            "native_input_tokens": 66.8,
+            "native_gpu_ms": 192.2109996434301,
+            "flan_cpu_ms": 502.2353502456099
+          },
+          "full": {
+            "gate_turns": 4.6,
+            "gate_cpu_ms": 3218.157812161371,
+            "decoder_turns": 4.6,
+            "decoder_history_bytes": 325.6,
+            "native_input_tokens": 148.6,
+            "native_gpu_ms": 334.8289532586932,
+            "flan_cpu_ms": 685.20133998245
+          }
+        }
+      }
+    }
+  },
+  "note": "Gate context is all supplied previous turns. Decoder bytes count prior exchanges only. Native input tokens include the prompt and question. Times are separate component measurements."
+}

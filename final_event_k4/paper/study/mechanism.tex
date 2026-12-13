@@ -1,0 +1,66 @@
+\section{Where does the dependence enter?}
+\label{sec:mech}
+
+A change in training tests how the behavior arises. To identify a part of the memory the reader can use, we next intervene at inference. We start with a separate set of three archived writers per model, each trained on matching questions. An earlier experiment with these checkpoints motivated the present study. We reuse their directions, classifiers and thresholds without tuning on the new recordings.
+
+\paragraph{A reciprocal intervention.}
+Flatten $z_+$ and $z_-$, the two memories from the same recording. The unit vector $d$ is the normalized mean of $z_+-z_-$ on the original ESC training recordings. Given recipient $z$ and the other memory $z'$, replace only the coordinate along $d$,
+\begin{equation}
+ \delta=z'-z,\qquad z^{\rm edit}=z+(d^\top\delta)d.
+ \label{eq:swapaxis}
+\end{equation}
+As a control we take a signed average of the same training contrasts and orthogonalize it against $d$. On this unit direction $u$, move the recipient by $|d^\top\delta|$ with the sign of $u^\top\delta$. This tests one structured displacement of the same size. Both procedures are performed in both directions.
+
+\paragraph{Joint transition.}
+The original test asks whether \emph{both} answers on the other slot initially equal the recipient writing label and then switch to the donor label. We subtract the frequency under the equal-length control (sham) from the edit frequency. Every recipient counts in the denominator, including those that fail the initial condition. The replication criterion requires a positive lower bound for both models.
+
+\begin{table*}[t]
+\midtab
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrrrrrrrr@{}}
+\toprule
+Model & Set & Timing & $S$ & Axis & Edit & Sham & Difference [95\%] & Strict & $Q$ & Full $Q$\\
+\midrule
+\rows{joint_rows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Same-waveform replication with the three original writers.} $S$ is unedited. Axis is the accuracy of a frozen threshold on $d^\top z$ for the writing label. Edit and Sham require the full joint transition. Strict gives the difference requiring both layouts to pass. The last columns compare unedited and full-audio discrimination. Values use a 100-point scale.}
+\label{tab:joint}
+\end{table*}
+
+\input{joint_results}
+
+\input{paths}
+
+\paragraph{Which part of the memory moves the reader?}
+The joint transition is stringent and directional. To separate the effects of the projection and everything else, we use single replies. Let $y_{ij}$ denote the mean yes rate on the other slot using the projection from $i$ and the orthogonal remainder from $j$, with $i,j\in\{+,-\}$. The diagonal cells in Fig.~\ref{fig:factorial} are unedited. The reciprocal edits give both off-diagonal cells. Put
+\begin{align}
+ W &= y_{++}-y_{--}, & E &= y_{-+}-y_{+-}.\nonumber\\
+ P &= (W-E)/2, & H &= (W+E)/2.
+ \label{eq:path}
+\end{align}
+$P$ averages the effect of changing just the projection under the two remainders. $H$ averages the effect of changing just the remainder under both projections. This is a two-factor Shapley decomposition~\cite{shapley} between the observed states. Summing the contrasts yields $W$ exactly, even with interaction. Equivalently, $W$ is twice the fraction of single replies that agree with the writer label minus one. If $U$ is the corresponding difference after the sham, $(U-E)/2$ is the edit advantage over sham in agreement with the donor.
+
+\paragraph{Does this direction transfer across assignments?}
+For the fresh writers we keep \emph{one} axis per backbone throughout. We normalize the mean of the three archived directions. We average their shams, remove the shared axis and normalize again. No treatment-specific direction is estimated. This extension was fixed during model loading and is descriptive.
+
+\begin{table*}[t]
+\midtab
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrrr@{}}
+\toprule
+Model & Training & Gap & Order & $W$ & $P$ & $H$ & Interaction & Adjusted [95\%] & Toward & Away\\
+\midrule
+\rows{components_rows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Decomposing single replies on sequential FSD50K.} Gap gives the mean raw projection difference $d^\top(z_+-z_-)$ and Order gives the percentage of positive differences with ties split. Other columns use a 100-point scale. Adjusted is $(U-E)/2$. Toward and Away give edit minus sham for joint transitions toward and away from the donor's writing label. Original uses each archived writer's own direction.}
+\label{tab:components}
+\end{table*}
+
+\input{external_tables}
+
+\input{component_results}
+
+\paragraph{Testing target information independently.}
+We apply 49 frozen ridge classifiers, one per event name, to the original writers. Each classifier was trained solely on ESC training memories written about the opposite slot. We score the float32 memories before the reader cast (checked in App.~\ref{sec:probes}) and a version with $d^\top z$ set to its training midpoint. The classifier receives extra supervision and the target identity. A successful readout gives a lower bound on recoverable discrimination under this interface.
+
+\input{readout_results}

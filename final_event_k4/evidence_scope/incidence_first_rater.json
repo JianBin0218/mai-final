@@ -1,0 +1,93 @@
+{
+  "n": 144,
+  "unit": "uniform test-pool video, one random noninitial question",
+  "interval": "Wilson, conditional on this reader's determinate labels; missing-label ranges separately",
+  "endpoints": {
+    "independent_model_review": {
+      "audio": {
+        "n": 15,
+        "assessed": 144,
+        "rate": 0.10416666666666667,
+        "wilson95": [
+          0.06414804449479507,
+          0.16475566824344234
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.10416666666666667,
+          0.10416666666666667
+        ]
+      },
+      "audio_reuse": {
+        "n": 1,
+        "assessed": 144,
+        "rate": 0.006944444444444444,
+        "wilson95": [
+          0.001226918607059712,
+          0.038284723575657084
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.006944444444444444,
+          0.006944444444444444
+        ]
+      },
+      "reuse_given_audio": {
+        "n": 1,
+        "assessed": 15,
+        "rate": 0.06666666666666667,
+        "wilson95": [
+          0.011866895493268553,
+          0.2981652987378003
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.06666666666666667,
+          0.06666666666666667
+        ]
+      },
+      "new_property_given_audio": {
+        "n": 6,
+        "assessed": 15,
+        "rate": 0.4,
+        "wilson95": [
+          0.1982449614134158,
+          0.6425316987937539
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.4,
+          0.4
+        ]
+      },
+      "new_subject_given_audio": {
+        "n": 8,
+        "assessed": 15,
+        "rate": 0.5333333333333333,
+        "wilson95": [
+          0.30116980025498397,
+          0.7519046463426261
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.5333333333333333,
+          0.5333333333333333
+        ]
+      },
+      "unclear_given_audio": {
+        "n": 0,
+        "assessed": 15,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.20388330103584862
+        ],
+        "missing_upper_bound": 0,
+        "possible_fraction": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

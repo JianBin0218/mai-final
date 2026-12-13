@@ -1,0 +1,85 @@
+{
+  "seed": 41,
+  "k": 4,
+  "trainable_parameters": 24576,
+  "writer_reference_rel_error": 0.013150281272828579,
+  "reader_reference_max_logit_error": 0.0,
+  "protocol_sha256": "1c9bf9787619a9c152f96f029e586d9ca06a32bc94843e5426989ec8d1902b2f",
+  "clips_sha256": "c17647e84f420361c5c1d420b92b6007a6f3d4a529aee0f040277393f96bea9d",
+  "schedule_sha256": "fbe3148e89106c25a2cb34f76ac0f3d62f9f7dddffb0be6b332e4e09bbeb0c6f",
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "gpu_index": "5",
+  "model_revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "train": {
+    "question_choices": {
+      "steps": 384,
+      "loss_by_48": [
+        0.8671302177632848,
+        0.6929979852090279,
+        0.3819982883675645,
+        0.4952123786012332,
+        0.35660366863400367,
+        0.44029258709633723,
+        0.3109450724538571,
+        0.20993659771435583
+      ],
+      "checkpoint_sha256": "3ae6156ec93d13607182dd3f9a442835232c801a684b19baabba033fd927cfcd"
+    },
+    "question": {
+      "steps": 384,
+      "loss_by_48": [
+        0.9301762216103574,
+        0.6631272776673237,
+        0.3851163167467651,
+        0.622523513273336,
+        0.3702526801013543,
+        0.4349722981520851,
+        0.45764469359225285,
+        0.31148399510857416
+      ],
+      "checkpoint_sha256": "efee72269f620a92ffe76986c27587e42048f03d2ffde56ac945d7bfae45f2b8"
+    },
+    "audio_only": {
+      "steps": 384,
+      "loss_by_48": [
+        0.8947159784535567,
+        0.781454307337602,
+        0.7111086218307415,
+        0.7459210995584726,
+        0.7220103063931068,
+        0.5473325488468012,
+        0.5654917610809207,
+        0.5604646053786079
+      ],
+      "checkpoint_sha256": "75387fa176dc4caead2b372f11ff83eabc58b24a6b5767ccfe78bb09f0948772"
+    }
+  },
+  "evaluation": {
+    "question_choices": {
+      "recordings": 128,
+      "unique_writer_outputs_computed": 1024,
+      "rows": 2048
+    },
+    "question": {
+      "recordings": 128,
+      "unique_writer_outputs_computed": 512,
+      "rows": 1024
+    },
+    "audio_only": {
+      "recordings": 128,
+      "unique_writer_outputs_computed": 128,
+      "rows": 1024
+    },
+    "full_audio": {
+      "recordings": 128,
+      "unique_writer_outputs_computed": 0,
+      "rows": 1024
+    },
+    "text_only": {
+      "recordings": 128,
+      "unique_writer_outputs_computed": 0,
+      "rows": 1024
+    }
+  },
+  "peak_allocated_gib": 18.116050720214844
+}

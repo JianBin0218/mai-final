@@ -1,0 +1,23 @@
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\footnotesize,every node/.style={inner sep=.5pt}]
+\input{effects_rows}
+\end{tikzpicture}
+\caption{\textbf{Do both answers follow the writing label or its opposite?} Sequential FSD50K, with no state edits. Large dots and bars show $100S$ and 95\% source-group intervals. Small dots below show the six paired seeds and can coincide. $F$ and $R$ are percentages of all four-answer trials, with all other patterns contributing zero to $S$. Each arm has 6,144 trials from 64 disjoint source groups.}
+\label{fig:main}
+\end{figure*}
+
+\begin{table*}[t]
+\midtab
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Qwen2-Audio} & \multicolumn{3}{c}{MiDashengLM}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Test & Estimate & By source & By source and seed & Estimate & By source & By source and seed\\
+\midrule
+\rows{contrasts_rows}
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Primary decisions on sequential FSD50K.} The first five rows give $100S$ or differences in $100S$. The last two give the change in acoustic-pair accuracy under \arm{Balanced} relative to \arm{Matched} (pp). Both types of 95\% interval preserve pairing. A full reversal requires the top two intervals to exclude zero in opposite directions for both models.}
+\label{tab:tests}
+\end{table*}

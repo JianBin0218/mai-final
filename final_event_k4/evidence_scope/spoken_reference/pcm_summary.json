@@ -1,0 +1,1749 @@
+{
+  "inputs": {
+    "qwen": "59bd16f8534e47c58fdccadaa64e5a72e3b9ed5cfa3f0114f740c43fa2e49923",
+    "dasheng": "0dea1eb28a00bc60ffb61585f393d9b10ef7ffb8395b431c7441c72df27f262e",
+    "voxtral": "88d0201fdc69a1651dd7200d07fb91d3f95875a78fcfc7525cae93d18b257386"
+  },
+  "grade": "c1280036d1b7bc1889bc506d4bed1158a257c69db3af23db839852f1547dc8e9",
+  "rows": {
+    "qwen": {
+      "reference": {
+        "prefix": {
+          "n": 18,
+          "counts": {
+            "wrong": 4,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "partial": 7,
+            "abstain": 6,
+            "full": 1
+          },
+          "mean_reader_ms": 1046.823184111111,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.05555555555555555,
+              "ci": [
+                0.0,
+                0.16666666666666666
+              ]
+            },
+            "actual": {
+              "delta": -0.1111111111111111,
+              "ci": [
+                -0.25,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 18,
+          "counts": {
+            "partial": 9,
+            "requests": 0,
+            "bytes": 7059736,
+            "reads": 18,
+            "blocks": 22,
+            "abstain": 4,
+            "wrong": 5
+          },
+          "mean_reader_ms": 959.7204291666667,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.3157894736842105,
+                0.0
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 18,
+          "counts": {
+            "partial": 9,
+            "requests": 18,
+            "bytes": 3911512,
+            "reads": 18,
+            "blocks": 18,
+            "abstain": 3,
+            "full": 3,
+            "wrong": 3
+          },
+          "mean_reader_ms": 881.1858265555555,
+          "mean_human_wait_seconds": 5.726388888888859,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.16666666666666666,
+              "ci": [
+                0.0,
+                0.3157894736842105
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 18,
+          "counts": {
+            "partial": 8,
+            "requests": 0,
+            "bytes": 3911512,
+            "reads": 18,
+            "blocks": 18,
+            "abstain": 2,
+            "wrong": 8
+          },
+          "mean_reader_ms": 876.9599102777778,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.3157894736842105,
+                0.0
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 18,
+          "counts": {
+            "partial": 9,
+            "requests": 6,
+            "bytes": 5828120,
+            "reads": 18,
+            "blocks": 21,
+            "abstain": 4,
+            "wrong": 5
+          },
+          "mean_reader_ms": 931.9986837222223,
+          "mean_human_wait_seconds": 2.218888888888892,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.3157894736842105,
+                0.0
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 18,
+          "counts": {
+            "partial": 9,
+            "requests": 0,
+            "bytes": 7059736,
+            "reads": 18,
+            "blocks": 22,
+            "abstain": 4,
+            "wrong": 5
+          },
+          "mean_reader_ms": 959.7204291666667,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.3157894736842105,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "repetition": {
+        "prefix": {
+          "n": 8,
+          "counts": {
+            "wrong": 2,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "abstain": 5,
+            "full": 1
+          },
+          "mean_reader_ms": 959.750275125,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": -0.25,
+              "ci": [
+                -0.5714285714285714,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 8,
+          "counts": {
+            "abstain": 1,
+            "requests": 0,
+            "bytes": 791584,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 3,
+            "partial": 2
+          },
+          "mean_reader_ms": 949.08966575,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": 0.125,
+              "ci": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 8,
+          "counts": {
+            "abstain": 2,
+            "requests": 8,
+            "bytes": 666656,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 2,
+            "partial": 2
+          },
+          "mean_reader_ms": 789.144888,
+          "mean_human_wait_seconds": 2.0087499999999885,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 8,
+          "counts": {
+            "abstain": 3,
+            "requests": 0,
+            "bytes": 666656,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 1,
+            "full": 2,
+            "partial": 2
+          },
+          "mean_reader_ms": 799.688894375,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 8,
+          "counts": {
+            "abstain": 1,
+            "requests": 3,
+            "bytes": 833920,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 3,
+            "partial": 2
+          },
+          "mean_reader_ms": 985.217206875,
+          "mean_human_wait_seconds": 0.45599999999997465,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": 0.125,
+              "ci": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 8,
+          "counts": {
+            "abstain": 1,
+            "requests": 0,
+            "bytes": 791584,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 3,
+            "partial": 2
+          },
+          "mean_reader_ms": 949.08966575,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": 0.125,
+              "ci": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        }
+      },
+      "all": {
+        "prefix": {
+          "n": 26,
+          "counts": {
+            "wrong": 6,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "partial": 7,
+            "abstain": 11,
+            "full": 2
+          },
+          "mean_reader_ms": 1020.0315198076923,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": -0.038461538461538464,
+              "ci": [
+                -0.125,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.11538461538461539,
+              "ci": [
+                -0.24,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 26,
+          "counts": {
+            "partial": 11,
+            "requests": 0,
+            "bytes": 7851320,
+            "reads": 26,
+            "blocks": 30,
+            "abstain": 5,
+            "wrong": 7,
+            "full": 3
+          },
+          "mean_reader_ms": 956.4494250384615,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.07692307692307693,
+              "ci": [
+                -0.19047619047619047,
+                0.0
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 26,
+          "counts": {
+            "partial": 11,
+            "requests": 26,
+            "bytes": 4578168,
+            "reads": 26,
+            "blocks": 26,
+            "abstain": 5,
+            "full": 5,
+            "wrong": 5
+          },
+          "mean_reader_ms": 852.8655377692307,
+          "mean_human_wait_seconds": 4.5824999999999765,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.07692307692307693,
+              "ci": [
+                0.0,
+                0.19047619047619047
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 26,
+          "counts": {
+            "partial": 10,
+            "requests": 0,
+            "bytes": 4578168,
+            "reads": 26,
+            "blocks": 26,
+            "abstain": 5,
+            "wrong": 9,
+            "full": 2
+          },
+          "mean_reader_ms": 853.184213076923,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": -0.038461538461538464,
+              "ci": [
+                -0.1111111111111111,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.11538461538461539,
+              "ci": [
+                -0.22727272727272727,
+                0.0
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 26,
+          "counts": {
+            "partial": 11,
+            "requests": 9,
+            "bytes": 6662040,
+            "reads": 26,
+            "blocks": 29,
+            "abstain": 5,
+            "wrong": 7,
+            "full": 3
+          },
+          "mean_reader_ms": 948.373613923077,
+          "mean_human_wait_seconds": 1.6764615384615327,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.07692307692307693,
+              "ci": [
+                -0.19047619047619047,
+                0.0
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 26,
+          "counts": {
+            "partial": 11,
+            "requests": 0,
+            "bytes": 7851320,
+            "reads": 26,
+            "blocks": 30,
+            "abstain": 5,
+            "wrong": 7,
+            "full": 3
+          },
+          "mean_reader_ms": 956.4494250384615,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.07692307692307693,
+              "ci": [
+                -0.19047619047619047,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "dasheng": {
+      "reference": {
+        "prefix": {
+          "n": 18,
+          "counts": {
+            "partial": 8,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "abstain": 5,
+            "wrong": 4,
+            "full": 1
+          },
+          "mean_reader_ms": 940.7276640555556,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.35714285714285715,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 18,
+          "counts": {
+            "wrong": 7,
+            "requests": 0,
+            "bytes": 7059736,
+            "reads": 18,
+            "blocks": 22,
+            "partial": 6,
+            "abstain": 4,
+            "full": 1
+          },
+          "mean_reader_ms": 896.6043835555555,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.35714285714285715,
+                0.0
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 18,
+          "counts": {
+            "partial": 7,
+            "requests": 18,
+            "bytes": 3911512,
+            "reads": 18,
+            "blocks": 18,
+            "full": 4,
+            "wrong": 4,
+            "abstain": 3
+          },
+          "mean_reader_ms": 735.7645903888889,
+          "mean_human_wait_seconds": 5.726388888888859,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.16666666666666666,
+              "ci": [
+                0.0,
+                0.35714285714285715
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 18,
+          "counts": {
+            "partial": 7,
+            "requests": 0,
+            "bytes": 3911512,
+            "reads": 18,
+            "blocks": 18,
+            "abstain": 2,
+            "wrong": 8,
+            "full": 1
+          },
+          "mean_reader_ms": 851.2088416666667,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.35714285714285715,
+                0.0
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 18,
+          "counts": {
+            "partial": 8,
+            "requests": 6,
+            "bytes": 5828120,
+            "reads": 18,
+            "blocks": 21,
+            "wrong": 6,
+            "abstain": 3,
+            "full": 1
+          },
+          "mean_reader_ms": 917.0905962222222,
+          "mean_human_wait_seconds": 2.218888888888892,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.35714285714285715,
+                0.0
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 18,
+          "counts": {
+            "wrong": 7,
+            "requests": 0,
+            "bytes": 7059736,
+            "reads": 18,
+            "blocks": 22,
+            "partial": 6,
+            "abstain": 4,
+            "full": 1
+          },
+          "mean_reader_ms": 896.6043835555555,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.16666666666666666,
+              "ci": [
+                -0.35714285714285715,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "repetition": {
+        "prefix": {
+          "n": 8,
+          "counts": {
+            "wrong": 1,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "abstain": 3,
+            "partial": 3,
+            "full": 1
+          },
+          "mean_reader_ms": 699.916286375,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                -0.375,
+                0.375
+              ]
+            },
+            "actual": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 8,
+          "counts": {
+            "wrong": 2,
+            "requests": 0,
+            "bytes": 791584,
+            "reads": 8,
+            "blocks": 8,
+            "abstain": 2,
+            "full": 1,
+            "partial": 3
+          },
+          "mean_reader_ms": 803.0631201250001,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 8,
+          "counts": {
+            "partial": 3,
+            "requests": 8,
+            "bytes": 666656,
+            "reads": 8,
+            "blocks": 8,
+            "abstain": 1,
+            "wrong": 2,
+            "full": 2
+          },
+          "mean_reader_ms": 745.36076725,
+          "mean_human_wait_seconds": 2.0087499999999885,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.125,
+              "ci": [
+                0.0,
+                0.42857142857142855
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 8,
+          "counts": {
+            "wrong": 3,
+            "requests": 0,
+            "bytes": 666656,
+            "reads": 8,
+            "blocks": 8,
+            "abstain": 1,
+            "full": 3,
+            "partial": 1
+          },
+          "mean_reader_ms": 767.16876725,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.25,
+              "ci": [
+                0.0,
+                0.5714285714285714
+              ]
+            },
+            "actual": {
+              "delta": 0.125,
+              "ci": [
+                0.0,
+                0.42857142857142855
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 8,
+          "counts": {
+            "partial": 4,
+            "requests": 3,
+            "bytes": 833920,
+            "reads": 8,
+            "blocks": 8,
+            "abstain": 1,
+            "wrong": 2,
+            "full": 1
+          },
+          "mean_reader_ms": 723.995771,
+          "mean_human_wait_seconds": 0.45599999999997465,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 8,
+          "counts": {
+            "wrong": 2,
+            "requests": 0,
+            "bytes": 791584,
+            "reads": 8,
+            "blocks": 8,
+            "abstain": 2,
+            "full": 1,
+            "partial": 3
+          },
+          "mean_reader_ms": 803.0631201250001,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "all": {
+        "prefix": {
+          "n": 26,
+          "counts": {
+            "partial": 11,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "abstain": 8,
+            "wrong": 5,
+            "full": 2
+          },
+          "mean_reader_ms": 866.6318555384615,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                -0.1111111111111111,
+                0.10344827586206896
+              ]
+            },
+            "actual": {
+              "delta": -0.15384615384615385,
+              "ci": [
+                -0.34615384615384615,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 26,
+          "counts": {
+            "wrong": 9,
+            "requests": 0,
+            "bytes": 7851320,
+            "reads": 26,
+            "blocks": 30,
+            "partial": 9,
+            "abstain": 6,
+            "full": 2
+          },
+          "mean_reader_ms": 867.8224563461539,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.15384615384615385,
+              "ci": [
+                -0.2857142857142857,
+                -0.038461538461538464
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 26,
+          "counts": {
+            "partial": 10,
+            "requests": 26,
+            "bytes": 4578168,
+            "reads": 26,
+            "blocks": 26,
+            "full": 6,
+            "wrong": 6,
+            "abstain": 4
+          },
+          "mean_reader_ms": 738.7172601923077,
+          "mean_human_wait_seconds": 4.5824999999999765,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.15384615384615385,
+              "ci": [
+                0.038461538461538464,
+                0.2857142857142857
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 26,
+          "counts": {
+            "partial": 8,
+            "requests": 0,
+            "bytes": 4578168,
+            "reads": 26,
+            "blocks": 26,
+            "abstain": 3,
+            "wrong": 11,
+            "full": 4
+          },
+          "mean_reader_ms": 825.3503572307692,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.07692307692307693,
+              "ci": [
+                0.0,
+                0.1724137931034483
+              ]
+            },
+            "actual": {
+              "delta": -0.07692307692307693,
+              "ci": [
+                -0.23076923076923078,
+                0.06896551724137931
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 26,
+          "counts": {
+            "partial": 12,
+            "requests": 9,
+            "bytes": 6662040,
+            "reads": 26,
+            "blocks": 29,
+            "wrong": 8,
+            "abstain": 4,
+            "full": 2
+          },
+          "mean_reader_ms": 857.6768038461538,
+          "mean_human_wait_seconds": 1.6764615384615327,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.15384615384615385,
+              "ci": [
+                -0.2857142857142857,
+                -0.038461538461538464
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 26,
+          "counts": {
+            "wrong": 9,
+            "requests": 0,
+            "bytes": 7851320,
+            "reads": 26,
+            "blocks": 30,
+            "partial": 9,
+            "abstain": 6,
+            "full": 2
+          },
+          "mean_reader_ms": 867.8224563461539,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.15384615384615385,
+              "ci": [
+                -0.2857142857142857,
+                -0.038461538461538464
+              ]
+            }
+          }
+        }
+      }
+    },
+    "voxtral": {
+      "reference": {
+        "prefix": {
+          "n": 18,
+          "counts": {
+            "partial": 7,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "abstain": 6,
+            "wrong": 5
+          },
+          "mean_reader_ms": 1150.7002352777777,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2777777777777778,
+              "ci": [
+                -0.4444444444444444,
+                -0.11764705882352941
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 18,
+          "counts": {
+            "partial": 8,
+            "requests": 0,
+            "bytes": 7059736,
+            "reads": 18,
+            "blocks": 22,
+            "abstain": 5,
+            "wrong": 5
+          },
+          "mean_reader_ms": 1510.2865078333334,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2777777777777778,
+              "ci": [
+                -0.4444444444444444,
+                -0.11764705882352941
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 18,
+          "counts": {
+            "partial": 6,
+            "requests": 18,
+            "bytes": 3911512,
+            "reads": 18,
+            "blocks": 18,
+            "abstain": 4,
+            "full": 5,
+            "wrong": 3
+          },
+          "mean_reader_ms": 1304.6385396111111,
+          "mean_human_wait_seconds": 5.726388888888859,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.2777777777777778,
+              "ci": [
+                0.11764705882352941,
+                0.4444444444444444
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 18,
+          "counts": {
+            "partial": 4,
+            "requests": 0,
+            "bytes": 3911512,
+            "reads": 18,
+            "blocks": 18,
+            "abstain": 4,
+            "wrong": 10
+          },
+          "mean_reader_ms": 1416.9979061666666,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2777777777777778,
+              "ci": [
+                -0.4444444444444444,
+                -0.11764705882352941
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 18,
+          "counts": {
+            "partial": 8,
+            "requests": 6,
+            "bytes": 5828120,
+            "reads": 18,
+            "blocks": 21,
+            "abstain": 5,
+            "full": 1,
+            "wrong": 4
+          },
+          "mean_reader_ms": 1361.7207089444444,
+          "mean_human_wait_seconds": 2.218888888888892,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.05555555555555555,
+              "ci": [
+                0.0,
+                0.14285714285714285
+              ]
+            },
+            "actual": {
+              "delta": -0.2222222222222222,
+              "ci": [
+                -0.4117647058823529,
+                -0.05555555555555555
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 18,
+          "counts": {
+            "partial": 8,
+            "requests": 0,
+            "bytes": 7059736,
+            "reads": 18,
+            "blocks": 22,
+            "abstain": 5,
+            "wrong": 5
+          },
+          "mean_reader_ms": 1510.2865078333334,
+          "mean_human_wait_seconds": 0,
+          "rooms": 14,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2777777777777778,
+              "ci": [
+                -0.4444444444444444,
+                -0.11764705882352941
+              ]
+            }
+          }
+        }
+      },
+      "repetition": {
+        "prefix": {
+          "n": 8,
+          "counts": {
+            "partial": 2,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "wrong": 2,
+            "abstain": 1,
+            "full": 3
+          },
+          "mean_reader_ms": 1155.673702375,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.125,
+              "ci": [
+                0.0,
+                0.42857142857142855
+              ]
+            },
+            "actual": {
+              "delta": -0.125,
+              "ci": [
+                -0.42857142857142855,
+                0.0
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 8,
+          "counts": {
+            "partial": 4,
+            "requests": 0,
+            "bytes": 791584,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 2
+          },
+          "mean_reader_ms": 1264.70822675,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.25,
+              "ci": [
+                -0.5714285714285714,
+                0.0
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 8,
+          "counts": {
+            "partial": 3,
+            "requests": 8,
+            "bytes": 666656,
+            "reads": 8,
+            "blocks": 8,
+            "full": 4,
+            "wrong": 1
+          },
+          "mean_reader_ms": 1220.593654625,
+          "mean_human_wait_seconds": 2.0087499999999885,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.25,
+              "ci": [
+                0.0,
+                0.5714285714285714
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 8,
+          "counts": {
+            "wrong": 4,
+            "requests": 0,
+            "bytes": 666656,
+            "reads": 8,
+            "blocks": 8,
+            "full": 2,
+            "partial": 1,
+            "abstain": 1
+          },
+          "mean_reader_ms": 1235.2556803749999,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.25,
+              "ci": [
+                -0.5714285714285714,
+                0.0
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 8,
+          "counts": {
+            "partial": 4,
+            "requests": 3,
+            "bytes": 833920,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 2
+          },
+          "mean_reader_ms": 1184.257259125,
+          "mean_human_wait_seconds": 0.45599999999997465,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.25,
+              "ci": [
+                -0.5714285714285714,
+                0.0
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 8,
+          "counts": {
+            "partial": 4,
+            "requests": 0,
+            "bytes": 791584,
+            "reads": 8,
+            "blocks": 8,
+            "wrong": 2,
+            "full": 2
+          },
+          "mean_reader_ms": 1264.70822675,
+          "mean_human_wait_seconds": 0,
+          "rooms": 7,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.25,
+              "ci": [
+                -0.5714285714285714,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "all": {
+        "prefix": {
+          "n": 26,
+          "counts": {
+            "partial": 9,
+            "requests": 0,
+            "bytes": 0,
+            "reads": 0,
+            "blocks": 0,
+            "abstain": 7,
+            "wrong": 7,
+            "full": 3
+          },
+          "mean_reader_ms": 1152.230532846154,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.038461538461538464,
+              "ci": [
+                0.0,
+                0.1111111111111111
+              ]
+            },
+            "actual": {
+              "delta": -0.23076923076923078,
+              "ci": [
+                -0.37037037037037035,
+                -0.09090909090909091
+              ]
+            }
+          }
+        },
+        "previous": {
+          "n": 26,
+          "counts": {
+            "partial": 12,
+            "requests": 0,
+            "bytes": 7851320,
+            "reads": 26,
+            "blocks": 30,
+            "abstain": 5,
+            "wrong": 7,
+            "full": 2
+          },
+          "mean_reader_ms": 1434.7239598076924,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2692307692307692,
+              "ci": [
+                -0.43478260869565216,
+                -0.1111111111111111
+              ]
+            }
+          }
+        },
+        "actual": {
+          "n": 26,
+          "counts": {
+            "partial": 9,
+            "requests": 26,
+            "bytes": 4578168,
+            "reads": 26,
+            "blocks": 26,
+            "abstain": 4,
+            "full": 9,
+            "wrong": 4
+          },
+          "mean_reader_ms": 1278.778575,
+          "mean_human_wait_seconds": 4.5824999999999765,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.2692307692307692,
+              "ci": [
+                0.1111111111111111,
+                0.43478260869565216
+              ]
+            },
+            "actual": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "shifted": {
+          "n": 26,
+          "counts": {
+            "partial": 5,
+            "requests": 0,
+            "bytes": 4578168,
+            "reads": 26,
+            "blocks": 26,
+            "abstain": 5,
+            "wrong": 14,
+            "full": 2
+          },
+          "mean_reader_ms": 1361.0772213076923,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2692307692307692,
+              "ci": [
+                -0.43478260869565216,
+                -0.1111111111111111
+              ]
+            }
+          }
+        },
+        "learned": {
+          "n": 26,
+          "counts": {
+            "partial": 12,
+            "requests": 9,
+            "bytes": 6662040,
+            "reads": 26,
+            "blocks": 29,
+            "abstain": 5,
+            "full": 3,
+            "wrong": 6
+          },
+          "mean_reader_ms": 1307.1165705384615,
+          "mean_human_wait_seconds": 1.6764615384615327,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.038461538461538464,
+              "ci": [
+                0.0,
+                0.1111111111111111
+              ]
+            },
+            "actual": {
+              "delta": -0.23076923076923078,
+              "ci": [
+                -0.4090909090909091,
+                -0.07142857142857142
+              ]
+            }
+          }
+        },
+        "surface": {
+          "n": 26,
+          "counts": {
+            "partial": 12,
+            "requests": 0,
+            "bytes": 7851320,
+            "reads": 26,
+            "blocks": 30,
+            "abstain": 5,
+            "wrong": 7,
+            "full": 2
+          },
+          "mean_reader_ms": 1434.7239598076924,
+          "mean_human_wait_seconds": 0,
+          "rooms": 16,
+          "contrasts": {
+            "previous": {
+              "delta": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ]
+            },
+            "actual": {
+              "delta": -0.2692307692307692,
+              "ci": [
+                -0.43478260869565216,
+                -0.1111111111111111
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

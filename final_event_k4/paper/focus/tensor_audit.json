@@ -1,0 +1,88 @@
+{
+  "17/DESED": {
+    "cache_sha256": "6a256888edd42c04a9dee23e2102ac63fce8795a7ceb7701beb6a93b5da95d2f",
+    "checked_scores": 112,
+    "original_and_edit_hash_pairs": 256,
+    "worst_absolute_score_difference": 2.585009174493891e-07
+  },
+  "17/ESC": {
+    "cache_sha256": "fd9576f6b1e1d88038f8cea48b7ffaf3198443a769fc210e3c66207032d8c34a",
+    "checked_scores": 504,
+    "original_and_edit_hash_pairs": 256,
+    "worst_absolute_score_difference": 3.790815891191457e-07
+  },
+  "23/DESED": {
+    "cache_sha256": "cc8d852e39d10e23e527b1a8e43167342811d3f07f25466e9aee6a0792587065",
+    "checked_scores": 112,
+    "original_and_edit_hash_pairs": 256,
+    "worst_absolute_score_difference": 2.1172324493612393e-07
+  },
+  "23/ESC": {
+    "cache_sha256": "0d43f33ff7c106147d511b95563141e4933056fd4c3bfdabaaa770ab389aca7e",
+    "checked_scores": 504,
+    "original_and_edit_hash_pairs": 256,
+    "worst_absolute_score_difference": 3.216032442576733e-07
+  },
+  "41/DESED": {
+    "cache_sha256": "bffb5b24f559ce8c2e7209ee0b6b1d9210bd4dfdfbfa2b722fa7d797d62c2643",
+    "checked_scores": 112,
+    "original_and_edit_hash_pairs": 256,
+    "worst_absolute_score_difference": 3.2720520115603335e-07
+  },
+  "41/ESC": {
+    "cache_sha256": "497bad17d61fb828b31d66e47a43ab7ce286f31d739ea8e2bcdf7907bded9276",
+    "checked_scores": 504,
+    "original_and_edit_hash_pairs": 256,
+    "worst_absolute_score_difference": 3.5911365481311464e-07
+  },
+  "binding": {
+    "dasheng/17": {
+      "axis": "a32b4d71af490000e302bb7ab8a06005bef07202f7dd45471d0cd56debfb9c5a",
+      "checkpoint": "4810351474acd75a42a2765bb0a7f30d8cb0c9284fb2843258bccf06e9e27d28",
+      "decoder": "7a8b90a3b07494e7b389d68de4b07fed391baf1d76f0ceb27a04b88248ccf245",
+      "linked_ids": "24ebf033a083723a4d6dc046b819ca0102151b31f4640abca81ec7cb8f906108",
+      "logits": "0f00f3659ebb4c4b94964e431273c51b93396a0c1f59494701beddfa12324632",
+      "predictions": "146833fcbffc2f3baeb65f52d520a0c0ff45e4f574ca88b7f9d7d65cccb106d8"
+    },
+    "dasheng/23": {
+      "axis": "78b663326606525d209894ac7ed8a88987d9f29240428cade29d51fe5263400e",
+      "checkpoint": "3dd849863fb878f0012959efd5ff6d1f859b0b144e442070a4bf4113710e0082",
+      "decoder": "41eab5daed024f6c1ee635e7382ab04c7ee15367b3a4997de272cc25c0f0e949",
+      "linked_ids": "1d0f0de3af7d8473e4661e784b6f1a7e5b8fa21a5f75d00ee7cb146fa30f222b",
+      "logits": "a2cbfc6cb7b97ce53d6e48a6682d14a2c54b5a78c3d986d78eb3b7cb9b7f1c0a",
+      "predictions": "6bf228047be31128a4d475b66ff8a40d7f4d022ec6fb22f49a76068220623095"
+    },
+    "dasheng/41": {
+      "axis": "f0d3325c261b572b9a28ffdc3918771ecf3c729d5ebc2163a24d14a1475e348a",
+      "checkpoint": "6920dfad0be6d75003bf08b39125a2bf1409446f34e3fbfa1a8441f7b753b150",
+      "decoder": "0ba15ace6cc5a88ae1c03c06da48f0329b612a74e0dc34418ac2589247c46364",
+      "linked_ids": "09d77c7a52ead80cfd606e2ebdf07f7ebdeae92042960782cfeac581e1bfa382",
+      "logits": "81c12f59e0564383973f24217839f0096d0de262ce12848b317de394d3f9a51f",
+      "predictions": "35f9b2d7d741dea7e4c028cb0d18d970d591eb2da0c191ceb8a65971bc5e46cc"
+    },
+    "qwen/17": {
+      "axis": "0783ade6f5eaddf2bbacf7870d3e0fbbd4cdb7b2018e5cc681e4f5a34c7ffca9",
+      "checkpoint": "b382ee5fe12f0f1c3758261add8dddfcf94a04561e50b5a39486951908af843f",
+      "decoder": "96fb7b5f301c6527be3f8f24b3bd44d85e7c3fce09ac29caf6d231f0eb86509c",
+      "linked_ids": "36dc1d7684e54eb393e342ef0fd0f056a43eb431ccf3c370e3438b417b9b8c17",
+      "logits": "291da66c40cae1b61ac6d8ac9b9bf7c95bffece84aa1f69616661b6f738c31b6",
+      "predictions": "51400805788587e09a5df231a01b7dbdd161fd76d2b9dee61bd5ba07ed7de56f"
+    },
+    "qwen/23": {
+      "axis": "0ac86681c5b97951eb9471929b926b431bee96bcb90e60493bc5bb8af90d1896",
+      "checkpoint": "c12a8d09f2a6db1ac8567e7f4cfc09d13715b5c6306870e6a77b5e48005a17ca",
+      "decoder": "9261d632e0930bbc8116a516ce988367148e4730ad2bb13ee77988a22764a1f3",
+      "linked_ids": "6cac888f587a7577e2c5efdb06f96bec53f860badb4c2a7652f2d48be5ee88b3",
+      "logits": "11fd35028e0e4c67125861cfb5bc6a3db6fbb2b1142c3a8221b09eb45067f792",
+      "predictions": "aaef41983a37724eb0a947df9584f38093d351bd307dfb120c78eeab398505be"
+    },
+    "qwen/41": {
+      "axis": "099c81dfb21ccb2f5dae19035b8fba9b303fed7c45f9b6ae775379e2b350d2fb",
+      "checkpoint": "efee72269f620a92ffe76986c27587e42048f03d2ffde56ac945d7bfae45f2b8",
+      "decoder": "6d1b702b3bab88cab98bb609c7053d236acc737a7de41fef73c82471c47dff47",
+      "linked_ids": "34c1e57a7ad5844faac02e91ac033f4d64363463c6fd4d6bef8cc0e719f6bc10",
+      "logits": "df7c9da07dc595b869a28ba407105f585714c1e99d219aa81c951b281c368825",
+      "predictions": "dde7a2ef334ffc594133e365f08eec92d3fd738101dc1e6218e93c9b1863fb00"
+    }
+  }
+}

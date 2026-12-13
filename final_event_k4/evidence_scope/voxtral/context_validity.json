@@ -1,0 +1,1987 @@
+{
+  "archive": "b57caa4e337620ee2b6f23b6266b9575c54e6d431b870c2b56a4d9de699cf04d",
+  "grades": "e350a6a83a3a9917c5c0a95d5f37bf64103aec8116eb4f8c760330db83318848",
+  "selector": "3baf09e338b6d8f3d7c2d5f779852eade885fac13b7d94adc5789eb0fe94611d",
+  "audits": {
+    "random": "4b0da4a5e71a8a34cc41c8e81acccdb42727f6bdfc49ff544e425135f91a032c",
+    "reusable": "e8b3db9a73966a8ff37d716495561012738137d22c7863847111f301e7760280"
+  },
+  "reviews": {
+    "random": {
+      "rows": [
+        {
+          "key": "4LNPN-4",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": false,
+          "global_property": null
+        },
+        {
+          "key": "DML20-1",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": false,
+          "global_property": "sound"
+        },
+        {
+          "key": "DPCGS-9",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "FP5MM-5",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": false,
+          "global_property": null
+        },
+        {
+          "key": "LK3BW-6",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": false,
+          "global_property": null
+        },
+        {
+          "key": "MZ3I3-6",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "NI15V-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "NJZR7-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "OTIA2-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "PGKB4-1",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": false,
+          "global_property": "sound"
+        },
+        {
+          "key": "PVAJ8-5",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "QLWQ4-4",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "UCOGP-7",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "UZIQS-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "Y2LH1-5",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": false,
+          "global_property": null
+        }
+      ],
+      "metrics": {
+        "all": {
+          "three_labels": {
+            "n": 15,
+            "eligible": 15,
+            "agreed": 0,
+            "agreement": 0.0,
+            "kappa": 0.0,
+            "agreement_lower": 0.0,
+            "agreement_upper": 0.0,
+            "confusion": {
+              "compatible/incompatible": 7,
+              "compatible/unclear": 8
+            }
+          },
+          "compatible": {
+            "n": 15,
+            "eligible": 15,
+            "agreed": 0,
+            "agreement": 0.0,
+            "kappa": 0.0,
+            "agreement_lower": 0.0,
+            "agreement_upper": 0.0,
+            "confusion": {
+              "True/False": 15
+            }
+          }
+        },
+        "both_orders_agree": {
+          "three_labels": {
+            "n": 9,
+            "eligible": 9,
+            "agreed": 0,
+            "agreement": 0.0,
+            "kappa": 0.0,
+            "agreement_lower": 0.0,
+            "agreement_upper": 0.0,
+            "confusion": {
+              "compatible/incompatible": 5,
+              "compatible/unclear": 4
+            }
+          },
+          "compatible": {
+            "n": 9,
+            "eligible": 9,
+            "agreed": 0,
+            "agreement": 0.0,
+            "kappa": 0.0,
+            "agreement_lower": 0.0,
+            "agreement_upper": 0.0,
+            "confusion": {
+              "True/False": 9
+            }
+          }
+        },
+        "global": {
+          "three_labels": {
+            "n": 6,
+            "eligible": 6,
+            "agreed": 0,
+            "agreement": 0.0,
+            "kappa": 0.0,
+            "agreement_lower": 0.0,
+            "agreement_upper": 0.0,
+            "confusion": {
+              "compatible/incompatible": 1,
+              "compatible/unclear": 5
+            }
+          },
+          "compatible": {
+            "n": 6,
+            "eligible": 6,
+            "agreed": 0,
+            "agreement": 0.0,
+            "kappa": 0.0,
+            "agreement_lower": 0.0,
+            "agreement_upper": 0.0,
+            "confusion": {
+              "True/False": 6
+            }
+          }
+        }
+      }
+    },
+    "reusable": {
+      "rows": [
+        {
+          "key": "03D66-7",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "1X765-2",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": false,
+          "global_property": "sound"
+        },
+        {
+          "key": "330ZE-3",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "44T8B-7",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "491X2-6",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": false,
+          "global_property": null
+        },
+        {
+          "key": "85ABO-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "88Z3M-9",
+          "codex": "compatible",
+          "phi": "compatible",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "8TDNF-7",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": false,
+          "global_property": "sound"
+        },
+        {
+          "key": "8WQOP-9",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "A4VK8-8",
+          "codex": "compatible",
+          "phi": "compatible",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "BZ5N5-6",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "C69Y1-8",
+          "codex": "compatible",
+          "phi": "compatible",
+          "stable": false,
+          "global_property": "sound"
+        },
+        {
+          "key": "D0Q6H-9",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "DKV1Z-9",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "EW3VV-5",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": false,
+          "global_property": null
+        },
+        {
+          "key": "G3A0B-9",
+          "codex": "compatible",
+          "phi": "unclear",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "JOHZ0-6",
+          "codex": "unclear",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "LGPWK-4",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "OOE32-8",
+          "codex": "compatible",
+          "phi": "compatible",
+          "stable": true,
+          "global_property": "sound"
+        },
+        {
+          "key": "Q2GBA-9",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "R5IQ5-4",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "RFMRB-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "T5E2T-2",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "UZIQS-8",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": true,
+          "global_property": null
+        },
+        {
+          "key": "XJFMW-4",
+          "codex": "compatible",
+          "phi": "incompatible",
+          "stable": false,
+          "global_property": "sound"
+        }
+      ],
+      "metrics": {
+        "all": {
+          "three_labels": {
+            "n": 25,
+            "eligible": 25,
+            "agreed": 4,
+            "agreement": 0.16,
+            "kappa": 0.0019011406844106349,
+            "agreement_lower": 0.16,
+            "agreement_upper": 0.16,
+            "confusion": {
+              "compatible/compatible": 4,
+              "compatible/incompatible": 17,
+              "compatible/unclear": 3,
+              "unclear/incompatible": 1
+            }
+          },
+          "compatible": {
+            "n": 25,
+            "eligible": 25,
+            "agreed": 5,
+            "agreement": 0.2,
+            "kappa": 0.015748031496063,
+            "agreement_lower": 0.2,
+            "agreement_upper": 0.2,
+            "confusion": {
+              "False/False": 1,
+              "True/False": 20,
+              "True/True": 4
+            }
+          }
+        },
+        "both_orders_agree": {
+          "three_labels": {
+            "n": 19,
+            "eligible": 19,
+            "agreed": 3,
+            "agreement": 0.15789473684210525,
+            "kappa": 0.0065359477124183035,
+            "agreement_lower": 0.15789473684210525,
+            "agreement_upper": 0.15789473684210525,
+            "confusion": {
+              "compatible/compatible": 3,
+              "compatible/incompatible": 14,
+              "compatible/unclear": 1,
+              "unclear/incompatible": 1
+            }
+          },
+          "compatible": {
+            "n": 19,
+            "eligible": 19,
+            "agreed": 4,
+            "agreement": 0.21052631578947367,
+            "kappa": 0.020618556701030903,
+            "agreement_lower": 0.21052631578947367,
+            "agreement_upper": 0.21052631578947367,
+            "confusion": {
+              "False/False": 1,
+              "True/False": 15,
+              "True/True": 3
+            }
+          }
+        },
+        "global": {
+          "three_labels": {
+            "n": 9,
+            "eligible": 9,
+            "agreed": 4,
+            "agreement": 0.4444444444444444,
+            "kappa": 0.0,
+            "agreement_lower": 0.4444444444444444,
+            "agreement_upper": 0.4444444444444444,
+            "confusion": {
+              "compatible/compatible": 4,
+              "compatible/incompatible": 3,
+              "compatible/unclear": 2
+            }
+          },
+          "compatible": {
+            "n": 9,
+            "eligible": 9,
+            "agreed": 4,
+            "agreement": 0.4444444444444444,
+            "kappa": 0.0,
+            "agreement_lower": 0.4444444444444444,
+            "agreement_upper": 0.4444444444444444,
+            "confusion": {
+              "True/False": 5,
+              "True/True": 4
+            }
+          }
+        }
+      }
+    }
+  },
+  "original_questions": {
+    "DML20-1": {
+      "id": "df0ea6e009af7560d4acba8767603908950b169bfc21b3e36d1a8aec69f31224",
+      "question": "do you hear any sound",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "PGKB4-1": {
+      "id": "50ca0641275448327581f153710c90592d0b7b861cef049ceba335157d944954",
+      "question": "can you hear anything",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "4LNPN-4": {
+      "id": "6a534e3c42e33d5cb90ace557e6f87c1197e3459a5adcfd7c8a67a689ad21b5a",
+      "question": "does he say anything",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "UCOGP-7": {
+      "id": "a3cf8654264825f172713c0b6c3358bfbad215c97e9c568ba6bbfd763ebe7fcc",
+      "question": "can you hear any sounds",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "PVAJ8-5": {
+      "id": "eb62183f972f28e7ba19f65702555cecaffd8d14e7cc2e66a825ce286a76b68c",
+      "question": "is there any sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "UZIQS-8": {
+      "id": "4cadd34241cbd9f06cc3fb369467b43209dbdb36694d1437f822b5f392681a3f",
+      "question": "is there any background noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "NI15V-8": {
+      "id": "b407f0d4551f91f9c220b68aa5bba7d63a76e250b5090358298ae8676fa9e9c6",
+      "question": "are they speaking english",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "QLWQ4-4": {
+      "id": "555c3c80c85f9bbc77e1704fef965d1582e6b564dbeee7d4d2661de060dac3d3",
+      "question": "is there any sound",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "NJZR7-8": {
+      "id": "cb2ab23ec313225d6a5f82b11a93d6820de11a839f33f5e462414eea7b74ec60",
+      "question": "is there any audio",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "FP5MM-5": {
+      "id": "b892b997ba3060fe42735bbc183a05162ae1a573f5ff28cba1e80cbaa8e7b5a9",
+      "question": "what do you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "LK3BW-6": {
+      "id": "d34a81f47990fc1bd68651b3006761940833396d16a170c8cc06f504ce0fdd99",
+      "question": "does she sneeze or cough",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "MZ3I3-6": {
+      "id": "a61b7c42f6b959336faf4b298333129d1f7cbe465b2d5b9dbb0b8dfabe40ff50",
+      "question": "is there anything audible in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "DPCGS-9": {
+      "id": "45e67a4e838f812e09cb6a2b378299a4b19699447950a1f8780649005a8697e7",
+      "question": "do you hear background sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "Y2LH1-5": {
+      "id": "12654ff0fe5b1c97a94a081e0e161396d4abf775b3feb5c29d310b36ca6f0b5f",
+      "question": "does she ever speak",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "OTIA2-8": {
+      "id": "a482db886f25f7203837fd75fbc74d0587178641279fbc5a6da9072867334321",
+      "question": "does she say anything",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "7EBTI-3": {
+      "id": "9fffb53e69eb584e976888de934eb2400c716a1d1d9ffe1dca537aabeef341a7",
+      "question": "are they talking to each other",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "U0ACD-8": {
+      "id": "12b569edbaf0ad3eb33f00eea3143f812ea38a2352bcb89d34ca14dd0f1a5b51",
+      "question": "was there any background noise or music",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "W70PA-4": {
+      "id": "84535847c7b8c5d71d87076538e464acf127a78d695c4a8575c669d4cd2bb920",
+      "question": "what other sounds can you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "SAJ4D-7": {
+      "id": "12c73820f298a489c53173f0dfe1a5717b8d2849dc387d297b50a562078fec9c",
+      "question": "what kind of background noise is there",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "DLIAR-4": {
+      "id": "c1bb3e0a3846ebc7ede5c7e6c2c7cc8fc520a24bd13c937cd42ade7eac39e6b6",
+      "question": "can you hear her speaking",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "TKOYQ-4": {
+      "id": "43571625278cee673b8fb982cfebded4b54b4738bf6640643354050ed284d513",
+      "question": "can you tell what they are talking about",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "9M5UE-5": {
+      "id": "ad1c0d6e805c365a21b2129f9823b2201fac5e00b1889cc47a9afdf80b4bdb5f",
+      "question": "is there any sound in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "2HEUO-3": {
+      "id": "dbd5c689eb5669cb76116be74d36943976204c58d6c5e3d2ab4dadb0be9ce3fa",
+      "question": "can you hear any other sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "KKGJ8-7": {
+      "id": "1b895e0c9ead6e7122ab170a4e3154c90bf92a5f004bc682275e2528bc7c2db3",
+      "question": "do you hear any other sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "PT0L3-8": {
+      "id": "ea463a29ab27309609f6da971ad48c90326cc140a9e78d1ebc58ff38f12d4200",
+      "question": "are there background noises",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "LOH86-5": {
+      "id": "d7dbf4b94d7abb393497ca2ba4ba5eafd73709816190f915394ea7a646764e08",
+      "question": "do you hear any other noises",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "RJN35-9": {
+      "id": "af87f5c4736e988d92bb8235872f6d41e85cec1adbfda44c95ea787fe9a6e913",
+      "question": "can you hear any other noises",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "4KYZH-2": {
+      "id": "8bbffca7235f88cde4e60541f447c95db5853ca4285e90b3ea52db2cadc085af",
+      "question": "is there anybody talking",
+      "identical": false,
+      "global_property": "speech",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "C46TD-4": {
+      "id": "2aea08b4ba0348c8ccd39b859632171baf7d4ee4576f00776a6d8e57ceeb6b23",
+      "question": "can you hear a tv or other people in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "892RS-3": {
+      "id": "745b03398b1fd8a06248f40ef6ef3b5db3a726cfa7539a6fbc01f1181099d84d",
+      "question": "is anybody talking in the video",
+      "identical": false,
+      "global_property": "speech",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "RGHXS-5": {
+      "id": "8feeb5b8fb6a8115e155b43b1c24c23bd141bd23676ee8ff99c66a9ac51a5927",
+      "question": "can you hear him talking or is there any sound at all",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "EW3VV-5": {
+      "id": "1c5cb42d394fe8c679fcf3e437d327a94743b5a1f9e6587dc4a6301d47b67133",
+      "question": "can you hear any sound in the video or anyone talking",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "V25IB-4": {
+      "id": "3fa44dea11a9555020c1d782dce7ef523a6cb971ddb878a59e0cf8d8736b27e6",
+      "question": "is he talking in english or another language",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "V1PRP-2": {
+      "id": "b837594ec76c9ca7922bdcf316c737efbe7852e06eeaf58c3860ff6ae48a06cb",
+      "question": "is the person talking at all",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "ALXUC-3": {
+      "id": "818b90b4e0f86561abc8cde87b748d2e43708fa67128243d4bc894758605261b",
+      "question": "hear any background noises",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "5GP8M-3": {
+      "id": "255465d370add74d101903f02cfb0d630fcf645177e813a8a3077f072b68a10a",
+      "question": "are there any other sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "PFTHZ-5": {
+      "id": "47b0fed36fa54ddde1a02a8a77a633e7d87e1b78a737176a5eaa65aa7a27a164",
+      "question": "is there any background noise in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "ORD96-9": {
+      "id": "e62f9e551bcf0c53c5575bd4531d8b817ff2e8e8b298fc59e2c65d54a8915315",
+      "question": "do you hear any other background sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "ELFEW-7": {
+      "id": "673e48f2f0ba3b0872fa70cfc53d8bc8721db7c8a9da66f0bbe451bfe053d1c0",
+      "question": "are there other sounds in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "AWN1C-4": {
+      "id": "793d9b23929831424f48563f591e0074d9bd571867ef5e62771e1593028ac7d2",
+      "question": "do you hear anything else besides the baby",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "PTPJL-5": {
+      "id": "56859407fc5fe19bca5f23d5f8e54d3bd80f980a8e98f38281c1e5d38923a50f",
+      "question": "is there music playing or is she just dancing to her own mind",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "U2AO1-1": {
+      "id": "29be9fd61254a96495aa8ac03d1f96ee0e279514c8bf5764d713c6d21f96370f",
+      "question": "is anyone talking",
+      "identical": false,
+      "global_property": "speech",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "N39RU-7": {
+      "id": "83f6e4125a40ecffcd9fe40420b912d4c66b9961c331abb0cb7dfce4be02f966",
+      "question": "is the cameraman speaking in english",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "30PG2-1": {
+      "id": "028b3a83225e0f3b1471afd280fe6418a8c5d38b67de4b4acd8c4913b77b2c05",
+      "question": "can you hear the woman is saying",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "WT405-7": {
+      "id": "adc7b583df123d7f1a6e4c2440edcc40401ddf129cd0e31d05f02b947eedcf13",
+      "question": "is there music in the video",
+      "identical": false,
+      "global_property": "music",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "AM13K-5": {
+      "id": "1495fd3ef31af48977d8d6829227614428bbac02d8463f728ca5a628a8f0f549",
+      "question": "is the music in another language",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "9YOI8-3": {
+      "id": "cbd0f9969095d97d3c8607c02fedd8fb4236edf650f709505e3bd1cff326e91b",
+      "question": "was there any music playing in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "8V9IX-7": {
+      "id": "cf46dab94988b9e8c399cc77e0e2a7b01b5883e8c2a01572f616b3a7a7e4cb81",
+      "question": "was there any background noise or music",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "G5IHT-1": {
+      "id": "7af2de0904a877d1704a5b00778d27e8e2f63118caf3bf622cddaa1bd0a45448",
+      "question": "is the other person talking",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "1BGZ0-6": {
+      "id": "09835913ec919482d54def8a0c7d843d94e9b2cd5aea4e3eb8a0862b550844b3",
+      "question": "do you hear anything else",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "QVBTC-7": {
+      "id": "44a525d2587b72d09637bd6ddcb618939c9c2b31791f8ff4acb44e53103c3043",
+      "question": "is there any type of audio durning the clip other than the chuckle",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "QNHM7-3": {
+      "id": "504610f1832d79ef05935647727d83ca25843908aa64a45d00b42933477d2f19",
+      "question": "is anyone talking in the video",
+      "identical": false,
+      "global_property": "speech",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "NB42S-4": {
+      "id": "6d24b5d9da8d28a093f507984bd82f730c17cc056d7cc0b92d27906d72300f62",
+      "question": "do you hear any other noises",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "RS6EK-4": {
+      "id": "577470607ebd2f371310a7874b90e2092d2081433442853261cc04265f1179df",
+      "question": "what other sounds do you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "0BH84-5": {
+      "id": "46ce7498a0ab5b8312d7524d9b93f72b0c55d78ce39df534819f2b401a852839",
+      "question": "was he talking to someone on the phone",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "72VBG-5": {
+      "id": "7bd9dc4a4b2d21abdf67b83c3a1b338da071c89c42e79189cd8ec35245d8766c",
+      "question": "where does the music come from",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "GA7SB-4": {
+      "id": "04811907bdb901dc5fbca764ea221e09e3f8241e5fa648b537e4cb465f4db123",
+      "question": "is the baby the only sound you can hear during the video",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "9WE7L-3": {
+      "id": "954706d9d35ff3448747089d85b1b0317824df97fabeae346d874e5aadcc8733",
+      "question": "is any music playing in the background of the video",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "Q5MDU-6": {
+      "id": "c34923b5afa4553c20b50ac61811c79b4dac0491a73d56f560004b641b115738",
+      "question": "is there any background noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "4UYGY-8": {
+      "id": "67ae14a4a70d06faf9f7ae4c51fcc1d42cb3c58bb47ab92a5d644211ebc6786e",
+      "question": "what kind of background noise",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "DJMZC-8": {
+      "id": "44b8baeee77640c4a23440ca9de8ad8643c217da755e71e31417515d42b57fbf",
+      "question": "what type of music",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "WHRBU-7": {
+      "id": "5da185391b18fcd1ce9b059b0c77f66b6ee09ebef7df8368b7beed11f7ffc968",
+      "question": "is there music in the video",
+      "identical": false,
+      "global_property": "music",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "08QQS-4": {
+      "id": "a8930935ca3500595529d911b345d2926537fc5158d87cc3f1a21e7465ed2dd9",
+      "question": "who is he talking to",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "8I352-8": {
+      "id": "e793b882999f1eb341dbf219f43b5a9848c78473edf15fa8b6eb33c2bb279217",
+      "question": "is there any noise in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "GXVX8-5": {
+      "id": "e97ac7a7414cc129f48a008c9d48827f0cbd2fd59e0e0160357e504e13a55406",
+      "question": "do you hear any music during the video",
+      "identical": false,
+      "global_property": "music",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "DDUXF-2": {
+      "id": "992f2b12d5a07d3ca5afca45019e48d957bd8df03b7a90cd95903d813f68f80a",
+      "question": "is there any music",
+      "identical": false,
+      "global_property": "music",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "DVT6L-3": {
+      "id": "c6d836fca7601cd31e2e67ec401cb9b89c9cdcea795d425172df0e247bd7c8b8",
+      "question": "is anybody talking in the video",
+      "identical": false,
+      "global_property": "speech",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "S1UFD-5": {
+      "id": "6766019d30b592f38e88ac7c9343f78a7de0e694526482f32673c1239cf4e35d",
+      "question": "can you hear music on the video",
+      "identical": false,
+      "global_property": "music",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "0CGMQ-6": {
+      "id": "91373b0c0da1689ae733cf8a64b1e80feb4f6f691c33b11b4dbb28647b5ebea4",
+      "question": "can you tell what kind of music he is listening to",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "X7J7H-8": {
+      "id": "7231893dcdf69950b721fd2aa487b3f142527263f8e673c6888d025473cec5ee",
+      "question": "can you hear any adults in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "491X2-6": {
+      "id": "1d7b8ce569130fa0d82157db7b7b8c7ddd605e94ae2be28dd4937d57dce48c10",
+      "question": "do you recognize the music",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "9O889-2": {
+      "id": "ac9b14ed007c46d2dfa7f10d4f074f0ca700a74f81c7622a636d0d8e9e5d16e5",
+      "question": "is he singing along with the music",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "GYRQH-2": {
+      "id": "9079ef1ef760c5768f2f82bdae7a51afaffd124207baa8bcb1df264fbd9f5ca2",
+      "question": "are they just casually talking or arguing",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "V0WK7-8": {
+      "id": "856e6154629c2eb6d3747fb02aaac14facabe9c1dedef09f6a2fb3d1e1357fbe",
+      "question": "can you hear any other noises in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "330ZE-3": {
+      "id": "00453507a539d20a1ef147053c956c7b6e2cc289a4111bd428731ac78ba338d7",
+      "question": "there are no background sounds and or noises in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "AZFKK-9": {
+      "id": "b21747ab363ac25550665648d55bf940ad237aecca498d1e780f3b36be39f1a7",
+      "question": "is the background noise noteworthy",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "2C2AI-9": {
+      "id": "828d5a9e3cea5417e9043920f3d93b86c94baa742969a203fa1f1f8abee75e7f",
+      "question": "are there any other sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "OJ4IE-8": {
+      "id": "ca39d3268de5b76610bc6d0844848f5972e791dd5f1e9c885079e490bda1f6af",
+      "question": "can you hear anything else besides the music",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "6AGSX-5": {
+      "id": "ce54a94874cf05a47996420288a02f1ab24d0247a6dac8e93df9c360950fb403",
+      "question": "what were the background noises",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "GPUFH-9": {
+      "id": "4df409f5813fb8ec4e8149f51ecec1cb3e7fa9ca3c4e16b342c3c53121c7b4ac",
+      "question": "are they speaking english",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "YMT5U-9": {
+      "id": "9b2df4d8067c0e72123378b6adcb3042f9bd5b2ac51d856de1af3e29c2996800",
+      "question": "is the music playing for the whole video",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "S8X4A-2": {
+      "id": "fc54152da4496842d51ec154b854794477db3bbcbc9cc07addf9af806e392d83",
+      "question": "is there any music",
+      "identical": false,
+      "global_property": "music",
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "ZAJAJ-8": {
+      "id": "2f74e45bf6aec3eb479268d38d02fad9926b8d460ad1dc38636d6bc4807588c4",
+      "question": "was there any other background noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "BOXK1-6": {
+      "id": "6332d13a9b889d49da03d406b826e29e206bb55f034a73294c28a2118285bcd2",
+      "question": "are they talking to each other at all",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "A5CRZ-7": {
+      "id": "b8d0f51aed24304eafc18b50dd0c386cf40cb43ae6b9443e755d2e73bffb7fde",
+      "question": "is she listening to any music or can you hear anything in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "YB7MW-6": {
+      "id": "daf10f44673abd9bac39e804b342020216349e42d7b477c4b28893101a2fc2b1",
+      "question": "do you hear any other sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "LGJAR-8": {
+      "id": "39aece61bce294fe86fd69612e4ad9d06ebb5edd9300c0839939400db8d37db1",
+      "question": "do you hear any other sounds than the verbal exchange",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "A9YQJ-5": {
+      "id": "35ff5778deaf3dae8d80ff4fcaf19981c6c98803cfb21ee7c57c3758b8f69f62",
+      "question": "is he speaking to himself",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "JOHZ0-6": {
+      "id": "6b3e8c9670328ac6c1043d73056c875878bb55d25beb178183f8386e05e21333",
+      "question": "does he make any noise while drinking",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "WX711-8": {
+      "id": "321f81cc7958b3cd3e2fb8718c40bbd35b5ed8e8e201e9505c883e27f6d50b49",
+      "question": "can you hear any other noise besides them talking and the woman talking",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "AXKNF-9": {
+      "id": "a90ddec8169510255594d4549407cb06eb33a8e7820125277dade5b6d498e626",
+      "question": "how many other people does it sound like are off screen",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "0NJ26-7": {
+      "id": "658411948369f9aa90c98077274d379681840d989fdfb36e84dfc6ea3e4498fb",
+      "question": "is there music in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "G5ZOK-1": {
+      "id": "d7be187b1ab19895bb301545216b3e5891c5d78549dc355e60cb9012287af4b3",
+      "question": "iks she talking to him",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "KNN3G-5": {
+      "id": "d88f15fe42cbb806a0e46e90a45c3abd440b9278830772318da65b943bd2f474",
+      "question": "is there background noise like music or tv",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "0GH5O-8": {
+      "id": "7ad5c6c323d6931251428612da7b330f1d35a19f6a54299be1ef386836a9ef23",
+      "question": "what music was playing in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "CH8XJ-3": {
+      "id": "279f8d5b1b93db931a15f22a97b369b14e3c16de5d15981e0289efc69398c685",
+      "question": "does she make any sound like talking",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "WZA37-3": {
+      "id": "294d5a23c12e56e1c347ffc9d55534f2ecacece2102c3f726086b2c307b805bc",
+      "question": "is there any noise in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "2GGH3-5": {
+      "id": "ccf0047ee2cf3fe535bc41082a8a7ae5fd5b2597106279a3f3cc9c681f09c1f0",
+      "question": "what other sounds can you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "QHM66-4": {
+      "id": "c392f1995b5964898903566840af1583594cd05eb0ed2a814b51e5d2ffb82f00",
+      "question": "what other sounds can be heard",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "D0Q6H-9": {
+      "id": "1101b30819ce8114480a9181787904a392dc5e6b88b753ddf84c3ee5b0a538e0",
+      "question": "is there any background audio",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "USM36-8": {
+      "id": "afc13955eac39229dc6956568b53cf53a6473b6864a1398da1243bec1f93c03e",
+      "question": "were they laughing when they were talking",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "LGPWK-4": {
+      "id": "a116155750366bfdcf92a384e642d62ef836ecdda3f66464485fcf25ba33dd8b",
+      "question": "can you hear the tv or background noises",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "JXS3A-8": {
+      "id": "43a0936e5d0ee22fb1b00bf4168c9c91470e338dc0548c209bce79789c28b804",
+      "question": "can you hear anything in the background",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "2QXXW-8": {
+      "id": "54588e965f39188b41c7d3d1f32846a60b3ac42b3599e51f3a9616d0eb7795d3",
+      "question": "is she talking in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "Y5P4Q-4": {
+      "id": "470436c624790add938d0962535846ddf93f5d45d32bd37863384e455cc61740",
+      "question": "are they speaking english",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "NVGDG-3": {
+      "id": "c58f32421bcaaff942790e2ef7d2308b87ff7638b4c10decf701ca2ea1094ed7",
+      "question": "does he make any other sounds other than talking",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "BZMLV-3": {
+      "id": "8e9c2a135c1c9b48209610c5cfcb7a50f53f8ba3b6633e7c988b43fb0c32c7e3",
+      "question": "is there any background noise",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "R5MFX-6": {
+      "id": "2218b1e4a160f363cbed1d10d77fb46e42b93bf512089884df218a0638129473",
+      "question": "what other sounds can be heard in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "XXDHJ-8": {
+      "id": "6f13cf4727cc9bb6338d135395f71e2e2c7df4cd7bffeeb32bb4aa51f3c39a26",
+      "question": "can you hear any other sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "K197X-8": {
+      "id": "30ffb8ed41ade046f5231a390d536ca1ac144c7a851b3b334e0e8c68dcf717c7",
+      "question": "do you hear any noise",
+      "identical": false,
+      "global_property": "sound",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "1X765-2": {
+      "id": "82afa76eb47898c6c78c0ec3e91db3bd5bbdd5a08d4c9708bcc1c0a88be9b24c",
+      "question": "is there any sound",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "974PN-6": {
+      "id": "f3dcfa16c262900b700f6e42e29383c10a0a1b3efd166a62495e7541e956be4c",
+      "question": "is there sound",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "KKP3R-5": {
+      "id": "6d389d76644de9bfbef9bbe555ee6f737b79bf4d58276d39365b3db4da9b358d",
+      "question": "is there any sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "ZG8KO-3": {
+      "id": "5a284c9f20b41d997775875d4c98d82e801bc8d973693235c48cd7d6c46a255b",
+      "question": "does she sound like she is doing a chant or yoga",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "T5E2T-2": {
+      "id": "284a04f174d73e8021867f23a78b62d0e493603504bbd8529961e9f07e30508e",
+      "question": "does she laugh or sneeze or make noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "C69Y1-8": {
+      "id": "6334be52dbf274146ac4347e23acf3fc7a8839b3a5b81279410063ef8fdcb8b9",
+      "question": "is there sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "OA9W5-5": {
+      "id": "9efde94bd9e7584423a935b83bcc1561c406a8ddbc4f5b242eae970a4d54b730",
+      "question": "so there is no audio",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "G3A0B-9": {
+      "id": "9bfe00c54c059246329290e17c5a8a4544b5df7fdde1d9aa40005cc253dc445e",
+      "question": "is there any sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "642HE-9": {
+      "id": "edd5efcac82a6de8f0ef15a5a20b326580859edea43c8c18a0e31b4295946063",
+      "question": "what does it sound like is playing on tv",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "32MUM-8": {
+      "id": "e453dfc1d1093c17d2a9782e294fe49c7e54bcabf1e891f0ea2499f7cb475ae3",
+      "question": "what do you think the possible audio is of",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "GJNI4-8": {
+      "id": "b24dc0bc21af25010296d44cb1f163e2514bfa9f741d4238e5e69166810232d9",
+      "question": "does it sound like the machine is running",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "WSLMS-9": {
+      "id": "9fbbe38fdba185ceb37372ee56eb343d2f96fecb701405ca6c7c9545d22efd22",
+      "question": "do you hear a television or radio",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "OE243-3": {
+      "id": "3b0ecaa4888bde404ad36532e8591423b76cb2b9e8975ec2269b413283b8acae",
+      "question": "does the man himself make any sound like talk or cough",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "88Z3M-9": {
+      "id": "f060364b5e3f2a49169902c61ba3f68fe10ed8c6be3489748f75b9a74b2d2adf",
+      "question": "is there any audio at all",
+      "identical": false,
+      "global_property": "sound",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "JIR5V-6": {
+      "id": "551a578c706a319d89cfeaf2725057abb99842deb76ff398a11c8c99fa5ba5f6",
+      "question": "can you her any sounds",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "US6P9-5": {
+      "id": "27104b6ab0448b1c64a8378116c814ebe1ab9deb2536b242730f259d6d0bdcd1",
+      "question": "what do you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "TC3BF-9": {
+      "id": "6176fb51a0c2bb104f0af4a6537f81ee45f015a6ee2836495d7468ee8a8a74ab",
+      "question": "was there any audio in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "TVJ0L-2": {
+      "id": "2c4a2c7841ec5e958f061902b15fe5ce24e0482c06677a48d34a14e10d632457",
+      "question": "do you hear the dog barking",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "13XM4-4": {
+      "id": "abcbab1b5413da41d5cd64e4de5addb8b3ebb5e55ee727c3bf148a1421b2fd79",
+      "question": "what kind of noise you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "R5IQ5-4": {
+      "id": "eba32b71e54fc359bc865561c7a998fbdece185e50da4e613ae73f106774d7be",
+      "question": "do you hear anything coming from the television",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "9SP9P-6": {
+      "id": "eaaf12bd64d4aeaac15dd784db0569a85bd1159bbc1e16e0ff13493fd09e5720",
+      "question": "can you hear the television",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "370X8-4": {
+      "id": "f6b045d1cf04887c9335391fd1a850ff5c6ddc775dc93c91273e571625dfa879",
+      "question": "did you hear him talk",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "7UPGT-6": {
+      "id": "bb6c6b11298eea4ab6b4f9f66708c05c296f2bd0830f219c708b0baa68c09225",
+      "question": "is there any sound in the clip",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "85ABO-8": {
+      "id": "d809c93baa94a1839e47db49dd058af61d49eb3715ef24ff615ad2d30d3d3f19",
+      "question": "does he move around alot that he makes noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "C4OY0-4": {
+      "id": "37d484dfde18d2df2fa8d27ba70a6c6f25d96933497fdd3f9219fc8f31ef614e",
+      "question": "can you hear him talk to someone on the phone",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "OEIR9-3": {
+      "id": "699ff9eb6ac4c6e1b830638539fa5a7a7e79dd337b3006a890e4ccaa30d5de68",
+      "question": "is there sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "Y89SO-4": {
+      "id": "d0372b21016a8da2da6d8a042a5bc35db427f4c0dd8572d8fbc87e08fca1257a",
+      "question": "doyou any sound at all",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "TVBN3-6": {
+      "id": "200ad1978e3ae97d9364efbf2f580bec5dbc5ecbaa8d2ff987266b17a5ea44be",
+      "question": "can you hear anything",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "8WQOP-9": {
+      "id": "1ca96b62b0a65dda8ea9abcdc987aea544ed51ddc928295de9cf817230334bf0",
+      "question": "what sounds do you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "03D66-7": {
+      "id": "74b30ca1477a4a9ca0382e5c1041d3bd0060c9d63b9eb07f0a18976526f7d0c9",
+      "question": "there is no sound at all in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "AMT7R-1": {
+      "id": "39fe90dc0b6dfcffd87807b999a8f0aff7915bcb3723c981ffcd11ddd72436a5",
+      "question": "what can you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "XJFMW-4": {
+      "id": "7bd9af4d9d164405094ec7db2541edee1bf77c257c2c3eb25842778eead6e950",
+      "question": "is there sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "0IJ8T-9": {
+      "id": "0fb4e10e855d2ff186593768ecc88522290b25ba90d628a6979c71a286718ef1",
+      "question": "is there any noise you hear for the entire video",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "NOGF3-3": {
+      "id": "3c59f4ed3fc6f49bebfe6a27f3d0e0d81ff239716b432b4877cfecfcc0b0cf79",
+      "question": "does he make any sounds like sneezing or laughing",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "FPJ9D-6": {
+      "id": "99ff922f05762ced13f71685ad517ad96c413b167ec2d2b5a27a9b8778a0bcd6",
+      "question": "do they sound like they are arguing",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "HONL7-9": {
+      "id": "f048bd8b494a59f1c93eacdee1faac9668d913c5bb7445103abd08d0edfc4c43",
+      "question": "do you hear any trains",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "OOEME-3": {
+      "id": "c49296ec27ad2d95a842d2ab8e3447f15d748bdfbe8cb2942b98b81c71bcbc3d",
+      "question": "is there any noise at all in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "BMYMI-7": {
+      "id": "4fb58e37de13f6a1d07b3c25c48795c6261d431d6625cc9db17587ae76105c6c",
+      "question": "what kind of noises",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "F0N38-3": {
+      "id": "a57c2f953b0f245e54635ee8860fe506777987c325e9a011e33f648df3e02cd3",
+      "question": "can you hear what he says",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "URWX9-5": {
+      "id": "e319d5787153c2bd1059a1b7d8117dbfa3da77e11a9895b020419619e32da482",
+      "question": "do you hear voices fromthe people",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "BZ5N5-6": {
+      "id": "c6f9fa8dbb1c50cb3596fb613939187d69e173d592fd8cce9cd9ae52f799555c",
+      "question": "can you hear sound",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "RFMRB-8": {
+      "id": "677070dd83e60ce27efbd5408664c95aaba59df71dcddb5d54bdae69bae39cf3",
+      "question": "is there anything audible in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "EO6XX-5": {
+      "id": "ebdcd9b412cf0ba7e1ee0a434302b71995485c5342c8dbf8c9fd47a686294623",
+      "question": "do you hear any sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "DKV1Z-9": {
+      "id": "04a19cf71d176ccfe7c3a89b9a05c01cbdd379bf2ff590471651a150eaf48510",
+      "question": "you can t hear the tv",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "G8YWY-7": {
+      "id": "621324693878abeaf28dd83eccf5dd1ceabded4331269df941755fe7dd085cd0",
+      "question": "does he make any sound",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "O3HAK-8": {
+      "id": "88ebd67e2c9ade4151649c97fabdc9a8d7a6d05ca6a0ba03a1c8fef6f3c62ffd",
+      "question": "can you hear her conversation on the phone",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": false
+    },
+    "COPFE-3": {
+      "id": "7931812d198a0dced8b2ea476581768cf5af48e88ae7913d85f89c791ef8dcbb",
+      "question": "what was the noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "1WAOU-8": {
+      "id": "4549e4cdb8a86f87df00ee1b25bf8a736581deca76bf46fd5177ff8ba24f3784",
+      "question": "are there any sounds in the video",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "ZCH1J-5": {
+      "id": "876be4d90927d346d8982079cf59f0ceb9c7a9db82761a66979a067634f637b4",
+      "question": "is any of the noise you hear coming from his laptop",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "N5PLR-6": {
+      "id": "913857e202a98e75c03fe97b9a9fb8c2f0dde64ef05a7046b183f905a6b21482",
+      "question": "can you hear sound from the video game",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "TS2TD-9": {
+      "id": "d3716900e7bc0690dd4b05e91f707342d9dc65fcb12be4bc39d8bcae5278a79b",
+      "question": "is there audio",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "44T8B-7": {
+      "id": "82291198e91407bf46d6b823127a248bb84929ab0e9d698bf2eed6c6480baf21",
+      "question": "the video has sound",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "98KNP-7": {
+      "id": "f6b46e34c64ef01bccbda9eceee4d604db7223b243bd8dfb53255f75260ccf2e",
+      "question": "did he make any noise",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "T82IE-2": {
+      "id": "3c4d5698375d101e142e5386568958b34166acdff3f890bc36d6caabaf0a7522",
+      "question": "what sounds can you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "S7RXC-6": {
+      "id": "d923af3d943529af02bc4828b8bac4bb1b621d4bb6308754edaf22f491cef380",
+      "question": "is there any significant sound",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "K34BE-3": {
+      "id": "ab73c237a897d3a2e853eadaac586ad806963a202d1c9d0228aabce874e85743",
+      "question": "what do you hear then",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "5N7DP-8": {
+      "id": "c49a95dc2bb6ec8513909ccfdaf05387a6303494e63b7b71e53a0459797af5dd",
+      "question": "do you hear the man talk at all",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "WMZME-7": {
+      "id": "c248c99569ba4519f275882561388cd9cfe2302abe673a5fda4adb5b32c83e75",
+      "question": "is there noise in the video at all",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "D2ORL-5": {
+      "id": "1c393430f46d65e7cae2e514d4af15c5041484e89e70fb0a31b5470fac5b9165",
+      "question": "do you hear any sound from the man s voice",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "MVTAL-2": {
+      "id": "dc3b3a51e0ab674437a6569a191e77e6dfc692beaedb4467f304070500ae0871",
+      "question": "what kind of audio do you hear",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "FKGY7-9": {
+      "id": "0bfb0f45d9e99c9742d8da576a88a83967a82aefac7ab53598a21d6f7d0691e2",
+      "question": "do you hear any noises in the video or audio",
+      "identical": false,
+      "global_property": null,
+      "context": "unclear",
+      "both_orders_agree": true
+    },
+    "DQTAY-2": {
+      "id": "c1a00217eb89c8db38e3926e39354a70bcb6f9a9531fb8135aa75e72bb629a93",
+      "question": "can you hear any sounds",
+      "identical": false,
+      "global_property": "sound",
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "MTEOU-5": {
+      "id": "c56d0fe4927cbddec11b8f659beb54430543dadefc2f925b2cba099b65525ad2",
+      "question": "can you hear him say any thing",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "OOE32-8": {
+      "id": "6ecd27cb286e5bef3bb63516730734c47d738daa79fa6eb5cf026ff192562d43",
+      "question": "is there sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "A4VK8-8": {
+      "id": "6098b459be75228f37f7aff794692202355cf9812f7a0ebefc8701194df9acae",
+      "question": "is there any sound in the video",
+      "identical": false,
+      "global_property": "sound",
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "8TDNF-7": {
+      "id": "e88c723406959194b69fbf59a013ecd21bcf1f84abd27650ce7eecfa764538e4",
+      "question": "is there any sounds at all",
+      "identical": false,
+      "global_property": "sound",
+      "context": "unclear",
+      "both_orders_agree": false
+    },
+    "X8I9J-9": {
+      "id": "54b57ef0c290f672978fb0f0116ce9d29de49b82a21110b758d96ef1820d3f2e",
+      "question": "do they say anything to her",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "FJM2Y-1": {
+      "id": "276d94958ad27305e22412058c8f986e2121b16a0686c40a2a22a886ff93bb9d",
+      "question": "can you make out what they are saying",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "Q2GBA-9": {
+      "id": "dc8f2285f4a8eccbfa81313542a8d1b68780a03bec770110a6cc182369a5c06d",
+      "question": "do either of them laugh or cough",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "SUKBV-5": {
+      "id": "a345661ce48c378fbf3bd830138d9fc62e39557cb8a209e140d31f626388b58c",
+      "question": "do they laugh or anything",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "L1BNN-3": {
+      "id": "2a5bc00bf07340225b97ebf62a07031ba78b68c8b3ae4dea6944cf57cbb5ff3f",
+      "question": "is it in a foreign language or can you understand what they re saying",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "0HD0T-3": {
+      "id": "b26ba462bb902883b3f437f74cb70b7e9e94ada1b6b8dbfe1263eaf464ec4acd",
+      "question": "do they men talk to each other",
+      "identical": false,
+      "global_property": null,
+      "context": "compatible",
+      "both_orders_agree": true
+    },
+    "USXHZ-6": {
+      "id": "203a6828eb1e6d2e9e6b5c7e8c7a1c6c218b5d2c7c703c8127199055c73fcbba",
+      "question": "do they ever speak",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "K8OB6-3": {
+      "id": "3557b1dad647681c36c62eeb51cb471ec6968437b82e3359b46a370cb01d2cd9",
+      "question": "what language do you think it is",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    },
+    "S591U-8": {
+      "id": "8b725c3b15b3cdd0300c71590bf413334194bd10fc052d79dfccc30a0d293be4",
+      "question": "is it also in a foreign language",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": true
+    },
+    "MNJWH-1": {
+      "id": "2096ba90686b4b856ba63f60b66d1b8f6a2c3b421fd66c6fd35855aee3cc6643",
+      "question": "what did he say",
+      "identical": false,
+      "global_property": null,
+      "context": "incompatible",
+      "both_orders_agree": false
+    }
+  },
+  "global_question_counts": {
+    "sound": {
+      "unclear": 9,
+      "incompatible": 10,
+      "compatible": 6
+    },
+    "music": {
+      "unclear": 4,
+      "incompatible": 1,
+      "compatible": 1
+    },
+    "speech": {
+      "compatible": 4,
+      "incompatible": 1
+    },
+    "all": {
+      "unclear": 13,
+      "incompatible": 12,
+      "compatible": 11
+    }
+  },
+  "note": "Global questions use the previously frozen exact parser for unrestricted sound, music or speech presence on the same recording. This sensitivity is lexical and does not establish validity on all remaining forms."
+}

@@ -1,0 +1,32 @@
+\documentclass[border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,pgfplots}
+\pgfplotsset{compat=1.17}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=14cm,height=6cm,axis x line=bottom,axis y line=left,
+xlabel={Accuracy gain from the polarity check (percentage points)},
+ytick={1,2,3},yticklabels={MiDashengLM,Qwen2-Audio,Voxtral},
+ymin=.6,ymax=3.4,enlarge x limits=.13,
+xmajorgrids,grid style={gray!18},
+legend style={at={(.5,1.04)},anchor=south,draw=none,font=\small},
+legend columns=3, tick label style={font=\small}]
+\draw[dashed,gray] (axis cs:0,.6) -- (axis cs:0,3.4);
+\addplot+[only marks,mark=o,color=gray!80!black,error bars/.cd,x dir=both,x explicit]
+table[x=x,y=y,x error minus=m,x error plus=p] {x y m p
+%fsd192%
+};
+\addlegendentry{FSD50K 192}
+\addplot+[only marks,mark=triangle*,color=brown!85!black,error bars/.cd,x dir=both,x explicit]
+table[x=x,y=y,x error minus=m,x error plus=p] {x y m p
+%fsd76%
+};
+\addlegendentry{FSD50K 76}
+\addplot+[only marks,mark=*,color=blue!60!black,error bars/.cd,x dir=both,x explicit]
+table[x=x,y=y,x error minus=m,x error plus=p] {x y m p
+%desed%
+};
+\addlegendentry{DESED prospective}
+\end{axis}
+\end{tikzpicture}
+\end{document}

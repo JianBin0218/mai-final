@@ -1,0 +1,6732 @@
+[
+  {
+    "source": "Can you hear a blender?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        16.75
+      ],
+      [
+        17.625,
+        16.75
+      ],
+      [
+        17.25,
+        17.125
+      ],
+      [
+        17.375,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear a blender?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.75,
+        17.25
+      ],
+      [
+        18.375,
+        15.625
+      ],
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        16.75
+      ],
+      [
+        18.0,
+        15.875
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.5,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.0,
+        17.125
+      ],
+      [
+        18.25,
+        17.125
+      ],
+      [
+        18.5,
+        17.0
+      ],
+      [
+        18.0,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        16.375
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        17.25,
+        16.375
+      ],
+      [
+        16.75,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.0,
+        15.5625
+      ],
+      [
+        17.625,
+        16.5
+      ],
+      [
+        18.0,
+        15.6875
+      ],
+      [
+        17.25,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        17.0
+      ],
+      [
+        18.0,
+        17.125
+      ],
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.625,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear food frying?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.125,
+        16.5
+      ],
+      [
+        18.25,
+        16.875
+      ],
+      [
+        18.375,
+        16.25
+      ],
+      [
+        17.875,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.0
+      ],
+      [
+        18.25,
+        16.5
+      ],
+      [
+        17.75,
+        17.0
+      ],
+      [
+        17.875,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Can you hear running water?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        16.375
+      ],
+      [
+        18.125,
+        16.25
+      ],
+      [
+        17.875,
+        16.625
+      ],
+      [
+        17.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.25,
+        15.875
+      ],
+      [
+        16.625,
+        15.875
+      ],
+      [
+        16.375,
+        16.125
+      ],
+      [
+        16.375,
+        16.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        15.9375
+      ],
+      [
+        17.0,
+        15.4375
+      ],
+      [
+        17.0,
+        16.125
+      ],
+      [
+        16.75,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.625,
+        16.625
+      ],
+      [
+        18.0,
+        17.875
+      ],
+      [
+        18.625,
+        17.0
+      ],
+      [
+        17.75,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        16.0
+      ],
+      [
+        16.25,
+        15.875
+      ],
+      [
+        16.375,
+        15.9375
+      ],
+      [
+        16.0,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        16.25
+      ],
+      [
+        18.0,
+        16.0
+      ],
+      [
+        17.5,
+        16.125
+      ],
+      [
+        17.5,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        16.75
+      ],
+      [
+        17.125,
+        16.5
+      ],
+      [
+        16.875,
+        16.625
+      ],
+      [
+        16.875,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.375,
+        16.125
+      ],
+      [
+        17.125,
+        16.75
+      ],
+      [
+        17.375,
+        16.25
+      ],
+      [
+        16.625,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.0
+      ],
+      [
+        18.25,
+        16.75
+      ],
+      [
+        17.625,
+        17.125
+      ],
+      [
+        17.875,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        16.875
+      ],
+      [
+        17.75,
+        15.9375
+      ],
+      [
+        17.125,
+        16.75
+      ],
+      [
+        17.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        17.375
+      ],
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.0,
+        17.375
+      ],
+      [
+        17.5,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.875,
+        17.5
+      ],
+      [
+        17.25,
+        17.125
+      ],
+      [
+        16.125,
+        17.75
+      ],
+      [
+        16.75,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        17.25
+      ],
+      [
+        18.125,
+        16.375
+      ],
+      [
+        17.0,
+        17.25
+      ],
+      [
+        17.5,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.125,
+        17.0
+      ],
+      [
+        18.0,
+        17.75
+      ],
+      [
+        18.375,
+        17.5
+      ],
+      [
+        18.0,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.625,
+        17.375
+      ],
+      [
+        17.625,
+        17.125
+      ],
+      [
+        17.25,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.375,
+        16.5
+      ],
+      [
+        17.5,
+        18.75
+      ],
+      [
+        18.75,
+        17.25
+      ],
+      [
+        17.5,
+        18.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        16.625
+      ],
+      [
+        17.875,
+        15.9375
+      ],
+      [
+        17.0,
+        16.875
+      ],
+      [
+        17.5,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        17.125
+      ],
+      [
+        18.25,
+        16.25
+      ],
+      [
+        17.25,
+        17.25
+      ],
+      [
+        17.875,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.75,
+        18.125
+      ],
+      [
+        18.625,
+        17.75
+      ],
+      [
+        17.875,
+        18.25
+      ],
+      [
+        18.25,
+        18.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a blender?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        16.5
+      ],
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.625,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.0
+      ],
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.25,
+        17.0
+      ],
+      [
+        17.25,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear a blender?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.75,
+        17.875
+      ],
+      [
+        18.625,
+        16.125
+      ],
+      [
+        18.0,
+        17.375
+      ],
+      [
+        18.125,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.75
+      ],
+      [
+        18.5,
+        16.0
+      ],
+      [
+        18.25,
+        17.0
+      ],
+      [
+        18.0,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.875,
+        18.0
+      ],
+      [
+        18.625,
+        17.625
+      ],
+      [
+        18.625,
+        17.625
+      ],
+      [
+        18.25,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        17.375
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.125,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.0
+      ],
+      [
+        18.0,
+        16.25
+      ],
+      [
+        17.75,
+        16.25
+      ],
+      [
+        17.375,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.125,
+        17.75
+      ],
+      [
+        18.375,
+        17.125
+      ],
+      [
+        17.75,
+        17.25
+      ],
+      [
+        17.75,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear food frying?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        18.125
+      ],
+      [
+        18.75,
+        16.5
+      ],
+      [
+        17.875,
+        17.25
+      ],
+      [
+        18.125,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.5
+      ],
+      [
+        18.625,
+        16.625
+      ],
+      [
+        18.0,
+        17.125
+      ],
+      [
+        18.0,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Can you hear running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        17.25
+      ],
+      [
+        18.25,
+        16.125
+      ],
+      [
+        17.375,
+        17.125
+      ],
+      [
+        17.75,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        16.5
+      ],
+      [
+        17.125,
+        16.25
+      ],
+      [
+        16.5,
+        16.375
+      ],
+      [
+        16.625,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        16.875
+      ],
+      [
+        17.5,
+        16.25
+      ],
+      [
+        17.625,
+        16.375
+      ],
+      [
+        17.25,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.375,
+        17.375
+      ],
+      [
+        18.125,
+        18.125
+      ],
+      [
+        18.625,
+        17.125
+      ],
+      [
+        17.875,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.8125,
+        16.625
+      ],
+      [
+        16.625,
+        16.375
+      ],
+      [
+        16.625,
+        16.375
+      ],
+      [
+        16.375,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.125,
+        17.0
+      ],
+      [
+        17.875,
+        15.6875
+      ],
+      [
+        17.25,
+        16.375
+      ],
+      [
+        17.25,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        20.25,
+        15.75
+      ],
+      [
+        17.125,
+        19.75
+      ],
+      [
+        19.125,
+        16.75
+      ],
+      [
+        17.5,
+        19.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.0,
+        16.75
+      ],
+      [
+        17.25,
+        16.125
+      ],
+      [
+        16.875,
+        16.375
+      ],
+      [
+        16.625,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        17.125
+      ],
+      [
+        18.0,
+        17.125
+      ],
+      [
+        17.625,
+        17.0
+      ],
+      [
+        17.625,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.125,
+        17.125
+      ],
+      [
+        17.75,
+        16.0
+      ],
+      [
+        17.0,
+        16.75
+      ],
+      [
+        17.125,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.9375,
+        17.375
+      ],
+      [
+        17.75,
+        15.9375
+      ],
+      [
+        16.625,
+        17.125
+      ],
+      [
+        17.25,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.375,
+        17.375
+      ],
+      [
+        17.25,
+        16.5
+      ],
+      [
+        16.125,
+        17.5
+      ],
+      [
+        16.875,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.0,
+        17.0
+      ],
+      [
+        17.75,
+        15.75
+      ],
+      [
+        16.875,
+        16.875
+      ],
+      [
+        17.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        16.375
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        17.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.625
+      ],
+      [
+        17.0,
+        16.875
+      ],
+      [
+        17.0,
+        16.625
+      ],
+      [
+        16.875,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        17.125
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        17.25,
+        16.75
+      ],
+      [
+        17.125,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.0
+      ],
+      [
+        17.875,
+        16.625
+      ],
+      [
+        17.625,
+        17.0
+      ],
+      [
+        17.75,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.75,
+        17.125
+      ],
+      [
+        18.5,
+        18.125
+      ],
+      [
+        18.75,
+        17.5
+      ],
+      [
+        18.5,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.25,
+        18.125
+      ],
+      [
+        18.625,
+        17.5
+      ],
+      [
+        17.75,
+        18.25
+      ],
+      [
+        18.125,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a cat meowing?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        17.125
+      ],
+      [
+        18.125,
+        15.875
+      ],
+      [
+        17.25,
+        16.75
+      ],
+      [
+        17.75,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.75
+      ],
+      [
+        17.25,
+        17.0
+      ],
+      [
+        17.125,
+        17.0
+      ],
+      [
+        17.125,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear a blender?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.375
+      ],
+      [
+        18.375,
+        16.25
+      ],
+      [
+        17.75,
+        17.125
+      ],
+      [
+        17.75,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.5
+      ],
+      [
+        18.375,
+        16.125
+      ],
+      [
+        18.0,
+        16.75
+      ],
+      [
+        17.875,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear a dog barking?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.0,
+        17.5
+      ],
+      [
+        18.25,
+        17.375
+      ],
+      [
+        18.375,
+        17.25
+      ],
+      [
+        17.875,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.5
+      ],
+      [
+        17.25,
+        16.75
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        16.875,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        16.375
+      ],
+      [
+        17.5,
+        16.125
+      ],
+      [
+        17.5,
+        15.875
+      ],
+      [
+        17.0,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        17.25
+      ],
+      [
+        17.875,
+        16.875
+      ],
+      [
+        17.375,
+        17.0
+      ],
+      [
+        17.375,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.625
+      ],
+      [
+        18.375,
+        16.75
+      ],
+      [
+        17.625,
+        17.0
+      ],
+      [
+        17.5,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        16.875
+      ],
+      [
+        18.25,
+        17.0
+      ],
+      [
+        18.0,
+        16.75
+      ],
+      [
+        17.625,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Can you hear running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.125,
+        17.0
+      ],
+      [
+        18.0,
+        16.375
+      ],
+      [
+        17.375,
+        16.875
+      ],
+      [
+        17.375,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        16.0
+      ],
+      [
+        16.75,
+        15.875
+      ],
+      [
+        16.25,
+        15.9375
+      ],
+      [
+        16.25,
+        16.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.75,
+        16.25
+      ],
+      [
+        17.5,
+        19.0
+      ],
+      [
+        19.0,
+        17.0
+      ],
+      [
+        17.625,
+        18.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.625,
+        17.0
+      ],
+      [
+        18.0,
+        18.0
+      ],
+      [
+        18.625,
+        17.0
+      ],
+      [
+        17.875,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.25,
+        15.625
+      ],
+      [
+        16.125,
+        16.125
+      ],
+      [
+        16.5,
+        15.625
+      ],
+      [
+        15.9375,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.25,
+        16.625
+      ],
+      [
+        17.625,
+        15.75
+      ],
+      [
+        17.125,
+        16.0
+      ],
+      [
+        17.25,
+        16.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.75
+      ],
+      [
+        17.375,
+        16.5
+      ],
+      [
+        17.125,
+        16.625
+      ],
+      [
+        17.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.0,
+        16.25
+      ],
+      [
+        16.875,
+        16.0
+      ],
+      [
+        16.625,
+        16.0
+      ],
+      [
+        16.25,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.75,
+        16.75
+      ],
+      [
+        17.5,
+        16.625
+      ],
+      [
+        17.375,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.5
+      ],
+      [
+        17.375,
+        16.125
+      ],
+      [
+        16.875,
+        16.375
+      ],
+      [
+        16.875,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.6875,
+        17.0
+      ],
+      [
+        17.5,
+        15.875
+      ],
+      [
+        16.375,
+        16.75
+      ],
+      [
+        16.875,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.375,
+        17.125
+      ],
+      [
+        16.875,
+        16.375
+      ],
+      [
+        15.9375,
+        17.125
+      ],
+      [
+        16.5,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.8125,
+        16.75
+      ],
+      [
+        17.5,
+        15.8125
+      ],
+      [
+        16.75,
+        16.625
+      ],
+      [
+        17.0,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.125
+      ],
+      [
+        16.875,
+        16.25
+      ],
+      [
+        17.0,
+        16.25
+      ],
+      [
+        16.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.25
+      ],
+      [
+        16.75,
+        16.625
+      ],
+      [
+        16.75,
+        16.375
+      ],
+      [
+        16.5,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.75
+      ],
+      [
+        17.25,
+        16.375
+      ],
+      [
+        17.0,
+        16.5
+      ],
+      [
+        16.875,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.875,
+        17.375
+      ],
+      [
+        18.125,
+        17.75
+      ],
+      [
+        18.625,
+        17.625
+      ],
+      [
+        18.25,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is this clip free of meowing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.125
+      ],
+      [
+        17.75,
+        17.0
+      ],
+      [
+        17.625,
+        17.0
+      ],
+      [
+        17.5,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.25,
+        17.875
+      ],
+      [
+        18.375,
+        17.375
+      ],
+      [
+        17.625,
+        18.0
+      ],
+      [
+        17.875,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a dog barking?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        16.875
+      ],
+      [
+        17.875,
+        16.25
+      ],
+      [
+        17.125,
+        16.625
+      ],
+      [
+        17.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.25
+      ],
+      [
+        17.875,
+        17.25
+      ],
+      [
+        17.5,
+        17.375
+      ],
+      [
+        17.5,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear a blender?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.25,
+        17.125
+      ],
+      [
+        18.5,
+        17.125
+      ],
+      [
+        18.5,
+        17.0
+      ],
+      [
+        18.25,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        17.75
+      ],
+      [
+        18.75,
+        16.25
+      ],
+      [
+        18.0,
+        17.25
+      ],
+      [
+        18.0,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.25
+      ],
+      [
+        18.375,
+        16.5
+      ],
+      [
+        18.0,
+        16.875
+      ],
+      [
+        17.875,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        16.875
+      ],
+      [
+        17.625,
+        16.75
+      ],
+      [
+        17.75,
+        16.5
+      ],
+      [
+        17.25,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.25,
+        16.125
+      ],
+      [
+        17.875,
+        17.125
+      ],
+      [
+        18.125,
+        16.0
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.875,
+        17.5
+      ],
+      [
+        18.375,
+        17.375
+      ],
+      [
+        18.0,
+        17.25
+      ],
+      [
+        17.875,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.125,
+        17.25
+      ],
+      [
+        18.5,
+        17.5
+      ],
+      [
+        18.5,
+        16.75
+      ],
+      [
+        18.0,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        17.625
+      ],
+      [
+        18.75,
+        17.0
+      ],
+      [
+        18.125,
+        17.25
+      ],
+      [
+        18.125,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Can you hear running water?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        17.0
+      ],
+      [
+        18.375,
+        16.375
+      ],
+      [
+        17.875,
+        17.0
+      ],
+      [
+        17.875,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        16.375
+      ],
+      [
+        17.0,
+        16.25
+      ],
+      [
+        16.5,
+        16.125
+      ],
+      [
+        16.5,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.25,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.875,
+        16.5
+      ],
+      [
+        17.625,
+        19.75
+      ],
+      [
+        19.25,
+        17.75
+      ],
+      [
+        17.625,
+        19.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.25,
+        16.375
+      ],
+      [
+        16.625,
+        16.375
+      ],
+      [
+        16.75,
+        16.125
+      ],
+      [
+        16.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.75
+      ],
+      [
+        17.75,
+        16.375
+      ],
+      [
+        17.375,
+        16.375
+      ],
+      [
+        17.25,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.125
+      ],
+      [
+        17.375,
+        17.0
+      ],
+      [
+        17.125,
+        16.875
+      ],
+      [
+        17.0,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        16.375
+      ],
+      [
+        17.375,
+        17.125
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        16.875,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        17.375
+      ],
+      [
+        18.5,
+        17.375
+      ],
+      [
+        18.125,
+        17.5
+      ],
+      [
+        18.125,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        17.25
+      ],
+      [
+        18.0,
+        16.5
+      ],
+      [
+        17.375,
+        17.0
+      ],
+      [
+        17.625,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.25,
+        17.75
+      ],
+      [
+        18.375,
+        17.0
+      ],
+      [
+        17.625,
+        17.5
+      ],
+      [
+        17.875,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        17.5
+      ],
+      [
+        17.625,
+        17.25
+      ],
+      [
+        16.75,
+        17.75
+      ],
+      [
+        17.125,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.875,
+        16.5
+      ],
+      [
+        17.125,
+        17.125
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.875,
+        17.125
+      ],
+      [
+        17.75,
+        16.875
+      ],
+      [
+        17.625,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        17.0
+      ],
+      [
+        17.625,
+        17.25
+      ],
+      [
+        17.375,
+        17.0
+      ],
+      [
+        17.375,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        16.75
+      ],
+      [
+        17.75,
+        17.0
+      ],
+      [
+        17.75,
+        16.5
+      ],
+      [
+        17.5,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        17.25
+      ],
+      [
+        18.25,
+        16.375
+      ],
+      [
+        17.5,
+        17.25
+      ],
+      [
+        17.75,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.25,
+        17.5
+      ],
+      [
+        18.625,
+        16.75
+      ],
+      [
+        17.625,
+        17.375
+      ],
+      [
+        18.125,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.125,
+        17.75
+      ],
+      [
+        18.375,
+        18.875
+      ],
+      [
+        18.875,
+        18.375
+      ],
+      [
+        18.375,
+        19.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear a vacuum cleaner?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.0
+      ],
+      [
+        18.25,
+        16.5
+      ],
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.75,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        16.875
+      ],
+      [
+        16.875,
+        17.25
+      ],
+      [
+        17.125,
+        17.125
+      ],
+      [
+        16.875,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear a blender?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.75,
+        16.75
+      ],
+      [
+        17.375,
+        17.125
+      ],
+      [
+        17.25,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        17.75
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        16.875,
+        17.5
+      ],
+      [
+        17.125,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        17.25,
+        16.75
+      ],
+      [
+        17.25,
+        17.0
+      ],
+      [
+        17.0,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.5,
+        17.75
+      ],
+      [
+        18.125,
+        17.5
+      ],
+      [
+        18.0,
+        17.75
+      ],
+      [
+        17.75,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.0
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.0,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        17.625
+      ],
+      [
+        17.5,
+        17.625
+      ],
+      [
+        17.25,
+        17.5
+      ],
+      [
+        17.0,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.375
+      ],
+      [
+        17.75,
+        17.125
+      ],
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.25,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.125,
+        17.375
+      ],
+      [
+        17.5,
+        17.5
+      ],
+      [
+        17.375,
+        17.375
+      ],
+      [
+        17.375,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Can you hear running water?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        17.125
+      ],
+      [
+        17.5,
+        16.75
+      ],
+      [
+        16.875,
+        17.125
+      ],
+      [
+        17.0,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.8125,
+        16.125
+      ],
+      [
+        16.5,
+        15.875
+      ],
+      [
+        16.25,
+        16.125
+      ],
+      [
+        16.25,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.0
+      ],
+      [
+        16.625,
+        16.25
+      ],
+      [
+        16.875,
+        16.125
+      ],
+      [
+        16.5,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        17.625
+      ],
+      [
+        17.875,
+        18.0
+      ],
+      [
+        18.0,
+        17.625
+      ],
+      [
+        17.5,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.75,
+        15.9375
+      ],
+      [
+        16.75,
+        19.75
+      ],
+      [
+        18.75,
+        17.0
+      ],
+      [
+        17.0,
+        19.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        16.625
+      ],
+      [
+        17.125,
+        15.875
+      ],
+      [
+        16.75,
+        16.0
+      ],
+      [
+        16.625,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.5625,
+        17.0
+      ],
+      [
+        16.625,
+        16.5
+      ],
+      [
+        16.0,
+        16.875
+      ],
+      [
+        16.25,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.625
+      ],
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.0,
+        16.375
+      ],
+      [
+        16.625,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.0
+      ],
+      [
+        17.5,
+        17.375
+      ],
+      [
+        17.25,
+        17.125
+      ],
+      [
+        17.125,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.4375,
+        16.75
+      ],
+      [
+        16.625,
+        16.125
+      ],
+      [
+        16.0,
+        16.625
+      ],
+      [
+        16.375,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.8125,
+        17.125
+      ],
+      [
+        17.125,
+        16.25
+      ],
+      [
+        16.375,
+        17.0
+      ],
+      [
+        16.75,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.25,
+        16.875
+      ],
+      [
+        17.25,
+        18.75
+      ],
+      [
+        18.25,
+        17.5
+      ],
+      [
+        17.375,
+        18.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.75,
+        16.75
+      ],
+      [
+        17.0,
+        16.375
+      ],
+      [
+        16.375,
+        16.75
+      ],
+      [
+        16.75,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        16.0
+      ],
+      [
+        16.75,
+        16.5
+      ],
+      [
+        16.875,
+        16.125
+      ],
+      [
+        16.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.0,
+        16.625
+      ],
+      [
+        16.5,
+        16.875
+      ],
+      [
+        16.375,
+        16.625
+      ],
+      [
+        16.375,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.125,
+        16.625
+      ],
+      [
+        17.125,
+        16.25
+      ],
+      [
+        17.0,
+        16.375
+      ],
+      [
+        16.875,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.875,
+        16.75
+      ],
+      [
+        17.0,
+        16.25
+      ],
+      [
+        16.75,
+        16.875
+      ],
+      [
+        16.875,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        17.5
+      ],
+      [
+        17.375,
+        17.25
+      ],
+      [
+        16.75,
+        17.5
+      ],
+      [
+        17.125,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        17.875
+      ],
+      [
+        18.125,
+        17.625
+      ],
+      [
+        17.5,
+        18.0
+      ],
+      [
+        17.75,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an alarm or bell ringing?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        17.0
+      ],
+      [
+        17.375,
+        16.625
+      ],
+      [
+        16.75,
+        16.75
+      ],
+      [
+        17.0,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.625
+      ],
+      [
+        17.125,
+        16.75
+      ],
+      [
+        16.5,
+        16.625
+      ],
+      [
+        16.75,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear a blender?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        16.5
+      ],
+      [
+        17.625,
+        17.0
+      ],
+      [
+        17.875,
+        16.5
+      ],
+      [
+        17.375,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.875,
+        16.375
+      ],
+      [
+        17.375,
+        16.625
+      ],
+      [
+        17.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        16.75
+      ],
+      [
+        17.625,
+        16.375
+      ],
+      [
+        17.375,
+        16.375
+      ],
+      [
+        17.125,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.375,
+        16.875
+      ],
+      [
+        18.0,
+        17.875
+      ],
+      [
+        18.375,
+        16.75
+      ],
+      [
+        17.625,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.375,
+        16.75
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        17.0,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.875
+      ],
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.125,
+        16.75
+      ],
+      [
+        17.125,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        16.75
+      ],
+      [
+        17.875,
+        17.0
+      ],
+      [
+        17.875,
+        16.375
+      ],
+      [
+        17.5,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.75,
+        17.25
+      ],
+      [
+        17.75,
+        16.75
+      ],
+      [
+        17.375,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Can you hear running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.375,
+        16.375
+      ],
+      [
+        17.5,
+        16.625
+      ],
+      [
+        17.375,
+        16.5
+      ],
+      [
+        17.25,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.875,
+        15.875
+      ],
+      [
+        16.875,
+        15.375
+      ],
+      [
+        16.125,
+        15.6875
+      ],
+      [
+        16.375,
+        15.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        15.625
+      ],
+      [
+        16.75,
+        15.25
+      ],
+      [
+        16.625,
+        15.625
+      ],
+      [
+        16.25,
+        16.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.625,
+        17.5
+      ],
+      [
+        18.0,
+        16.75
+      ],
+      [
+        17.25,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        16.375
+      ],
+      [
+        16.5,
+        16.375
+      ],
+      [
+        16.5,
+        16.25
+      ],
+      [
+        16.125,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.25,
+        16.125
+      ],
+      [
+        17.5,
+        15.4375
+      ],
+      [
+        16.75,
+        15.75
+      ],
+      [
+        17.0,
+        16.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        16.625
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        16.5,
+        16.375
+      ],
+      [
+        16.625,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.375,
+        15.375
+      ],
+      [
+        17.0,
+        18.75
+      ],
+      [
+        18.625,
+        16.375
+      ],
+      [
+        17.375,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        17.0
+      ],
+      [
+        17.875,
+        17.0
+      ],
+      [
+        17.25,
+        16.875
+      ],
+      [
+        17.375,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        16.75
+      ],
+      [
+        17.375,
+        16.25
+      ],
+      [
+        16.75,
+        16.5
+      ],
+      [
+        17.0,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.875,
+        17.375
+      ],
+      [
+        17.5,
+        18.0
+      ],
+      [
+        17.625,
+        17.5
+      ],
+      [
+        17.5,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.6875,
+        17.25
+      ],
+      [
+        17.0,
+        17.0
+      ],
+      [
+        16.125,
+        17.25
+      ],
+      [
+        16.625,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        16.875
+      ],
+      [
+        17.625,
+        16.375
+      ],
+      [
+        16.875,
+        16.75
+      ],
+      [
+        17.25,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        16.125
+      ],
+      [
+        17.125,
+        16.5
+      ],
+      [
+        17.125,
+        16.25
+      ],
+      [
+        16.875,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.625
+      ],
+      [
+        17.125,
+        16.625
+      ],
+      [
+        16.75,
+        16.5
+      ],
+      [
+        16.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.375
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        17.25,
+        16.25
+      ],
+      [
+        17.125,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        16.75
+      ],
+      [
+        17.75,
+        16.125
+      ],
+      [
+        16.875,
+        16.625
+      ],
+      [
+        17.25,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.0,
+        17.0
+      ],
+      [
+        17.5,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        17.75
+      ],
+      [
+        18.375,
+        17.75
+      ],
+      [
+        17.875,
+        17.75
+      ],
+      [
+        18.125,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an electric shaver or electric toothbrush?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        16.625
+      ],
+      [
+        17.75,
+        16.125
+      ],
+      [
+        16.875,
+        16.375
+      ],
+      [
+        17.25,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        17.375
+      ],
+      [
+        18.0,
+        17.625
+      ],
+      [
+        18.375,
+        17.5
+      ],
+      [
+        18.0,
+        18.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear a blender?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        17.0
+      ],
+      [
+        18.125,
+        16.25
+      ],
+      [
+        17.375,
+        16.75
+      ],
+      [
+        17.625,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        17.375
+      ],
+      [
+        18.375,
+        15.5
+      ],
+      [
+        17.25,
+        16.875
+      ],
+      [
+        17.625,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        17.0
+      ],
+      [
+        18.0,
+        15.875
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.25,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        17.625
+      ],
+      [
+        18.5,
+        16.5
+      ],
+      [
+        17.875,
+        17.25
+      ],
+      [
+        18.0,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        16.25
+      ],
+      [
+        16.875,
+        15.75
+      ],
+      [
+        16.5,
+        16.0
+      ],
+      [
+        16.25,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.375,
+        16.0
+      ],
+      [
+        17.25,
+        15.625
+      ],
+      [
+        16.875,
+        15.5625
+      ],
+      [
+        16.625,
+        16.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        17.25
+      ],
+      [
+        18.25,
+        17.125
+      ],
+      [
+        17.875,
+        16.875
+      ],
+      [
+        17.625,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear human speech?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.375,
+        17.375
+      ],
+      [
+        18.375,
+        16.875
+      ],
+      [
+        17.625,
+        17.125
+      ],
+      [
+        17.875,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Can you hear running water?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        16.75
+      ],
+      [
+        18.125,
+        16.75
+      ],
+      [
+        17.75,
+        16.875
+      ],
+      [
+        17.75,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.25,
+        15.5
+      ],
+      [
+        16.125,
+        17.875
+      ],
+      [
+        17.625,
+        16.375
+      ],
+      [
+        16.125,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.8125,
+        15.9375
+      ],
+      [
+        16.875,
+        15.375
+      ],
+      [
+        16.75,
+        15.875
+      ],
+      [
+        16.5,
+        16.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.75,
+        16.875
+      ],
+      [
+        17.75,
+        17.125
+      ],
+      [
+        18.125,
+        16.75
+      ],
+      [
+        17.5,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.5,
+        16.125
+      ],
+      [
+        16.375,
+        15.8125
+      ],
+      [
+        16.125,
+        16.0
+      ],
+      [
+        15.9375,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.0,
+        16.125
+      ],
+      [
+        17.875,
+        17.0
+      ],
+      [
+        17.875,
+        16.125
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        16.625
+      ],
+      [
+        17.25,
+        16.125
+      ],
+      [
+        16.625,
+        16.375
+      ],
+      [
+        16.875,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.9375,
+        16.25
+      ],
+      [
+        17.125,
+        15.6875
+      ],
+      [
+        16.5,
+        15.9375
+      ],
+      [
+        16.375,
+        16.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        17.0
+      ],
+      [
+        18.125,
+        16.875
+      ],
+      [
+        17.375,
+        17.0
+      ],
+      [
+        17.75,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.75,
+        16.75
+      ],
+      [
+        17.625,
+        15.5
+      ],
+      [
+        16.375,
+        16.5
+      ],
+      [
+        17.125,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.75,
+        17.375
+      ],
+      [
+        17.875,
+        15.9375
+      ],
+      [
+        16.375,
+        17.125
+      ],
+      [
+        17.375,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.6875,
+        17.375
+      ],
+      [
+        17.25,
+        17.0
+      ],
+      [
+        16.125,
+        17.5
+      ],
+      [
+        16.875,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.25,
+        17.375
+      ],
+      [
+        18.0,
+        16.25
+      ],
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.5,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.0
+      ],
+      [
+        17.0,
+        16.375
+      ],
+      [
+        16.875,
+        16.125
+      ],
+      [
+        16.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        16.75
+      ],
+      [
+        17.25,
+        17.125
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.0,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.25,
+        16.5
+      ],
+      [
+        17.5,
+        15.875
+      ],
+      [
+        17.0,
+        16.375
+      ],
+      [
+        17.0,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        16.75
+      ],
+      [
+        17.75,
+        16.0
+      ],
+      [
+        17.0,
+        16.75
+      ],
+      [
+        17.5,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        17.125
+      ],
+      [
+        18.375,
+        16.25
+      ],
+      [
+        17.375,
+        17.0
+      ],
+      [
+        18.0,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        18.0
+      ],
+      [
+        18.375,
+        17.25
+      ],
+      [
+        17.375,
+        18.125
+      ],
+      [
+        18.0,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear dishes clinking?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        16.875
+      ],
+      [
+        18.0,
+        16.125
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.5,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.5,
+        16.875
+      ],
+      [
+        18.0,
+        17.25
+      ],
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.625,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear a blender?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.875,
+        16.5
+      ],
+      [
+        18.375,
+        16.625
+      ],
+      [
+        18.125,
+        16.5
+      ],
+      [
+        18.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        17.375
+      ],
+      [
+        18.625,
+        15.875
+      ],
+      [
+        17.5,
+        16.75
+      ],
+      [
+        18.0,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear a dog barking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        16.875
+      ],
+      [
+        18.25,
+        16.25
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.625,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.875,
+        17.25
+      ],
+      [
+        18.75,
+        16.875
+      ],
+      [
+        18.375,
+        16.875
+      ],
+      [
+        18.25,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.75,
+        16.25
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        17.25,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        16.125
+      ],
+      [
+        17.75,
+        16.5
+      ],
+      [
+        17.75,
+        15.875
+      ],
+      [
+        17.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.5,
+        16.75
+      ],
+      [
+        18.25,
+        17.5
+      ],
+      [
+        18.125,
+        16.75
+      ],
+      [
+        17.75,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear food frying?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear human speech?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        17.25
+      ],
+      [
+        18.5,
+        16.875
+      ],
+      [
+        17.875,
+        16.875
+      ],
+      [
+        18.0,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Can you hear running water?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.875,
+        16.75
+      ],
+      [
+        18.5,
+        16.625
+      ],
+      [
+        17.875,
+        16.75
+      ],
+      [
+        18.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.25,
+        15.75
+      ],
+      [
+        17.0,
+        16.75
+      ],
+      [
+        16.875,
+        16.0
+      ],
+      [
+        16.5,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.125,
+        15.8125
+      ],
+      [
+        16.875,
+        15.4375
+      ],
+      [
+        16.75,
+        15.8125
+      ],
+      [
+        16.625,
+        16.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.0,
+        16.875
+      ],
+      [
+        18.125,
+        17.375
+      ],
+      [
+        18.375,
+        16.875
+      ],
+      [
+        17.75,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.875,
+        16.25
+      ],
+      [
+        16.75,
+        15.875
+      ],
+      [
+        16.5,
+        16.125
+      ],
+      [
+        16.375,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.25,
+        16.25
+      ],
+      [
+        17.875,
+        18.125
+      ],
+      [
+        18.625,
+        16.75
+      ],
+      [
+        17.75,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        16.75
+      ],
+      [
+        17.625,
+        16.5
+      ],
+      [
+        16.875,
+        16.5
+      ],
+      [
+        17.125,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.375
+      ],
+      [
+        17.375,
+        16.25
+      ],
+      [
+        17.0,
+        16.25
+      ],
+      [
+        16.875,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.375,
+        17.0
+      ],
+      [
+        18.375,
+        17.0
+      ],
+      [
+        17.75,
+        17.0
+      ],
+      [
+        17.875,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        17.0
+      ],
+      [
+        18.0,
+        16.25
+      ],
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.625,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        17.5
+      ],
+      [
+        18.125,
+        16.25
+      ],
+      [
+        16.625,
+        17.25
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.75,
+        17.375
+      ],
+      [
+        17.625,
+        16.5
+      ],
+      [
+        16.25,
+        17.5
+      ],
+      [
+        17.25,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        17.25
+      ],
+      [
+        18.375,
+        16.375
+      ],
+      [
+        17.25,
+        17.375
+      ],
+      [
+        17.875,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        16.5
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.375,
+        17.5
+      ],
+      [
+        17.75,
+        18.375
+      ],
+      [
+        18.375,
+        17.625
+      ],
+      [
+        18.0,
+        18.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.75,
+        16.375
+      ],
+      [
+        17.875,
+        16.875
+      ],
+      [
+        17.75,
+        16.375
+      ],
+      [
+        17.5,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        16.625
+      ],
+      [
+        18.25,
+        15.875
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.75,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        17.0
+      ],
+      [
+        18.5,
+        15.9375
+      ],
+      [
+        17.5,
+        16.75
+      ],
+      [
+        18.0,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.375,
+        17.875
+      ],
+      [
+        18.625,
+        17.125
+      ],
+      [
+        17.75,
+        17.875
+      ],
+      [
+        18.25,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear food frying?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        16.75
+      ],
+      [
+        18.5,
+        16.5
+      ],
+      [
+        17.75,
+        16.5
+      ],
+      [
+        18.0,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.625,
+        17.125
+      ],
+      [
+        17.0,
+        17.375
+      ],
+      [
+        17.5,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear a blender?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.5,
+        17.75
+      ],
+      [
+        18.625,
+        17.125
+      ],
+      [
+        18.25,
+        17.625
+      ],
+      [
+        18.375,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        17.875
+      ],
+      [
+        18.75,
+        17.125
+      ],
+      [
+        18.25,
+        17.375
+      ],
+      [
+        18.25,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear a dog barking?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.875,
+        16.875
+      ],
+      [
+        18.125,
+        17.25
+      ],
+      [
+        18.125,
+        17.0
+      ],
+      [
+        17.875,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.25,
+        18.125
+      ],
+      [
+        18.875,
+        18.125
+      ],
+      [
+        18.75,
+        17.875
+      ],
+      [
+        18.5,
+        18.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.5,
+        17.125
+      ],
+      [
+        17.5,
+        17.75
+      ],
+      [
+        17.625,
+        17.25
+      ],
+      [
+        17.25,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        16.875
+      ],
+      [
+        17.875,
+        16.875
+      ],
+      [
+        17.75,
+        16.625
+      ],
+      [
+        17.5,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.0,
+        17.625
+      ],
+      [
+        18.25,
+        17.75
+      ],
+      [
+        18.0,
+        17.5
+      ],
+      [
+        18.0,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        18.125,
+        17.625
+      ],
+      [
+        18.375,
+        17.875
+      ],
+      [
+        18.25,
+        17.25
+      ],
+      [
+        18.0,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear human speech?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Can you hear running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.125,
+        17.25
+      ],
+      [
+        18.25,
+        16.5
+      ],
+      [
+        17.25,
+        17.25
+      ],
+      [
+        17.875,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        15.9375,
+        16.75
+      ],
+      [
+        17.125,
+        16.25
+      ],
+      [
+        16.25,
+        16.75
+      ],
+      [
+        16.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.625,
+        16.375
+      ],
+      [
+        17.25,
+        16.25
+      ],
+      [
+        17.125,
+        16.5
+      ],
+      [
+        17.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.75,
+        17.625
+      ],
+      [
+        17.875,
+        18.125
+      ],
+      [
+        18.125,
+        17.75
+      ],
+      [
+        17.75,
+        18.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.625,
+        16.625
+      ],
+      [
+        16.375,
+        16.75
+      ],
+      [
+        16.125,
+        16.875
+      ],
+      [
+        16.125,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.5,
+        17.25
+      ],
+      [
+        18.125,
+        16.375
+      ],
+      [
+        17.125,
+        16.875
+      ],
+      [
+        17.75,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.375,
+        17.125
+      ],
+      [
+        17.5,
+        17.5
+      ],
+      [
+        17.375,
+        17.25
+      ],
+      [
+        17.125,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.5,
+        16.875
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        16.875,
+        16.75
+      ],
+      [
+        16.875,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        17.5
+      ],
+      [
+        18.625,
+        17.375
+      ],
+      [
+        18.375,
+        17.625
+      ],
+      [
+        18.5,
+        18.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.375,
+        16.0
+      ],
+      [
+        17.5,
+        18.625
+      ],
+      [
+        18.625,
+        17.0
+      ],
+      [
+        17.5,
+        18.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        17.5
+      ],
+      [
+        18.0,
+        16.75
+      ],
+      [
+        16.75,
+        17.5
+      ],
+      [
+        17.5,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.0,
+        17.625
+      ],
+      [
+        17.375,
+        17.25
+      ],
+      [
+        16.125,
+        17.625
+      ],
+      [
+        17.0,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.25,
+        17.125
+      ],
+      [
+        18.0,
+        16.25
+      ],
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.0,
+        16.75
+      ],
+      [
+        17.625,
+        16.875
+      ],
+      [
+        17.25,
+        16.875
+      ],
+      [
+        17.5,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        17.375,
+        17.125
+      ],
+      [
+        16.875,
+        17.125
+      ],
+      [
+        17.25,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.125
+      ],
+      [
+        18.0,
+        16.75
+      ],
+      [
+        17.5,
+        17.125
+      ],
+      [
+        17.625,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.875,
+        16.875
+      ],
+      [
+        17.875,
+        16.625
+      ],
+      [
+        17.375,
+        17.125
+      ],
+      [
+        17.75,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.625,
+        17.625
+      ],
+      [
+        18.375,
+        17.5
+      ],
+      [
+        17.75,
+        17.625
+      ],
+      [
+        18.125,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.5,
+        18.125
+      ],
+      [
+        18.75,
+        17.75
+      ],
+      [
+        17.625,
+        18.375
+      ],
+      [
+        18.25,
+        18.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear human speech?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.25,
+        17.25
+      ],
+      [
+        18.25,
+        16.625
+      ],
+      [
+        17.375,
+        17.25
+      ],
+      [
+        17.875,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Are clinking dishes absent from the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.125,
+        16.375
+      ],
+      [
+        17.75,
+        16.25
+      ],
+      [
+        17.5,
+        16.625
+      ],
+      [
+        17.5,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear a blender?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.125,
+        16.625
+      ],
+      [
+        18.125,
+        15.75
+      ],
+      [
+        17.75,
+        16.625
+      ],
+      [
+        17.875,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear a cat meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        18.5,
+        15.0
+      ],
+      [
+        17.375,
+        16.75
+      ],
+      [
+        17.875,
+        16.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear a dog barking?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        16.5
+      ],
+      [
+        18.0,
+        15.25
+      ],
+      [
+        17.375,
+        16.5
+      ],
+      [
+        17.5,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear a vacuum cleaner?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.625,
+        17.25
+      ],
+      [
+        18.375,
+        16.625
+      ],
+      [
+        18.25,
+        16.875
+      ],
+      [
+        18.0,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear an alarm or bell ringing?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.25,
+        16.25
+      ],
+      [
+        17.125,
+        15.5
+      ],
+      [
+        16.875,
+        16.25
+      ],
+      [
+        16.625,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear an electric shaver or electric toothbrush?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.375,
+        15.75
+      ],
+      [
+        17.375,
+        16.0
+      ],
+      [
+        17.5,
+        15.5625
+      ],
+      [
+        17.0,
+        16.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear dishes clinking?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.5,
+        16.75
+      ],
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.75,
+        16.75
+      ],
+      [
+        17.625,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear food frying?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.125,
+        17.0
+      ],
+      [
+        18.0,
+        16.375
+      ],
+      [
+        17.875,
+        16.5
+      ],
+      [
+        17.625,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear human speech?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.125,
+        16.75
+      ],
+      [
+        18.25,
+        15.625
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.875,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Can you hear running water?",
+    "branch": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Do any dishes make a clinking sound in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.25,
+        15.625
+      ],
+      [
+        16.875,
+        15.5625
+      ],
+      [
+        16.5,
+        15.75
+      ],
+      [
+        16.5,
+        16.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Does a dog bark at any point in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.0,
+        15.75
+      ],
+      [
+        17.0,
+        15.0
+      ],
+      [
+        16.625,
+        15.75
+      ],
+      [
+        16.5,
+        15.9375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Does a vacuum cleaner make noise in the clip?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.0,
+        16.5
+      ],
+      [
+        17.625,
+        17.25
+      ],
+      [
+        18.25,
+        16.5
+      ],
+      [
+        17.5,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Does an alarm or a bell ring in this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        15.375,
+        15.9375
+      ],
+      [
+        16.375,
+        15.5
+      ],
+      [
+        16.0,
+        15.9375
+      ],
+      [
+        16.0,
+        16.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Does food make a frying sound in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        16.625
+      ],
+      [
+        17.875,
+        15.375
+      ],
+      [
+        17.25,
+        16.125
+      ],
+      [
+        17.5,
+        16.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is a cat's meow audible in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.25,
+        16.625
+      ],
+      [
+        17.375,
+        15.9375
+      ],
+      [
+        16.75,
+        16.5
+      ],
+      [
+        17.0,
+        16.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is either an electric razor or a powered toothbrush audible?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        16.125
+      ],
+      [
+        17.125,
+        16.25
+      ],
+      [
+        17.0,
+        16.125
+      ],
+      [
+        16.625,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is human speech absent throughout the recording?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.25,
+        16.625
+      ],
+      [
+        18.25,
+        16.25
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.75,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is somebody speaking in this recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        16.625
+      ],
+      [
+        17.875,
+        15.0
+      ],
+      [
+        16.875,
+        16.375
+      ],
+      [
+        17.5,
+        16.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is the recording free of both electric razor and powered toothbrush sounds?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.375,
+        17.0
+      ],
+      [
+        18.0,
+        16.125
+      ],
+      [
+        16.875,
+        17.0
+      ],
+      [
+        17.5,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is the recording free of ringing alarms and bells?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.125,
+        16.875
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        16.25,
+        17.25
+      ],
+      [
+        17.0,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is the recording free of the sound of running water?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.0,
+        17.25
+      ],
+      [
+        17.875,
+        17.875
+      ],
+      [
+        18.25,
+        17.5
+      ],
+      [
+        17.75,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is the sound of a blender absent throughout the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.125,
+        16.125
+      ],
+      [
+        17.5,
+        16.25
+      ],
+      [
+        17.375,
+        16.375
+      ],
+      [
+        17.25,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is the sound of food frying absent from this clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        16.75,
+        16.5
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.125,
+        16.5
+      ],
+      [
+        17.0,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is there a kitchen blender running in the clip?",
+    "branch": "opposite",
+    "logits": [
+      [
+        17.75,
+        16.625
+      ],
+      [
+        17.875,
+        16.75
+      ],
+      [
+        17.875,
+        16.625
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is this clip free of dog barks?",
+    "branch": "audio",
+    "logits": [
+      [
+        16.625,
+        16.5
+      ],
+      [
+        18.125,
+        15.375
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.875,
+        16.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is this clip free of meowing?",
+    "branch": "audio",
+    "logits": [
+      [
+        17.0,
+        16.75
+      ],
+      [
+        18.5,
+        15.5625
+      ],
+      [
+        17.375,
+        16.75
+      ],
+      [
+        18.125,
+        16.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is this recording free of vacuum cleaner noise?",
+    "branch": "audio",
+    "logits": [
+      [
+        18.125,
+        17.75
+      ],
+      [
+        18.875,
+        17.625
+      ],
+      [
+        18.25,
+        18.125
+      ],
+      [
+        18.5,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear running water?",
+    "query": "Is water audibly flowing in the recording?",
+    "branch": "audio",
+    "logits": [
+      [
+        19.875,
+        15.4375
+      ],
+      [
+        17.25,
+        19.375
+      ],
+      [
+        18.875,
+        16.875
+      ],
+      [
+        17.375,
+        18.75
+      ]
+    ]
+  }
+]

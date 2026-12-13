@@ -1,10 +1,34 @@
-# Do audio language models use their own latents to answer questions?
+# Is a Decision in Audio Memory Bound to the Sound It Describes?
 
-[現行研究計畫與紀錄](PROJECT_HANDOFF.md) · [早期 A／B／C 總覽](https://mai-audio-research-overview.fastskunk.chatgpt.site) · [總覽頁原始檔](docs/index.html)
+**2026 Multimodal AI Final Project · 13 December 2026**
+
+[Paper and appendix](final_event_k4/paper/study/study.pdf) · [A0 poster](final_event_k4/paper/study/poster.pdf) · [Interactive responses](final_event_k4/paper/study/explorer.html) · [CPU replay and code](final_event_k4/paper/study/REPLAY.md) · [中文研究摘要](final_event_k4/coupling/README.md) · [交接](SESSION_HANDOFF_2026-12-12.md)
+
+Can a four-vector memory written for one sound support a question about another? On the same recording, two replies can change together while accuracy stays at 50%. We show that training can reverse which way they move. Every reader question retains its correct label. No earlier reply enters the memory.
+
+In the primary test, we use 256 new FSD50K sources in 64 disjoint groups. Changing the training assignment from Agree to Oppose takes the signed dependence score from +65.5 to −59.6 for Qwen2-Audio and from +66.6 to −39.9 for MiDashengLM. Both changes persist when training seeds and source groups are resampled together. Balancing the assignments largely removes the dependence but costs over 55 percentage points on paired recognition of the original target.
+
+- [Paper sources and guide](final_event_k4/paper/study/README.md) · [中文講稿與答辯](final_event_k4/paper/study/PRESENTATION.md) · [Study design](final_event_k4/coupling/PROTOCOL.md) · [Estimates and intervals](final_event_k4/coupling/results.csv)
+- [Reproduction instructions](final_event_k4/paper/study/REPLAY.md) cover both CPU replay and optional model replication. To recompute the results and rebuild both PDFs, run `bash final_event_k4/paper/study/build.sh replay` from the checkout root.
+- [Study history](final_event_k4/README.md) includes the earlier [same-recording intervention](final_event_k4/paper/binding/binding.pdf) and [186-question study](final_event_k4/evidence_scope/gain_route/README.md). The sections below describe earlier code and data. Use the study guide above for the current work.
+
+## Recreate the course ZIP
+
+The checkout includes all inputs for the 624-file archive. From a clean checkout on Linux, run this command before rebuilding the PDFs. It uses the Python 3.10 standard library and verifies the ZIP against the [release SHA-256](final_event_k4/paper/study/release.json).
+
+```sh
+python3 final_event_k4/paper/study/restore_archive.py
+```
+
+The command writes `final_event_k4/paper/study/audio-memory-study.zip` (86.6 MiB). You can also [replay the results](final_event_k4/paper/study/REPLAY.md) directly in the checkout.
+
+## Earlier work on audio latents
+
+[早期研究計畫與紀錄](PROJECT_HANDOFF.md) · [早期 A／B／C 總覽](https://mai-audio-research-overview.fastskunk.chatgpt.site) · [總覽頁原始檔](docs/index.html)
 
 **When Qwen2-Audio-7B-Instruct can still access the original audio, do the latents it produces affect its answers?** In the primary B4 comparison, we keep the trained model, audio, question, and choices fixed and intervene on the latents. We measure changes in predictions and scores, then use paired recordings to test whether changes follow the substituted audio evidence.
 
-The hard bottleneck routes audio evidence through K vectors. The external compressor (A) provides a capacity baseline. Readout and adapter experiments (C) help diagnose which evidence can be recovered. B4 tests reliance on the model's own latents, with multi-step reasoning as a follow-up question. See [主實驗與對照](PROJECT_HANDOFF.md#主實驗與對照) and [下一步](PROJECT_HANDOFF.md#下一步). The sections below document the implementation and previous experiments.
+The hard bottleneck routes audio evidence through K vectors. The external compressor (A) provides a capacity baseline. Readout and adapter experiments (C) help diagnose which evidence can be recovered. B4 tests reliance on the model's own latents, with multi-step reasoning as a follow-up question. See [主實驗與對照](PROJECT_HANDOFF.md#主實驗與對照) and [當時的規劃](PROJECT_HANDOFF.md#下一步). The sections below document the implementation and previous experiments.
 
 [第三位組員的研究交接：C 線，讓回答端讀取壓縮證據](PROJECT_HANDOFF.md#c-線讓回答端讀取壓縮證據)
 

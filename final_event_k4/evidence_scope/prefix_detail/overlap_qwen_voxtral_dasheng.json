@@ -1,0 +1,2297 @@
+{
+  "paired_files": {
+    "qwen": "0e34519953a3d20e69216c0d269e7883aef31c87d692d7fb9afd5211e754c70e",
+    "voxtral": "2cd779d5b12da4106d27c0719bfb9ec12746f44f56578c5b143c450f74a01485",
+    "dasheng": "9e85d10312f96a1720445abeb3d5eb3d8d3c85318c9622ca1e4a6300fcdd4e1b"
+  },
+  "cohorts_sha": "380b0a2e83f9338ed0a284b209c1eb60b6b25cbccabc6c1ba4ae259fa618331c",
+  "models": [
+    "qwen",
+    "voxtral",
+    "dasheng"
+  ],
+  "groups": {
+    "reusable": {
+      "n": 25,
+      "within_recording_contrasts": {
+        "qwen minus voxtral": {
+          "added_skip": {
+            "n": 25,
+            "total": -3,
+            "mean": -0.12,
+            "bounds": [
+              -0.32,
+              0.08
+            ]
+          },
+          "agreement": {
+            "n": 25,
+            "total": 6,
+            "mean": 0.24,
+            "bounds": [
+              0.04,
+              0.48
+            ]
+          },
+          "replay_agreement": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              -0.24,
+              0.36
+            ]
+          },
+          "agreement_beyond_replay": {
+            "n": 25,
+            "total": 5,
+            "mean": 0.2,
+            "bounds": [
+              0.0,
+              0.4
+            ]
+          },
+          "history_cost_ms": {
+            "n": 25,
+            "total": -124596.184294,
+            "mean": -4983.84737176,
+            "bounds": [
+              -6058.105526093001,
+              -3950.4815859960004
+            ]
+          },
+          "final_cost_ms": {
+            "n": 25,
+            "total": 3427.8245209999995,
+            "mean": 137.11298084,
+            "bounds": [
+              -139.11475009599997,
+              412.28207789799995
+            ]
+          },
+          "net_cost_ms": {
+            "n": 25,
+            "total": -121168.359773,
+            "mean": -4846.73439092,
+            "bounds": [
+              -5971.810695680001,
+              -3762.9122770510003
+            ]
+          },
+          "corroborated_agrees": {
+            "n": 25,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.12,
+              0.12
+            ]
+          },
+          "supported_agrees": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              -0.12,
+              0.2
+            ]
+          },
+          "detail_skip": {
+            "n": 25,
+            "total": -2,
+            "mean": -0.08,
+            "bounds": [
+              -0.28,
+              0.12
+            ]
+          }
+        },
+        "qwen minus dasheng": {
+          "added_skip": {
+            "n": 25,
+            "total": -2,
+            "mean": -0.08,
+            "bounds": [
+              -0.28,
+              0.12
+            ]
+          },
+          "agreement": {
+            "n": 25,
+            "total": 7,
+            "mean": 0.28,
+            "bounds": [
+              0.08,
+              0.52
+            ]
+          },
+          "replay_agreement": {
+            "n": 25,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.24,
+              0.28
+            ]
+          },
+          "agreement_beyond_replay": {
+            "n": 25,
+            "total": 7,
+            "mean": 0.28,
+            "bounds": [
+              0.08,
+              0.48
+            ]
+          },
+          "history_cost_ms": {
+            "n": 25,
+            "total": -34151.353779,
+            "mean": -1366.05415116,
+            "bounds": [
+              -2205.3081561569993,
+              -536.589382522
+            ]
+          },
+          "final_cost_ms": {
+            "n": 25,
+            "total": -4383.0154379999985,
+            "mean": -175.32061751999998,
+            "bounds": [
+              -285.964995146,
+              -68.00410176000003
+            ]
+          },
+          "net_cost_ms": {
+            "n": 25,
+            "total": -38534.36921700001,
+            "mean": -1541.37476868,
+            "bounds": [
+              -2427.774792237,
+              -678.39079314
+            ]
+          },
+          "corroborated_agrees": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              0.0,
+              0.12
+            ]
+          },
+          "supported_agrees": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              -0.12,
+              0.2
+            ]
+          },
+          "detail_skip": {
+            "n": 25,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.2,
+              0.2
+            ]
+          }
+        },
+        "voxtral minus dasheng": {
+          "added_skip": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              -0.08,
+              0.16
+            ]
+          },
+          "agreement": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              -0.04,
+              0.08
+            ]
+          },
+          "replay_agreement": {
+            "n": 25,
+            "total": -1,
+            "mean": -0.04,
+            "bounds": [
+              -0.16,
+              0.04
+            ]
+          },
+          "agreement_beyond_replay": {
+            "n": 25,
+            "total": 2,
+            "mean": 0.08,
+            "bounds": [
+              0.04,
+              0.16
+            ]
+          },
+          "history_cost_ms": {
+            "n": 25,
+            "total": 90444.83051500001,
+            "mean": 3617.7932206,
+            "bounds": [
+              2574.778663314,
+              4733.530947906999
+            ]
+          },
+          "final_cost_ms": {
+            "n": 25,
+            "total": -7810.839959,
+            "mean": -312.43359836,
+            "bounds": [
+              -541.662558052,
+              -81.06564480500009
+            ]
+          },
+          "net_cost_ms": {
+            "n": 25,
+            "total": 82633.99055600002,
+            "mean": 3305.35962224,
+            "bounds": [
+              2237.9864943880007,
+              4426.523064861999
+            ]
+          },
+          "corroborated_agrees": {
+            "n": 25,
+            "total": 1,
+            "mean": 0.04,
+            "bounds": [
+              -0.08,
+              0.16
+            ]
+          },
+          "supported_agrees": {
+            "n": 25,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.08,
+              0.04
+            ]
+          },
+          "detail_skip": {
+            "n": 25,
+            "total": 2,
+            "mean": 0.08,
+            "bounds": [
+              -0.08,
+              0.24
+            ]
+          }
+        }
+      },
+      "patterns": {
+        "added_skip": {
+          "0/0/0": 7,
+          "0/1/0": 1,
+          "0/1/1": 5,
+          "1/0/0": 2,
+          "1/0/1": 1,
+          "1/1/0": 1,
+          "1/1/1": 8
+        },
+        "agreement": {
+          "0/-1/-1": 3,
+          "0/0/-1": 1,
+          "0/0/0": 14,
+          "0/1/0": 1,
+          "0/1/1": 1,
+          "1/-1/-1": 1,
+          "1/0/0": 2,
+          "1/0/1": 1,
+          "1/1/1": 1
+        },
+        "replay_agreement": {
+          "-1/0/0": 2,
+          "0/0/0": 14,
+          "0/0/1": 1,
+          "0/1/0": 1,
+          "0/1/1": 2,
+          "1/-1/-1": 1,
+          "1/-1/0": 1,
+          "1/0/0": 2,
+          "1/1/1": 1
+        },
+        "agreement_beyond_replay": {
+          "-1/0/-1": 1,
+          "-1/0/0": 1,
+          "0/-1/-1": 3,
+          "0/0/-1": 1,
+          "0/0/0": 15,
+          "1/0/0": 4
+        },
+        "corroborated_agrees": {
+          "0/0/0": 21,
+          "0/1/0": 2,
+          "1/0/0": 1,
+          "1/0/1": 1
+        },
+        "supported_agrees": {
+          "0/0/0": 13,
+          "0/1/1": 2,
+          "1/0/0": 2,
+          "1/0/1": 1,
+          "1/1/0": 1,
+          "1/1/1": 6
+        },
+        "detail_skip": {
+          "0/0/0": 5,
+          "0/1/0": 1,
+          "0/1/1": 3,
+          "1/0/0": 1,
+          "1/0/1": 1,
+          "1/1/0": 2,
+          "1/1/1": 12
+        }
+      }
+    },
+    "random": {
+      "n": 15,
+      "within_recording_contrasts": {
+        "qwen minus voxtral": {
+          "added_skip": {
+            "n": 15,
+            "total": -5,
+            "mean": -0.3333333333333333,
+            "bounds": [
+              -0.7333333333333333,
+              0.06666666666666667
+            ]
+          },
+          "agreement": {
+            "n": 15,
+            "total": 3,
+            "mean": 0.2,
+            "bounds": [
+              -0.06666666666666667,
+              0.4666666666666667
+            ]
+          },
+          "replay_agreement": {
+            "n": 15,
+            "total": 1,
+            "mean": 0.06666666666666667,
+            "bounds": [
+              -0.2,
+              0.3333333333333333
+            ]
+          },
+          "agreement_beyond_replay": {
+            "n": 15,
+            "total": 2,
+            "mean": 0.13333333333333333,
+            "bounds": [
+              -0.13333333333333333,
+              0.4
+            ]
+          },
+          "history_cost_ms": {
+            "n": 15,
+            "total": -56584.902663,
+            "mean": -3772.3268442,
+            "bounds": [
+              -4993.9259226350005,
+              -2599.194364258334
+            ]
+          },
+          "final_cost_ms": {
+            "n": 15,
+            "total": 4742.552563,
+            "mean": 316.1701708666667,
+            "bounds": [
+              -8.719582291666647,
+              680.2164258849997
+            ]
+          },
+          "net_cost_ms": {
+            "n": 15,
+            "total": -51842.350099999996,
+            "mean": -3456.1566733333334,
+            "bounds": [
+              -4740.926179335,
+              -2268.2002436416674
+            ]
+          },
+          "corroborated_agrees": {
+            "n": 15,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.2,
+              0.2
+            ]
+          },
+          "supported_agrees": {
+            "n": 15,
+            "total": -2,
+            "mean": -0.13333333333333333,
+            "bounds": [
+              -0.3333333333333333,
+              0.0
+            ]
+          },
+          "detail_skip": {
+            "n": 15,
+            "total": -4,
+            "mean": -0.26666666666666666,
+            "bounds": [
+              -0.5333333333333333,
+              0.0
+            ]
+          }
+        },
+        "qwen minus dasheng": {
+          "added_skip": {
+            "n": 15,
+            "total": -6,
+            "mean": -0.4,
+            "bounds": [
+              -0.8,
+              -0.06666666666666667
+            ]
+          },
+          "agreement": {
+            "n": 15,
+            "total": 4,
+            "mean": 0.26666666666666666,
+            "bounds": [
+              -0.06666666666666667,
+              0.6
+            ]
+          },
+          "replay_agreement": {
+            "n": 15,
+            "total": 1,
+            "mean": 0.06666666666666667,
+            "bounds": [
+              -0.2,
+              0.3333333333333333
+            ]
+          },
+          "agreement_beyond_replay": {
+            "n": 15,
+            "total": 3,
+            "mean": 0.2,
+            "bounds": [
+              -0.06666666666666667,
+              0.5333333333333333
+            ]
+          },
+          "history_cost_ms": {
+            "n": 15,
+            "total": -22441.871841000004,
+            "mean": -1496.1247894,
+            "bounds": [
+              -2409.894066131667,
+              -648.6137279616677
+            ]
+          },
+          "final_cost_ms": {
+            "n": 15,
+            "total": 1630.9259250000005,
+            "mean": 108.72839500000002,
+            "bounds": [
+              -112.8908779233333,
+              377.59888842166646
+            ]
+          },
+          "net_cost_ms": {
+            "n": 15,
+            "total": -20810.945916,
+            "mean": -1387.3963944000002,
+            "bounds": [
+              -2301.1375988566665,
+              -529.4688119433334
+            ]
+          },
+          "corroborated_agrees": {
+            "n": 15,
+            "total": 1,
+            "mean": 0.06666666666666667,
+            "bounds": [
+              0.0,
+              0.2
+            ]
+          },
+          "supported_agrees": {
+            "n": 15,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.26666666666666666,
+              0.26666666666666666
+            ]
+          },
+          "detail_skip": {
+            "n": 15,
+            "total": -4,
+            "mean": -0.26666666666666666,
+            "bounds": [
+              -0.5333333333333333,
+              0.0
+            ]
+          }
+        },
+        "voxtral minus dasheng": {
+          "added_skip": {
+            "n": 15,
+            "total": -1,
+            "mean": -0.06666666666666667,
+            "bounds": [
+              -0.26666666666666666,
+              0.13333333333333333
+            ]
+          },
+          "agreement": {
+            "n": 15,
+            "total": 1,
+            "mean": 0.06666666666666667,
+            "bounds": [
+              -0.2,
+              0.3333333333333333
+            ]
+          },
+          "replay_agreement": {
+            "n": 15,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.2,
+              0.2
+            ]
+          },
+          "agreement_beyond_replay": {
+            "n": 15,
+            "total": 1,
+            "mean": 0.06666666666666667,
+            "bounds": [
+              -0.13333333333333333,
+              0.26666666666666666
+            ]
+          },
+          "history_cost_ms": {
+            "n": 15,
+            "total": 34143.03082199999,
+            "mean": 2276.2020548,
+            "bounds": [
+              1238.8463588166667,
+              3325.747764054999
+            ]
+          },
+          "final_cost_ms": {
+            "n": 15,
+            "total": -3111.6266379999997,
+            "mean": -207.44177586666666,
+            "bounds": [
+              -437.3000059666667,
+              22.73394965833326
+            ]
+          },
+          "net_cost_ms": {
+            "n": 15,
+            "total": 31031.404184,
+            "mean": 2068.760278933333,
+            "bounds": [
+              906.1548055600003,
+              3271.301657441666
+            ]
+          },
+          "corroborated_agrees": {
+            "n": 15,
+            "total": 1,
+            "mean": 0.06666666666666667,
+            "bounds": [
+              0.0,
+              0.2
+            ]
+          },
+          "supported_agrees": {
+            "n": 15,
+            "total": 2,
+            "mean": 0.13333333333333333,
+            "bounds": [
+              0.0,
+              0.3333333333333333
+            ]
+          },
+          "detail_skip": {
+            "n": 15,
+            "total": 0,
+            "mean": 0,
+            "bounds": [
+              -0.2,
+              0.2
+            ]
+          }
+        }
+      },
+      "patterns": {
+        "added_skip": {
+          "-1/1/1": 1,
+          "0/-1/0": 1,
+          "0/0/0": 4,
+          "0/1/1": 5,
+          "1/0/1": 1,
+          "1/1/0": 1,
+          "1/1/1": 2
+        },
+        "agreement": {
+          "-1/0/-1": 1,
+          "0/-1/0": 1,
+          "0/0/-1": 1,
+          "0/0/0": 7,
+          "0/0/1": 1,
+          "1/0/-1": 1,
+          "1/0/0": 2,
+          "1/1/1": 1
+        },
+        "replay_agreement": {
+          "-1/0/-1": 1,
+          "0/0/0": 9,
+          "0/0/1": 1,
+          "0/1/1": 1,
+          "1/0/0": 3
+        },
+        "agreement_beyond_replay": {
+          "-1/0/0": 1,
+          "0/-1/0": 1,
+          "0/0/-1": 1,
+          "0/0/0": 10,
+          "1/0/-1": 1,
+          "1/0/0": 1
+        },
+        "corroborated_agrees": {
+          "0/0/0": 13,
+          "0/1/0": 1,
+          "1/0/0": 1
+        },
+        "supported_agrees": {
+          "0/0/0": 10,
+          "0/1/1": 2,
+          "1/1/0": 2,
+          "1/1/1": 1
+        },
+        "detail_skip": {
+          "0/0/0": 5,
+          "0/1/1": 5,
+          "1/0/1": 1,
+          "1/1/0": 1,
+          "1/1/1": 3
+        }
+      }
+    }
+  },
+  "rows": {
+    "03D66-7": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1816.7940299999996,
+          "final_cost_ms": 136.78871500000002,
+          "net_cost_ms": 1953.5827449999997,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 8981.753237999998,
+          "final_cost_ms": 613.265062,
+          "net_cost_ms": 9595.018299999998,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5921.994308,
+          "final_cost_ms": 471.538906,
+          "net_cost_ms": 6393.533214000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "1X765-2": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1180.377447,
+          "final_cost_ms": -9.255032999999997,
+          "net_cost_ms": 1171.1224140000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1563.4702710000001,
+          "final_cost_ms": -799.8470639999999,
+          "net_cost_ms": 763.6232070000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2083.09262,
+          "final_cost_ms": 364.06996,
+          "net_cost_ms": 2447.16258,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "330ZE-3": {
+      "stratum": "qualified_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 872.6700860000003,
+          "final_cost_ms": -91.63519999999994,
+          "net_cost_ms": 781.0348860000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 3487.197841,
+          "final_cost_ms": 739.124618,
+          "net_cost_ms": 4226.322459,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 772.2198070000001,
+          "final_cost_ms": 42.10099299999999,
+          "net_cost_ms": 814.3208,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "44T8B-7": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 1,
+          "history_cost_ms": 3116.7461980000003,
+          "final_cost_ms": -457.42473900000005,
+          "net_cost_ms": 2659.321459,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4784.690145000001,
+          "final_cost_ms": -333.215186,
+          "net_cost_ms": 4451.474959000001,
+          "corroborated_agrees": 1,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5635.220202999999,
+          "final_cost_ms": -102.24859699999999,
+          "net_cost_ms": 5532.971605999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "491X2-6": {
+      "stratum": "qualified_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 3725.884305,
+          "final_cost_ms": -461.305947,
+          "net_cost_ms": 3264.578358,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7663.952638999999,
+          "final_cost_ms": 490.13966099999993,
+          "net_cost_ms": 8154.092299999998,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2346.9860129999997,
+          "final_cost_ms": -31.346030999999982,
+          "net_cost_ms": 2315.6399819999997,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "4LNPN-4": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1994.411893,
+          "final_cost_ms": 397.3192700000001,
+          "net_cost_ms": 2391.7311629999995,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4384.478485000001,
+          "final_cost_ms": 366.15589899999986,
+          "net_cost_ms": 4750.634384,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 491.261702,
+          "final_cost_ms": -20.650543999999996,
+          "net_cost_ms": 470.61115800000005,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "85ABO-8": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": -277.5330440000007,
+          "final_cost_ms": -809.470525,
+          "net_cost_ms": -1087.0035690000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 9762.803399,
+          "final_cost_ms": 383.0129989999998,
+          "net_cost_ms": 10145.816398000003,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4526.872628,
+          "final_cost_ms": 98.488539,
+          "net_cost_ms": 4625.361166999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "88Z3M-9": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 87.88840600000003,
+          "final_cost_ms": -306.589728,
+          "net_cost_ms": -218.7013219999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 9057.42654,
+          "final_cost_ms": -424.80669099999994,
+          "net_cost_ms": 8632.619848999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 999.7710169999997,
+          "final_cost_ms": -112.729455,
+          "net_cost_ms": 887.0415619999997,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "8TDNF-7": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2160.3948929999997,
+          "final_cost_ms": -69.65395699999999,
+          "net_cost_ms": 2090.7409359999992,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 10257.40376,
+          "final_cost_ms": -437.081962,
+          "net_cost_ms": 9820.321798,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4041.191126,
+          "final_cost_ms": 320.82035500000006,
+          "net_cost_ms": 4362.011481,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "8WQOP-9": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5048.135363,
+          "final_cost_ms": -841.256752,
+          "net_cost_ms": 4206.878611000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 9491.466182,
+          "final_cost_ms": -937.7420870000001,
+          "net_cost_ms": 8553.724095,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 6031.185146000001,
+          "final_cost_ms": -432.64442600000007,
+          "net_cost_ms": 5598.540720000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "A4VK8-8": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 1,
+          "history_cost_ms": 1648.2804919999999,
+          "final_cost_ms": 14.593921999999992,
+          "net_cost_ms": 1662.8744139999994,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 9055.497293,
+          "final_cost_ms": 72.26791399999999,
+          "net_cost_ms": 9127.765207,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1614.2919570000001,
+          "final_cost_ms": -38.67326399999999,
+          "net_cost_ms": 1575.6186930000003,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "BZ5N5-6": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2647.994869,
+          "final_cost_ms": -191.18082099999998,
+          "net_cost_ms": 2456.8140480000006,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 6216.996266,
+          "final_cost_ms": -487.558969,
+          "net_cost_ms": 5729.4372969999995,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1218.85996,
+          "final_cost_ms": -124.41911999999999,
+          "net_cost_ms": 1094.4408400000002,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "C69Y1-8": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4107.892413,
+          "final_cost_ms": -308.121126,
+          "net_cost_ms": 3799.7712869999996,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5868.573740000001,
+          "final_cost_ms": -23.682884,
+          "net_cost_ms": 5844.890856,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 961.348847,
+          "final_cost_ms": -23.453172999999992,
+          "net_cost_ms": 937.8956740000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "D0Q6H-9": {
+      "stratum": "qualified_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2025.7968219999993,
+          "final_cost_ms": -214.35177500000003,
+          "net_cost_ms": 1811.4450469999992,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 11191.838931000002,
+          "final_cost_ms": -693.237379,
+          "net_cost_ms": 10498.601552000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 825.7667409999997,
+          "final_cost_ms": -26.032364,
+          "net_cost_ms": 799.7343769999997,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "DKV1Z-9": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1429.2137170000005,
+          "final_cost_ms": 265.232659,
+          "net_cost_ms": 1694.4463759999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7159.982846000002,
+          "final_cost_ms": -1690.3986380000001,
+          "net_cost_ms": 5469.584208000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 366.9759549999999,
+          "final_cost_ms": -13.958089000000001,
+          "net_cost_ms": 353.0178659999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "DML20-1": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 692.2873609999999,
+          "final_cost_ms": 131.71759600000007,
+          "net_cost_ms": 824.0049570000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1378.470007,
+          "final_cost_ms": -285.6356119999999,
+          "net_cost_ms": 1092.8343949999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 797.528025,
+          "final_cost_ms": -129.521685,
+          "net_cost_ms": 668.00634,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "DPCGS-9": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2373.310133,
+          "final_cost_ms": 480.82955400000003,
+          "net_cost_ms": 2854.139687,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7716.375470999999,
+          "final_cost_ms": -914.7630179999999,
+          "net_cost_ms": 6801.612452999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5262.596357,
+          "final_cost_ms": -140.967354,
+          "net_cost_ms": 5121.629003,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "EW3VV-5": {
+      "stratum": "qualified_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 839.85683,
+          "final_cost_ms": -113.92344400000002,
+          "net_cost_ms": 725.9333859999997,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5607.681573999999,
+          "final_cost_ms": -1311.160351,
+          "net_cost_ms": 4296.521222999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5007.75289,
+          "final_cost_ms": -7.602811000000031,
+          "net_cost_ms": 5000.150078999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "FP5MM-5": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": -1070.750371,
+          "final_cost_ms": -284.46988799999997,
+          "net_cost_ms": -1355.2202590000002,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4449.146538,
+          "final_cost_ms": -311.59203399999996,
+          "net_cost_ms": 4137.554504,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1380.9769019999999,
+          "final_cost_ms": -4.6959030000000155,
+          "net_cost_ms": 1376.280999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "G3A0B-9": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 1,
+          "history_cost_ms": 2112.703219,
+          "final_cost_ms": -629.58663,
+          "net_cost_ms": 1483.1165890000002,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 9462.918231,
+          "final_cost_ms": -600.717146,
+          "net_cost_ms": 8862.201085,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7077.544830999999,
+          "final_cost_ms": 31.421021999999994,
+          "net_cost_ms": 7108.965853,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "JOHZ0-6": {
+      "stratum": "qualified_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1315.995750000001,
+          "final_cost_ms": 374.94620100000003,
+          "net_cost_ms": 1690.9419510000007,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 5193.837368,
+          "final_cost_ms": -950.3866919999999,
+          "net_cost_ms": 4243.450676000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 2509.116468,
+          "final_cost_ms": -99.46130499999998,
+          "net_cost_ms": 2409.6551630000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "LGPWK-4": {
+      "stratum": "qualified_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2432.8890010000005,
+          "final_cost_ms": -128.068912,
+          "net_cost_ms": 2304.8200890000003,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 5170.591135999999,
+          "final_cost_ms": -985.593723,
+          "net_cost_ms": 4184.997412999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 2490.998158,
+          "final_cost_ms": -131.431467,
+          "net_cost_ms": 2359.5666909999995,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "LK3BW-6": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 408.0571299999997,
+          "final_cost_ms": -17.359609999999975,
+          "net_cost_ms": 390.6975199999997,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7328.441414999999,
+          "final_cost_ms": 621.990996,
+          "net_cost_ms": 7950.432411,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1870.1574020000003,
+          "final_cost_ms": -15.219272999999987,
+          "net_cost_ms": 1854.9381290000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "MZ3I3-6": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 419.2883849999994,
+          "final_cost_ms": -3.469816000000037,
+          "net_cost_ms": 415.8185689999991,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 3310.785876,
+          "final_cost_ms": 192.268728,
+          "net_cost_ms": 3503.054604,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2161.85029,
+          "final_cost_ms": -85.53992500000001,
+          "net_cost_ms": 2076.310365,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "NI15V-8": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 3235.575308999999,
+          "final_cost_ms": 41.08135200000004,
+          "net_cost_ms": 3276.656660999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7741.6111169999995,
+          "final_cost_ms": -226.785389,
+          "net_cost_ms": 7514.825728,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5875.310650999999,
+          "final_cost_ms": 70.871871,
+          "net_cost_ms": 5946.182521999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "NJZR7-8": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 1,
+          "history_cost_ms": 3981.4217390000003,
+          "final_cost_ms": -350.66841,
+          "net_cost_ms": 3630.753329,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5051.722224000001,
+          "final_cost_ms": -257.2844840000001,
+          "net_cost_ms": 4794.43774,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4044.786136,
+          "final_cost_ms": -89.020437,
+          "net_cost_ms": 3955.7656990000005,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "OOE32-8": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": -1,
+          "agreement_beyond_replay": 1,
+          "history_cost_ms": 1519.0432550000005,
+          "final_cost_ms": -5.460532000000001,
+          "net_cost_ms": 1513.582723,
+          "corroborated_agrees": 1,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 8839.2067,
+          "final_cost_ms": 45.45697800000002,
+          "net_cost_ms": 8884.663678,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 7187.802756,
+          "final_cost_ms": -7.588071999999997,
+          "net_cost_ms": 7180.214684,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "OTIA2-8": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1740.1136169999986,
+          "final_cost_ms": 164.72951,
+          "net_cost_ms": 1904.8431269999983,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": -1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 10537.482446,
+          "final_cost_ms": 687.9582809999999,
+          "net_cost_ms": 11225.440727000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 3790.0488260000006,
+          "final_cost_ms": 340.121012,
+          "net_cost_ms": 4130.169838000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "PGKB4-1": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 378.60533499999997,
+          "final_cost_ms": 121.99031600000012,
+          "net_cost_ms": 500.5956510000003,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 59.21536900000001,
+          "final_cost_ms": -22.127904000000058,
+          "net_cost_ms": 37.087465000000066,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": -8.702431999999988,
+          "final_cost_ms": -4.830078999999984,
+          "net_cost_ms": -13.532511,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "PVAJ8-5": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": -1,
+          "agreement": 0,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": -454.6732740000002,
+          "final_cost_ms": 1523.813195,
+          "net_cost_ms": 1069.139921,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5230.77607,
+          "final_cost_ms": -414.522785,
+          "net_cost_ms": 4816.253285,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1897.2946670000001,
+          "final_cost_ms": -80.322034,
+          "net_cost_ms": 1816.9726330000003,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "Q2GBA-9": {
+      "stratum": "implicit_next",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": -185.18188699999973,
+          "final_cost_ms": -25.91401000000002,
+          "net_cost_ms": -211.09589700000015,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 1,
+          "replay_agreement": 1,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 11639.366267000001,
+          "final_cost_ms": 457.0743269999999,
+          "net_cost_ms": 12096.440594000002,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": -5.775157000000036,
+          "final_cost_ms": 3.7366580000000056,
+          "net_cost_ms": -2.0384990000000016,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "QLWQ4-4": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 29.789059999999836,
+          "final_cost_ms": 23.962987,
+          "net_cost_ms": 53.75204699999972,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4269.7293979999995,
+          "final_cost_ms": -970.310641,
+          "net_cost_ms": 3299.418756999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2371.3412249999997,
+          "final_cost_ms": -69.659427,
+          "net_cost_ms": 2301.6817979999996,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "R5IQ5-4": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 360.67775000000006,
+          "final_cost_ms": -357.27971799999995,
+          "net_cost_ms": 3.3980320000000575,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 3879.9779639999997,
+          "final_cost_ms": -401.545783,
+          "net_cost_ms": 3478.432181,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 2114.926707,
+          "final_cost_ms": 68.33633600000002,
+          "net_cost_ms": 2183.2630430000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "RFMRB-8": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1676.7173159999993,
+          "final_cost_ms": -102.58555899999999,
+          "net_cost_ms": 1574.1317569999992,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4156.469457999999,
+          "final_cost_ms": -696.708114,
+          "net_cost_ms": 3459.7613439999986,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 4030.9718059999996,
+          "final_cost_ms": -137.15320200000002,
+          "net_cost_ms": 3893.818603999999,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "T5E2T-2": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 927.8682299999998,
+          "final_cost_ms": 90.56319600000006,
+          "net_cost_ms": 1018.4314260000001,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2074.120068,
+          "final_cost_ms": 755.7113760000001,
+          "net_cost_ms": 2829.8314440000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1254.8423300000002,
+          "final_cost_ms": -23.03193699999997,
+          "net_cost_ms": 1231.8103930000002,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    },
+    "UCOGP-7": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 1,
+          "history_cost_ms": 3323.352703000001,
+          "final_cost_ms": -371.417101,
+          "net_cost_ms": 2951.9356020000014,
+          "corroborated_agrees": 1,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 6296.136542000001,
+          "final_cost_ms": -889.482312,
+          "net_cost_ms": 5406.654230000002,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 4218.224535,
+          "final_cost_ms": -124.96206699999999,
+          "net_cost_ms": 4093.2624680000004,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "UZIQS-8": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 1507.8089680000012,
+          "final_cost_ms": -22.815046999999993,
+          "net_cost_ms": 1484.9939210000011,
+          "corroborated_agrees": 0,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 5203.098354999999,
+          "final_cost_ms": -664.9304989999999,
+          "net_cost_ms": 4538.167856,
+          "corroborated_agrees": 1,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 7355.635122,
+          "final_cost_ms": 0.10620700000001193,
+          "net_cost_ms": 7355.741329,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        }
+      }
+    },
+    "XJFMW-4": {
+      "stratum": "other_sound",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2192.1522409999993,
+          "final_cost_ms": -183.71907700000003,
+          "net_cost_ms": 2008.4331639999991,
+          "corroborated_agrees": 1,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 3116.9307519999998,
+          "final_cost_ms": 7.261873000000037,
+          "net_cost_ms": 3124.192625,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        },
+        "dasheng": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 2072.8282099999997,
+          "final_cost_ms": -153.30406399999998,
+          "net_cost_ms": 1919.524146,
+          "corroborated_agrees": 1,
+          "supported_agrees": 1,
+          "detail_skip": 1
+        }
+      }
+    },
+    "Y2LH1-5": {
+      "stratum": "probability",
+      "models": {
+        "qwen": {
+          "added_skip": 1,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 575.8915569999999,
+          "final_cost_ms": -576.608021,
+          "net_cost_ms": -0.7164640000000873,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "voxtral": {
+          "added_skip": 1,
+          "agreement": -1,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": -1,
+          "history_cost_ms": 2761.9228949999997,
+          "final_cost_ms": -394.85590199999996,
+          "net_cost_ms": 2367.066993,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 1
+        },
+        "dasheng": {
+          "added_skip": 0,
+          "agreement": 0,
+          "replay_agreement": 0,
+          "agreement_beyond_replay": 0,
+          "history_cost_ms": 68.05197800000002,
+          "final_cost_ms": -18.000399999999985,
+          "net_cost_ms": 50.05157800000006,
+          "corroborated_agrees": 0,
+          "supported_agrees": 0,
+          "detail_skip": 0
+        }
+      }
+    }
+  },
+  "note": "Exploratory paired comparison after inspecting the first two model aggregates. Costs are measured on the shared workstation. Bounds resample recordings within original strata. Cross-reader agreement is not independent replication across recordings."
+}

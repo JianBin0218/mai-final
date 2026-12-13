@@ -1,0 +1,1839 @@
+{
+  "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+  "media": "90c86d89f99022b99639eb27e246bd5f7b8d20240b988f15de10060f285f81aa",
+  "cases": {
+    "X7R9N-9": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "X7R9N-9",
+      "model": "qwen",
+      "wav_sha": "b718f707998eab5d9e1413f4a6986bac81438a4aaaee2d8ab470a3fa0ec09423",
+      "chunks": 2,
+      "header": {
+        "17": -19.875,
+        "23": -9.0,
+        "41": -12.125
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "maybe a cough",
+          "reply": "No",
+          "encoded": true,
+          "ms": 535.892433
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "maybe a cough",
+          "reply": "No",
+          "encoded": true,
+          "ms": 593.458775
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "maybe a cough",
+          "reply": "No",
+          "encoded": true,
+          "ms": 492.720204
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "maybe a cough",
+          "reply": "No",
+          "encoded": true,
+          "ms": 517.007277
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "maybe a cough",
+          "reply": "No",
+          "encoded": true,
+          "ms": 478.606088
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "maybe a cough",
+          "reply": "No",
+          "encoded": true,
+          "ms": 520.904353
+        }
+      ]
+    },
+    "J3SQC-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "J3SQC-8",
+      "model": "qwen",
+      "wav_sha": "13f9589ecf9fbb120952b07654344f09809696fc60864ff5e2333de96fdd9a75",
+      "chunks": 2,
+      "header": {
+        "17": -8.5,
+        "23": -8.25,
+        "41": -8.3125
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other noise in the video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 506.122299
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other noise in the video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 498.388793
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other noise in the video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 506.848923
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other noise in the video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 528.630934
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other noise in the video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 494.776191
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other noise in the video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 603.732399
+        }
+      ]
+    },
+    "LR0L8-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "LR0L8-8",
+      "model": "qwen",
+      "wav_sha": "ffef2f0ea3d2e4c842663f86607acd926870f9ea4c5de350d83e42059dba402c",
+      "chunks": 2,
+      "header": {
+        "17": -19.5,
+        "23": -11.875,
+        "41": -10.8125
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does anyone speak to her",
+          "reply": "No",
+          "encoded": true,
+          "ms": 492.788982
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does anyone speak to her",
+          "reply": "No",
+          "encoded": true,
+          "ms": 552.834581
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does anyone speak to her",
+          "reply": "No",
+          "encoded": true,
+          "ms": 568.454546
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does anyone speak to her",
+          "reply": "No",
+          "encoded": true,
+          "ms": 557.171262
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does anyone speak to her",
+          "reply": "No",
+          "encoded": true,
+          "ms": 639.373523
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does anyone speak to her",
+          "reply": "No",
+          "encoded": true,
+          "ms": 580.203579
+        }
+      ]
+    },
+    "C1F1D-6": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "C1F1D-6",
+      "model": "qwen",
+      "wav_sha": "a465c86aa5a72d38d5abc756ea2d03e3213414dab74176e4cc7fa36242461302",
+      "chunks": 2,
+      "header": {
+        "17": -11.4375,
+        "23": -3.59375,
+        "41": -8.0625
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds during the video",
+          "reply": "No, there are no other sounds besides the woman reading, sneezing, and saying a few words on the phone.",
+          "encoded": true,
+          "ms": 1616.95033
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds during the video",
+          "reply": "No, there are no other sounds besides the woman reading, sneezing, and saying a few words on the phone.",
+          "encoded": true,
+          "ms": 1672.714507
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds during the video",
+          "reply": "No, there are no other sounds besides the woman reading, sneezing, and saying a few words on the phone.",
+          "encoded": true,
+          "ms": 1654.776688
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds during the video",
+          "reply": "No, there are no other sounds besides the woman reading, sneezing, and saying a few words on the phone.",
+          "encoded": true,
+          "ms": 1192.218017
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds during the video",
+          "reply": "No, there are no other sounds besides the woman reading, sneezing, and saying a few words on the phone.",
+          "encoded": true,
+          "ms": 1718.474147
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds during the video",
+          "reply": "No, there are no other sounds besides the woman reading, sneezing, and saying a few words on the phone.",
+          "encoded": true,
+          "ms": 1734.995084
+        }
+      ]
+    },
+    "CW645-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "CW645-8",
+      "model": "qwen",
+      "wav_sha": "349084fa612b4b1ae25c7a524098fcffe350febf00f6286b28b4c03a28fc5490",
+      "chunks": 1,
+      "header": {
+        "17": -9.0625,
+        "23": -5.59375,
+        "41": -11.375
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she sneeze only once",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 341.97264
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she sneeze only once",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 315.703546
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she sneeze only once",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 323.250108
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she sneeze only once",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 432.292938
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she sneeze only once",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 321.919387
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she sneeze only once",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 315.765204
+        }
+      ]
+    },
+    "Y2NAO-7": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "Y2NAO-7",
+      "model": "qwen",
+      "wav_sha": "04338661910557ea2850be4ee3e0f64bcc6eaf8053642f435cc92b31dd24ca2e",
+      "chunks": 1,
+      "header": {
+        "17": -9.75,
+        "23": -5.15625,
+        "41": -4.5
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, the available evidence does not answer the question.",
+          "encoded": true,
+          "ms": 862.165951
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, the available evidence does not answer the question.",
+          "encoded": true,
+          "ms": 857.690226
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, the available evidence does not answer the question.",
+          "encoded": true,
+          "ms": 838.497149
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, the available evidence does not answer the question.",
+          "encoded": true,
+          "ms": 824.975778
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, the available evidence does not answer the question.",
+          "encoded": true,
+          "ms": 841.823823
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, the available evidence does not answer the question.",
+          "encoded": true,
+          "ms": 950.742285
+        }
+      ]
+    },
+    "8XICU-9": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "8XICU-9",
+      "model": "qwen",
+      "wav_sha": "657fdda34f96061211cceb07f814d48e313c9cd855f65c273cd5f4ee2ab9a39d",
+      "chunks": 2,
+      "header": {
+        "17": -12.9375,
+        "23": -10.0625,
+        "41": -12.5625
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is absolutely no sound at all during the video",
+          "reply": "No, the conversation does not provide information about the soundtrack.",
+          "encoded": true,
+          "ms": 1013.862845
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 2,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is absolutely no sound at all during the video",
+          "reply": "No, the conversation does not provide information about the soundtrack.",
+          "encoded": true,
+          "ms": 1111.641712
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is absolutely no sound at all during the video",
+          "reply": "No, the conversation does not provide information about the soundtrack.",
+          "encoded": true,
+          "ms": 1027.123251
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is absolutely no sound at all during the video",
+          "reply": "No, the conversation does not provide information about the soundtrack.",
+          "encoded": true,
+          "ms": 1045.51047
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is absolutely no sound at all during the video",
+          "reply": "No, the conversation does not provide information about the soundtrack.",
+          "encoded": true,
+          "ms": 1031.738095
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is absolutely no sound at all during the video",
+          "reply": "No, the conversation does not provide information about the soundtrack.",
+          "encoded": true,
+          "ms": 959.243217
+        }
+      ]
+    },
+    "CUD1T-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "CUD1T-8",
+      "model": "qwen",
+      "wav_sha": "ee28afeb2d48de965b5bcf31f1fa9af36b203959e9fabb7f2d6ffffad5ef264b",
+      "chunks": 2,
+      "header": {
+        "17": -3.09375,
+        "23": -3.71875,
+        "41": -5.875
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 3,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how would you describe his laugh",
+          "reply": "No, the available evidence cannot answer this question.",
+          "encoded": true,
+          "ms": 901.601656
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "reuse",
+          "ref": 8,
+          "fact": 8,
+          "facts": [
+            8
+          ],
+          "acoustic_query": null,
+          "reply": "quite a bit",
+          "encoded": false,
+          "ms": 232.108231
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 3,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how would you describe his laugh",
+          "reply": "No, the available evidence cannot answer this question.",
+          "encoded": true,
+          "ms": 912.422256
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 3,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how would you describe his laugh",
+          "reply": "No, the available evidence cannot answer this question.",
+          "encoded": true,
+          "ms": 972.660572
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how would you describe his laugh",
+          "reply": "No, the available evidence cannot answer this question.",
+          "encoded": true,
+          "ms": 900.466919
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 3,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how would you describe his laugh",
+          "reply": "No, the available evidence cannot answer this question.",
+          "encoded": true,
+          "ms": 890.161716
+        }
+      ]
+    },
+    "XVBTO-4": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "XVBTO-4",
+      "model": "qwen",
+      "wav_sha": "569503551982a05ad3575128be0016a4bab3d56b6391af69574ce9ce509c147c",
+      "chunks": 1,
+      "header": {
+        "17": -5.34375,
+        "23": -1.328125,
+        "41": -2.078125
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided background description.",
+          "encoded": true,
+          "ms": 1242.516768
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided background description.",
+          "encoded": true,
+          "ms": 1261.951865
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided background description.",
+          "encoded": true,
+          "ms": 1316.797735
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided background description.",
+          "encoded": true,
+          "ms": 1126.274733
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided background description.",
+          "encoded": true,
+          "ms": 1140.233836
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided background description.",
+          "encoded": true,
+          "ms": 1195.472156
+        }
+      ]
+    },
+    "XX7ZJ-7": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "XX7ZJ-7",
+      "model": "qwen",
+      "wav_sha": "f31cbe33b706eeb5f5b4c726b8b82863365e7308cad0c6fc0657c84aac151613",
+      "chunks": 1,
+      "header": {
+        "17": -16.25,
+        "23": -8.75,
+        "41": -8.125
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "you don t any other noise besides the bag",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 434.474559
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "you don t any other noise besides the bag",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 371.695524
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "you don t any other noise besides the bag",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 413.69096
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "you don t any other noise besides the bag",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 400.316558
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "you don t any other noise besides the bag",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 385.934564
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "you don t any other noise besides the bag",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 499.819751
+        }
+      ]
+    },
+    "73J9F-5": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "73J9F-5",
+      "model": "qwen",
+      "wav_sha": "183c95115c995a8cbadefafa8e991ef8fbc6df8d24609a9bddd25094fa8731c0",
+      "chunks": 1,
+      "header": {
+        "17": -14.625,
+        "23": -7.53125,
+        "41": -9.8125
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any type of noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided soundtrack description.",
+          "encoded": true,
+          "ms": 1221.715912
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any type of noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided soundtrack description.",
+          "encoded": true,
+          "ms": 1284.076157
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any type of noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided soundtrack description.",
+          "encoded": true,
+          "ms": 1239.02719
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any type of noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided soundtrack description.",
+          "encoded": true,
+          "ms": 1258.524399
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "reuse",
+          "ref": 5,
+          "fact": 5,
+          "facts": [
+            5
+          ],
+          "acoustic_query": null,
+          "reply": "no",
+          "encoded": false,
+          "ms": 142.95774
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any type of noises or sounds",
+          "reply": "No, there are no background sounds or music mentioned in the conversation or the provided soundtrack description.",
+          "encoded": true,
+          "ms": 1318.134641
+        }
+      ]
+    },
+    "U7RVS-6": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "U7RVS-6",
+      "model": "qwen",
+      "wav_sha": "91775e7a151d3f6d7f580b57e76ea9f32d3875aabd851b067fd563d4152eb052",
+      "chunks": 1,
+      "header": {
+        "17": -17.625,
+        "23": -7.90625,
+        "41": -10.875
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other background noise",
+          "reply": "No, there is no other background noise indicated by the soundtrack or conversation.",
+          "encoded": true,
+          "ms": 1079.050282
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other background noise",
+          "reply": "No, there is no other background noise indicated by the soundtrack or conversation.",
+          "encoded": true,
+          "ms": 1076.766435
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other background noise",
+          "reply": "No, there is no other background noise indicated by the soundtrack or conversation.",
+          "encoded": true,
+          "ms": 1071.439334
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other background noise",
+          "reply": "No, there is no other background noise indicated by the soundtrack or conversation.",
+          "encoded": true,
+          "ms": 1046.230772
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other background noise",
+          "reply": "No, there is no other background noise indicated by the soundtrack or conversation.",
+          "encoded": true,
+          "ms": 1044.743139
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other background noise",
+          "reply": "No, there is no other background noise indicated by the soundtrack or conversation.",
+          "encoded": true,
+          "ms": 1074.712104
+        }
+      ]
+    },
+    "1BXYR-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "1BXYR-8",
+      "model": "qwen",
+      "wav_sha": "7eef2d734b7ba24308dfc71690a6ff946b0ce060ef4685fa7d47e65a2ff77ca0",
+      "chunks": 1,
+      "header": {
+        "17": 2.046875,
+        "23": 0.6484375,
+        "41": -1.515625
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she say anything to him",
+          "reply": "No, she doesn't say anything to him.",
+          "encoded": true,
+          "ms": 757.826559
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she say anything to him",
+          "reply": "No, she doesn't say anything to him.",
+          "encoded": true,
+          "ms": 754.514533
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she say anything to him",
+          "reply": "No, she doesn't say anything to him.",
+          "encoded": true,
+          "ms": 747.562305
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she say anything to him",
+          "reply": "No, she doesn't say anything to him.",
+          "encoded": true,
+          "ms": 709.456468
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 6,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she say anything to him",
+          "reply": "No, she doesn't say anything to him.",
+          "encoded": true,
+          "ms": 832.575814
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does she say anything to him",
+          "reply": "No, she doesn't say anything to him.",
+          "encoded": true,
+          "ms": 736.588587
+        }
+      ]
+    },
+    "9KXJ1-9": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "9KXJ1-9",
+      "model": "qwen",
+      "wav_sha": "8b29fdcbb1a0595bcad2db986d8e804c48e59fd9299ed337f4e8002e94c008bd",
+      "chunks": 2,
+      "header": {
+        "17": -12.8125,
+        "23": -8.6875,
+        "41": -12.875
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is no background talking or anything",
+          "reply": "No",
+          "encoded": true,
+          "ms": 555.301059
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is no background talking or anything",
+          "reply": "No",
+          "encoded": true,
+          "ms": 641.966501
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is no background talking or anything",
+          "reply": "No",
+          "encoded": true,
+          "ms": 510.183882
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is no background talking or anything",
+          "reply": "No",
+          "encoded": true,
+          "ms": 529.409448
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is no background talking or anything",
+          "reply": "No",
+          "encoded": true,
+          "ms": 477.432996
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "and there is no background talking or anything",
+          "reply": "No",
+          "encoded": true,
+          "ms": 511.485174
+        }
+      ]
+    },
+    "0PA3N-9": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "0PA3N-9",
+      "model": "qwen",
+      "wav_sha": "6d78e71475eb9eafac3c7f7f5a09969683b4c0ff646f6a6fe662245646abefa0",
+      "chunks": 2,
+      "header": {
+        "17": -3.8125,
+        "23": 0.06689453125,
+        "41": -6.90625
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 4,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "when do they laugh",
+          "reply": "Yes, they laugh at the coffee.",
+          "encoded": true,
+          "ms": 943.834358
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "when do they laugh",
+          "reply": "Yes, they laugh at the coffee.",
+          "encoded": true,
+          "ms": 916.999697
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "when do they laugh",
+          "reply": "Yes, they laugh at the coffee.",
+          "encoded": true,
+          "ms": 869.402232
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "when do they laugh",
+          "reply": "Yes, they laugh at the coffee.",
+          "encoded": true,
+          "ms": 881.112202
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 8,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "when do they laugh",
+          "reply": "Yes, they laugh at the coffee.",
+          "encoded": true,
+          "ms": 811.822172
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "when do they laugh",
+          "reply": "Yes, they laugh at the coffee.",
+          "encoded": true,
+          "ms": 822.001395
+        }
+      ]
+    },
+    "Z5KH4-7": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "Z5KH4-7",
+      "model": "qwen",
+      "wav_sha": "5dcfa553b8a764c16750bda537f41ba0d70fed3a8609a83067b8375a39ebc667",
+      "chunks": 3,
+      "header": {
+        "17": -9.4375,
+        "23": -5.625,
+        "41": -1.25
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear the voice of anyone else",
+          "reply": "No",
+          "encoded": true,
+          "ms": 760.564436
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear the voice of anyone else",
+          "reply": "No",
+          "encoded": true,
+          "ms": 704.016455
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear the voice of anyone else",
+          "reply": "No",
+          "encoded": true,
+          "ms": 730.276179
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear the voice of anyone else",
+          "reply": "No",
+          "encoded": true,
+          "ms": 771.625764
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear the voice of anyone else",
+          "reply": "No",
+          "encoded": true,
+          "ms": 710.984285
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear the voice of anyone else",
+          "reply": "No",
+          "encoded": true,
+          "ms": 752.054384
+        }
+      ]
+    },
+    "Y6BVF-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "Y6BVF-8",
+      "model": "qwen",
+      "wav_sha": "4155798cd8aa4af72e7870cd3d000dbe796e0a93497497a900a51c89cec45d12",
+      "chunks": 2,
+      "header": {
+        "17": -11.625,
+        "23": -6.53125,
+        "41": -11.9375
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds during the video",
+          "reply": "No, the audio does not provide information about any background noises or sounds.",
+          "encoded": true,
+          "ms": 1262.754159
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds during the video",
+          "reply": "No, the audio does not provide information about any background noises or sounds.",
+          "encoded": true,
+          "ms": 1260.055188
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds during the video",
+          "reply": "No, the audio does not provide information about any background noises or sounds.",
+          "encoded": true,
+          "ms": 1159.150154
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds during the video",
+          "reply": "No, the audio does not provide information about any background noises or sounds.",
+          "encoded": true,
+          "ms": 1201.148155
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds during the video",
+          "reply": "No, the audio does not provide information about any background noises or sounds.",
+          "encoded": true,
+          "ms": 1222.590349
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any noises or sounds during the video",
+          "reply": "No, the audio does not provide information about any background noises or sounds.",
+          "encoded": true,
+          "ms": 1184.470051
+        }
+      ]
+    },
+    "C6B3T-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "C6B3T-8",
+      "model": "qwen",
+      "wav_sha": "eaabeceefebaa0bb5f8c3baf1375028e0565698fc0577991c3e43786ef5c0791",
+      "chunks": 2,
+      "header": {
+        "17": -18.375,
+        "23": -8.375,
+        "41": -7.625
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does the video have music",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 504.130347
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does the video have music",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 480.72812
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does the video have music",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 568.287354
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does the video have music",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 498.540347
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does the video have music",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 527.547225
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "does the video have music",
+          "reply": "Yes",
+          "encoded": true,
+          "ms": 496.217903
+        }
+      ]
+    },
+    "4U20P-9": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "4U20P-9",
+      "model": "qwen",
+      "wav_sha": "b162110251531e688cc919ff4096f806af7c0c81395181408bbef4bd654aa2af",
+      "chunks": 2,
+      "header": {
+        "17": -3.125,
+        "23": 1.5078125,
+        "41": -4.6875
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 9,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do they ever talk to each other",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 546.551083
+        },
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 9,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do they ever talk to each other",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 534.84225
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 9,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do they ever talk to each other",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 531.244796
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds in this video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 540.164306
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "reuse",
+          "ref": 9,
+          "fact": 9,
+          "facts": [
+            9
+          ],
+          "acoustic_query": null,
+          "reply": "No",
+          "encoded": false,
+          "ms": 13.011391
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 9,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "is there any other sounds in this video",
+          "reply": "No.",
+          "encoded": true,
+          "ms": 620.628405
+        }
+      ]
+    },
+    "Y44TV-8": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "Y44TV-8",
+      "model": "qwen",
+      "wav_sha": "421b268ba5f46914214e252bd2655265280f9e3e7cedab6dd43772d5a16d11cd",
+      "chunks": 1,
+      "header": {
+        "17": -4.34375,
+        "23": -0.7890625,
+        "41": -1.7421875
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any other sounds besides her laughing",
+          "reply": "No, only her laughing is heard in the soundtrack and the conversation.",
+          "encoded": true,
+          "ms": 1030.753312
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any other sounds besides her laughing",
+          "reply": "No, only her laughing is heard in the soundtrack and the conversation.",
+          "encoded": true,
+          "ms": 1034.828767
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any other sounds besides her laughing",
+          "reply": "No, only her laughing is heard in the soundtrack and the conversation.",
+          "encoded": true,
+          "ms": 1065.359437
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any other sounds besides her laughing",
+          "reply": "No, only her laughing is heard in the soundtrack and the conversation.",
+          "encoded": true,
+          "ms": 1112.688094
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 7,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any other sounds besides her laughing",
+          "reply": "No, only her laughing is heard in the soundtrack and the conversation.",
+          "encoded": true,
+          "ms": 1023.738637
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "do you hear any other sounds besides her laughing",
+          "reply": "No, only her laughing is heard in the soundtrack and the conversation.",
+          "encoded": true,
+          "ms": 998.62697
+        }
+      ]
+    },
+    "ZBBP9-6": {
+      "seal": "6dbc41ff4d5baede74dd59b4d0d3d189aad3388591b54945691884a29e467a0b",
+      "key": "ZBBP9-6",
+      "model": "qwen",
+      "wav_sha": "dfbbf747b01655bf497e0f791984b046ea9f0164266290a3d71de3c3cb425648",
+      "chunks": 2,
+      "header": {
+        "17": 1.78125,
+        "23": 1.453125,
+        "41": 0.6875
+      },
+      "gpu": "5",
+      "answers": [
+        {
+          "arm": "frozen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how many times does the man in the bathroom sneeze",
+          "reply": "The man sneezes four times throughout the video.",
+          "encoded": true,
+          "ms": 985.967832
+        },
+        {
+          "arm": "listen",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how many times does the man in the bathroom sneeze",
+          "reply": "The man sneezes four times throughout the video.",
+          "encoded": true,
+          "ms": 948.287439
+        },
+        {
+          "arm": "frozen",
+          "seed": 41,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how many times does the man in the bathroom sneeze",
+          "reply": "The man sneezes four times throughout the video.",
+          "encoded": true,
+          "ms": 971.726621
+        },
+        {
+          "arm": "fact",
+          "seed": 17,
+          "action": "read",
+          "ref": 1,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how many times does the man in the bathroom sneeze",
+          "reply": "The man sneezes four times throughout the video.",
+          "encoded": true,
+          "ms": 1055.628288
+        },
+        {
+          "arm": "topic",
+          "seed": 17,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how many times does the man in the bathroom sneeze",
+          "reply": "The man sneezes four times throughout the video.",
+          "encoded": true,
+          "ms": 996.279213
+        },
+        {
+          "arm": "frozen",
+          "seed": 23,
+          "action": "read",
+          "ref": 0,
+          "fact": 0,
+          "facts": [],
+          "acoustic_query": "how many times does the man in the bathroom sneeze",
+          "reply": "The man sneezes four times throughout the video.",
+          "encoded": true,
+          "ms": 994.906468
+        }
+      ]
+    }
+  }
+}

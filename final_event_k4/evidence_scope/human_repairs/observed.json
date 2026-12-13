@@ -1,0 +1,1047 @@
+{
+  "inputs": {
+    "candidates.json": "b1b4f080f4c318614a19d55c8b894804a25efb706cba897aac020bf38cc2f29a",
+    "review.csv": "601c660b233ac3ec6f1ac9ab9af361867d1d91206ac84dfb531d68c60eee25eb"
+  },
+  "counts": [
+    {
+      "heldout": false,
+      "observer": "meaning",
+      "uptake": "none",
+      "scope": "visual",
+      "n": 3
+    },
+    {
+      "heldout": false,
+      "observer": "meaning",
+      "uptake": "partial",
+      "scope": "visual",
+      "n": 1
+    },
+    {
+      "heldout": false,
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "n": 4
+    },
+    {
+      "heldout": false,
+      "observer": "referent",
+      "uptake": "resolved",
+      "scope": "visual",
+      "n": 1
+    },
+    {
+      "heldout": true,
+      "observer": "meaning",
+      "uptake": "none",
+      "scope": "visual",
+      "n": 1
+    },
+    {
+      "heldout": true,
+      "observer": "meaning",
+      "uptake": "partial",
+      "scope": "other",
+      "n": 1
+    },
+    {
+      "heldout": true,
+      "observer": "meaning",
+      "uptake": "partial",
+      "scope": "visual",
+      "n": 1
+    },
+    {
+      "heldout": true,
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "other",
+      "n": 2
+    },
+    {
+      "heldout": true,
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "visual",
+      "n": 4
+    },
+    {
+      "heldout": true,
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "n": 33
+    },
+    {
+      "heldout": true,
+      "observer": "referent",
+      "uptake": "none",
+      "scope": "visual",
+      "n": 2
+    },
+    {
+      "heldout": true,
+      "observer": "referent",
+      "uptake": "resolved",
+      "scope": "visual",
+      "n": 1
+    },
+    {
+      "heldout": true,
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "other",
+      "n": 2
+    },
+    {
+      "heldout": true,
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "n": 11
+    }
+  ],
+  "rows": [
+    {
+      "key": "0IAGO-8",
+      "release_id": "vid1212",
+      "video": "0IAGO",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User corrects dinner to dining room."
+    },
+    {
+      "key": "0X49F-6",
+      "release_id": "vid5426",
+      "video": "0X49F",
+      "turn": 6,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer cannot recognize room."
+    },
+    {
+      "key": "1D2OX-1",
+      "release_id": "vid2869",
+      "video": "1D2OX",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Uncertainty about room."
+    },
+    {
+      "key": "1V30R-1",
+      "release_id": "vid9734",
+      "video": "1V30R",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "New question about clothing."
+    },
+    {
+      "key": "1V30R-2",
+      "release_id": "vid9734",
+      "video": "1V30R",
+      "turn": 2,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Switches to the seated person's clothing."
+    },
+    {
+      "key": "2BFZG-0",
+      "release_id": "vid5623",
+      "video": "2BFZG",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "referent",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "Observer asks which man and user selects the one on the right."
+    },
+    {
+      "key": "2HEUO-7",
+      "release_id": "vid4612",
+      "video": "2HEUO",
+      "turn": 7,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer lacks room evidence."
+    },
+    {
+      "key": "2OY8R-4",
+      "release_id": "vid7052",
+      "video": "2OY8R",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User specifies that room type was wanted."
+    },
+    {
+      "key": "3C36H-7",
+      "release_id": "vid223",
+      "video": "3C36H",
+      "turn": 7,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "User introduces a new question."
+    },
+    {
+      "key": "3GA59-8",
+      "release_id": "vid5293",
+      "video": "3GA59",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User explains camera motion after an unresponsive answer."
+    },
+    {
+      "key": "3HOJR-1",
+      "release_id": "vid2989",
+      "video": "3HOJR",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer cannot distinguish furniture."
+    },
+    {
+      "key": "3J9L5-0",
+      "release_id": "vid8803",
+      "video": "3J9L5",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User specifies people in frame although the observer still does not answer."
+    },
+    {
+      "key": "41T8C-4",
+      "release_id": "vid9166",
+      "video": "41T8C",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User explains operative phrase replacing haircut with clip."
+    },
+    {
+      "key": "65ULK-8",
+      "release_id": "vid9301",
+      "video": "65ULK",
+      "turn": 8,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "none",
+      "scope": "visual",
+      "reason": "Observer asks what direction means and volunteers an answer; the user switches topic."
+    },
+    {
+      "key": "7177T-6",
+      "release_id": "vid8223",
+      "video": "7177T",
+      "turn": 6,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User corrects hanging the jacket to taking it."
+    },
+    {
+      "key": "844D4-7",
+      "release_id": "vid9008",
+      "video": "844D4",
+      "turn": 7,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "other",
+      "reason": "Generic good-to-go question restated as request for remaining information."
+    },
+    {
+      "key": "91T4S-3",
+      "release_id": "vid2945",
+      "video": "91T4S",
+      "turn": 3,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer cannot identify the book."
+    },
+    {
+      "key": "BQAUC-6",
+      "release_id": "vid5929",
+      "video": "BQAUC",
+      "turn": 6,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Unidentified room."
+    },
+    {
+      "key": "CEHLQ-0",
+      "release_id": "vid1226",
+      "video": "CEHLQ",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "partial",
+      "scope": "visual",
+      "reason": "User indicates an object count but leaves the object unspecified and observer asks again."
+    },
+    {
+      "key": "CPZZ1-2",
+      "release_id": "vid6741",
+      "video": "CPZZ1",
+      "turn": 2,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Unknown sound source without a request to clarify the user."
+    },
+    {
+      "key": "CXNYW-5",
+      "release_id": "vid8375",
+      "video": "CXNYW",
+      "turn": 5,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User reformulates as whether he puts his hand over an eye."
+    },
+    {
+      "key": "D7MHV-5",
+      "release_id": "vid463",
+      "video": "D7MHV",
+      "turn": 5,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User specifies pans and pots to explain an unclear kitchen question."
+    },
+    {
+      "key": "D95PM-7",
+      "release_id": "vid6540",
+      "video": "D95PM",
+      "turn": 7,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User corrects temporal scope from entire clip to its start."
+    },
+    {
+      "key": "D9DSH-8",
+      "release_id": "vid6157",
+      "video": "D9DSH",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Confused describes the person being watched."
+    },
+    {
+      "key": "DCFKL-0",
+      "release_id": "vid2940",
+      "video": "DCFKL",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "New question selects a person after counting people."
+    },
+    {
+      "key": "E27NK-3",
+      "release_id": "vid2094",
+      "video": "E27NK",
+      "turn": 3,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Uncertainty about observable content."
+    },
+    {
+      "key": "E9EKR-1",
+      "release_id": "vid2644",
+      "video": "E9EKR",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Respondent says scene ended and suggests new topics for subsequent questions."
+    },
+    {
+      "key": "EBTD6-3",
+      "release_id": "vid3770",
+      "video": "EBTD6",
+      "turn": 3,
+      "heldout": true,
+      "signals": [
+        "observer",
+        "user"
+      ],
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "other",
+      "reason": "Question includes a meta request about limiting answers; user explains it."
+    },
+    {
+      "key": "EUJK0-1",
+      "release_id": "vid2592",
+      "video": "EUJK0",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User supplies previously absent timing relative to picking up paper."
+    },
+    {
+      "key": "FBNUZ-3",
+      "release_id": "vid6748",
+      "video": "FBNUZ",
+      "turn": 3,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "none",
+      "scope": "visual",
+      "reason": "User moves to a different question about a boy."
+    },
+    {
+      "key": "FBNUZ-7",
+      "release_id": "vid6748",
+      "video": "FBNUZ",
+      "turn": 7,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "none",
+      "scope": "visual",
+      "reason": "User switches from his back side to age."
+    },
+    {
+      "key": "FTYFA-2",
+      "release_id": "vid8835",
+      "video": "FTYFA",
+      "turn": 2,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer uncertain about room."
+    },
+    {
+      "key": "G5ZOK-6",
+      "release_id": "vid445",
+      "video": "G5ZOK",
+      "turn": 6,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "partial",
+      "scope": "visual",
+      "reason": "User appears to reformulate a garbled room question; observer still qualifies interpretation."
+    },
+    {
+      "key": "GAO6V-7",
+      "release_id": "vid5302",
+      "video": "GAO6V",
+      "turn": 7,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User replaces cemetery with leaning over the counter."
+    },
+    {
+      "key": "GSCNG-8",
+      "release_id": "vid7465",
+      "video": "GSCNG",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "referent",
+      "uptake": "none",
+      "scope": "visual",
+      "reason": "Observer asks who and user abandons the age question."
+    },
+    {
+      "key": "H69BE-1",
+      "release_id": "vid4910",
+      "video": "H69BE",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Checks a newly stated fact about the camera operator."
+    },
+    {
+      "key": "H8QM1-5",
+      "release_id": "vid753",
+      "video": "H8QM1",
+      "turn": 5,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Unknown room."
+    },
+    {
+      "key": "HNPX7-0",
+      "release_id": "vid9773",
+      "video": "HNPX7",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Contents of bag unobservable."
+    },
+    {
+      "key": "HOI6L-4",
+      "release_id": "vid986",
+      "video": "HOI6L",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Cannot understand language spoken in the recording."
+    },
+    {
+      "key": "I6IPP-5",
+      "release_id": "vid3940",
+      "video": "I6IPP",
+      "turn": 5,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Unknown room."
+    },
+    {
+      "key": "IJ3QB-8",
+      "release_id": "vid5379",
+      "video": "IJ3QB",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User specifies the brightness of the eating space."
+    },
+    {
+      "key": "IPH08-4",
+      "release_id": "vid401",
+      "video": "IPH08",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "referent",
+      "uptake": "none",
+      "scope": "visual",
+      "reason": "Observer queries which towels and user changes subject."
+    },
+    {
+      "key": "KF2MN-1",
+      "release_id": "vid1487",
+      "video": "KF2MN",
+      "turn": 1,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "referent",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "Observer identifies two boys and user clarifies left boy."
+    },
+    {
+      "key": "PK2F0-3",
+      "release_id": "vid155",
+      "video": "PK2F0",
+      "turn": 3,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer offers an interpretation without asking for clarification."
+    },
+    {
+      "key": "PSPMA-7",
+      "release_id": "vid34",
+      "video": "PSPMA",
+      "turn": 7,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "New question contrasting rooms."
+    },
+    {
+      "key": "Q071E-3",
+      "release_id": "vid5652",
+      "video": "Q071E",
+      "turn": 3,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User corrects cabinet to camera."
+    },
+    {
+      "key": "SRQPI-3",
+      "release_id": "vid1222",
+      "video": "SRQPI",
+      "turn": 3,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "New question about a second boy."
+    },
+    {
+      "key": "T7449-2",
+      "release_id": "vid6770",
+      "video": "T7449",
+      "turn": 2,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Uncertain room identity."
+    },
+    {
+      "key": "T96JC-6",
+      "release_id": "vid8165",
+      "video": "T96JC",
+      "turn": 6,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Uncertain destination."
+    },
+    {
+      "key": "TOE9V-8",
+      "release_id": "vid2637",
+      "video": "TOE9V",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User corrects bed to floor."
+    },
+    {
+      "key": "U03TA-6",
+      "release_id": "vid5534",
+      "video": "U03TA",
+      "turn": 6,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer answers about audible voices and unfamiliar language."
+    },
+    {
+      "key": "U1OYB-1",
+      "release_id": "vid3706",
+      "video": "U1OYB",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Uncertain room identity."
+    },
+    {
+      "key": "U588C-8",
+      "release_id": "vid9230",
+      "video": "U588C",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "other",
+      "reason": "User specifies that duration and plot were intended."
+    },
+    {
+      "key": "USNFB-4",
+      "release_id": "vid1557",
+      "video": "USNFB",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "visual",
+      "reason": "User corrects cabinet to door and asks about another person."
+    },
+    {
+      "key": "UX0YW-7",
+      "release_id": "vid8359",
+      "video": "UX0YW",
+      "turn": 7,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "New question about departure."
+    },
+    {
+      "key": "V4HY4-5",
+      "release_id": "vid2170",
+      "video": "V4HY4",
+      "turn": 5,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Confusion describes woman's appearance."
+    },
+    {
+      "key": "VE5DN-4",
+      "release_id": "vid5170",
+      "video": "VE5DN",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Inability to interpret language of the clip."
+    },
+    {
+      "key": "WCKTP-6",
+      "release_id": "vid3037",
+      "video": "WCKTP",
+      "turn": 6,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Unsure which activity is visible."
+    },
+    {
+      "key": "WZDXS-2",
+      "release_id": "vid8053",
+      "video": "WZDXS",
+      "turn": 2,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer cannot identify program."
+    },
+    {
+      "key": "WZDXS-3",
+      "release_id": "vid8053",
+      "video": "WZDXS",
+      "turn": 3,
+      "heldout": false,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer cannot identify food."
+    },
+    {
+      "key": "X1R6D-1",
+      "release_id": "vid241",
+      "video": "X1R6D",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer does not know cause of laughter."
+    },
+    {
+      "key": "XJS1X-4",
+      "release_id": "vid2911",
+      "video": "XJS1X",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "none",
+      "scope": "visual",
+      "reason": "Unknown question abandoned for clothing question."
+    },
+    {
+      "key": "YD26T-4",
+      "release_id": "vid1870",
+      "video": "YD26T",
+      "turn": 4,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer volunteers a reading and gives an answer."
+    },
+    {
+      "key": "YXN50-8",
+      "release_id": "vid5320",
+      "video": "YXN50",
+      "turn": 8,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "Observer cannot identify the room."
+    },
+    {
+      "key": "ZCPG6-1",
+      "release_id": "vid7395",
+      "video": "ZCPG6",
+      "turn": 1,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "other",
+      "uptake": "none",
+      "scope": "na",
+      "reason": "User asks next question about dog."
+    },
+    {
+      "key": "ZCULX-0",
+      "release_id": "vid2285",
+      "video": "ZCULX",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "observer"
+      ],
+      "observer": "meaning",
+      "uptake": "partial",
+      "scope": "other",
+      "reason": "Follow-up still broad but elicits first scene description."
+    },
+    {
+      "key": "ZOK5T-0",
+      "release_id": "vid5034",
+      "video": "ZOK5T",
+      "turn": 0,
+      "heldout": true,
+      "signals": [
+        "user"
+      ],
+      "observer": "user_only",
+      "uptake": "resolved",
+      "scope": "other",
+      "reason": "User restates walking and asks about intentions."
+    }
+  ]
+}

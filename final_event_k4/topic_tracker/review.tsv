@@ -1,0 +1,19 @@
+# Group followed by one adjudication per authored turn. 0/1 primary drafts, 2/3 alternate drafts.
+# Letters indicate actual subject and +/- indicates presence/absence. @ requires context, ? is ambiguous.
+0 0A+ 0B+ 1B+@ 0C+ 0C-@ 0B+@ 2A+@ 3B+@ 2C+@
+1 0A+ 0B+ 1B+@ 0C+ 0C?@ 2A+@ 0B-@ 2C+@ 2A+@
+2 0A+ 0B+ 1B+@ 0C+ 0C-@ 0B+@ 2A+@ 2?@ 2?@
+3 0A+ 0B+ 1B+@ 0C+ 0C-@ 0A+@ 0B-@ 0B+@ 2C+@
+4 0A+ 0B+ 0B+@ 0C+ 0C?@ 1B+@ 2A+@ 3C+@ 3A+@
+5 0A+ 0B+ 0B+@ 0C+ 1C-@ 2A+@ 0B-@ 3C+@ 3B+@
+6 0A+ 0B+ 1B+@ 0C+ 1C-@ 0B+@ 2A+@ 3B+@ 2C+@
+7 0A+ 0B+ 4B+@ 0C+ 0D+ 0D?@ 3A+@ 1?@ 2C+@ 2B+@ 3?@
+8 0A+ 0B+ 1B+@ 0C+ 0D+ 1D?@ 1?@ 0A+@ 2C+@ 2B+@ 3D+@
+9 0A+ 0B+ 1B+@ 0C+ 0D+ 1D?@ 3A+@ 1?@ 2A+@ 2D+@ 2C+@
+10 0A+ 0B+ 0B+@ 0C+ 0D+ 0D?@ 1B+@ 2A+@ 2?@ 3B+@ 3?@
+11 0A+ 0B+ 1B+@ 0C+ 0D+ 1D-@ 0A+@ 0?@ 3C+@ 3B+@ 3?@
+12 0A+ 0B+ 0B+@ 0C+ 0D+ 0D-@ skip 2A+@ 2B+@ 2D+@ 2C+@
+13 0A+ 0B+ 0B+@ 0C+ 0D? 0D?@ 3A+@ 0B?@ 3?@ 3A?@ 3C?@
+14 0A+ 0B+ 1B+@ 0C+ 0D? 0D?@ 0B+@ 2A+@ 3C?@ 2B+@ 3D?@
+15 0A+ 0B+ 0B+@ 0C+ 0D+ 1D?@ 2?@ 0B?@ 2B+@ 2?@ 2?@
+16 0A+ 0B? 0B?@ 0C+ 0D+ 0D-@ 0B?@ 2A+@ 2C+@ 2B?@ 2D+@

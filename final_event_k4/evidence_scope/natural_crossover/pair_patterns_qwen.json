@@ -1,0 +1,2156 @@
+{
+  "inputs": {
+    "meaning_qwen.json": "d3dbb6ea016fc36804a8b4596cf0b3a3c5980e515b9172594797ee7ab774a3b6",
+    "acoustic_check.json": "d6d68bc3b10801f6caf236c05bc38c08502b363cab4a6321ccf5fe24244250b8",
+    "pair_patterns.py": "973dd74935c4a0939fbe583592e2a8732f58085b45f61269045ec59c61065def"
+  },
+  "summary": {
+    "listen": {
+      "n_pairs": 20,
+      "patterns": {
+        "constant": 16.0,
+        "both": 3.0,
+        "unclear": 1.0
+      },
+      "matched_both": 1.0,
+      "swapped_both": 1.0,
+      "correct_on_all_four": 0.0,
+      "follows_prefix_on_all_four": 0.0,
+      "both_correct_given_prefix_minus_empty_listen": {
+        "n": 20,
+        "mean": 0.05,
+        "ci": [
+          0.0,
+          0.125
+        ]
+      },
+      "leave_one_wording_out": [
+        0.02631578947368421,
+        0.06666666666666667
+      ]
+    },
+    "fact": {
+      "n_pairs": 20,
+      "patterns": {
+        "constant": 15.0,
+        "both": 3.0,
+        "unclear": 2.0
+      },
+      "matched_both": 1.0,
+      "swapped_both": 1.0,
+      "correct_on_all_four": 0.0,
+      "follows_prefix_on_all_four": 0.0,
+      "both_correct_given_prefix_minus_empty_listen": {
+        "n": 20,
+        "mean": 0.05,
+        "ci": [
+          0.0,
+          0.125
+        ]
+      },
+      "leave_one_wording_out": [
+        0.02631578947368421,
+        0.06666666666666667
+      ]
+    },
+    "topic": {
+      "n_pairs": 20,
+      "patterns": {
+        "constant": 15.0,
+        "both": 3.0,
+        "unclear": 1.0,
+        "prefix_only": 1.0
+      },
+      "matched_both": 2.0,
+      "swapped_both": 1.0,
+      "correct_on_all_four": 0.0,
+      "follows_prefix_on_all_four": 1.0,
+      "both_correct_given_prefix_minus_empty_listen": {
+        "n": 20,
+        "mean": 0.05,
+        "ci": [
+          0.0,
+          0.125
+        ]
+      },
+      "leave_one_wording_out": [
+        0.02631578947368421,
+        0.06666666666666667
+      ]
+    },
+    "frozen": {
+      "n_pairs": 20,
+      "patterns": {
+        "constant": 16.0,
+        "both": 3.0,
+        "unclear": 1.0
+      },
+      "matched_both": 1.0,
+      "swapped_both": 1.0,
+      "correct_on_all_four": 0.0,
+      "follows_prefix_on_all_four": 0.0,
+      "both_correct_given_prefix_minus_empty_listen": {
+        "n": 20,
+        "mean": 0.05,
+        "ci": [
+          0.0,
+          0.125
+        ]
+      },
+      "leave_one_wording_out": [
+        0.02631578947368421,
+        0.06666666666666667
+      ]
+    }
+  },
+  "pairs": {
+    "listen": [
+      {
+        "pair": "sound-01",
+        "wording": "is there audio in the clip",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-04",
+        "wording": "can you hear anything in the video",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "sound-05",
+        "wording": "do you hear any sounds at all",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-09",
+        "wording": "is there sound in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-11",
+        "wording": "can you hear any noises",
+        "seed": 17,
+        "pattern": "unclear",
+        "cells": [
+          null,
+          0,
+          null,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-12",
+        "wording": "is there sound in this video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-01",
+        "wording": "can you hear any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-02",
+        "wording": "is there any music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-03",
+        "wording": "is there music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-04",
+        "wording": "is there any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": true,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "speech-01",
+        "wording": "is anybody talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-02",
+        "wording": "can you hear anyone speaking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-03",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-04",
+        "wording": "can you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-05",
+        "wording": "is anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-06",
+        "wording": "do you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-07",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-08",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-09",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-10",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      }
+    ],
+    "fact": [
+      {
+        "pair": "sound-01",
+        "wording": "is there audio in the clip",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-04",
+        "wording": "can you hear anything in the video",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "sound-05",
+        "wording": "do you hear any sounds at all",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-09",
+        "wording": "is there sound in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-11",
+        "wording": "can you hear any noises",
+        "seed": 17,
+        "pattern": "unclear",
+        "cells": [
+          null,
+          0,
+          null,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-12",
+        "wording": "is there sound in this video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-01",
+        "wording": "can you hear any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-02",
+        "wording": "is there any music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-03",
+        "wording": "is there music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-04",
+        "wording": "is there any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": true,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "speech-01",
+        "wording": "is anybody talking in the video",
+        "seed": 17,
+        "pattern": "unclear",
+        "cells": [
+          0,
+          null,
+          0,
+          null
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-02",
+        "wording": "can you hear anyone speaking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-03",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-04",
+        "wording": "can you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-05",
+        "wording": "is anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-06",
+        "wording": "do you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-07",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-08",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-09",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-10",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      }
+    ],
+    "topic": [
+      {
+        "pair": "sound-01",
+        "wording": "is there audio in the clip",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-04",
+        "wording": "can you hear anything in the video",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "sound-05",
+        "wording": "do you hear any sounds at all",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-09",
+        "wording": "is there sound in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-11",
+        "wording": "can you hear any noises",
+        "seed": 17,
+        "pattern": "unclear",
+        "cells": [
+          null,
+          0,
+          null,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-12",
+        "wording": "is there sound in this video",
+        "seed": 17,
+        "pattern": "prefix_only",
+        "cells": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-01",
+        "wording": "can you hear any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-02",
+        "wording": "is there any music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-03",
+        "wording": "is there music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-04",
+        "wording": "is there any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": true,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "speech-01",
+        "wording": "is anybody talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-02",
+        "wording": "can you hear anyone speaking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-03",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-04",
+        "wording": "can you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-05",
+        "wording": "is anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-06",
+        "wording": "do you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-07",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-08",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-09",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-10",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      }
+    ],
+    "frozen": [
+      {
+        "pair": "sound-01",
+        "wording": "is there audio in the clip",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-01",
+        "wording": "is there audio in the clip",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-01",
+        "wording": "is there audio in the clip",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-04",
+        "wording": "can you hear anything in the video",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "sound-04",
+        "wording": "can you hear anything in the video",
+        "seed": 23,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "sound-04",
+        "wording": "can you hear anything in the video",
+        "seed": 41,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "matched_both": true,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "sound-05",
+        "wording": "do you hear any sounds at all",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-05",
+        "wording": "do you hear any sounds at all",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-05",
+        "wording": "do you hear any sounds at all",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-09",
+        "wording": "is there sound in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-09",
+        "wording": "is there sound in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-09",
+        "wording": "is there sound in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-11",
+        "wording": "can you hear any noises",
+        "seed": 17,
+        "pattern": "unclear",
+        "cells": [
+          null,
+          0,
+          null,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-11",
+        "wording": "can you hear any noises",
+        "seed": 23,
+        "pattern": "unclear",
+        "cells": [
+          null,
+          0,
+          null,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-11",
+        "wording": "can you hear any noises",
+        "seed": 41,
+        "pattern": "unclear",
+        "cells": [
+          null,
+          0,
+          null,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": false,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-12",
+        "wording": "is there sound in this video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-12",
+        "wording": "is there sound in this video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "sound-12",
+        "wording": "is there sound in this video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-01",
+        "wording": "can you hear any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-01",
+        "wording": "can you hear any music",
+        "seed": 23,
+        "pattern": "both",
+        "cells": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-01",
+        "wording": "can you hear any music",
+        "seed": 41,
+        "pattern": "both",
+        "cells": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-02",
+        "wording": "is there any music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-02",
+        "wording": "is there any music playing",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-02",
+        "wording": "is there any music playing",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-03",
+        "wording": "is there music playing",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-03",
+        "wording": "is there music playing",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-03",
+        "wording": "is there music playing",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "music-04",
+        "wording": "is there any music",
+        "seed": 17,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": true,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "music-04",
+        "wording": "is there any music",
+        "seed": 23,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": true,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "music-04",
+        "wording": "is there any music",
+        "seed": 41,
+        "pattern": "both",
+        "cells": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": true,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.5
+      },
+      {
+        "pair": "speech-01",
+        "wording": "is anybody talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-01",
+        "wording": "is anybody talking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-01",
+        "wording": "is anybody talking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-02",
+        "wording": "can you hear anyone speaking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-02",
+        "wording": "can you hear anyone speaking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-02",
+        "wording": "can you hear anyone speaking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-03",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-03",
+        "wording": "is there talking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-03",
+        "wording": "is there talking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-04",
+        "wording": "can you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-04",
+        "wording": "can you hear anyone talking",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-04",
+        "wording": "can you hear anyone talking",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-05",
+        "wording": "is anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-05",
+        "wording": "is anyone talking",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-05",
+        "wording": "is anyone talking",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-06",
+        "wording": "do you hear anyone talking",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-06",
+        "wording": "do you hear anyone talking",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-06",
+        "wording": "do you hear anyone talking",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-07",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-07",
+        "wording": "is there talking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-07",
+        "wording": "is there talking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-08",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-08",
+        "wording": "is there talking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-08",
+        "wording": "is there talking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-09",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-09",
+        "wording": "is there talking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-09",
+        "wording": "is there talking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-10",
+        "wording": "is there talking in the video",
+        "seed": 17,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-10",
+        "wording": "is there talking in the video",
+        "seed": 23,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      },
+      {
+        "pair": "speech-10",
+        "wording": "is there talking in the video",
+        "seed": 41,
+        "pattern": "constant",
+        "cells": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "matched_both": false,
+        "swapped_both": false,
+        "robust": false,
+        "positive_ranked_higher": true,
+        "pair_gain_with_prefix": 0.0
+      }
+    ]
+  }
+}

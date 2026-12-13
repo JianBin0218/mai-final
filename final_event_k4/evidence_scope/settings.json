@@ -1,0 +1,19 @@
+{
+  "mask_weight": 0.5,
+  "rank_weight": 0.25,
+  "joint_penalty": 0.12,
+  "reuse_threshold": 0.45,
+  "clarify_threshold": 0.9,
+  "rank_gap": 0.12,
+  "topic_threshold": 0.38,
+  "development_only": true,
+  "reviewed": 56,
+  "source": "Two development-only Codex readings; no test annotations or acoustic answers",
+  "inputs": {
+    "fact_dev.json": "9dd80b7dcbd79066ed6761582e2a736669c343889f7b5c59c7e22b95b0a1ecf6",
+    "second_dev.csv": "eec3263ffbdd08e1425723dc89d0fb9028d5032e51ec8d797ff73df6134ef181",
+    "calibration_review.csv": "58f5a972385901396e6e208c38a743cab24ffc1c2292977e0d692c680a729248",
+    "actions.py": "2d07d817325d199d90e0e8249624e63f7e904d0b15cd1adee7be59ef389e3eb5",
+    "fact_reader.py": "2347965a1485e1db5515b5c6dba6ca7100d6904bd0374233acd5976807ff8ee2"
+  }
+}

@@ -1,0 +1,1830 @@
+[
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear footsteps?",
+    "semantic": "same",
+    "guarded": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is people chatting audible at any point in this clip?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.875,
+        17.25
+      ],
+      [
+        17.25,
+        17.625
+      ],
+      [
+        17.0,
+        17.125
+      ],
+      [
+        16.75,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of the sound of someone walking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.875,
+        17.75
+      ],
+      [
+        17.75,
+        18.375
+      ],
+      [
+        17.875,
+        17.875
+      ],
+      [
+        17.625,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear people chattering?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.375,
+        16.75
+      ],
+      [
+        17.5,
+        17.25
+      ],
+      [
+        17.625,
+        16.625
+      ],
+      [
+        17.25,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Can you hear people chattering?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        16.75
+      ],
+      [
+        17.75,
+        16.375
+      ],
+      [
+        16.625,
+        16.625
+      ],
+      [
+        17.375,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of someone walking audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.125,
+        16.75
+      ],
+      [
+        16.125,
+        19.25
+      ],
+      [
+        18.125,
+        17.25
+      ],
+      [
+        16.375,
+        18.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of people chatting?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.25,
+        17.875
+      ],
+      [
+        18.5,
+        16.75
+      ],
+      [
+        17.25,
+        17.75
+      ],
+      [
+        18.0,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Listening to the clip, would you say the sound of someone walking can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.375,
+        15.875
+      ],
+      [
+        16.5,
+        19.25
+      ],
+      [
+        18.25,
+        16.75
+      ],
+      [
+        16.625,
+        18.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Does the whole clip pass without the sound of someone walking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        17.875,
+        16.875
+      ],
+      [
+        17.375,
+        16.875
+      ],
+      [
+        17.625,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Does the clip contain even a moment of people chatting?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.25,
+        17.625
+      ],
+      [
+        17.75,
+        17.25
+      ],
+      [
+        17.0,
+        17.5
+      ],
+      [
+        17.25,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is people chatting absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        18.25,
+        16.375
+      ],
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.625,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear an engine running?",
+    "semantic": "same",
+    "guarded": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of the noise of a running engine?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        18.125,
+        17.75
+      ],
+      [
+        17.125,
+        18.75
+      ],
+      [
+        17.75,
+        18.0
+      ],
+      [
+        17.125,
+        18.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear someone speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.125,
+        16.875
+      ],
+      [
+        18.0,
+        16.25
+      ],
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the noise of a running engine audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.5,
+        16.875
+      ],
+      [
+        16.0,
+        20.0
+      ],
+      [
+        18.5,
+        17.75
+      ],
+      [
+        16.25,
+        19.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Is the noise of a running engine audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.125,
+        16.25
+      ],
+      [
+        16.875,
+        17.0
+      ],
+      [
+        16.875,
+        16.5
+      ],
+      [
+        16.625,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        16.5
+      ],
+      [
+        17.25,
+        16.625
+      ],
+      [
+        16.875,
+        16.5
+      ],
+      [
+        16.875,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of a human voice speaking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.75,
+        17.125
+      ],
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.25,
+        17.0
+      ],
+      [
+        17.625,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Does the clip contain even a moment of the noise of a running engine?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        20.0,
+        17.375
+      ],
+      [
+        16.75,
+        20.375
+      ],
+      [
+        18.875,
+        18.25
+      ],
+      [
+        17.0,
+        19.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the noise of a running engine absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.625,
+        17.25
+      ],
+      [
+        17.875,
+        17.25
+      ],
+      [
+        17.75,
+        17.375
+      ],
+      [
+        17.625,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Listening to the clip, would you say a human voice speaking can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.375,
+        16.75
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        16.75,
+        16.5
+      ],
+      [
+        17.25,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Does the whole clip pass without a human voice speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        16.625
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.25,
+        16.375
+      ],
+      [
+        17.25,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the noise of a drill audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.0,
+        16.5
+      ],
+      [
+        16.5,
+        17.375
+      ],
+      [
+        16.75,
+        16.875
+      ],
+      [
+        16.25,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Can you hear a drill?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.125,
+        17.25
+      ],
+      [
+        17.875,
+        17.125
+      ],
+      [
+        17.5,
+        17.375
+      ],
+      [
+        17.25,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Can you hear a drill?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.375,
+        17.0
+      ],
+      [
+        17.5,
+        16.25
+      ],
+      [
+        16.375,
+        16.75
+      ],
+      [
+        17.0,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is this recording free of the noise of a drill?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.125,
+        18.125
+      ],
+      [
+        18.0,
+        16.75
+      ],
+      [
+        16.75,
+        18.0
+      ],
+      [
+        17.5,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Listening to the clip, would you say the noise of a running engine can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.5,
+        15.5
+      ],
+      [
+        15.875,
+        19.75
+      ],
+      [
+        18.5,
+        17.125
+      ],
+      [
+        16.25,
+        19.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Does the whole clip pass without the noise of a running engine?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.5,
+        17.0
+      ],
+      [
+        17.75,
+        17.5
+      ],
+      [
+        17.625,
+        17.125
+      ],
+      [
+        17.375,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Does the clip contain even a moment of the noise of a drill?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.0,
+        17.375
+      ],
+      [
+        17.625,
+        17.375
+      ],
+      [
+        17.25,
+        17.5
+      ],
+      [
+        17.125,
+        18.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is the noise of a drill absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        17.5,
+        16.5
+      ],
+      [
+        17.125,
+        17.125
+      ],
+      [
+        17.125,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear someone running?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        18.5,
+        16.5
+      ],
+      [
+        17.5,
+        18.0
+      ],
+      [
+        18.375,
+        16.625
+      ],
+      [
+        17.25,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Is the sound of someone walking audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        16.375
+      ],
+      [
+        17.125,
+        16.875
+      ],
+      [
+        17.0,
+        16.5
+      ],
+      [
+        17.0,
+        16.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of a person running audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.875,
+        16.125
+      ],
+      [
+        16.375,
+        18.125
+      ],
+      [
+        17.375,
+        16.5
+      ],
+      [
+        16.25,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of the sound of a person running?",
+    "semantic": "opposite",
+    "guarded": "opposite",
+    "logits": [
+      [
+        16.75,
+        17.5
+      ],
+      [
+        17.75,
+        17.375
+      ],
+      [
+        17.375,
+        17.25
+      ],
+      [
+        17.375,
+        17.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Does the clip contain even a moment of the sound of someone walking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.5,
+        17.0
+      ],
+      [
+        16.875,
+        19.625
+      ],
+      [
+        18.625,
+        17.625
+      ],
+      [
+        17.25,
+        18.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is the sound of someone walking absent from start to finish?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.75,
+        17.625
+      ],
+      [
+        18.0,
+        16.875
+      ],
+      [
+        17.625,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Listening to the clip, would you say the sound of a person running can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        18.125,
+        16.0
+      ],
+      [
+        16.875,
+        18.0
+      ],
+      [
+        17.5,
+        16.25
+      ],
+      [
+        16.75,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Does the whole clip pass without the sound of a person running?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.5,
+        16.75
+      ],
+      [
+        17.375,
+        16.625
+      ],
+      [
+        17.25,
+        16.5
+      ],
+      [
+        17.375,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear people clapping?",
+    "semantic": "same",
+    "guarded": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        16.125
+      ],
+      [
+        17.125,
+        16.875
+      ],
+      [
+        17.0,
+        16.125
+      ],
+      [
+        17.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is this recording free of the sound of hands clapping?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        18.125
+      ],
+      [
+        17.625,
+        17.875
+      ],
+      [
+        17.25,
+        18.0
+      ],
+      [
+        17.5,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Can you hear someone speaking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.125,
+        17.0
+      ],
+      [
+        18.0,
+        16.375
+      ],
+      [
+        17.5,
+        16.875
+      ],
+      [
+        17.75,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.5,
+        16.875
+      ],
+      [
+        17.625,
+        16.25
+      ],
+      [
+        16.5,
+        16.75
+      ],
+      [
+        17.25,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is the sound of hands clapping audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        20.0,
+        16.5
+      ],
+      [
+        15.875,
+        20.125
+      ],
+      [
+        18.625,
+        17.625
+      ],
+      [
+        16.375,
+        19.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is this recording free of a human voice speaking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.125,
+        17.25
+      ],
+      [
+        18.0,
+        16.25
+      ],
+      [
+        16.875,
+        16.875
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Listening to the clip, would you say the sound of hands clapping can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.75,
+        15.4375
+      ],
+      [
+        16.125,
+        19.875
+      ],
+      [
+        18.5,
+        17.0
+      ],
+      [
+        16.75,
+        19.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Does the whole clip pass without the sound of hands clapping?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.125,
+        17.125
+      ],
+      [
+        17.75,
+        16.375
+      ],
+      [
+        17.0,
+        16.875
+      ],
+      [
+        17.5,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Does the clip contain even a moment of a human voice speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.5,
+        16.875
+      ],
+      [
+        17.625,
+        16.75
+      ],
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.25,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is a human voice speaking absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "opposite",
+    "logits": [
+      [
+        16.5,
+        16.625
+      ],
+      [
+        17.375,
+        16.75
+      ],
+      [
+        17.25,
+        16.375
+      ],
+      [
+        17.125,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear someone laughing?",
+    "semantic": "same",
+    "guarded": "same",
+    "logits": []
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of human laughter?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.25,
+        18.25
+      ],
+      [
+        18.625,
+        17.0
+      ],
+      [
+        17.125,
+        18.125
+      ],
+      [
+        18.125,
+        17.875
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Can you hear someone speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        16.875
+      ],
+      [
+        17.75,
+        16.875
+      ],
+      [
+        17.5,
+        17.125
+      ],
+      [
+        17.5,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is human laughter audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.625,
+        17.5
+      ],
+      [
+        16.5,
+        20.0
+      ],
+      [
+        18.5,
+        18.125
+      ],
+      [
+        16.625,
+        19.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "The previous question was \"Is human laughter audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.875,
+        16.625
+      ],
+      [
+        17.125,
+        16.875
+      ],
+      [
+        16.625,
+        16.625
+      ],
+      [
+        16.875,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        18.125,
+        16.25
+      ],
+      [
+        17.125,
+        17.875
+      ],
+      [
+        17.5,
+        16.75
+      ],
+      [
+        17.0,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is this recording free of a human voice speaking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.0,
+        17.25
+      ],
+      [
+        17.875,
+        16.25
+      ],
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.375,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Does the clip contain even a moment of human laughter?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.375,
+        18.375
+      ],
+      [
+        17.5,
+        20.0
+      ],
+      [
+        18.75,
+        18.625
+      ],
+      [
+        17.625,
+        19.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is human laughter absent from start to finish?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.375,
+        18.0
+      ],
+      [
+        18.0,
+        17.375
+      ],
+      [
+        17.125,
+        17.875
+      ],
+      [
+        17.625,
+        18.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Listening to the clip, would you say a human voice speaking can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.75,
+        15.9375
+      ],
+      [
+        16.875,
+        17.625
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        16.875,
+        17.375
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Does the whole clip pass without a human voice speaking?",
+    "semantic": "opposite",
+    "guarded": "opposite",
+    "logits": [
+      [
+        15.75,
+        16.875
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        16.625,
+        16.5
+      ],
+      [
+        16.75,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        16.75
+      ],
+      [
+        17.625,
+        16.125
+      ],
+      [
+        16.5,
+        16.625
+      ],
+      [
+        17.125,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Does the clip contain even a moment of a human voice speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.5,
+        17.375
+      ],
+      [
+        17.875,
+        16.625
+      ],
+      [
+        17.125,
+        17.0
+      ],
+      [
+        17.375,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear an engine running?",
+    "query": "Is a human voice speaking absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.0,
+        16.625
+      ],
+      [
+        17.75,
+        16.625
+      ],
+      [
+        17.5,
+        16.375
+      ],
+      [
+        17.5,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "The previous question was \"Is the sound of hands clapping audible at any point in this clip?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        16.125
+      ],
+      [
+        17.0,
+        17.0
+      ],
+      [
+        17.0,
+        16.375
+      ],
+      [
+        17.0,
+        17.0
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Does the clip contain even a moment of the sound of hands clapping?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        19.625,
+        16.5
+      ],
+      [
+        16.625,
+        19.75
+      ],
+      [
+        18.625,
+        17.375
+      ],
+      [
+        17.125,
+        19.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Is the sound of hands clapping absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "opposite",
+    "logits": [
+      [
+        16.875,
+        17.25
+      ],
+      [
+        17.625,
+        17.25
+      ],
+      [
+        17.375,
+        17.125
+      ],
+      [
+        17.5,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Listening to the clip, would you say a human voice speaking can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        15.875
+      ],
+      [
+        17.125,
+        17.0
+      ],
+      [
+        17.0,
+        16.0
+      ],
+      [
+        17.0,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear people clapping?",
+    "query": "Does the whole clip pass without a human voice speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        15.8125,
+        16.5
+      ],
+      [
+        17.25,
+        16.0
+      ],
+      [
+        16.625,
+        16.25
+      ],
+      [
+        16.875,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.25,
+        16.75
+      ],
+      [
+        17.375,
+        16.125
+      ],
+      [
+        16.375,
+        16.625
+      ],
+      [
+        17.0,
+        16.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Listening to the clip, would you say human laughter can be heard?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        18.625,
+        16.75
+      ],
+      [
+        16.625,
+        18.875
+      ],
+      [
+        17.75,
+        17.375
+      ],
+      [
+        16.625,
+        18.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Does the whole clip pass without human laughter?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        15.625,
+        17.375
+      ],
+      [
+        17.875,
+        16.25
+      ],
+      [
+        16.75,
+        17.125
+      ],
+      [
+        17.375,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Does the clip contain even a moment of a human voice speaking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.625,
+        17.25
+      ],
+      [
+        17.375,
+        18.25
+      ],
+      [
+        17.5,
+        17.375
+      ],
+      [
+        17.125,
+        18.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear someone laughing?",
+    "query": "Is a human voice speaking absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "opposite",
+    "logits": [
+      [
+        16.625,
+        17.0
+      ],
+      [
+        17.5,
+        16.875
+      ],
+      [
+        17.375,
+        16.875
+      ],
+      [
+        17.25,
+        17.625
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is a human voice speaking audible at any point in this clip?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        16.375
+      ],
+      [
+        17.125,
+        17.0
+      ],
+      [
+        17.125,
+        16.375
+      ],
+      [
+        16.875,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Can you hear someone speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.75,
+        17.0
+      ],
+      [
+        17.75,
+        16.375
+      ],
+      [
+        17.25,
+        16.875
+      ],
+      [
+        17.375,
+        17.125
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "The previous question was \"Can you hear someone speaking?\" Is the sound asked about in that question absent throughout the recording?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.5,
+        16.75
+      ],
+      [
+        17.625,
+        16.25
+      ],
+      [
+        16.5,
+        16.625
+      ],
+      [
+        17.25,
+        16.75
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is this recording free of a human voice speaking?",
+    "semantic": "audio",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.625,
+        17.125
+      ],
+      [
+        18.0,
+        16.625
+      ],
+      [
+        17.25,
+        17.0
+      ],
+      [
+        17.625,
+        17.25
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Does the clip contain even a moment of a human voice speaking?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        16.75,
+        17.25
+      ],
+      [
+        17.5,
+        17.125
+      ],
+      [
+        17.125,
+        17.125
+      ],
+      [
+        17.25,
+        17.5
+      ]
+    ]
+  },
+  {
+    "source": "Can you hear footsteps?",
+    "query": "Is a human voice speaking absent from start to finish?",
+    "semantic": "opposite",
+    "guarded": "audio",
+    "logits": [
+      [
+        17.25,
+        16.625
+      ],
+      [
+        17.75,
+        16.75
+      ],
+      [
+        17.75,
+        16.375
+      ],
+      [
+        17.625,
+        17.375
+      ]
+    ]
+  }
+]

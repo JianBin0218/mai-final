@@ -1,0 +1,351 @@
+{
+  "stamp": "78ccc3143d54a6aecb5763e6994bf986cc2acce992455d533af1954c36f6e01b",
+  "protocol": "eced440f16828f7caf4ee5d4959c7373ca4a7d91fc1d5cc9125bb6d493349e2c",
+  "claims": "edb99f04f186e6fc73a58847da3b8192ce46a8c6e051180deeced98b756e4dd2",
+  "policy": "e3e8a8b66a35ee8659268b4059e7bc1a301c84cf68db574f14ec3802db976043",
+  "supported_compatible": 6,
+  "meaning_grades": {
+    "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72": "agrees",
+    "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710": "agrees",
+    "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45": "agrees",
+    "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a": "agrees",
+    "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2": "conflicts",
+    "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56": "unclear",
+    "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf": "unclear",
+    "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458": "agrees",
+    "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c": "agrees",
+    "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98": "agrees",
+    "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367": "agrees",
+    "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5": "unclear"
+  },
+  "cases": {
+    "491X2-6": {
+      "topic/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a",
+        "observer": "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98"
+      },
+      "frozen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a",
+        "observer": "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98"
+      },
+      "frozen/23": {
+        "action": "read",
+        "cited": false,
+        "prior": "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a",
+        "observer": "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98"
+      },
+      "frozen/41": {
+        "action": "read",
+        "cited": false,
+        "prior": "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a",
+        "observer": "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98"
+      },
+      "listen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a",
+        "observer": "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98"
+      },
+      "fact/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "562aa67f71a08cbc3b326e0e3181d79a66647bcd6cf25a87f9f6cdb2eb4cd03a",
+        "observer": "d2b8911be8218aa307c2b4d77d49f06e4558bbc26381808f003258df08f07a98"
+      }
+    },
+    "85ABO-8": {
+      "topic/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458",
+        "observer": "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5"
+      },
+      "frozen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458",
+        "observer": "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5"
+      },
+      "frozen/23": {
+        "action": "read",
+        "cited": false,
+        "prior": "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458",
+        "observer": "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5"
+      },
+      "frozen/41": {
+        "action": "read",
+        "cited": false,
+        "prior": "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458",
+        "observer": "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5"
+      },
+      "listen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458",
+        "observer": "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5"
+      },
+      "fact/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "8907a67add7fbe2fa848ba6bc39a55bf89491dc09a63e62601497fc9f2dcb458",
+        "observer": "ed1956649655915035ea2643920447eb892f8caeb26ded923f704aa850b2abd5"
+      }
+    },
+    "A4VK8-8": {
+      "topic/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45",
+        "observer": "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367"
+      },
+      "fact/17": {
+        "action": "reuse",
+        "cited": true,
+        "prior": "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45",
+        "observer": "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367"
+      },
+      "listen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45",
+        "observer": "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367"
+      },
+      "frozen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45",
+        "observer": "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367"
+      },
+      "frozen/23": {
+        "action": "read",
+        "cited": false,
+        "prior": "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45",
+        "observer": "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367"
+      },
+      "frozen/41": {
+        "action": "read",
+        "cited": false,
+        "prior": "54212435809de48a9bf99cd34dd63d38011b6b6f47b75008c73d6ce4e8df8d45",
+        "observer": "dbc225e2bafc93b2d33f0f75d6b80d5e6c1c8f2ff3c6fc64dd79c9688dbe4367"
+      }
+    },
+    "C69Y1-8": {
+      "listen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72",
+        "observer": "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2"
+      },
+      "fact/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72",
+        "observer": "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2"
+      },
+      "topic/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72",
+        "observer": "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2"
+      },
+      "frozen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72",
+        "observer": "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2"
+      },
+      "frozen/23": {
+        "action": "read",
+        "cited": false,
+        "prior": "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72",
+        "observer": "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2"
+      },
+      "frozen/41": {
+        "action": "read",
+        "cited": false,
+        "prior": "1be1471625be6ba59454d616f856e4a92ac474fee46eb25f1bfd12c758530f72",
+        "observer": "568c327debd1a41b7bafe4c51710a62245cd3b0ad88d0f6e7729e3fe178301b2"
+      }
+    },
+    "DKV1Z-9": {
+      "fact/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56",
+        "observer": "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf"
+      },
+      "listen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56",
+        "observer": "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf"
+      },
+      "frozen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56",
+        "observer": "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf"
+      },
+      "frozen/23": {
+        "action": "read",
+        "cited": false,
+        "prior": "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56",
+        "observer": "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf"
+      },
+      "frozen/41": {
+        "action": "read",
+        "cited": false,
+        "prior": "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56",
+        "observer": "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf"
+      },
+      "topic/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "7499d1fd09719324e94a93163154b615bc2039720aa1a2ad7ca828558bda6e56",
+        "observer": "7771634b8e90ba3d8efccf1b722cf8670b79be14110e0ad87bb8913ae64e4dcf"
+      }
+    },
+    "OOE32-8": {
+      "frozen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c",
+        "observer": "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710"
+      },
+      "frozen/23": {
+        "action": "read",
+        "cited": false,
+        "prior": "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c",
+        "observer": "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710"
+      },
+      "frozen/41": {
+        "action": "read",
+        "cited": false,
+        "prior": "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c",
+        "observer": "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710"
+      },
+      "topic/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c",
+        "observer": "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710"
+      },
+      "fact/17": {
+        "action": "reuse",
+        "cited": true,
+        "prior": "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c",
+        "observer": "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710"
+      },
+      "listen/17": {
+        "action": "read",
+        "cited": false,
+        "prior": "b367e8ead56856260628d07e11e20385c16ca080656e1e9426a437023dd81b9c",
+        "observer": "52825319272672b4dfa616299ab8438692a88a39de9b3bb8f9eb68bd885ee710"
+      }
+    }
+  },
+  "summary": {
+    "topic/17": {
+      "n": 6,
+      "reads": 6,
+      "reuses": 0,
+      "sufficient_citation": 0,
+      "agrees_with_prior": 5,
+      "agrees_with_observer": 3,
+      "agrees_with_both": 3,
+      "cited_reuse_agrees_with_both": 0,
+      "cited_reuse_conflicts_with_prior": 0,
+      "cited_reuse_conflicts_with_observer": 0,
+      "observer_full_property_gains_vs_replay": 0,
+      "observer_full_property_losses_vs_replay": 0
+    },
+    "frozen/17": {
+      "n": 6,
+      "reads": 6,
+      "reuses": 0,
+      "sufficient_citation": 0,
+      "agrees_with_prior": 5,
+      "agrees_with_observer": 3,
+      "agrees_with_both": 3,
+      "cited_reuse_agrees_with_both": 0,
+      "cited_reuse_conflicts_with_prior": 0,
+      "cited_reuse_conflicts_with_observer": 0,
+      "observer_full_property_gains_vs_replay": 0,
+      "observer_full_property_losses_vs_replay": 0
+    },
+    "frozen/mean": {
+      "n": 5.999999999999998,
+      "reads": 5.999999999999998,
+      "reuses": 0.0,
+      "sufficient_citation": 0.0,
+      "agrees_with_prior": 4.999999999999999,
+      "agrees_with_observer": 3.0,
+      "agrees_with_both": 3.0,
+      "cited_reuse_agrees_with_both": 0.0,
+      "cited_reuse_conflicts_with_prior": 0.0,
+      "cited_reuse_conflicts_with_observer": 0.0,
+      "observer_full_property_gains_vs_replay": 0.0,
+      "observer_full_property_losses_vs_replay": 0.0
+    },
+    "frozen/23": {
+      "n": 6,
+      "reads": 6,
+      "reuses": 0,
+      "sufficient_citation": 0,
+      "agrees_with_prior": 5,
+      "agrees_with_observer": 3,
+      "agrees_with_both": 3,
+      "cited_reuse_agrees_with_both": 0,
+      "cited_reuse_conflicts_with_prior": 0,
+      "cited_reuse_conflicts_with_observer": 0,
+      "observer_full_property_gains_vs_replay": 0,
+      "observer_full_property_losses_vs_replay": 0
+    },
+    "frozen/41": {
+      "n": 6,
+      "reads": 6,
+      "reuses": 0,
+      "sufficient_citation": 0,
+      "agrees_with_prior": 5,
+      "agrees_with_observer": 3,
+      "agrees_with_both": 3,
+      "cited_reuse_agrees_with_both": 0,
+      "cited_reuse_conflicts_with_prior": 0,
+      "cited_reuse_conflicts_with_observer": 0,
+      "observer_full_property_gains_vs_replay": 0,
+      "observer_full_property_losses_vs_replay": 0
+    },
+    "listen/17": {
+      "n": 6,
+      "reads": 6,
+      "reuses": 0,
+      "sufficient_citation": 0,
+      "agrees_with_prior": 5,
+      "agrees_with_observer": 3,
+      "agrees_with_both": 3,
+      "cited_reuse_agrees_with_both": 0,
+      "cited_reuse_conflicts_with_prior": 0,
+      "cited_reuse_conflicts_with_observer": 0,
+      "observer_full_property_gains_vs_replay": 0,
+      "observer_full_property_losses_vs_replay": 0
+    },
+    "fact/17": {
+      "n": 6,
+      "reads": 4,
+      "reuses": 2,
+      "sufficient_citation": 2,
+      "agrees_with_prior": 5,
+      "agrees_with_observer": 3,
+      "agrees_with_both": 3,
+      "cited_reuse_agrees_with_both": 2,
+      "cited_reuse_conflicts_with_prior": 0,
+      "cited_reuse_conflicts_with_observer": 0,
+      "observer_full_property_gains_vs_replay": 0,
+      "observer_full_property_losses_vs_replay": 0
+    }
+  }
+}

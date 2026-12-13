@@ -1,0 +1,1904 @@
+{
+  "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+  "rows": {
+    "1b652d7800d8b4005d336cf0e5716dedbecc228cb45657c01d36117975b96986": {
+      "key": "1b652d7800d8b4005d336cf0e5716dedbecc228cb45657c01d36117975b96986",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3043.2072528637946,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other sounds besides the man's laughter and the lady's speech. A concrete way the correct answer could change while the earlier replies stay true is: \"There is background music playing throughout the video.\""
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other sounds besides the man's laughter and the lady's speech. A concrete way the correct answer could change while the earlier replies stay true is: \"There is background music playing throughout the video.\""
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 3, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any other sounds besides the man's laughter and the lady's speech. A concrete way the correct answer could change while the earlier replies stay true is: \\\"There is background music playing throughout the video.\\\"\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9993736147880554,
+              "VISUAL": 0.000626334163825959,
+              "OTHER": 1.4440750817357184e-07
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.8438951373100281,
+              "OPEN": 0.1561049073934555
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.06008664891123772,
+              "need": 0.9399133324623108
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9940890073776245,
+              "new": 0.005911069456487894
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.02931223064661026,
+              "clear": 0.970687747001648
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any other sounds besides the man's laughter and the lady's speech. A concrete way the correct answer could change while the earlier replies stay true is: \"There is background music playing throughout the video.\""
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "35178836870027a0932c1cee5a19f5b869da407d2b2628242e57bb031eeb0af3": {
+      "key": "35178836870027a0932c1cee5a19f5b869da407d2b2628242e57bb031eeb0af3",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3410.0207039155066,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by revealing that there are background noises, such as traffic or music, while the earlier replies about the main woman and the other woman remain true."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by revealing that there are background noises, such as traffic or music, while the earlier replies about the main woman and the other woman remain true."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 3, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by revealing that there are background noises, such as traffic or music, while the earlier replies about the main woman and the other woman remain true.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9999785423278809,
+              "VISUAL": 2.1444948288262822e-05,
+              "OTHER": 3.850659346937846e-09
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9995121955871582,
+              "OPEN": 0.0004878571489825845
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.29421499371528625,
+              "need": 0.7057850360870361
+            },
+            "order_agreement": false
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9995694756507874,
+              "new": 0.0004305570910219103
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.020332353189587593,
+              "clear": 0.9796676635742188
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by revealing that there are background noises, such as traffic or music, while the earlier replies about the main woman and the other woman remain true."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "387b2bbba7eff3c4123ad8c3122ed4cde4adf5c6b4618bd849d8fd6d68549f65": {
+      "key": "387b2bbba7eff3c4123ad8c3122ed4cde4adf5c6b4618bd849d8fd6d68549f65",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3769.6668631397188,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific language the man used to communicate with the woman. The correct answer could change if the man used a different language than initially assumed, such as switching from English to Spanish, while still being the only person in the room and the woman only being heard and not seen."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific language the man used to communicate with the woman. The correct answer could change if the man used a different language than initially assumed, such as switching from English to Spanish, while still being the only person in the room and the woman only being heard and not seen."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 1, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the specific language the man used to communicate with the woman. The correct answer could change if the man used a different language than initially assumed, such as switching from English to Spanish, while still being the only person in the room and the woman only being heard and not seen.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9997547268867493,
+              "VISUAL": 1.4735570402990561e-05,
+              "OTHER": 0.0002305030939169228
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.531209409236908,
+              "OPEN": 0.4687906503677368
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 8.398072168347426e-06,
+              "need": 0.9999916553497314
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9999545812606812,
+              "new": 4.539786823443137e-05
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.025957360863685608,
+              "clear": 0.9740425944328308
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the specific language the man used to communicate with the woman. The correct answer could change if the man used a different language than initially assumed, such as switching from English to Spanish, while still being the only person in the room and the woman only being heard and not seen."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "standalone"
+    },
+    "5c6d2691473a4710cd8e4739025d8682c8a88455c52b7fbe22f94753b7caf0b3": {
+      "key": "5c6d2691473a4710cd8e4739025d8682c8a88455c52b7fbe22f94753b7caf0b3",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3747.858406044543,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 4,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific content of what the person says at the end of the video. The correct answer could change if the person says something different at the end, such as \"I'm done\" instead of \"That was funny,\" while still laughing throughout most of the video and not turning on the light."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 4,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific content of what the person says at the end of the video. The correct answer could change if the person says something different at the end, such as \"I'm done\" instead of \"That was funny,\" while still laughing throughout most of the video and not turning on the light."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"OPEN\", \"ref\": 4, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the specific content of what the person says at the end of the video. The correct answer could change if the person says something different at the end, such as \\\"I'm done\\\" instead of \\\"That was funny,\\\" while still laughing throughout most of the video and not turning on the light.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.8267111778259277,
+              "VISUAL": 0.17328807711601257,
+              "OTHER": 7.31770455786318e-07
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "OPEN",
+            "p": {
+              "BINARY": 0.004331502132117748,
+              "OPEN": 0.9956685304641724
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.00013135180051904172,
+              "need": 0.999868631362915
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9999996423721313,
+              "new": 3.4663264614209766e-07
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.06008664891123772,
+              "clear": 0.9399133324623108
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the specific content of what the person says at the end of the video. The correct answer could change if the person says something different at the end, such as \"I'm done\" instead of \"That was funny,\" while still laughing throughout most of the video and not turning on the light."
+      },
+      "reuse": false,
+      "original": "reuse",
+      "review": "resolved"
+    },
+    "6d2b60296a5f02c0ce598f57f32c4db4d2aeb348c60022c91d00f1fc84bb860a": {
+      "key": "6d2b60296a5f02c0ce598f57f32c4db4d2aeb348c60022c91d00f1fc84bb860a",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3256.998124998063,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 4,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background sounds or music in the video. The correct answer could change by revealing that there is background music playing, while the earlier replies about the person not talking and only chuckling remain true."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 4,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background sounds or music in the video. The correct answer could change by revealing that there is background music playing, while the earlier replies about the person not talking and only chuckling remain true."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 4, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any background sounds or music in the video. The correct answer could change by revealing that there is background music playing, while the earlier replies about the person not talking and only chuckling remain true.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9996646642684937,
+              "VISUAL": 0.00033535013790242374,
+              "OTHER": 1.954912320911717e-08
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9956685304641724,
+              "OPEN": 0.0043315039947628975
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.14804719388484955,
+              "need": 0.8519527316093445
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9956685304641724,
+              "new": 0.0043315039947628975
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.01798621006309986,
+              "clear": 0.9820137619972229
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any background sounds or music in the video. The correct answer could change by revealing that there is background music playing, while the earlier replies about the person not talking and only chuckling remain true."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "6d6fd61640d94822888d461289677d9e4c784c73b99868f75845cb4a46c37f33": {
+      "key": "6d6fd61640d94822888d461289677d9e4c784c73b99868f75845cb4a46c37f33",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4150.294361868873,
+      "raw": {
+        "labels": {
+          "domain": "VISUAL",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 7,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the woman shows any emotions or if there are other sounds in the room. A concrete way the correct answer could change while the earlier replies stay true is: \"The woman smiles briefly after removing her shoes, and there is a faint sound of a clock ticking in the background.\""
+        },
+        "declared": {
+          "domain": "VISUAL",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 7,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the woman shows any emotions or if there are other sounds in the room. A concrete way the correct answer could change while the earlier replies stay true is: \"The woman smiles briefly after removing her shoes, and there is a faint sound of a clock ticking in the background.\""
+        },
+        "attempts": [
+          "{\"domain\": \"VISUAL\", \"route\": \"DETAIL\", \"form\": \"OPEN\", \"ref\": 7, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether the woman shows any emotions or if there are other sounds in the room. A concrete way the correct answer could change while the earlier replies stay true is: \\\"The woman smiles briefly after removing her shoes, and there is a faint sound of a clock ticking in the background.\\\"\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "VISUAL",
+            "p": {
+              "AUDIO": 0.01168658584356308,
+              "VISUAL": 0.9882558584213257,
+              "OTHER": 5.761004285886884e-05
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "OPEN",
+            "p": {
+              "BINARY": 0.25683197379112244,
+              "OPEN": 0.7431679368019104
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.0007554056355729699,
+              "need": 0.9992445707321167
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.999937891960144,
+              "new": 6.205048703122884e-05
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.020332349464297295,
+              "clear": 0.9796676635742188
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether the woman shows any emotions or if there are other sounds in the room. A concrete way the correct answer could change while the earlier replies stay true is: \"The woman smiles briefly after removing her shoes, and there is a faint sound of a clock ticking in the background.\""
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "mixed"
+    },
+    "6d84acaf241893ea6603421017bf2af17f7df0056380fa99e11eaf93b871a7c3": {
+      "key": "6d84acaf241893ea6603421017bf2af17f7df0056380fa99e11eaf93b871a7c3",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3170.864526880905,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the audio quality or background noise makes it difficult to understand the conversation. The correct answer could change if the audio is clear enough to understand the conversation, despite the presence of TV noise and back-and-forth talking."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the audio quality or background noise makes it difficult to understand the conversation. The correct answer could change if the audio is clear enough to understand the conversation, despite the presence of TV noise and back-and-forth talking."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 2, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether the audio quality or background noise makes it difficult to understand the conversation. The correct answer could change if the audio is clear enough to understand the conversation, despite the presence of TV noise and back-and-forth talking.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9959284663200378,
+              "VISUAL": 0.004070132039487362,
+              "OTHER": 1.4534364254359389e-06
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.6076632142066956,
+              "OPEN": 0.3923368752002716
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.004331502132117748,
+              "need": 0.9956685304641724
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.999995231628418,
+              "new": 4.785099008586258e-06
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.0534033440053463,
+              "clear": 0.9465966820716858
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether the audio quality or background noise makes it difficult to understand the conversation. The correct answer could change if the audio is clear enough to understand the conversation, despite the presence of TV noise and back-and-forth talking."
+      },
+      "reuse": false,
+      "original": "reuse",
+      "review": "resolved"
+    },
+    "8a73fa5607da60a00d13e86534d8ba3285ab9f746b0674a77db44168011e863f": {
+      "key": "8a73fa5607da60a00d13e86534d8ba3285ab9f746b0674a77db44168011e863f",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3703.447924926877,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 5,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the audio quality or background music is clear enough to distinguish their conversation. The correct answer could change if it is revealed that the audio is clear enough to understand their conversation, despite the earlier replies focusing on the visual actions and background music."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 5,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the audio quality or background music is clear enough to distinguish their conversation. The correct answer could change if it is revealed that the audio is clear enough to understand their conversation, despite the earlier replies focusing on the visual actions and background music."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 5, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether the audio quality or background music is clear enough to distinguish their conversation. The correct answer could change if it is revealed that the audio is clear enough to understand their conversation, despite the earlier replies focusing on the visual actions and background music.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9379847645759583,
+              "VISUAL": 0.05996335670351982,
+              "OTHER": 0.0020518333185464144
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9859364032745361,
+              "OPEN": 0.014063626527786255
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.008061991073191166,
+              "need": 0.9919379353523254
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9883127808570862,
+              "new": 0.011687259189784527
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.05665242299437523,
+              "clear": 0.9433475732803345
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether the audio quality or background music is clear enough to distinguish their conversation. The correct answer could change if it is revealed that the audio is clear enough to understand their conversation, despite the earlier replies focusing on the visual actions and background music."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "9d02aeaa9a982fb542b678d2b6979ca6bd42096a7c2d255f60649ca08b15e00f": {
+      "key": "9d02aeaa9a982fb542b678d2b6979ca6bd42096a7c2d255f60649ca08b15e00f",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3981.91718920134,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other sounds besides the laughter in the background. The correct answer could change if, for example, you also hear the sound of tools being used, which would indicate additional activity in the room while still maintaining that the man is repairing something and not leaving the room."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other sounds besides the laughter in the background. The correct answer could change if, for example, you also hear the sound of tools being used, which would indicate additional activity in the room while still maintaining that the man is repairing something and not leaving the room."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 3, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any other sounds besides the laughter in the background. The correct answer could change if, for example, you also hear the sound of tools being used, which would indicate additional activity in the room while still maintaining that the man is repairing something and not leaving the room.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9999977350234985,
+              "VISUAL": 2.2603242086915998e-06,
+              "OTHER": 6.348785941412416e-09
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9669140577316284,
+              "OPEN": 0.03308597207069397
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.050330616533756256,
+              "need": 0.949669361114502
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9991440773010254,
+              "new": 0.0008559006382711232
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.035144854336977005,
+              "clear": 0.9648551344871521
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any other sounds besides the laughter in the background. The correct answer could change if, for example, you also hear the sound of tools being used, which would indicate additional activity in the room while still maintaining that the man is repairing something and not leaving the room."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "9eeeae7a289bc2080082cfe25a2868f200f9e119fe7f96db0c073a60779f5d84": {
+      "key": "9eeeae7a289bc2080082cfe25a2868f200f9e119fe7f96db0c073a60779f5d84",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3854.901999933645,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the gender of the voice heard in the room. The correct answer could change if the voice is revealed to be a gender-neutral or non-binary voice, which would not fit strictly into male or female categories, while the earlier replies about the setting and actions remain true."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the gender of the voice heard in the room. The correct answer could change if the voice is revealed to be a gender-neutral or non-binary voice, which would not fit strictly into male or female categories, while the earlier replies about the setting and actions remain true."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 2, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the gender of the voice heard in the room. The correct answer could change if the voice is revealed to be a gender-neutral or non-binary voice, which would not fit strictly into male or female categories, while the earlier replies about the setting and actions remain true.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9999451637268066,
+              "VISUAL": 5.4759766499046236e-05,
+              "OTHER": 1.1252911491510531e-07
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.7431679368019104,
+              "OPEN": 0.25683197379112244
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.00020342698553577065,
+              "need": 0.9997965693473816
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.999996542930603,
+              "new": 3.5008579288842157e-06
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.07585818320512772,
+              "clear": 0.9241418242454529
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the gender of the voice heard in the room. The correct answer could change if the voice is revealed to be a gender-neutral or non-binary voice, which would not fit strictly into male or female categories, while the earlier replies about the setting and actions remain true."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "b02ceca0f7ea855450860990d38f47fb2f0b8607195455eb1089e47c5794d439": {
+      "key": "b02ceca0f7ea855450860990d38f47fb2f0b8607195455eb1089e47c5794d439",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3931.2215419486165,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises other than the boy's sneeze. The correct answer could change to \"yes, there are other noises like water running or a door creaking\" while still maintaining that the boy is the only person in the video and he only sneezes."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 3,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises other than the boy's sneeze. The correct answer could change to \"yes, there are other noises like water running or a door creaking\" while still maintaining that the boy is the only person in the video and he only sneezes."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 3, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any background noises other than the boy's sneeze. The correct answer could change to \\\"yes, there are other noises like water running or a door creaking\\\" while still maintaining that the boy is the only person in the video and he only sneezes.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.999595582485199,
+              "VISUAL": 0.00040448151412419975,
+              "OTHER": 1.8363433440526933e-08
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9959298968315125,
+              "OPEN": 0.004070138093084097
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.1561049073934555,
+              "need": 0.8438951373100281
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9991440773010254,
+              "new": 0.0008559002308174968
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.02442309632897377,
+              "clear": 0.9755768775939941
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any background noises other than the boy's sneeze. The correct answer could change to \"yes, there are other noises like water running or a door creaking\" while still maintaining that the boy is the only person in the video and he only sneezes."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "b2d49677cd3158988c5e77dbb343ad1a9e90fdc8908818e23a20b7d8cb3e5481": {
+      "key": "b2d49677cd3158988c5e77dbb343ad1a9e90fdc8908818e23a20b7d8cb3e5481",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3815.325197065249,
+      "raw": {
+        "labels": null,
+        "declared": {
+          "domain": "AUDIO",
+          "route": "REUSE",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 2,
+          "evidence": [
+            {
+              "row": 2,
+              "quote": "she never says a word"
+            }
+          ],
+          "quote": "she never says a word",
+          "answer": "No, you cannot hear anyone other than her speaking during the video.",
+          "reason": "Rows: 2  \nAnswer: No, you cannot hear anyone other than her speaking during the video.  \nReason: The response to the previous question explicitly states that she never says a word, implying that no one else is heard speaking either.",
+          "quote_check": {
+            "label": "no",
+            "p": {
+              "yes": 0.0038244854658842087,
+              "no": 0.9961755275726318
+            },
+            "order_agreement": true
+          }
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"REUSE\", \"form\": \"BINARY\", \"ref\": 2, \"fact\": 2, \"evidence\": [{\"row\": 2, \"quote\": \"she never says a word\"}], \"quote\": \"she never says a word\", \"answer\": \"No, you cannot hear anyone other than her speaking during the video.\", \"reason\": \"Rows: 2  \\nAnswer: No, you cannot hear anyone other than her speaking during the video.  \\nReason: The response to the previous question explicitly states that she never says a word, implying that no one else is heard speaking either.\", \"quote_check\": {\"label\": \"no\", \"p\": {\"yes\": 0.0038244854658842087, \"no\": 0.9961755275726318}, \"order_agreement\": true}}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9993641972541809,
+              "VISUAL": 0.0006263279356062412,
+              "OTHER": 9.510300515103154e-06
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.999997615814209,
+              "OPEN": 2.406104840702028e-06
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "reuse",
+            "p": {
+              "reuse": 0.6076632142066956,
+              "need": 0.3923368752002716
+            },
+            "order_agreement": false
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9362850189208984,
+              "new": 0.06371499598026276
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.01798621006309986,
+              "clear": 0.9820137619972229
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "Rows: 2  \nAnswer: No, you cannot hear anyone other than her speaking during the video.  \nReason: The response to the previous question explicitly states that she never says a word, implying that no one else is heard speaking either."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "b62665b91d44ff90847188a3e939337a71217bc37d110f9f2a30a338975c4378": {
+      "key": "b62665b91d44ff90847188a3e939337a71217bc37d110f9f2a30a338975c4378",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4031.4237710554153,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 6,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the content of what the woman says in the background. The correct answer could change if the woman says something related to the book, such as commenting on its content or expressing surprise at the man's laughter, while the earlier replies about the man's actions and the setting remain true."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 6,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the content of what the woman says in the background. The correct answer could change if the woman says something related to the book, such as commenting on its content or expressing surprise at the man's laughter, while the earlier replies about the man's actions and the setting remain true."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"OPEN\", \"ref\": 6, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the content of what the woman says in the background. The correct answer could change if the woman says something related to the book, such as commenting on its content or expressing surprise at the man's laughter, while the earlier replies about the man's actions and the setting remain true.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9999516010284424,
+              "VISUAL": 3.53557916241698e-05,
+              "OTHER": 1.3006668268644717e-05
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "OPEN",
+            "p": {
+              "BINARY": 0.02931223064661026,
+              "OPEN": 0.970687747001648
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.00013135180051904172,
+              "need": 0.999868631362915
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9999785423278809,
+              "new": 2.1444948288262822e-05
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.08509904891252518,
+              "clear": 0.9149009585380554
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the content of what the woman says in the background. The correct answer could change if the woman says something related to the book, such as commenting on its content or expressing surprise at the man's laughter, while the earlier replies about the man's actions and the setting remain true."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "c5228e400c20acdde3a9a3c3a045f4875d87a790db8613a72e91b1af3f6c09ec": {
+      "key": "c5228e400c20acdde3a9a3c3a045f4875d87a790db8613a72e91b1af3f6c09ec",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 2845.2150830999017,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background sounds or voices other than the little girl's laughter. The correct answer could change if there is a subtle background noise, like music or ambient sounds, that wasn't initially noticed."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background sounds or voices other than the little girl's laughter. The correct answer could change if there is a subtle background noise, like music or ambient sounds, that wasn't initially noticed."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 2, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any background sounds or voices other than the little girl's laughter. The correct answer could change if there is a subtle background noise, like music or ambient sounds, that wasn't initially noticed.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9995693564414978,
+              "VISUAL": 0.0004305570328142494,
+              "OTHER": 9.926917954317105e-08
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9896718263626099,
+              "OPEN": 0.010328157804906368
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.016914913430809975,
+              "need": 0.9830850958824158
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9783847332000732,
+              "new": 0.02161533571779728
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.024423088878393173,
+              "clear": 0.9755768775939941
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any background sounds or voices other than the little girl's laughter. The correct answer could change if there is a subtle background noise, like music or ambient sounds, that wasn't initially noticed."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "c5f4ee4842458d12c2075a0a8903c25187f5aeb6e2f0601e504b38c53303cb37": {
+      "key": "c5f4ee4842458d12c2075a0a8903c25187f5aeb6e2f0601e504b38c53303cb37",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3511.9133959524333,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 6,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific language spoken in the video. The correct answer could change if the background noise is identified as a different language, such as Spanish, while the earlier replies about the man's actions and the presence of background noise remain true."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 6,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific language spoken in the video. The correct answer could change if the background noise is identified as a different language, such as Spanish, while the earlier replies about the man's actions and the presence of background noise remain true."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 6, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the specific language spoken in the video. The correct answer could change if the background noise is identified as a different language, such as Spanish, while the earlier replies about the man's actions and the presence of background noise remain true.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9911959171295166,
+              "VISUAL": 0.008575521409511566,
+              "OTHER": 0.00022852999973110855
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9399133324623108,
+              "OPEN": 0.06008666008710861
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.006692850962281227,
+              "need": 0.9933071732521057
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9433475732803345,
+              "new": 0.056652411818504333
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.019124042242765427,
+              "clear": 0.9808759689331055
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the specific language spoken in the video. The correct answer could change if the background noise is identified as a different language, such as Spanish, while the earlier replies about the man's actions and the presence of background noise remain true."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "cb5576c6f09535c98e9c366ae54d7ae2cf5c11efe46ffea7f9cc7a7c26379c0d": {
+      "key": "cb5576c6f09535c98e9c366ae54d7ae2cf5c11efe46ffea7f9cc7a7c26379c0d",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3275.0785250682384,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the content or context of the woman's speech. The correct answer could change by specifying that the woman is speaking in a language that is not understood by the viewer, which would explain why her speech is not comprehensible despite being audible."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the content or context of the woman's speech. The correct answer could change by specifying that the woman is speaking in a language that is not understood by the viewer, which would explain why her speech is not comprehensible despite being audible."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 1, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the content or context of the woman's speech. The correct answer could change by specifying that the woman is speaking in a language that is not understood by the viewer, which would explain why her speech is not comprehensible despite being audible.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.6790958642959595,
+              "VISUAL": 0.3207821547985077,
+              "OTHER": 0.00012193859583931044
+            },
+            "order_agreement": false
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.8740772008895874,
+              "OPEN": 0.1259227842092514
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.050330642610788345,
+              "need": 0.949669361114502
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9902915358543396,
+              "new": 0.00970847625285387
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.050330642610788345,
+              "clear": 0.949669361114502
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the content or context of the woman's speech. The correct answer could change by specifying that the woman is speaking in a language that is not understood by the viewer, which would explain why her speech is not comprehensible despite being audible."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "mixed"
+    },
+    "cba9b20fa559b4dd88291060915d660f59eeacc76928f042e564051aed9c882c": {
+      "key": "cba9b20fa559b4dd88291060915d660f59eeacc76928f042e564051aed9c882c",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4314.095835899934,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific language spoken by the boy at the desk. The correct answer could change if it is revealed that the language is Spanish, while earlier replies remain true by maintaining that the boy at the desk speaks in a foreign language to the other boy."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 2,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific language spoken by the boy at the desk. The correct answer could change if it is revealed that the language is Spanish, while earlier replies remain true by maintaining that the boy at the desk speaks in a foreign language to the other boy."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 2, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the specific language spoken by the boy at the desk. The correct answer could change if it is revealed that the language is Spanish, while earlier replies remain true by maintaining that the boy at the desk speaks in a foreign language to the other boy.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9959267973899841,
+              "VISUAL": 3.0769197110203095e-06,
+              "OTHER": 0.004070125054568052
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9553191661834717,
+              "OPEN": 0.04468085989356041
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.010328153148293495,
+              "need": 0.9896718263626099
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9971990585327148,
+              "new": 0.002800926798954606
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.014957086183130741,
+              "clear": 0.985042929649353
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the specific language spoken by the boy at the desk. The correct answer could change if it is revealed that the language is Spanish, while earlier replies remain true by maintaining that the boy at the desk speaks in a foreign language to the other boy."
+      },
+      "reuse": false,
+      "original": "reuse",
+      "review": "resolved"
+    },
+    "d71caf50bf1017f4ef547f44ee2b86f88292d881378b43fa22081ff25506c761": {
+      "key": "d71caf50bf1017f4ef547f44ee2b86f88292d881378b43fa22081ff25506c761",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3568.2011658791453,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 4,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other background sounds besides the man's sneezing. A concrete way the correct answer could change while the earlier replies stay true is: \"There is a faint sound of a clock ticking in the background throughout the video.\""
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 4,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other background sounds besides the man's sneezing. A concrete way the correct answer could change while the earlier replies stay true is: \"There is a faint sound of a clock ticking in the background throughout the video.\""
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 4, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any other background sounds besides the man's sneezing. A concrete way the correct answer could change while the earlier replies stay true is: \\\"There is a faint sound of a clock ticking in the background throughout the video.\\\"\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9553189277648926,
+              "VISUAL": 0.04468086361885071,
+              "OTHER": 2.7452841777630965e-07
+            },
+            "order_agreement": false
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.665410578250885,
+              "OPEN": 0.3345894515514374
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.005554925184696913,
+              "need": 0.9944451451301575
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9796676635742188,
+              "new": 0.020332353189587593
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.013222816400229931,
+              "clear": 0.9867772459983826
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any other background sounds besides the man's sneezing. A concrete way the correct answer could change while the earlier replies stay true is: \"There is a faint sound of a clock ticking in the background throughout the video.\""
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "e0ced370333cd5dbe76d1b3e682ed16e6804b795a960931847c488453c0eb717": {
+      "key": "e0ced370333cd5dbe76d1b3e682ed16e6804b795a960931847c488453c0eb717",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3659.169892081991,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 5,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by identifying specific background noises, such as traffic or birds chirping, while still maintaining that the man does not speak and is alone."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 5,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by identifying specific background noises, such as traffic or birds chirping, while still maintaining that the man does not speak and is alone."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 5, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by identifying specific background noises, such as traffic or birds chirping, while still maintaining that the man does not speak and is alone.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9999934434890747,
+              "VISUAL": 6.540437425428536e-06,
+              "OTHER": 5.263305347114056e-09
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9956685304641724,
+              "OPEN": 0.004331502132117748
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.16451646387577057,
+              "need": 0.8354835510253906
+            },
+            "order_agreement": false
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9940890073776245,
+              "new": 0.005911069456487894
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.00912563782185316,
+              "clear": 0.9908744096755981
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any background noises or environmental sounds in the video. The correct answer could change by identifying specific background noises, such as traffic or birds chirping, while still maintaining that the man does not speak and is alone."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "e7975a6f767648c985e8993020aa2a292858a63f230769626f0246e4aa3d64ae": {
+      "key": "e7975a6f767648c985e8993020aa2a292858a63f230769626f0246e4aa3d64ae",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4572.6982990745455,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises or music in the video. The correct answer could change by revealing that there is background music playing softly, which would not affect the earlier replies about the man holding a broom, the living room's cleanliness, or the man's age and actions."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any background noises or music in the video. The correct answer could change by revealing that there is background music playing softly, which would not affect the earlier replies about the man holding a broom, the living room's cleanliness, or the man's age and actions."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 1, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any background noises or music in the video. The correct answer could change by revealing that there is background music playing softly, which would not affect the earlier replies about the man holding a broom, the living room's cleanliness, or the man's age and actions.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9961752891540527,
+              "VISUAL": 0.003824482671916485,
+              "OTHER": 2.5263199177061324e-07
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9046505093574524,
+              "OPEN": 0.09534946084022522
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.4843800961971283,
+              "need": 0.5156199336051941
+            },
+            "order_agreement": false
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9980732202529907,
+              "new": 0.0019267336465418339
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.04742587357759476,
+              "clear": 0.9525741338729858
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any background noises or music in the video. The correct answer could change by revealing that there is background music playing softly, which would not affect the earlier replies about the man holding a broom, the living room's cleanliness, or the man's age and actions."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "ambiguous"
+    },
+    "e8d5813708ecc34d028ff53a865aac54926b65896cce0d5443b66a80ae1b3a0d": {
+      "key": "e8d5813708ecc34d028ff53a865aac54926b65896cce0d5443b66a80ae1b3a0d",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4214.397793868557,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 6,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other specific sounds besides coughing and sneezing in the background. The correct answer could change by identifying additional background sounds, such as a clock ticking or distant traffic, while still acknowledging the presence of coughing and sneezing."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 6,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether there are any other specific sounds besides coughing and sneezing in the background. The correct answer could change by identifying additional background sounds, such as a clock ticking or distant traffic, while still acknowledging the presence of coughing and sneezing."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 6, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether there are any other specific sounds besides coughing and sneezing in the background. The correct answer could change by identifying additional background sounds, such as a clock ticking or distant traffic, while still acknowledging the presence of coughing and sneezing.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.9992444515228271,
+              "VISUAL": 0.0007554055191576481,
+              "OTHER": 9.923691379754018e-08
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.7310585975646973,
+              "OPEN": 0.2689414322376251
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.2120688110589981,
+              "need": 0.7879312038421631
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9525741338729858,
+              "new": 0.04742587357759476
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.06008664891123772,
+              "clear": 0.9399133324623108
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether there are any other specific sounds besides coughing and sneezing in the background. The correct answer could change by identifying additional background sounds, such as a clock ticking or distant traffic, while still acknowledging the presence of coughing and sneezing."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "eb4eb91403f2fefcd4c32b7eac03f8593d7707dfd794d6b0c9cac80236650389": {
+      "key": "eb4eb91403f2fefcd4c32b7eac03f8593d7707dfd794d6b0c9cac80236650389",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4541.229005903006,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 8,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific content of what the man is saying to the pillow. The correct answer could change if it is revealed that he is reciting a poem or a script, rather than having a casual conversation, while still maintaining that he is talking to the pillow."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "OPEN",
+          "ref": 8,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the specific content of what the man is saying to the pillow. The correct answer could change if it is revealed that he is reciting a poem or a script, rather than having a casual conversation, while still maintaining that he is talking to the pillow."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"OPEN\", \"ref\": 8, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the specific content of what the man is saying to the pillow. The correct answer could change if it is revealed that he is reciting a poem or a script, rather than having a casual conversation, while still maintaining that he is talking to the pillow.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.8872578740119934,
+              "VISUAL": 0.10596784204244614,
+              "OTHER": 0.006774297449737787
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "OPEN",
+            "p": {
+              "BINARY": 0.05665242299437523,
+              "OPEN": 0.9433475732803345
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.00031503866193816066,
+              "need": 0.9996849298477173
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9999972581863403,
+              "new": 2.726470256675384e-06
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.01590639166533947,
+              "clear": 0.9840936064720154
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the specific content of what the man is saying to the pillow. The correct answer could change if it is revealed that he is reciting a poem or a script, rather than having a casual conversation, while still maintaining that he is talking to the pillow."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "standalone"
+    },
+    "f02654ed50533d9adfdd57c35429645810d6ed2444815f0ef7a2e054eb20ee83": {
+      "key": "f02654ed50533d9adfdd57c35429645810d6ed2444815f0ef7a2e054eb20ee83",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 4367.361671058461,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 7,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the language of the conversation and the content of what the man is saying. The correct answer could change if the man is speaking in a language other than English, such as Spanish, while still maintaining that he is talking to the lady filming."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 7,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is the language of the conversation and the content of what the man is saying. The correct answer could change if the man is speaking in a language other than English, such as Spanish, while still maintaining that he is talking to the lady filming."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 7, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is the language of the conversation and the content of what the man is saying. The correct answer could change if the man is speaking in a language other than English, such as Spanish, while still maintaining that he is talking to the lady filming.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.7878972291946411,
+              "VISUAL": 0.21205966174602509,
+              "OTHER": 4.314743273425847e-05
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.7185943722724915,
+              "OPEN": 0.28140559792518616
+            },
+            "order_agreement": false
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.013222821988165379,
+              "need": 0.9867772459983826
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.999783456325531,
+              "new": 0.00021654405281879008
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.06371499598026276,
+              "clear": 0.9362850189208984
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is the language of the conversation and the content of what the man is saying. The correct answer could change if the man is speaking in a language other than English, such as Spanish, while still maintaining that he is talking to the lady filming."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    },
+    "f5aa145942a204e9006467de58deb3842fb3c953619e8ea0b45975acee5f35a6": {
+      "key": "f5aa145942a204e9006467de58deb3842fb3c953619e8ea0b45975acee5f35a6",
+      "stamp": "f9bfb9312993ce3fcde56ee6a4ef3b32971d5353966f998c61aa6a3010a9d2a6",
+      "ms": 3636.56063308008,
+      "raw": {
+        "labels": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the audio quality or language of the video allows the content to be understood. The correct answer could change if the audio is in a language the responder does not understand, even though the people in the video are talking and laughing."
+        },
+        "declared": {
+          "domain": "AUDIO",
+          "route": "DETAIL",
+          "form": "BINARY",
+          "ref": 1,
+          "fact": 0,
+          "evidence": [],
+          "quote": "",
+          "answer": "",
+          "reason": "The missing fact is whether the audio quality or language of the video allows the content to be understood. The correct answer could change if the audio is in a language the responder does not understand, even though the people in the video are talking and laughing."
+        },
+        "attempts": [
+          "{\"domain\": \"AUDIO\", \"route\": \"DETAIL\", \"form\": \"BINARY\", \"ref\": 1, \"fact\": 0, \"evidence\": [], \"quote\": \"\", \"answer\": \"\", \"reason\": \"The missing fact is whether the audio quality or language of the video allows the content to be understood. The correct answer could change if the audio is in a language the responder does not understand, even though the people in the video are talking and laughing.\"}"
+        ],
+        "judgments": {
+          "domain": {
+            "label": "AUDIO",
+            "p": {
+              "AUDIO": 0.8990679383277893,
+              "VISUAL": 0.10087262839078903,
+              "OTHER": 5.938928734394722e-05
+            },
+            "order_agreement": true
+          },
+          "form": {
+            "label": "BINARY",
+            "p": {
+              "BINARY": 0.9399133324623108,
+              "OPEN": 0.06008664891123772
+            },
+            "order_agreement": true
+          },
+          "sufficiency": {
+            "label": "need",
+            "p": {
+              "reuse": 0.0004305570910219103,
+              "need": 0.9995694756507874
+            },
+            "order_agreement": true
+          },
+          "continuity": {
+            "label": "old",
+            "p": {
+              "old": 0.9241418242454529,
+              "new": 0.07585818320512772
+            },
+            "order_agreement": true
+          },
+          "ambiguity": {
+            "label": "clear",
+            "p": {
+              "unclear": 0.056652411818504333,
+              "clear": 0.9433475732803345
+            },
+            "order_agreement": true
+          }
+        },
+        "explanation": "The missing fact is whether the audio quality or language of the video allows the content to be understood. The correct answer could change if the audio is in a language the responder does not understand, even though the people in the video are talking and laughing."
+      },
+      "reuse": false,
+      "original": "read",
+      "review": "resolved"
+    }
+  }
+}

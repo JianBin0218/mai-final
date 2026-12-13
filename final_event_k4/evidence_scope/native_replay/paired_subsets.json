@@ -1,0 +1,440 @@
+{
+  "files": {
+    "all.json": "262595dabfdda3c4bb52da85eee839deca94045104ba924dc44ec78f3c042989",
+    "panel.json": "2b7b4d3ca086ad24e639ac0b7cdfcfb807105c10c4560716d96114b760c841d2",
+    "acoustic_check.json": "d6d68bc3b10801f6caf236c05bc38c08502b363cab4a6321ccf5fe24244250b8",
+    "history_audit.json": "079f746f5f03284042d0dd0776ddb6445191a01eeb0cc206e2a45595b05da3b7",
+    "paired_subsets.py": "606cc6d9bedadadc6525346bca57d0f548fc336c60ae7ecafe53fdf2f8d6a0bf"
+  },
+  "groups": {
+    "all": {
+      "keys": [
+        "music-01",
+        "music-02",
+        "music-03",
+        "music-04",
+        "sound-01",
+        "sound-04",
+        "sound-05",
+        "sound-09",
+        "sound-11",
+        "sound-12",
+        "speech-01",
+        "speech-02",
+        "speech-03",
+        "speech-04",
+        "speech-05",
+        "speech-06",
+        "speech-07",
+        "speech-08",
+        "speech-09",
+        "speech-10"
+      ],
+      "arms": {
+        "flat": {
+          "n": 20,
+          "positive": 2,
+          "negative": 18,
+          "both": 1
+        },
+        "roles": {
+          "n": 20,
+          "positive": 1,
+          "negative": 18,
+          "both": 0
+        },
+        "bare": {
+          "n": 20,
+          "positive": 14,
+          "negative": 12,
+          "both": 7
+        },
+        "empty": {
+          "n": 20,
+          "positive": 15,
+          "negative": 12,
+          "both": 8
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 7,
+          "losses": 0,
+          "interval": [
+            0.15,
+            0.55
+          ]
+        },
+        "empty-bare": {
+          "gains": 1,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.15
+          ]
+        }
+      }
+    },
+    "neither_prefix_settles": {
+      "keys": [
+        "music-01",
+        "music-02",
+        "music-03",
+        "music-04",
+        "sound-04",
+        "sound-05",
+        "sound-09",
+        "sound-11",
+        "sound-12",
+        "speech-01",
+        "speech-02",
+        "speech-04",
+        "speech-05",
+        "speech-06",
+        "speech-07",
+        "speech-08",
+        "speech-09",
+        "speech-10"
+      ],
+      "arms": {
+        "flat": {
+          "n": 18,
+          "positive": 2,
+          "negative": 16,
+          "both": 1
+        },
+        "roles": {
+          "n": 18,
+          "positive": 1,
+          "negative": 16,
+          "both": 0
+        },
+        "bare": {
+          "n": 18,
+          "positive": 12,
+          "negative": 11,
+          "both": 6
+        },
+        "empty": {
+          "n": 18,
+          "positive": 13,
+          "negative": 11,
+          "both": 7
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 6,
+          "losses": 0,
+          "interval": [
+            0.1111111111111111,
+            0.5555555555555556
+          ]
+        },
+        "empty-bare": {
+          "gains": 1,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.16666666666666666
+          ]
+        }
+      }
+    },
+    "tag_concordant": {
+      "keys": [
+        "music-01",
+        "music-02",
+        "music-03",
+        "music-04",
+        "sound-01",
+        "sound-04",
+        "sound-05",
+        "sound-12",
+        "speech-01",
+        "speech-02",
+        "speech-03",
+        "speech-04",
+        "speech-05",
+        "speech-06",
+        "speech-07",
+        "speech-08",
+        "speech-09",
+        "speech-10"
+      ],
+      "arms": {
+        "flat": {
+          "n": 18,
+          "positive": 2,
+          "negative": 17,
+          "both": 1
+        },
+        "roles": {
+          "n": 18,
+          "positive": 1,
+          "negative": 17,
+          "both": 0
+        },
+        "bare": {
+          "n": 18,
+          "positive": 12,
+          "negative": 12,
+          "both": 7
+        },
+        "empty": {
+          "n": 18,
+          "positive": 13,
+          "negative": 12,
+          "both": 8
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 7,
+          "losses": 0,
+          "interval": [
+            0.16666666666666666,
+            0.6111111111111112
+          ]
+        },
+        "empty-bare": {
+          "gains": 1,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.16666666666666666
+          ]
+        }
+      }
+    },
+    "both_checks": {
+      "keys": [
+        "music-01",
+        "music-02",
+        "music-03",
+        "music-04",
+        "sound-04",
+        "sound-05",
+        "sound-12",
+        "speech-01",
+        "speech-02",
+        "speech-04",
+        "speech-05",
+        "speech-06",
+        "speech-07",
+        "speech-08",
+        "speech-09",
+        "speech-10"
+      ],
+      "arms": {
+        "flat": {
+          "n": 16,
+          "positive": 2,
+          "negative": 15,
+          "both": 1
+        },
+        "roles": {
+          "n": 16,
+          "positive": 1,
+          "negative": 15,
+          "both": 0
+        },
+        "bare": {
+          "n": 16,
+          "positive": 10,
+          "negative": 11,
+          "both": 6
+        },
+        "empty": {
+          "n": 16,
+          "positive": 11,
+          "negative": 11,
+          "both": 7
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 6,
+          "losses": 0,
+          "interval": [
+            0.125,
+            0.625
+          ]
+        },
+        "empty-bare": {
+          "gains": 1,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.1875
+          ]
+        }
+      }
+    },
+    "sound": {
+      "keys": [
+        "sound-01",
+        "sound-04",
+        "sound-05",
+        "sound-09",
+        "sound-11",
+        "sound-12"
+      ],
+      "arms": {
+        "flat": {
+          "n": 6,
+          "positive": 2,
+          "negative": 4,
+          "both": 1
+        },
+        "roles": {
+          "n": 6,
+          "positive": 1,
+          "negative": 4,
+          "both": 0
+        },
+        "bare": {
+          "n": 6,
+          "positive": 6,
+          "negative": 1,
+          "both": 1
+        },
+        "empty": {
+          "n": 6,
+          "positive": 6,
+          "negative": 1,
+          "both": 1
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 1,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.5
+          ]
+        },
+        "empty-bare": {
+          "gains": 0,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "music": {
+      "keys": [
+        "music-01",
+        "music-02",
+        "music-03",
+        "music-04"
+      ],
+      "arms": {
+        "flat": {
+          "n": 4,
+          "positive": 0,
+          "negative": 4,
+          "both": 0
+        },
+        "roles": {
+          "n": 4,
+          "positive": 0,
+          "negative": 4,
+          "both": 0
+        },
+        "bare": {
+          "n": 4,
+          "positive": 2,
+          "negative": 4,
+          "both": 2
+        },
+        "empty": {
+          "n": 4,
+          "positive": 2,
+          "negative": 4,
+          "both": 2
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 2,
+          "losses": 0,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        },
+        "empty-bare": {
+          "gains": 0,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "speech": {
+      "keys": [
+        "speech-01",
+        "speech-02",
+        "speech-03",
+        "speech-04",
+        "speech-05",
+        "speech-06",
+        "speech-07",
+        "speech-08",
+        "speech-09",
+        "speech-10"
+      ],
+      "arms": {
+        "flat": {
+          "n": 10,
+          "positive": 0,
+          "negative": 10,
+          "both": 0
+        },
+        "roles": {
+          "n": 10,
+          "positive": 0,
+          "negative": 10,
+          "both": 0
+        },
+        "bare": {
+          "n": 10,
+          "positive": 6,
+          "negative": 7,
+          "both": 4
+        },
+        "empty": {
+          "n": 10,
+          "positive": 7,
+          "negative": 7,
+          "both": 5
+        }
+      },
+      "paired": {
+        "bare-roles": {
+          "gains": 4,
+          "losses": 0,
+          "interval": [
+            0.1,
+            0.7
+          ]
+        },
+        "empty-bare": {
+          "gains": 1,
+          "losses": 0,
+          "interval": [
+            0.0,
+            0.3
+          ]
+        }
+      }
+    }
+  },
+  "note": "Post hoc subsets, not independent replications. Rank concordance uses a separate acoustic tagger; matched natural prefixes can differ across the two clips."
+}

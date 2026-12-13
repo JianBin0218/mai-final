@@ -1,0 +1,506 @@
+[
+  {
+    "parent": "fold3_room21_mix029",
+    "room": 21,
+    "classes": [
+      1,
+      4,
+      8
+    ],
+    "terms": [
+      "a man speaking",
+      "laughter",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold3_room21_mix029.wav",
+    "source_sha256": "906f89d2dc70ef1680c5adfddb121c214ce2f360eab842a56e663f0d5ffd54d8",
+    "label_path": "labels/train/fold3_room21_mix029.csv",
+    "label_git": "ba6cebda9ec65a1702de96220a161c61a68f82c3",
+    "clips": [
+      {
+        "start": 12,
+        "onsets_100ms": [
+          51,
+          7
+        ],
+        "a_before_b": false
+      },
+      {
+        "start": 144,
+        "onsets_100ms": [
+          3,
+          79
+        ],
+        "a_before_b": true
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room15_mix009",
+    "room": 15,
+    "classes": [
+      1,
+      6,
+      8
+    ],
+    "terms": [
+      "a man speaking",
+      "footsteps",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold4_room15_mix009.wav",
+    "source_sha256": "7f606e80eb5f5b0e51e8d63b3ffdaace3b5ced494134b29601d346fe09489e63",
+    "label_path": "labels/test/fold4_room15_mix009.csv",
+    "label_git": "055152b60ce3e839b754a85446afc550d26826d4",
+    "clips": [
+      {
+        "start": 72,
+        "onsets_100ms": [
+          3,
+          77
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 156,
+        "onsets_100ms": [
+          77,
+          46
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room15_mix007",
+    "room": 15,
+    "classes": [
+      4,
+      9,
+      0
+    ],
+    "terms": [
+      "laughter",
+      "a musical instrument",
+      "a woman speaking"
+    ],
+    "audio_path": "original_audios/fold4_room15_mix007.wav",
+    "source_sha256": "7ae900b49a82ab81c9200dbc81de1519cf745b172739c5fe1b82bf74b1c9f2e3",
+    "label_path": "labels/valid/fold4_room15_mix007.csv",
+    "label_git": "9ab29b634f26eec15398ab04b6358ca56b1327f1",
+    "clips": [
+      {
+        "start": 36,
+        "onsets_100ms": [
+          42,
+          64
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 72,
+        "onsets_100ms": [
+          57,
+          37
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room24_mix014",
+    "room": 24,
+    "classes": [
+      1,
+      11,
+      4
+    ],
+    "terms": [
+      "a man speaking",
+      "a bell",
+      "laughter"
+    ],
+    "audio_path": "original_audios/fold4_room24_mix014.wav",
+    "source_sha256": "4edcddb1a69decf079911524ea8097fbf594b0a8bfe9189dde77e7bf4464801e",
+    "label_path": "labels/test/fold4_room24_mix014.csv",
+    "label_git": "5d5ac071675b0b862edd1cbbd1c6afe4b82da924",
+    "clips": [
+      {
+        "start": 72,
+        "onsets_100ms": [
+          66,
+          32
+        ],
+        "a_before_b": false
+      },
+      {
+        "start": 84,
+        "onsets_100ms": [
+          16,
+          62
+        ],
+        "a_before_b": true
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room24_mix005",
+    "room": 24,
+    "classes": [
+      0,
+      4,
+      8
+    ],
+    "terms": [
+      "a woman speaking",
+      "laughter",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold4_room24_mix005.wav",
+    "source_sha256": "f46b5fa58dc4400de1d4f6ba3b4ad2f72ace7c3d389a2e68febb6d1fa80554e4",
+    "label_path": "labels/test/fold4_room24_mix005.csv",
+    "label_git": "595d240881091074f1282118bdb1dcca6ed444c4",
+    "clips": [
+      {
+        "start": 12,
+        "onsets_100ms": [
+          4,
+          84
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 72,
+        "onsets_100ms": [
+          34,
+          10
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold3_room13_mix009",
+    "room": 13,
+    "classes": [
+      1,
+      4,
+      8
+    ],
+    "terms": [
+      "a man speaking",
+      "laughter",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold3_room13_mix009.wav",
+    "source_sha256": "22f817036b6bb5c89b1655db496f31a2c6921a99eecc606e99da0e6345268811",
+    "label_path": "labels/train/fold3_room13_mix009.csv",
+    "label_git": "f255a901c11d4b00589a18fa16165658134472c4",
+    "clips": [
+      {
+        "start": 0,
+        "onsets_100ms": [
+          57,
+          67
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 264,
+        "onsets_100ms": [
+          39,
+          33
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room24_mix001",
+    "room": 24,
+    "classes": [
+      1,
+      4,
+      8
+    ],
+    "terms": [
+      "a man speaking",
+      "laughter",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold4_room24_mix001.wav",
+    "source_sha256": "8842428f4ac6827910d9d697f5be8cd41e9859e39296f20f84559383b2f910a7",
+    "label_path": "labels/test/fold4_room24_mix001.csv",
+    "label_git": "4a1f902b9dbcada8c054b456ca586e9a5f1f7aa5",
+    "clips": [
+      {
+        "start": 48,
+        "onsets_100ms": [
+          13,
+          101
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 108,
+        "onsets_100ms": [
+          42,
+          33
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room24_mix013",
+    "room": 24,
+    "classes": [
+      1,
+      4,
+      11
+    ],
+    "terms": [
+      "a man speaking",
+      "laughter",
+      "a bell"
+    ],
+    "audio_path": "original_audios/fold4_room24_mix013.wav",
+    "source_sha256": "cc85229d9445385d5cd812914f4533eec558a5496b171f30bc537c33401e1f6d",
+    "label_path": "labels/valid/fold4_room24_mix013.csv",
+    "label_git": "31f0be8ff755079d0b0e230d3428f910f3ff39b8",
+    "clips": [
+      {
+        "start": 0,
+        "onsets_100ms": [
+          8,
+          93
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 36,
+        "onsets_100ms": [
+          22,
+          7
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold3_room12_mix009",
+    "room": 12,
+    "classes": [
+      6,
+      7,
+      8
+    ],
+    "terms": [
+      "footsteps",
+      "a door or cupboard opening or closing",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold3_room12_mix009.wav",
+    "source_sha256": "d57141d608f63dd1529f8ed4ad62de3563650fd900adc2b5956142c5e3d4f7ea",
+    "label_path": "labels/train/fold3_room12_mix009.csv",
+    "label_git": "88daa77482c43f6bc7da118aa310dd9c3076f9e3",
+    "clips": [
+      {
+        "start": 0,
+        "onsets_100ms": [
+          93,
+          61
+        ],
+        "a_before_b": false
+      },
+      {
+        "start": 48,
+        "onsets_100ms": [
+          74,
+          86
+        ],
+        "a_before_b": true
+      }
+    ]
+  },
+  {
+    "parent": "fold3_room21_mix012",
+    "room": 21,
+    "classes": [
+      1,
+      4,
+      8
+    ],
+    "terms": [
+      "a man speaking",
+      "laughter",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold3_room21_mix012.wav",
+    "source_sha256": "ed87b4fc1ea2a7996a0398c35f94a4c67dfc9db45e154dc61c6a832a5df86fc2",
+    "label_path": "labels/train/fold3_room21_mix012.csv",
+    "label_git": "b19fedcf8bf3a4d899e46213037b012144c04277",
+    "clips": [
+      {
+        "start": 60,
+        "onsets_100ms": [
+          7,
+          29
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 72,
+        "onsets_100ms": [
+          59,
+          14
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold3_room13_mix004",
+    "room": 13,
+    "classes": [
+      0,
+      7,
+      6
+    ],
+    "terms": [
+      "a woman speaking",
+      "a door or cupboard opening or closing",
+      "footsteps"
+    ],
+    "audio_path": "original_audios/fold3_room13_mix004.wav",
+    "source_sha256": "5de84bc5b21bb5ee43948f5931fd4732f5979d065602b381a307247d3e061e92",
+    "label_path": "labels/train/fold3_room13_mix004.csv",
+    "label_git": "dcacf846e4ec2bca4e35a2d418a37e6381b461d6",
+    "clips": [
+      {
+        "start": 0,
+        "onsets_100ms": [
+          40,
+          58
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 24,
+        "onsets_100ms": [
+          37,
+          10
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold3_room13_mix008",
+    "room": 13,
+    "classes": [
+      0,
+      4,
+      8
+    ],
+    "terms": [
+      "a woman speaking",
+      "laughter",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold3_room13_mix008.wav",
+    "source_sha256": "ea9b50f800d5e0f6956294eaf1438287d7e9ced2b49b664b246772e84557e78b",
+    "label_path": "labels/train/fold3_room13_mix008.csv",
+    "label_git": "11df7abcf0b67ae1e582963bdd02b2531e9867c4",
+    "clips": [
+      {
+        "start": 0,
+        "onsets_100ms": [
+          40,
+          109
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 108,
+        "onsets_100ms": [
+          28,
+          10
+        ],
+        "a_before_b": false
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room16_mix013",
+    "room": 16,
+    "classes": [
+      0,
+      2,
+      4
+    ],
+    "terms": [
+      "a woman speaking",
+      "clapping",
+      "laughter"
+    ],
+    "audio_path": "original_audios/fold4_room16_mix013.wav",
+    "source_sha256": "420c7d2d3235cf71ca12deb4ce6ca08088ba08420965602bc1480563cd6703bb",
+    "label_path": "labels/valid/fold4_room16_mix013.csv",
+    "label_git": "2044658d4a8c0a63cee05ba715d2cbde6587840f",
+    "clips": [
+      {
+        "start": 24,
+        "onsets_100ms": [
+          11,
+          5
+        ],
+        "a_before_b": false
+      },
+      {
+        "start": 96,
+        "onsets_100ms": [
+          4,
+          19
+        ],
+        "a_before_b": true
+      }
+    ]
+  },
+  {
+    "parent": "fold4_room24_mix002",
+    "room": 24,
+    "classes": [
+      1,
+      11,
+      8
+    ],
+    "terms": [
+      "a man speaking",
+      "a bell",
+      "music playing in the background"
+    ],
+    "audio_path": "original_audios/fold4_room24_mix002.wav",
+    "source_sha256": "5d40bf282d24ad0ea09377b7db009412d0a6b70484f1417025df574317b4d1b3",
+    "label_path": "labels/test/fold4_room24_mix002.csv",
+    "label_git": "fc7bf84b9f3401bc83991803a43da4a685a692e1",
+    "clips": [
+      {
+        "start": 12,
+        "onsets_100ms": [
+          23,
+          93
+        ],
+        "a_before_b": true
+      },
+      {
+        "start": 60,
+        "onsets_100ms": [
+          20,
+          14
+        ],
+        "a_before_b": false
+      }
+    ]
+  }
+]
