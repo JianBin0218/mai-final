@@ -1,0 +1,159 @@
+{
+  "joint": {
+    "crossed": {
+      "better": false,
+      "code": true,
+      "opus": false,
+      "within_five": true
+    },
+    "groups": {
+      "better": true,
+      "code": true,
+      "opus": true,
+      "within_five": true
+    }
+  },
+  "models": {
+    "dasheng": {
+      "crossed": {
+        "better": true,
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 60.80712890624999,
+            "new_single": 82.96875,
+            "original_pair": 2.278645833333333
+          },
+          "passed": true,
+          "rule": "code"
+        },
+        "opus": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 52.62353515624999,
+            "new_single": 78.7109375,
+            "original_pair": -6.276041666666666
+          },
+          "passed": false,
+          "rule": "opus"
+        },
+        "within_five": true
+      },
+      "groups": {
+        "better": true,
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 61.0546875,
+            "new_single": 82.96875,
+            "original_pair": 6.6015625
+          },
+          "passed": true,
+          "rule": "code"
+        },
+        "opus": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 52.91650390625,
+            "new_single": 78.7109375,
+            "original_pair": -2.2265625
+          },
+          "passed": true,
+          "rule": "opus"
+        },
+        "within_five": true
+      }
+    },
+    "qwen": {
+      "crossed": {
+        "better": false,
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 52.40218098958333,
+            "new_single": 79.35546875,
+            "original_pair": -3.7109374999999996
+          },
+          "passed": true,
+          "rule": "code"
+        },
+        "opus": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 49.93489583333333,
+            "new_single": 77.81233723958331,
+            "original_pair": -5.0
+          },
+          "passed": true,
+          "rule": "opus"
+        },
+        "within_five": true
+      },
+      "groups": {
+        "better": true,
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 53.437337239583336,
+            "new_single": 79.86979166666667,
+            "original_pair": -2.578125
+          },
+          "passed": true,
+          "rule": "code"
+        },
+        "opus": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 51.034993489583336,
+            "new_single": 78.45052083333333,
+            "original_pair": -4.518229166666667
+          },
+          "passed": true,
+          "rule": "opus"
+        },
+        "within_five": true
+      }
+    }
+  },
+  "plan": "6b0f4fa40ae7051aa8bb3f42303ff019bdb08f5fc89af982df33f2555a07c2a7"
+}

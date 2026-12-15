@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "clotho_pcm": 473,
+    "common_pcm": 0,
+    "parent_pcm": 720,
+    "scored_waveforms": 1296
+  },
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "opus_packets": 896,
+  "transforms": {
+    "dasheng": {
+      "basis": "a4962ab38973ebfb5363065bf5b4155d0a0607d4bca2e68ac694645c5f5349a5",
+      "development": 128,
+      "eigen_residual": 2.3819430339244718e-07,
+      "midpoints": 6144,
+      "rank": 1056,
+      "training": 192
+    },
+    "meralion": {
+      "basis": "861882597ceb8ab47be48be0798dcffd7c12278829f8957de535a931832e667f",
+      "development": 0,
+      "eigen_residual": 2.71837450327439e-07,
+      "midpoints": 6144,
+      "rank": 1056,
+      "training": 192
+    },
+    "qwen": {
+      "basis": "f6412d0c5f5b6b22c3d70854ae00f76e8675447147cdcd6bf6ebf7d4bd948c40",
+      "development": 128,
+      "eigen_residual": 2.1768278202216607e-07,
+      "midpoints": 6144,
+      "rank": 1056,
+      "training": 192
+    },
+    "voxtral": {
+      "basis": "28db265a717d835165531e01b348f4dde2ec0c771d6622bc89e46cb243736422",
+      "development": 0,
+      "eigen_residual": 2.6061306357405556e-07,
+      "midpoints": 6144,
+      "rank": 1056,
+      "training": 192
+    }
+  }
+}

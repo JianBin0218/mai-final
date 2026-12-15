@@ -1,0 +1,42 @@
+\section{When the name is missing from training}
+\label{app:adaptive}
+\paragraph{Reason for a follow-up.}
+On Qwen with held-out event names, retaining 64, 128 and 256 channels per frame increased paired accuracy under \arm{Rebind}. These comparisons also changed precision. They motivated a new question after we saw the 64-group result. Can the recording itself determine which directions merit the most bits? The original transfer files serve as development data for this question. We kept the initial study and its thresholds intact.
+
+\paragraph{Starting before the shared projection.}
+For Qwen, let $W\in\mathbb{R}^{4096\times1280}$ and $b$ be the frozen model's own audio projection and bias. Factor $W=QR$ with orthonormal columns and positive diagonal in $R$. For the full projected representation $A$, form $Z=(A-\mathbf{1}b^\top)Q$. Apart from numerical errors this change of coordinates is reversible. $A$ already includes BF16 rounding. The derived FP32 basis uses 20\,MiB of working memory and can be rebuilt from the frozen model. For MiDashengLM use $Z=A$. Neither variant uses the table fitted on the writer-training corpus.
+
+Let $Z$ have $T$ rows and $K$ columns. We encode a leading prefix of its singular components, using the rotation and amplitude refit of Appendix~\ref{app:factor}. Coding singular directions at nonuniform rates has precedents in image coding~\cite{ranade} and model updates~\cite{deltacome}. Here the costs and angles are measured on each recording. For component $i$, let $b_i\in\{1,\ldots,8\}$ be the bits per channel coordinate. Use $b_i+h$ per time coordinate with $h=1$ on Qwen and $h=3$ on MiDashengLM. This gives the shorter direction higher precision. Dividing each rotated coordinate by a fixed step and rounding to the closest midrise level gives a direction which we normalize before inversion.
+
+\paragraph{Choosing a rank and bit widths.}
+For the $i$th singular value $\sigma_i$ and directions $u_i,v_i$, let the decoded unit vectors for width $b$ be $\hat u_{ib},\hat v_{ib}$. Use the surrogate captured energy
+\begin{equation}
+ G_i(b)=\sigma_i^2\langle u_i,\hat u_{ib}\rangle^2
+                          \langle v_i,\hat v_{ib}\rangle^2 .
+\end{equation}
+This is the squared norm captured by projecting the individual rank-one term onto its rounded atom. A six-byte header carries the tag, length and rank. Each component uses one width byte and a two-byte amplitude. With $p=\sum_i b_i$, rank $r$ is feasible if
+\begin{equation}
+ 48+(24+hT)r+(T+K)p \le 64D .
+\end{equation}
+Set $V(0,0)=0$ and infeasible cells to $-\infty$. The update
+\begin{equation}
+ V(r,p)=\max_{1\le b\le8}\{V(r-1,p-b)+G_r(b)\}
+\end{equation}
+enumerates all final widths. By induction it yields the maximum surrogate at each feasible cell. We trace back from the largest value. The rounded atoms need not be orthogonal. The final amplitude fit accounts for their interaction, but the surrogate optimum need not minimize joint distortion or maximize task performance.
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Does reduced feature error translate into better paired accuracy?} Relative squared error (\%) and cosine are means over 128 earlier recordings, with BF16 reconstruction. Rank counts stored singular components. The task columns use 16 development groups from the original transfer cohort, with both layouts and all six writers where applicable. Constant bits uses three bits on both sides. Variable bits changes the precision split and the allocation. Intervals are descriptive.}
+\label{tab:adevelopment}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrll@{}}
+\toprule
+Model & Record & Rank & Error & Cosine & $M$ & $P$ & $\Delta M$ & $\Delta P$\\
+\midrule
+\rows{adevelopment_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+\paragraph{Development screen.}
+We recomputed all methods on the first 16 sequential quartets with held-out names, in manifest order. Each candidate gets the same reader policy. Opus uses the compact format with the same file size. The expansion criterion is higher mean $M$ than Frame and at most five points lost relative to \arm{Matched}. Both models meet this screen. For Qwen the variable-width gain over Frame is $\rnum{qwen/adev/contrasts/adaptive-frame/match_pair/signed}$ pp. The constant-width control reaches \rnum{qwen/adev/summary/uniform/match_pair}\% and the variable-width proposal \rnum{qwen/adev/summary/adaptive/match_pair}\%, despite the latter's lower feature error. On MiDashengLM the improvement over Frame is just $\rnum{dasheng/adev/contrasts/adaptive-frame/match_pair/signed}$ pp. This screen cannot establish a transfer improvement.

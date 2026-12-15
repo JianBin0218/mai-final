@@ -1,0 +1,1522 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>When to Bind a Question to Audio Memory</title>
+<style>
+:root{--ink:#122f43;--teal:#006860;--warm:#a2401e;--pale:#daf1eb;--clay:#fce7da;--line:#cfdbdc;--dim:#486071;--paper:#f6f8f7;--soft:#edf3f3;--num:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font-family:Inter,Avenir,"Segoe UI","Noto Sans TC",Arial,sans-serif}body{margin:0;line-height:1.56}h1,h2,h3,p{margin:0}h1{font-weight:710;font-size:clamp(1.55rem,3.6vw,2.6rem);line-height:1.22;letter-spacing:-.04em}h2{font-size:1.32rem;line-height:1.35}h3{font-size:1rem}p{margin-top:.45rem}strong{font-weight:700}header{background:var(--ink);color:white}.box{max-width:1090px;width:100%;margin:auto;padding:0 26px}.mast{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-top:25px;padding-bottom:22px}.eyebrow{font-size:.68rem;letter-spacing:.185em;font-weight:720;color:#a4dbd3;margin-bottom:9px}.mast p{color:#cee0e5;font-size:.92rem}.title{max-width:760px}
+select,button,input{color:var(--ink);font:inherit;font-size:.91rem;min-height:40px;min-width:0}select,button{border:1px solid #aabec2;border-radius:8px;background:white;font-weight:610;padding:7px 11px;cursor:pointer}select{max-width:100%}button:hover{background:var(--soft)}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ba7a18;outline-offset:3px}button[aria-pressed=true],button.active{background:var(--teal);border-color:var(--teal);color:white}button.plain{background:transparent;border-color:#89b5bd;color:white;white-space:nowrap}button.plain:hover{background:#23485b}.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:20px 0 16px}.bar>div{display:flex;gap:7px;flex-wrap:wrap}.nav{display:flex;gap:25px;flex-wrap:wrap}.nav button{background:transparent;color:#cad8de;border:0;border-radius:0;border-bottom:3px solid transparent;padding:8px 0 12px}.nav button[aria-pressed=true]{color:white;border-color:#6cd2c4}.nav button:hover{color:white}.small{font-size:.845rem;color:var(--dim)}.panel,.meter,.record{background:white;border:1px solid var(--line);border-radius:14px;padding:19px 22px;min-width:0}.panel{margin:14px 0}.lead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.summary{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}.meter{padding:15px 19px}.metric{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;font-variant-numeric:tabular-nums;line-height:1.35;margin:.12rem 0}.metric strong{color:var(--teal);font-size:1.72rem}.metric .old{font-size:1.32rem;font-weight:560}.accent{color:var(--teal)}.warning{color:var(--warm)}.pass,.fail,.tag{padding:3px 9px;border-radius:5px;font-size:.81rem;font-weight:660;display:inline-block}.pass{background:var(--pale);color:var(--teal)}.fail{background:var(--clay);color:var(--warm)}.tag{background:var(--soft);color:var(--dim)}
+.controls{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.controls label{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:.8rem;color:var(--dim);font-weight:640}.controls .double{grid-column:span 2}.swap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:13px;margin-top:16px}.source{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.record{padding:14px 18px}.chips{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:10px 0 6px}.chip{font-size:.93rem;font-weight:630;padding:10px 12px;background:var(--ink);color:white;border-radius:7px;overflow-wrap:anywhere;display:flex;align-items:center;gap:7px}.chip.other{background:var(--teal)}.letter{font:600 .75rem var(--num);color:#b0e2db}code{font-family:var(--num);font-size:.81rem;letter-spacing:-.03em}.play{font-size:.82rem;color:var(--teal);padding:2px 9px;min-height:30px}.qline{font-size:.93rem;margin:4px 0 5px}.ticks{font-variant-numeric:tabular-nums}.qline strong{display:inline-block;min-width:34px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 8px;vertical-align:middle;border-bottom:1px solid #e1e9e8;line-height:1.42}td:first-child{font-weight:660}thead th{font-size:.785rem;color:var(--dim);vertical-align:bottom}table .rowChosen{background:#eef8f5}table .rowChosen td:first-child{box-shadow:inset 3px 0 var(--teal)}.tab{overflow-x:auto;margin-top:11px}.tab table{min-width:520px}.tab .wide{min-width:690px}.explain{background:var(--soft);padding:13px 15px;border-radius:10px;margin-top:14px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:15px 0}.grid2>*{min-width:0}.anchor{font-size:.87rem;padding:6px 0;font-weight:650}.sbar{width:100%;height:6px;border-radius:3px;background:#dae8e8;margin-top:6px}.sbar span{height:100%;display:block;border-radius:3px;background:var(--teal)}.sbar.failbar span{background:var(--warm)}.foot{margin:23px 0 32px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.foot a{color:var(--teal)}.foot code{font-size:.76rem}.slot{accent-color:var(--teal);width:100%;cursor:pointer}.choice{font-size:.83rem;cursor:pointer}.choice button{background:transparent;border:0;text-align:left;text-decoration:underline;text-underline-offset:3px;padding:4px;min-height:35px}.choice.selected{outline:2px solid var(--teal);outline-offset:-2px}.choice:hover{background:var(--soft)}.stack{display:flex;gap:6px;flex-wrap:wrap}.nobr{white-space:nowrap}#audio-msg{min-height:0}#audio-msg:empty{display:none}#audio{width:100%;margin-top:7px}.note{padding-top:10px;line-height:1.6}details{margin:10px 0 4px}summary{cursor:pointer;font-weight:650}summary:focus-visible{outline:3px solid #ba7a18}details p{font-size:.9rem}.sub{font-size:.84rem;color:var(--dim);font-weight:400}#pilot{color:white;background:#864a16;text-align:center;font-weight:600;padding:5px}
+.envelope{position:relative;background:#f3f7f7;border-radius:7px;padding:0;margin:10px 0}.envelope svg{display:block;width:100%;height:50px;color:var(--ink)}.envelope.active:after{content:'';position:absolute;top:0;bottom:0;border-left:2px solid var(--warm);left:var(--at,0%)}.samples{font-size:.76rem;display:flex;justify-content:space-between;color:var(--dim);gap:5px;line-height:1.35}.samples code{font-size:.73rem}.chip code{display:block;opacity:.71;font-size:.71rem}.source .play{white-space:nowrap}
+@media(max-width:720px){.box{padding:0 15px}.mast{align-items:flex-start}.eyebrow{font-size:.59rem}.mast p{font-size:.86rem}.nav{gap:16px}.controls{grid-template-columns:1fr 1fr;gap:10px}.panel,.meter,.record{padding:14px}.summary,.grid2{grid-template-columns:1fr;gap:8px}.summary .meter{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}.metric strong{font-size:1.35rem}.metric .old{font-size:1.08rem}.source{grid-template-columns:1fr;gap:7px}.bar{margin:14px 0}.bar button{font-size:.845rem}.bar .small{font-size:.775rem}.nav button{font-size:.87rem}.controls select{font-size:.86rem}.swap button{font-size:.81rem}.tab{margin-left:-6px;margin-right:-6px}.tab table{font-size:.855rem;min-width:440px}.tab .wide{min-width:606px}h2{font-size:1.18rem}.small{font-size:.8rem}.title p{max-width:100%}}
+@media(max-width:410px){.mast{gap:8px}.mast .plain{padding:5px 8px;font-size:.79rem}.eyebrow{letter-spacing:.1em}.nav{gap:12px}.chip{padding:9px}.box{padding:0 11px}}
+@media print{.nav,button,.controls,#audio{display:none}.panel,.record,.meter{break-inside:avoid}header{background:white;color:var(--ink)}.eyebrow,.mast p{color:var(--dim)}}
+.sentence{margin:8px 0}.responses{min-width:420px;table-layout:fixed}.responses td:first-child{width:30%}.responses .pass,.responses .fail{white-space:pre-wrap;overflow-wrap:anywhere}pre.small{white-space:pre-wrap;overflow-wrap:anywhere}.controls .stack{align-self:end}#work .stack{row-gap:6px}
+@media(max-width:720px){.nav{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}.nav button{font-size:.82rem;text-align:left}.bar{gap:6px}}
+.review-controls{margin:18px 0 22px;grid-template-columns:repeat(3,1fr)}
+.audit-scale{position:relative;background:var(--soft);border-radius:7px;height:18px;margin:34px 0 10px}
+.audit-limit{height:34px;position:absolute;top:-8px;border-left:2px solid var(--warm);z-index:1;color:var(--warm)}
+.audit-limit span{font-size:.8rem;position:absolute;white-space:nowrap;font-weight:730;top:-21px;transform:translateX(-50%)}
+.audit-span{position:absolute;height:12px;min-width:2px;top:3px;border-radius:6px;background:var(--teal)}
+.audit-ends{display:flex;justify-content:space-between;font-family:var(--num);font-size:.86rem;color:var(--dim)}
+.audit-ends b{color:var(--ink)}.review-actions{margin:15px 0}.review-actions button:first-child{background:var(--teal);color:white;border-color:var(--teal)}
+@media(max-width:720px){.review-controls{grid-template-columns:1fr 1fr}.review-controls label:first-child{grid-column:1/-1}.audit-ends{font-size:.77rem}}
+.rankFilters{grid-template-columns:1.4fr .7fr 1fr 1.5fr;gap:10px}.rankTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin:20px 0 10px}.stripKey{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;color:var(--dim);font-size:.83rem}.stripKey span{display:flex;align-items:center;gap:5px}.colour{width:16px;height:12px;display:inline-block}.goodZone,.stripOK{background:#bce8db}.cutoffZone{height:4px;background:#ac5329}.stripBody{margin:20px 0 14px}.stripRow,.rankSlider{display:grid;grid-template-columns:128px minmax(0,1fr) 156px;gap:10px;align-items:center;font-size:.9rem}.stripRow+.stripRow{margin-top:7px}.stripValue{display:flex;align-items:center;justify-content:space-between;gap:4px;font-variant-numeric:tabular-nums}.stripValue b{font-size:.85rem}.strip{position:relative;height:32px;background:var(--soft);border-radius:5px}.stripOK,.stripCut,.stripZero,.marker{display:block;position:absolute;top:0;height:100%}.stripZero{width:1px;background:#8ba3ae;left:50%;z-index:1}.stripCut{width:2px;background:#a2401e;transform:translateX(-1px);z-index:3}.marker{top:50%;width:16px;height:16px;background:var(--teal);border:2px solid white;box-shadow:0 0 0 1px var(--teal);border-radius:100%;transform:translate(-50%,-50%);z-index:2}.marker.neg{background:var(--ink);box-shadow:0 0 0 1px var(--ink);border-radius:2px}.stripLabels{display:flex;align-items:center;justify-content:space-between;color:var(--dim);font-size:.72rem}.rankSlider{padding:10px 0;gap:10px;font-size:.83rem}.rankSlider input{margin:0;accent-color:var(--teal);cursor:ew-resize}.rankSlider output{font-weight:750;font-variant-numeric:tabular-nums}.cutStatus{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:.95rem}.rankJump{border-top:1px solid var(--line);padding-top:13px;margin-top:14px}.rankJump button{font-size:.82rem}
+@media(max-width:820px){.rankFilters{grid-template-columns:1fr 1fr}.rankFilters label{min-width:0}.rankFilters select{width:100%}.stripRow,.rankSlider{grid-template-columns:86px minmax(0,1fr) 124px;font-size:.81rem}.stripValue b{font-size:.78rem}}
+@media(max-width:580px){.stripRow,.rankSlider{grid-template-columns:1fr 1fr;gap:6px}.strip{grid-column:1/-1;grid-row:2;height:25px}.stripValue{justify-content:flex-end}.stripRow.axis{display:block}.rankSlider input{grid-column:1/-1;grid-row:2}.rankSlider .small{text-align:right}.rankTitle h2{font-size:1.1rem}#cutButtons button,.rankJump button{font-size:.78rem;min-height:36px}.cutStatus{font-size:.83rem}.stripKey{font-size:.78rem}.rankJump{gap:5px}.rankFilters select{font-size:.8rem}}
+#language{flex:0 0 auto;white-space:nowrap}.mast .title{min-width:0;overflow-wrap:anywhere}.rankTitle h2{overflow-wrap:anywhere}
+@media(max-width:580px){#cutTable table{min-width:480px}#cutTable td{padding:8px 6px}#cutTable .tab{padding-bottom:6px}}
+.whole-key{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:.91rem;font-variant-numeric:tabular-nums}.whole-bar{display:flex;height:15px;background:var(--soft);border-radius:5px;overflow:hidden}.whole-bank{background:#b1552d}.whole-body{background:var(--teal)}.whole-row{margin:14px 0}.whole-measure{margin-top:14px;padding-top:15px;border-top:1px solid var(--line)}#countLabel{display:block;padding-top:12px}#library .stripKey{gap:8px 16px}
+.scanRow{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:4px;margin:14px 0 8px}
+.scanRow span{height:33px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);font-weight:700;font-family:var(--num);color:var(--dim);background:var(--paper);border-radius:4px}
+.scanRow .below{background:var(--teal);color:white;border-color:var(--teal)}.scanRow .high{background:var(--clay);color:var(--warm);border-color:#ebcbb9}
+.scanRow .decide{box-shadow:0 0 0 2px white,0 0 0 4px var(--ink)}
+#scanCount{width:100%;margin:12px 0 10px;accent-color:var(--teal);cursor:ew-resize}
+.scanLine{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.scanLine strong{font-size:1rem;color:var(--ink)}
+#scanState{margin:10px 0 12px;padding:12px 16px;border-radius:8px;background:var(--soft)}
+#scanState[data-value="yes"]{background:var(--pale)}
+#scanState[data-value="no"]{background:var(--clay)}
+@media(max-width:800px){.scanRow{grid-template-columns:repeat(16,minmax(0,1fr))}}
+@media(max-width:500px){.scanRow{grid-template-columns:repeat(8,minmax(0,1fr))}.scanRow span{height:23px}}
+.recover-config{grid-template-columns:1.3fr 1fr 1.1fr 1fr;align-items:end}
+.recover-config select{width:100%}.recover-nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+.rec-entry{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.rec-entry strong{font-size:1rem}.rec-meter{height:16px;display:flex;border-radius:4px;overflow:hidden;background:var(--soft)}
+.rec-meter>div{height:100%}.rec-meter .plus{background:var(--teal)}.rec-meter .minus{background:#c26032}
+.recover-item{margin:16px 0 8px;border-top:1px solid var(--line);padding-top:14px}
+.recover-item .rec-nums{font-family:var(--num);font-size:1rem;font-weight:600}
+.rec-label{display:flex;align-items:center;gap:8px;justify-content:space-between;margin-bottom:6px}
+.rec-label .small{font-size:.79rem}
+.rec-gain,.rec-loss{flex:1;text-align:left;font-weight:640;font-size:.9rem;color:var(--teal);border:0;padding:5px 3px}
+.rec-loss{text-align:right;color:var(--warm)}.rec-gain:hover,.rec-loss:hover{background:var(--soft)}
+.rec-count{font:600 1.03rem var(--num);margin:0 5px}.rec-card{min-width:0;overflow-wrap:anywhere}
+#recNo{width:88px;border:1px solid #aabec2;border-radius:7px;padding:2px 7px;font-family:var(--num)}
+#recQuestion{font-size:1.26rem;line-height:1.34;margin:5px 0}
+#recDetail td code{display:inline-block;margin-left:5px}
+#recDetail .tab{padding-bottom:4px}#recDetail table{min-width:0}
+#recDetail td:first-child{width:24%}
+#recDetail .pair-play{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+.rec-bits{display:flex;align-items:flex-end;height:78px;gap:1px;background:var(--soft);border-radius:5px;margin:12px 0 7px}
+.rec-bits span{flex:1;display:flex;min-width:0;flex-direction:column;justify-content:flex-end;height:100%}
+.rec-bits i:first-child{background:var(--teal)}.rec-bits i:last-child{background:#8abfb4}
+.rec-bits span:hover{outline:2px solid var(--ink)}
+.rec-keys{margin:7px 0;line-height:1.75;overflow-wrap:anywhere}
+.rec-keys code{margin-right:8px;font-size:.78rem}
+@media(max-width:840px){.recover-config{grid-template-columns:1fr 1fr}.rec-nums{overflow-wrap:anywhere}.nav{gap:12px}}
+@media(max-width:720px){.nav{gap:0 7px}.rec-gain,.rec-loss{font-size:.79rem}#recDetail th,#recDetail td{padding:7px 5px;font-size:.82rem}#recDetail td code{font-size:.73rem;margin:2px 0;display:block}}
+@media(max-width:450px){#recDetail td:first-child{width:auto}#recDetail .pass,#recDetail .fail{padding:3px 5px;font-size:.76rem}#recDetail th,#recDetail td{padding:6px 3px}.recover-config{grid-template-columns:1fr}.rec-count{font-size:.87rem;margin:0 2px}.rec-entry .rec-nums{font-size:.91rem}}
+#strategy{justify-content:flex-start;gap:8px;flex-wrap:wrap}
+#fourFiles{display:flex;gap:6px;flex-wrap:wrap}#fourBody h3{margin:22px 0 0}
+.prefixPick{margin:20px 0;display:grid;grid-template-columns:minmax(225px,30%) 1fr;gap:26px}
+.prefixPick label{display:flex;flex-direction:column;color:var(--dim);gap:6px;font-size:.88rem;font-weight:650}
+.prefixPick #levelLabel{display:block}
+.prefixPick select{font-family:var(--num);font-size:1rem}
+.prefixPick #level{display:block;width:100%;padding:0;margin:0;min-height:24px}
+.prefixFacts{font-size:.84rem;color:var(--dim);margin:14px 0;padding:10px 12px;background:var(--soft);border-radius:8px;overflow-wrap:anywhere}
+.prefixBar{margin:25px 0}
+.prefixBar .lead{margin-bottom:12px}
+.prefixBar .lead span{font-size:.89rem}
+.barsBits{display:flex;height:90px;align-items:flex-end;gap:clamp(1px,.28vw,4px);border-bottom:1px solid var(--ink)}
+.barsBits div{display:flex;align-items:flex-end;flex:1;background:#dbe3e5}
+.barsBits i{display:block;width:100%;background:var(--teal)}
+.whole .barsBits i{background:var(--warm)}
+.prefixBar .audit-ends{font-size:.72rem}
+@media(max-width:620px){.prefixPick{grid-template-columns:1fr;gap:15px}.prefixBar .lead{flex-wrap:wrap;gap:4px}}
+#humanFormats .stack{margin-top:16px}#humanFormats .small{margin:12px 0}
+.natRates{min-width:630px}.natTrial{min-width:450px}
+@media(max-width:620px){#humanFormats td,#humanFormats th{padding:6px 4px;font-size:.82rem}.natTrial{min-width:382px}.natRates{min-width:482px}}
+.tailControls{grid-template-columns:1.25fr 1.1fr 1fr .6fr;align-items:end;margin:16px 0}
+.tailControls select{width:100%}.tailControls input{font-family:var(--num);min-width:50px;border:1px solid #aabec2;border-radius:8px;padding:4px 8px}
+.tailSlots{display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:8px;overflow:hidden;margin:12px 0 14px}
+.tailSlots div{padding:11px;background:var(--soft);text-align:center;font-size:.94rem}
+.tailSlots .used{background:var(--teal);color:white}.tailSlots .used+.used{background:#245f6b}
+.tailQ{margin:14px 0 8px;line-height:1.25;font-size:1.25rem}
+.tailRates{margin-top:16px;display:grid;gap:12px}
+.tailRates>div{display:grid;align-items:center;grid-template-columns:14em minmax(26px,1fr) 5em;gap:10px;font-size:.9rem}
+.tailRates b{text-align:right;font-family:var(--num)}
+.tailRates div>div{background:var(--soft);height:16px;border-radius:4px;overflow:hidden}
+.tailRates i{display:block;background:#8dafbd;height:100%}.tailRates i.highlight{background:var(--teal)}
+.tailCompare{margin:12px 0}.tailCompare table{min-width:0}.tailCompare td,.tailCompare th{padding:9px 6px}
+@media(max-width:900px){.tailControls{grid-template-columns:1fr 1fr}.tailControls .stack{gap:4px}.tailControls button{padding:6px;font-size:.8rem}}
+@media(max-width:540px){.tailControls>label:nth-child(-n+2){grid-column:1/-1}.tailRates>div{grid-template-columns:8em minmax(26px,1fr) 4em;font-size:.78rem;gap:6px}.tailCompare td,.tailCompare th{padding:7px 3px;font-size:.76rem}.tailSlots div{font-size:.79rem;padding:8px 4px}.tailControls{gap:8px}.tailCompare .pass,.tailCompare .fail{padding:4px}}
+#certify,#jointQuestion{scroll-margin-top:12px}
+#jointQuestion .tab table,#certData .tab table{min-width:0}
+@media(max-width:580px){
+ #jointQuestion th,#jointQuestion td,#certData th,#certData td{padding:8px 3px;font-size:.8rem;white-space:normal;overflow-wrap:anywhere}
+ #certData th:last-child,#certData td:last-child{min-width:55px;text-align:right}
+ #certData td:nth-child(2){font-size:.79rem;font-variant-numeric:tabular-nums}
+ #certify .bar{justify-content:flex-start;gap:6px}
+}
+#cacheDemo summary{cursor:pointer;font-weight:680;font-size:1.06rem;color:var(--ink);padding:.2em 0}
+#cacheDemo .stack{margin-bottom:16px;align-items:center}#cacheDemo select{display:block;margin-top:6px}
+.mixedControls{grid-template-columns:repeat(3,minmax(0,1fr))}.mixedLine{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.mixedLine>div{overflow-wrap:anywhere}.mixedLine .pass,.mixedLine .fail{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}.mixedLine div>span:last-child{font-size:.83rem;color:var(--dim)}
+@media(max-width:660px){.mixedLine{grid-template-columns:minmax(0,1fr) auto;gap:8px}.mixedLine>div:first-child{grid-column:1/-1}.mixedControls{grid-template-columns:1fr 1fr}.mixedControls label:first-child{grid-column:1/-1}}
+.mix-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;margin:15px 0 6px}
+.mix-controls select{width:100%}.mix-input{display:flex;align-items:center;min-height:42px;gap:14px}.mix-input input{flex:1;width:100%;accent-color:var(--teal)}.mix-input output{font:600 .98rem var(--num);min-width:3rem}
+.mix-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+#mixResults .metric{font-size:1.25rem}#mixResults .mixLow .metric{color:var(--warm)}#mixResults .mixLow{background:var(--clay)}#mixPanel .note,#priorPair .note{margin:10px 0}#mixContext{font-variant-numeric:tabular-nums}#priorPair{margin:8px 0}#priorPair td:first-child{white-space:normal}
+@media(max-width:690px){.mix-controls,.mix-cards{grid-template-columns:minmax(0,1fr)}.mix-cards{gap:6px}#mixResults .meter{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px;padding:9px 12px}#mixResults .metric{font-size:1.05rem}#mixResults .meter>div:last-child{grid-column:1/-1}.mix-input button{width:100%}}
+#humanNav:empty{display:none}#humanNav,.wordButtons,.wordSummary{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#humanNav{margin:8px 0 15px}.wordChoices,.wordLine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wordSet{background:var(--paper);border-radius:10px;padding:13px}.wordSet .lead{margin-bottom:0}
+.wordChoices b{font-size:1.35rem;display:block;margin-bottom:3px}.wordChoices button{padding:9px 3px;font-size:.82rem;font-variant-numeric:tabular-nums}
+.wordStrip{display:flex;overflow:hidden;border-radius:4px;height:9px;margin:11px 0}.wordStrip span{background:var(--teal)}.wordStrip span:nth-child(2){background:#93b6b2}.wordStrip span:nth-child(3){background:var(--warm)}
+.wordSet:last-child .wordStrip span:first-child{background:var(--warm)}.wordSet:last-child .wordStrip span:nth-child(2){background:#d9a18c}.wordSet:last-child .wordStrip span:last-child{background:var(--teal)}
+.wordSummary{gap:15px}.wordSummary .small{flex:1;min-width:180px}.wordFields select{width:100%}.wordTable{margin:12px 0 16px}#wordKinds .lead,#wordPrompt .lead{margin-bottom:10px}
+.wordLine{grid-template-columns:1fr 1.4fr .9fr;padding:11px;align-items:center;overflow-wrap:anywhere;border-bottom:1px solid var(--line)}
+.wordLine small{display:block;color:var(--dim);font-size:.78rem}.wordLine.primary{box-shadow:inset 4px 0 var(--teal);background:#eef8f5}
+.wordLine>div:last-child{text-align:right}.wordLine>div:last-child small{margin-top:4px}.wordDiff{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:.9rem;font-variant-numeric:tabular-nums}
+#wordStem{margin:11px 0 14px;overflow-wrap:anywhere}#wordKinds .lead,#wordPrompt .lead{flex-wrap:wrap}.wordLine>div:first-child{font-size:.88rem;font-weight:640}
+@media(max-width:720px){#humanNav{gap:5px}#humanNav button,.wordButtons button{padding:7px 8px;font-size:.81rem}.wordDiff{grid-template-columns:1fr}.wordSet{padding:9px}.wordLine{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:6px;font-size:.9rem;padding:9px 5px}.wordLine>div:first-child{font-size:.81rem}.wordLine>div:last-child small{font-size:.68rem}.wordChoices button{font-size:.76rem}#wordPrompt .stack{display:flex;flex-wrap:wrap}}
+#tieToggle{font-size:1rem;color:var(--teal);text-align:left;border:0;padding:2px}#tieBody{max-width:800px;margin:16px auto 0}
+#tieBody h3,#tieBody button{overflow-wrap:anywhere}#tieBody .wordChoices small,#tieBody .wordChoices b{display:block}
+#tieBody .wordChoices b{font-size:1.05rem}.tieChoose{grid-template-columns:minmax(0,1fr)}.tieChoose select{width:100%}
+#tieResult{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:20px;font-variant-numeric:tabular-nums}
+#tieResult b{font-size:1.3rem}#tieResult span{font-size:.83rem;color:var(--dim)}
+.keyScale{position:relative;background:#e6edec;border-radius:5px;height:13px;margin:18px 0 44px;isolation:isolate}
+.keyTick{position:absolute;top:20px;transform:translateX(-50%);font-size:.85rem;font-weight:650;color:var(--warm)}
+.keyTick::before{content:"";position:absolute;bottom:100%;height:27px;left:50%;border-left:2px dashed currentColor}
+.keyTick:nth-of-type(2){color:var(--dim)}.keyTick:nth-of-type(2)::before{border-left-style:solid}
+.keyCI{position:absolute;height:7px;top:3px;background:var(--teal);border-radius:4px}.keyDot{position:absolute;top:-3px;transform:translateX(-50%);height:19px;width:19px;border-radius:100%;border:2px solid white;background:var(--ink)}
+@media(max-width:530px){#tieResult{display:grid}#tieBody .wordButtons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#tieNext{grid-column:1/-1}#tieBody .wordChoices b{font-size:.91rem}}
+</style>
+</head>
+<body>
+<div id="pilot" hidden>DEVELOPMENT PREVIEW · EARLIER SOURCES</div>
+<header><div class="box"><div class="mast"><div class="title"><div class="eyebrow">MULTIMODAL AI FINAL PROJECT &nbsp; / &nbsp; AUDIO MEMORY</div><h1 id="title"></h1><p id="subtitle"></p></div><button class="plain" id="language"></button></div><nav class="nav" id="views"></nav></div></header>
+<main class="box">
+<div class="bar"><div id="models"></div><span class="small" id="archive"></span></div>
+<div id="humanNav"></div>
+<div id="summary" class="summary"></div>
+<div id="work"></div>
+<div id="audio-msg" role="status" class="small"></div>
+<audio id="audio" hidden controls preload="none"></audio>
+<div id="notes"></div>
+<footer class="foot small" id="foot"></footer>
+</main>
+<script id="evidence" type="application/json">@@EVIDENCE@@</script>
+<script>
+'use strict';
+const db=JSON.parse(document.getElementById('evidence').textContent);
+const $=id=>document.getElementById(id),put=(id,val)=>$(id).innerHTML=val;
+let en=false, view='read', model='qwen', group=0,seed=0,layout=0,slot=0,keep=0,initial=0,target=0,probe=0,scheme='',requests=4,head='';
+const tx=(zh,eng)=>en?eng:zh;
+const esc=x=>String(x).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const local=()=>db.models[model],pct=x=>x.toFixed(1)+'%',pp=x=>(x>=.00001?'+':'')+x.toFixed(1),ci=a=>pp(a[0])+' ['+a.slice(1).map(pp).join(', ')+']',ord=i=>String(i+1).padStart(2,'0');
+const join=(ls,fn)=>ls.map(fn).join(''), range=n=>Array.from({length:n},(_,i)=>i);
+const names={matched:'Matched',q4_early:'Early 4-bit',direct:'Direct',rebind:'Rebind'};
+const method=x=>names[x]||x;
+const tag=(x,cls='tag')=>'<span class="'+cls+'">'+x+'</span>';
+const flag=(v,a,b)=>tag(v?a:b,v?'pass':'fail');
+const yn=v=>v?'Yes':'No', tone=(v,y)=>flag(v===y,'✓ '+yn(v),'× '+yn(v));
+const control=(id,text,labels,value,extra='')=>'<label class="'+extra+'">'+text+'<select id="'+id+'">'+join(labels,(name,i)=>'<option value="'+i+'" '+(i===value?'selected':'')+'>'+esc(name)+'</option>')+'</select></label>';
+const button=(id,name,current)=>'<button data-key="'+id+'" aria-pressed="'+current+'">'+name+'</button>';
+const meter=(title,val,sub)=>'<div class="meter"><div class="small">'+title+'</div><div class="metric">'+val+'</div><div class="small">'+sub+'</div></div>';
+const table=(cols,body,style='')=>'<div class="tab"><table class="'+style+'"><thead><tr>'+join(cols,v=>'<th scope="col">'+v+'</th>')+'</tr></thead><tbody>'+body+'</tbody></table></div>';
+const cells=row=>join(row,v=>'<td>'+v+'</td>');
+const row=(d,mark=false)=>'<tr'+(mark?' class="rowChosen"':'')+'>'+cells(d)+'</tr>';
+const setList=(id,fn)=>{for(let el of $(id).querySelectorAll('button[data-key]'))el.onclick=()=>fn(el.dataset.key)};
+const both=(a,b)=>'<span class="old">'+a+'</span> → <strong>'+b+'</strong>';
+function overview(){
+  const v=local(),s=v.scores;
+  put('models',join(Object.keys(db.models),key=>button(key,db.models[key].name,model===key)));
+  setList('models',k=>{model=k;recTrial=0;scheme='';head='';opened=0;draw()});
+  put('archive',tx('完整記憶每筆 ','Full record · ')+(v.bytes/1024)+' KiB · '+tx('固定讀法 ','Fixed rule · ')+method(v.method));
+  if(!s){put('summary','');return}
+  const cur=s[v.method],base=s.matched;
+  put('summary',
+    meter(tx('新題，兩段都答對','New question · both files'),both(pct(base.redirect_pair[0]),pct(cur.redirect_pair[0])),ci(v.shift.redirect_pair)+' pp')+
+    meter(tx('原題，兩段都答對','Original question · both files'),both(pct(base.match_pair[0]),pct(cur.match_pair[0])),ci(v.shift.match_pair)+' pp')+
+    meter(tx('新題，單次回答','New question · single accuracy'),'<strong>'+pct(cur.redirect[0])+'</strong>',flag(v.pass,tx('三項皆通過','All three pass'),tx('未全數通過','Some criteria fail'))));
+}
+const trial=()=>({i:slot*2+initial,j:2-slot*2+target,files:slot===0?[keep*2,keep*2+1]:[keep,2+keep]});
+const bits=(i,c)=>i<2?Math.floor(c/2)===i:c%2===i-2;
+function answer(kind,c,i,j,g=group,order=layout){
+  const a=local().mask[g][kind==='matched'?0:kind==='direct'?2:1];
+  const w=kind==='rebind'?j:i;
+  return Boolean((a[a.length===1?0:seed][c][order]>>(4*w+j))&1);
+}
+function listen(c){
+  const audio=$('audio'),p=db.groups[group].paths[c];
+  const card=$('signal-'+c);
+  for(const el of document.querySelectorAll('.envelope'))el.classList.remove('active');
+  card.classList.add('active');
+  audio.ontimeupdate=()=>card.style.setProperty('--at',Math.min(100,100*audio.currentTime/10.25)+'%');
+  audio.onended=()=>card.classList.remove('active');
+  audio.onerror=()=>{card.classList.remove('active');audio.hidden=true;$('audio-msg').textContent=tx('這份分數封存不含音檔。接回原始工作目錄的本機快取後即可播放。','Audio is not included in the score archive. Restore the local waveform cache to play it.')};
+  if(location.protocol!=='file:'){audio.onerror();return}
+  audio.hidden=false;
+  $('audio-msg').textContent=tx('播放本機檔案 ','Playing the local file ')+p.split('/').pop();
+  audio.src=(db.pilot?'../':'')+p;
+  audio.play().then(()=>audio.scrollIntoView({block:'nearest'})).catch(()=>audio.onerror());
+}
+function options(){
+  const g=db.groups[group],q=g.q;
+  const sets=[q.slice(0,2),q.slice(2)];
+  const labels=sets[slot].map(t=>t.replace(/^Can you hear /i,'').replace(/\?$/,''));
+  return '<div class="controls">'+
+  control('group',tx('組別','Quartet'),range(db.groups.length).map(i=>ord(i)+' / '+db.groups.length),group)+
+  control('seed',tx('寫入器種子','Writer seed'),db.seeds,seed)+
+  control('layout',tx('選項順序','Layout'),['A Yes · B No','A No · B Yes'],layout)+
+  control('slot',tx('起初問哪一段','Initial slot'),[tx('前段','First'),tx('後段','Second')],slot)+
+  control('initial',tx('最早的問題','Initial question'),sets[slot],initial,'double')+
+  control('target',tx('現在的問題','Current question'),sets[1-slot],target,'double')+'</div>'+
+  '<div class="swap"><div class="stack">'+join(labels,(text,i)=>button('keep'+i,tx('固定 ','Keep ')+esc(text),keep===i))+'</div>'+
+  '<div class="stack"><button id="opposite">'+tx('切換原題','Change initial question')+'</button><button id="next">'+tx('下一組 →','Next quartet →')+'</button></div></div>';
+}
+function envelope(g,c){
+  const half=(p,x)=>{const level=g.bars[c].slice(x,x+100);
+    const bars=level.map((y,i)=>y?'M'+(i+x+.5)+' '+(50-.47*y)+'v'+(.94*y):'').join('');
+    return '<path stroke="'+(p===slot?'var(--ink)':'var(--teal)')+'" stroke-width=".74" d="'+bars+'"/>'};
+  const header=tx('每 50 毫秒的聲音強度，左邊為前段，右邊為後段。','Signal level every 50 milliseconds, earlier on the left.');
+  return '<div class="envelope" id="signal-'+c+'"><svg role="img" aria-label="'+header+'" preserveAspectRatio="none" viewBox="0 0 205 100"><path stroke="#c4d2d2" d="M0 50h205"/>'+half(0,0)+half(1,105)+'</svg></div>'+
+   '<div class="samples"><span>0 s</span><span>5.00 — 5.25</span><span>10.25 s</span></div>';
+}
+function cards(){
+  const g=db.groups[group],{i,j,files}=trial();
+  return join(files,(c,id)=>{
+    const parts=[Math.floor(c/2),2+c%2];
+    return '<div class="record"><div class="lead"><h3>'+tx('錄音 ','File ')+String(id+1)+'</h3><code>'+g.wav[c]+'</code>'+
+    '<button class="play" data-play="'+c+'">▷ '+tx('播放本機音檔','Play local audio')+'</button></div>'+
+    envelope(g,c)+'<div class="chips">'+join(parts,(t,p)=>'<div class="chip'+(p!==slot?' other':'')+'"><span class="letter">'+(p===slot?'=':'↔')+'</span><span>'+esc(g.q[t].replace(/^Can you hear /i,'').replace(/\?$/,''))+'<code>'+g.segments[c][p]+'</code></span></div>')+'</div>'+
+    '<div class="small ticks">'+tx('原題正解 ','Initial truth ')+yn(bits(i,c))+' &nbsp; · &nbsp; '+tx('新題正解 ','Current truth ')+'<b>'+yn(bits(j,c))+'</b></div></div>';
+  });
+}
+function transitions(){
+  // Filter quartets for the current settings only. No aggregate changes.
+  const {i,j,files}=trial(),groups={better:[],worse:[]};
+  for(const g of range(db.groups.length)){
+    const hit=k=>files.every(c=>answer(k,c,i,j,g)===bits(j,c));
+    const before=hit('matched'),after=hit(local().method);
+    if(before!==after)groups[after?'better':'worse'].push(g);
+  }
+  const jump=(key,caption)=>{
+    const ids=groups[key],el=$(key);
+    el.textContent=caption+' ('+ids.length+'/'+db.groups.length+')';
+    el.disabled=ids.length===0;
+    el.onclick=()=>{group=ids.find(g=>g>group)??ids[0];draw();$(key).focus({preventScroll:true})};
+  };
+  jump('better',tx('找修正成功的組別','Next correction'));
+  jump('worse',tx('找答對變答錯的組別','Next regression'));
+}
+let fourFile=0,fourShown=false;
+function singleWrite(){
+  const value=local(),{i,files}=trial(),c=files[fourFile],types=['matched',value.method],g=db.groups[group];
+  const yes=(k,q,o=layout)=>answer(k,c,i,q,group,o),correct=(k,q,o)=>yes(k,q,o)===bits(q,c);
+  const score=(k,o)=>range(4).filter(q=>correct(k,q,o)).length;
+  const lines=join(range(4),q=>row([esc(g.q[q])+(q===i?' · '+tx('原題','initial'):''),
+       yn(bits(q,c)),...types.map(k=>tone(yes(k,q),bits(q,c)))],q===i));
+  const all=value.four;
+  const totals=all?'<div class="grid2">'+join(types,k=>'<div class="note small"><b>'+method(k)+' · '+
+     tx('四題都對 ','All four ')+all[k][0].toFixed(2)+'%</b><br>'+tx('兩種順序都全對 ','All four under both orders ')+all[k][1].toFixed(2)+'%</div>')+'</div>':'';
+  put('fourBody','<div class="bar"><div id="fourFiles">'+join(files,(_,n)=>button(n,tx('錄音 ','File ')+(n+1),fourFile===n))+'</div><code>'+g.wav[c]+'</code></div>'+
+    '<p class="small">'+tx('每一欄固定用同一份記憶，分開回答下面四題。標示的原題只提供給 Matched 寫入器。','Each column reuses one record in four separate calls. Only Matched sees the highlighted initial question at write time.')+'</p>'+
+    table([tx('獨立問題','Independent question'),tx('正解','Truth'),...types.map(method)],lines+
+      row([tx('目前選項順序','Current order'),'',...types.map(k=>score(k,layout)+' / 4')])+
+      row([tx('交換選項順序','Reversed order'),'',...types.map(k=>score(k,1-layout)+' / 4')]))+
+    (all?'<h3>'+tx('全部 320 段的結果','Across all 320 files')+'</h3>'+totals+
+    '<p class="small">'+tx('整體數值平均所有可能原題、種子及選項順序。第二行要求同一段、同一原題和種子，在兩種順序都全對。','Averages cover all possible initial questions, fits and option orders. The second rate requires both orders to succeed for the same file, initial question and fit.')+'</p>':''));
+  setList('fourFiles',j=>{fourFile=Number(j);singleWrite();remember();document.querySelector('#fourFiles [aria-pressed=true]').focus({preventScroll:true})});
+}
+function reading(){
+  const v=local(),g=db.groups[group],{i,j,files}=trial(),k=v.method;
+  let results='';
+  for(const method0 of ['matched','q4_early','rebind','direct']){
+    const predictions=files.map(c=>answer(method0,c,i,j)),ok=predictions.every((y,r)=>y===bits(j,files[r]));
+    const score=v.scores?pct(v.scores[method0].redirect_pair[0]):'—';
+    results+=row([method(method0)+(method0===k?' ◆':''),...predictions.map((y,r)=>tone(y,bits(j,files[r]))),flag(ok,tx('成功','Pass'),tx('失敗','Miss')),score],method0===k);
+  }
+  const verbs=tx('同一題問兩段錄音','One question, two recordings');
+  put('work','<div class="panel">'+options()+'</div><div class="small">'+tx('深色的聲音維持不變，綠色的聲音換掉。每一列都只用同一個選項順序。','The dark segment stays fixed. The green segment changes. Each row uses a single option order.')+'</div>'+
+    '<div class="source">'+cards()+'</div><div class="panel"><h2>'+verbs+'</h2>'+
+    '<div class="qline">'+tx('現在問','Now asking')+' &nbsp; <b>'+esc(g.q[j])+'</b></div>'+
+    table([tx('保存與讀取方式','Memory and read'),tx('錄音 1','File 1'),tx('錄音 2','File 2'),tx('都答對','Both correct'),tx('整體成對率','Overall pairs')],results)+
+    '<div class="explain small">'+tx('比較 Early 4-bit 和 Rebind 時，兩者解碼相同的聲音資料，叫用相同的寫入器和讀取器。唯一換掉的是寫入器看到的問題。','Early 4-bit and Rebind decode the same record and call the same writer and reader. The only change is the question supplied to the writer.')+
+    '</div><div class="swap"><div class="stack"><button id="better"></button><button id="worse"></button></div></div>'+
+    '<div class="small note">'+tx('固定目前種子、題目位置、換音方向與選項順序，只在不同組別間移動。括號為 Matched 和 ◆ 方法成敗不同的組數，整體分數不受篩選影響。','Fix seed, question indices, changed source and option order. Browse groups where Matched and the ◆ rule differ on the pair. The filters leave overall scores unchanged.')+'</div>'+
+    '<details id="gridCompare"><summary>'+tx('改變原題，對照兩次寫入的答案','Compare two writes with different initial questions')+'</summary><div id="grid"></div></details>'+
+    '<details id="fourCompare"'+(fourShown?' open':'')+'><summary>'+tx('只寫一次，連問四題','Write once and ask all four questions')+'</summary><div id="fourBody"></div></details></div>');
+  singleWrite();
+  $('fourCompare').ontoggle=e=>{if(e.target===$('fourCompare')){fourShown=e.target.open;remember()}};
+  transitions();
+  const bind=(key,set)=>{$(key).onchange=e=>{set(Number(e.target.value));draw();$(key).focus()}};
+  bind('group',x=>group=x);bind('seed',x=>seed=x);bind('layout',x=>layout=x);bind('slot',x=>slot=x);
+  bind('target',x=>target=x);bind('initial',x=>initial=x);
+  $('next').onclick=()=>{group=(group+1)%db.groups.length;draw();$('next').focus()};
+  $('opposite').onclick=()=>{initial=1-initial;draw();$('opposite').focus()};
+  for(const el of $('work').querySelectorAll('button[data-key^=keep]'))el.onclick=()=>{keep=Number(el.dataset.key.slice(-1));draw()};
+  for(let el of document.querySelectorAll('button[data-play]'))el.onclick=()=>listen(Number(el.dataset.play));
+  const c=files[0],targets=[0,1].map(t=>2-slot*2+t);
+  put('grid',table([tx('錄音 1','File 1'),tx('寫入時的問題','Question at write'),...targets.map(t=>esc(g.q[t]))],
+    join(['matched',k],type=>join([slot*2,slot*2+1],w=>row([method(type),esc(g.q[w])+' · '+yn(bits(w,c)),...targets.map(t=>tone(answer(type,c,w,t),bits(t,c)))],type===k)))));
+  put('notes','<div class="small note">'+tx('◆ 標示預先選定的讀法。Matched 儲存原題的四個向量。Direct 用一遍讀取器解讀還原的全部音訊特徵。兩種延後讀法都不需要保留第一題。圖為每 50 毫秒的均方根振幅再開平方，四段共用比例。事件下方是該段 PCM 的 SHA-256 前十碼，固定段的數位樣本逐一相同。播放按鈕只讀取本機快取。分數包不含錄音。','◆ marks the fixed policy. Matched retains four vectors for the original question. Direct uses one reader call on the restored feature sequence. Both proposed rules can forget the first question. Plots show square-root RMS in 50 ms bins with a common scale per quartet. Ten-digit PCM digest prefixes appear below each event. The unchanged segments are sample-identical. Playback uses only the local cache. The score archive contains no recordings.')+'</div>');
+}
+function labelkey(key){
+  const [m,d]=key.split('_');
+  return (local().bytes/1024/Number(d))+' KiB · '+method(m);
+}
+function formula(){
+  const b=local().budget,r=b.rows[scheme],x=r.slots[probe],lines=[0,1].map(i=>[x[0][i],x[1][i],x[0][i]-x[1][i]]),
+        worst=Math.max(...lines.map(v=>v[2]));
+  $('which').textContent=tx('開發組 ','Dev quartet ')+ord(Math.floor(probe/2))+' · '+tx('目標段 ','Target slot ')+String(1+probe%2);
+  put('calc',table([tx('正解假設','Possible truth'),tx('原系統','Matched'),tx('候選','Candidate'),tx('少答對幾對','Loss in pairs')],
+   join(lines,(u,i)=>row([(i===0?'Y / N':'N / Y'),u[0]+' / 48',u[1]+' / 48',u[2]],u[2]===worst)))+
+   '<p class="small">'+tx('這一段取較大的損失 ','The larger loss here is ')+'<b>'+worst+' / 48</b>'+tx('。把 64 個目標段各自的最壞情況平均，得到這個候選的損失上限。答案的方向在兩種選項順序、兩種背景聲與六個種子之間保持一致。','. Average these maxima over 64 target slots. Within a slot, both prompt orders, both nuisance sources and all six seeds share the same truth.')+'</p>');
+}
+let stage='dev',tolerance=0,byWidth=0,opened=0;
+function audit(){
+  if(!local().audit)return;
+  const data=local().audit, item=data[stage], r=item[tolerance?'robust':'exact'];
+  const sequence=r[byWidth?'width':'guided'], end=sequence.length-1;
+  opened=Math.min(end,opened);
+  const [a,b,next]=sequence[opened], percent=v=>100*v/item.total,
+        left=percent(a), right=percent(b), passes=20*b<=item.total, fails=20*a>item.total,
+        pad=Math.ceil(Math.max(Math.abs(percent(sequence[0][0])),Math.abs(percent(sequence[0][1])),7)+1),
+        x=v=>50+50*v/pad;
+  const limit=tx('門檻 +5','Limit +5');
+  const title=model==='qwen'?tx('容量減半 · 16 KiB · Rebind','Half storage · 16 KiB · Rebind'):
+    tx('位置減半 · 4 個位置 · Direct','Half the length · 4 inputs · Direct');
+  const labeled=tx('已核對 ','Checked ')+opened+' / '+item.slots;
+  const status=passes?tag(tx('符合上限','Within limit'),'pass'):(fails?tag(tx('超出上限','Above limit'),'fail'):tag(tx('未能判定','Unresolved')));
+  const note=next===null?(passes?tx('其餘的正解無論如何排列，原題損失都在 5 點內。','Every remaining assignment keeps the loss within five points.'):
+       fails?tx('其餘的正解無論如何排列，原題損失都大於 5 點。','Every remaining assignment loses more than five points.'):
+       tx('即使核對所有有影響的配對，在這個容錯設定下仍無法判定。','With this tolerance even checking all informative pairs cannot settle the question.')):
+    tx('下一步要核對匿名配對 ','Next, reveal the orientation for anonymous slot ')+String(next+1)+
+      tx('，看哪個聲音對應到第一題。',' to find out which recording matches the first question.');
+  let disclosure='';
+  if(opened){
+    const [lo,hi,index,bit,options]=sequence[opened-1];
+    disclosure='<p class="small" id="last-disclosure">'+tx('上一次核對的匿名配對 ','Last checked slot ')+(index+1)+' · '+
+      tx('兩種方向分別損失 ','Possible pair losses ')+options[0]+tx(' 或 ',' or ')+options[1]+
+      tx(' 對。揭露的是第 '+(bit+1)+' 種，所以損失為 ',' pairs. Assignment '+(bit+1)+' gives a loss of ')+
+      '<b>'+options[bit]+' / 48</b>'+tx('。','.')+'</p>';
+  }
+  const remaining=r.oracle===null?tx('無解','Unresolved'):r.oracle;
+  const refs=tx('模型引導 ','Guided ')+(r.guided.length-1)+tx(' 次，最寬優先 ',' · Widest first ')+(r.width.length-1)+
+    (tolerance?'':tx(' 次，隨機平均 ',' · Random mean ')+item.random.toFixed(1))+tx(' 次。已知答案時最少需要 ',' · Minimum given the key ')+remaining+tx('。','.');
+  put('disclosures','<div class="lead"><h2>'+tx('核對幾組才夠','How many checks are enough?')+'</h2>'+tag(title)+'</div>'+
+     '<p>'+tx('另取一個固定候選，模擬逐一揭露正解。每次確認一個配對的方向，同時確定 48 次成對判斷的正解。這裡只檢查本批原題的平均損失，與新題改善和信賴區間分開判定。','This separate candidate is fixed. Each disclosed assignment determines the labels of 48 paired trials. The test concerns original loss on this sample only. It is separate from new-question gains and confidence intervals.')+'</p>'+
+     '<div class="controls review-controls">'+
+      control('audit-stage',tx('錄音','Recordings'),data.test?[tx('開發組','Development'),tx('新測試組','New test')]:[tx('開發組','Development')],+(stage==='test'))+
+      control('audit-order',tx('核對順序','Query order'),[tx('模型引導','Guided'),tx('最寬優先','Widest first')],byWidth)+
+      control('audit-errors',tx('容許標錯','Annotation tolerance'),[tx('不可有錯','No errors'),tx('可錯 1 組','One error')],tolerance)+'</div>'+
+     '<div class="lead"><strong id="checked">'+labeled+'</strong><div role="status">'+status+'</div></div>'+
+     '<div class="audit-scale" role="img" aria-label="'+tx('可能損失介於 ','Possible loss from ')+left.toFixed(2)+tx(' 至 ',' to ')+right.toFixed(2)+' pp">'+
+     '<div class="audit-limit" style="left:'+x(5)+'%"><span>'+limit+'</span></div>'+
+     '<div class="audit-span" style="left:'+x(left)+'%;width:'+(x(right)-x(left))+'%"></div></div>'+
+     '<div class="audit-ends"><span>−'+pad+'</span><b>'+left.toFixed(2)+' ~ '+right.toFixed(2)+' pp</b><span>+'+pad+'</span></div>'+
+     disclosure+'<p id="audit-message" aria-live="polite">'+note+'</p><div class="stack review-actions">'+
+     '<button id="disclose" '+(opened===end?'disabled':'')+'>'+tx('揭露下一組','Reveal next')+'</button>'+
+     '<button id="resolve" '+(opened===end?'disabled':'')+'>'+tx('看到判定','Jump to decision')+'</button>'+
+     '<button id="reset-audit" '+(opened===0?'disabled':'')+'>'+tx('重設','Reset')+'</button></div>'+
+     '<p class="small">'+refs+'</p>'+
+     '<p class="small">'+tx('模型只建議核對順序，未核對的配對仍計入兩種可能。模擬使用既有標籤，隨機次數取 20,000 次排列的平均。沒有用測試組的正解改選讀法。','The model suggests an order only. Unknown assignments retain both possible values. The simulation uses existing labels. Random counts average 20,000 permutations. No test label changes the reader choice.')+'</p>');
+  function apply(id){
+    audit();remember();
+    const el=$(id).disabled?$(id==='reset-audit'?'disclose':'reset-audit'):$(id);
+    if(el&&!el.disabled)el.focus({preventScroll:true});
+  }
+  for(const id of ['audit-stage','audit-order','audit-errors'])$(id).onchange=ev=>{
+    const n=Number(ev.target.value);
+    if(id==='audit-stage')stage=n?'test':'dev';else if(id==='audit-order')byWidth=n;else tolerance=n;
+    opened=0;apply(id);
+  };
+  $('disclose').onclick=()=>{opened++;apply('disclose')};
+  $('resolve').onclick=()=>{opened=end;apply('resolve')};
+  $('reset-audit').onclick=()=>{opened=0;apply('reset-audit')};
+}
+
+let fileCount=320;
+function library(){
+  const el=$('library');
+  if(!el)return;
+  const v=local(),lib=v.library,info=lib.code;
+  const fmt=x=>x.toLocaleString('en-US'),methodName=lib.name.startsWith('factor')?'Factor':'Frame';
+  const title=tx('一整批錄音要存多少？','What does the entire archive cost?');
+  let measured='';
+  if(lib.result){
+    const r=lib.result;
+    measured='<div class="whole-measure"><h3>'+tx('兩個實際檔案，各含 320 段','Two real archives, 320 recordings each')+
+      '</h3><p>'+tx('每個檔案 ','Each archive occupies ')+fmt(info.total_bytes)+' bytes. '+
+      methodName+' '+pct(r.code[0])+'　·　Opus '+pct(r.opus[0])+'　·　'+ci(r.delta)+' pp</p>'+
+      '<p class="small">'+tx('比較熟悉名稱的新題成對率。Opus 也能用特徵檔分給投影表的空間。移動滑桿只推算容量。','New paired accuracy for familiar names. Opus uses the entire allowance, including the bytes charged to the feature transform. The slider changes storage estimates only.')+'</p></div>';
+  }
+  el.innerHTML='<div class="lead"><h2>'+title+'</h2>'+tag(methodName+' · '+info.record_bytes/1024+' KiB · '+method(v.method))+'</div>'+
+    '<p class="small note">'+tx('這裡採用加入 Factor 後的容量選擇。每段音訊長 10.25 秒，只存實際需要的投影欄位和 64 位元組檔頭。上一張選擇表按完整投影表估算。','This calculation uses the choice after adding Factor. For 10.25-second audio, count the needed projection columns and the 64-byte header. The earlier selection table charges for the full transform.')+'</p>'+
+    '<label class="small" for="countSlider" id="countLabel"></label>'+
+    '<input id="countSlider" type="range" min="1" max="640" step="1" class="slot" value="'+fileCount+'">'+
+    '<div class="stack"><button id="countBreak">'+tx('剛好能省空間的段數','First size that fits')+' · '+info.break_even+'</button>'+
+    '<button id="countReset">'+tx('回到實驗規模','Measured size')+' · 320</button></div>'+
+    '<div id="wholeSize" aria-live="polite"></div>'+measured;
+  const refresh=()=>{
+    const old=v.bytes*fileCount,ours=info.record_bytes*fileCount+info.shared_bytes,max=Math.max(old,ours);
+    const drawBar=(label,n,shared)=>{
+      const style=k=>'width:'+(100*k/max)+'%';
+      return '<div class="whole-row"><div class="whole-key"><b>'+label+'</b><span>'+fmt(n)+' bytes</span></div>'+
+        '<div class="whole-bar"><span class="whole-bank" style="'+style(shared)+'"></span>'+
+        '<span class="whole-body" style="'+style(n-shared)+'"></span></div></div>';
+    };
+    $('countLabel').textContent=tx(fileCount+' 段錄音','Recordings · '+fileCount);
+    $('countSlider').value=fileCount;
+    const diff=old-ours;
+    put('wholeSize',drawBar('Matched',old,0)+drawBar(methodName,ours,info.shared_bytes)+
+      '<div class="stripKey"><span><i class="colour whole-bank"></i>'+tx('共用 ','Shared ')+fmt(info.shared_bytes)+' B</span>'+
+      '<span><i class="colour whole-body"></i>'+tx('各段記憶','Individual records')+'</span>'+
+      flag(diff>=0,tx('節省 ','Saves ')+fmt(diff)+' B',tx('多用 ','Extra ')+fmt(-diff)+' B')+'</div>');
+  };
+  $('countSlider').oninput=e=>{fileCount=Number(e.target.value);refresh();remember()};
+  $('countBreak').onclick=()=>{fileCount=info.break_even;refresh();remember()};
+  $('countReset').onclick=()=>{fileCount=320;refresh();remember()};
+  refresh();
+}
+
+let byteRow=0,byteStep=2;
+const highlightFetch=()=>'<div class="bar" id="strategy">'+button('budget',tx('寫入時選容量','Set size at write'),view==='budget')+button('prefix',tx('讀取時選長度','Choose length at read'),view==='prefix')+(local().suffix?button('suffix',tx('何時補讀','When to fetch more'),view==='suffix'):'')+'</div>';
+function bindBudget(){
+  if(!$('strategy'))return;
+  setList('strategy',k=>{view=k;draw();document.querySelector('#strategy [aria-pressed=true]').focus({preventScroll:true})});
+}
+let fetchCohort=0,fetchKind=0,fetchIndex=0;
+const fetchLabels=()=>[tx('全部請求','All requests'),tx('補讀後答對','Corrected'),tx('補讀後答錯','Made incorrect'),
+  tx('補讀，答案相同','Fetched, no change'),tx('停止，答案相同','Stopped, same as full'),tx('停止，錯過改答','Stopped, unlike full')];
+const fetchSets=()=>Object.keys(local().suffix.sets);
+const fetchTitle=s=>s==='human'?tx('80 段 · 獨立真人提問','80 files · human questions'):s==='repeat'?tx('128 組 · 先前測過的名稱','128 groups · prior names'):
+  s==='novel'?tx('64 組 · 新名稱','64 groups · new names'):tx('16 組 · 開發資料','16 groups · development');
+function fetchCases(){
+  const info=local().suffix,key=fetchSets()[fetchCohort], data=info.sets[key];
+  const human=key==='human', sources=human?db.field:db.recovery.pools[key].sources;
+  const positives=new Set(db.recovery.relations.map(([i,_,q])=>4*i+q));
+  const bins=fetchLabels().map(()=>[]);
+  data.groups.forEach((group,g)=>group.forEach((fit,s)=>fit.forEach((layout,o)=>layout.forEach(([first,last],j)=>{
+    const take=Math.abs(first)<info.threshold, answer=x=>o===0?x>=0:x>0;
+    const a=answer(first),b=answer(last),truth=human?Boolean(sources[g].bits[j]):positives.has(j);
+    const kind=take?(a===b?3:b===truth?1:2):(a===b?4:5);
+    const trial={first,last,a,b,take,truth,kind,g,s,o,v:Math.floor(j/4),q:j%4};
+    bins[0].push(trial);
+    bins[kind].push(trial);
+  }))));
+  return {info,data,sources,bins,human};
+}
+let cacheOrder=0, cacheOpen=false, cacheFixed=0;
+const arrange=a=>a.length===0?[[]]:a.flatMap(i=>arrange(a.filter(j=>j!==i)).map(rest=>[i,...rest]));
+const cacheOrders=arrange([0,1,2,3]);
+function replayCache(items,order,fixed=false){
+  let cached=false, calls=4;
+  const turns=order.map((n,j)=>{
+    const item=items[n], pay=!cached&&item.take;
+    if(pay)cached=true;
+    const useFull=fixed?item.take:cached, value=useFull?item.b:item.a;
+    calls+=Number(fixed?item.take:pay);
+    return {n,pay,cached,useFull,value,ok:value===item.truth,changed:value!==item.b,blocks:(j===0?1:0)+Number(pay)};
+  });
+  return {turns,all:turns.every(x=>x.ok),saved:cached?0:.5,calls,drift:turns.filter(x=>x.changed).length/4};
+}
+function showCache(source,data,current,bins){
+  const {g,s,o,v}=current;
+  const group=bins[0].filter(x=>x.g===g&&x.s===s&&x.o===o&&x.v===v);
+  const trial=replayCache(group,cacheOrders[cacheOrder],cacheFixed), half=local().bytes/2048;
+  const pool=data.session, number=x=>x[0].toFixed(2)+'%';
+  return '<details id="cacheDemo" class="panel"'+(cacheOpen?' open':'')+'><summary>'+tx('連問四題時，快取能少傳多少？','How much can we save across four questions?')+'</summary>'+
+    '<p>'+tx('同一段錄音連問四道是非題。第一次補讀後保留全檔。每次只給模型目前的問題。','Ask four binary questions about this clip. Keep any bytes already received. Each call sees only the current prompt.')+'</p>'+
+    '<div class="stack">'+control('cacheMode',tx('拿到全檔後','After the first fetch'),[tx('往後直接用全檔','Switch to full'),tx('每題仍先讀一半','Always start with half')],cacheFixed)+'</div>'+
+    '<div class="stack">'+control('cacheOrder',tx('提問順序','Question order'),cacheOrders.map(o=>o.map(j=>j+1).join(' → ')),cacheOrder)+
+    tag(2*half*(1-trial.saved)+' KiB / '+2*half+' KiB')+tag(trial.calls+tx(' 次計算',' reader evaluations'))+
+    flag(trial.all,tx('四題全對','All four correct'),tx('有題目答錯','At least one error'))+'</div>'+
+    join(trial.turns,x=>'<div class="mixedLine"><div><b>'+(x.n+1)+'. </b>'+esc(source.q[x.n])+'</div><div>'+tone(x.value,group[x.n].truth)+
+      ' <span>'+(x.pay?tx('補讀','Fetched suffix'):x.useFull?tx('全檔','Full'):tx('前半檔','Half'))+
+      (x.changed?tx(' · 與全檔不同',' · differs from full'):'')+'</span></div><span class="small">+'+x.blocks*half+' KiB</span></div>')+
+    (pool?'<p>'+tx('這一組資料中，與每段只傳一次全檔相比，平均省下 ','Averaged over this sample and all 24 orders, the cached rule saves ')+
+      '<b>'+number(pool.saved)+'</b>'+tx('。四題全對率為 ',' compared with fetching once. All four are correct in ')+
+      '<b>'+number(cacheFixed?pool.fixed:pool.cached)+'</b>'+tx('，全檔為 ',' of sessions, versus ')+number(pool.full)+tx('，舊寫入方式為 ',' with the full record and ')+number(pool.matched)+tx('。',' with the original writer.')+'</p>':'')+
+    (pool?'<p class="small">'+tx('拿到全檔後直接使用時，有 ','Switching to full makes at least one reply sensitive to order in ')+number(pool.order)+
+      tx(' 的情境會因順序不同而改答。每題都先讀一半就能消除這項影響，每四題平均多算 ',' of cases. Always starting with half removes this effect at an average cost of ')+(pool.extra[0]*.04).toFixed(2)+
+      tx(' 次，不需要多傳資料。',' additional evaluations per four questions, with identical transfer.')+'</p>':'')+
+    '<p class="small note">'+tx('右欄列出這一題新增的傳輸量。兩種讀法都可快取。若再問需要生成短答的題目，就必須取回全檔。','Each row counts only newly fetched bytes. Both readers may retain bytes. Adding a short generation request would require the whole record.')+'</p></details>';
+}
+function bindCache(){
+  const panel=$('cacheDemo');
+  panel.ontoggle=()=>{if(panel.isConnected&&cacheOpen!==panel.open){cacheOpen=panel.open;remember()}};
+  $('cacheMode').onchange=e=>{cacheFixed=+e.target.value;cacheOpen=true;draw();$('cacheMode').focus({preventScroll:true})};
+  $('cacheOrder').onchange=e=>{cacheOrder=+e.target.value;cacheOpen=true;draw();$('cacheOrder').focus({preventScroll:true})};
+}
+let mixedPrompt=0,mixedOther=0,mixedRead=0;
+function mixedTrial(sources,data,current,threshold){
+  const {g,s,o,q}=current, source=sources[g], group=data.mixed.queries[g], word=group.words[mixedPrompt];
+  const second=range(4).filter(i=>source.bits[i]!==source.bits[q]);
+  const labels=[q,second[mixedOther]];
+  const binary=labels.map((i)=>{
+    const [first,full]=data.groups[g][s][o][i], more=mixedRead===1||Math.abs(first)<threshold, raw=more?full:first;
+    const answer=o===0?raw>=0:raw>0;
+    return {truth:Boolean(source.bits[i]),ok:answer===Boolean(source.bits[i]),a:answer,q:source.q[i],more};
+  });
+  return {word,file:group.file,binary,correct:binary.every(x=>x.ok)&&word.correct};
+}
+function showMixed(sources,data,current,threshold){
+  if(!data.mixed)return '';
+  const {word,file,binary,correct}=mixedTrial(sources,data,current,threshold);
+  const policy=mixedRead===1?'adaptive':'selective';
+  const methodNames=[tx('按需補讀','Selective'),tx('完整讀取','Full read')];
+  const size=z=>(local().bytes/(z?1024:2048))+' KiB';
+  const summary=data.mixed.summary[policy];
+  const line=(q,a,r,units)=>'<div class="mixedLine"><div>'+esc(q)+'</div><div>'+a+' <span>'+esc(r)+'</span></div><span class="small">'+units+'</span></div>';
+  return '<div class="panel" id="sameRecord"><div class="lead"><h2>'+tx('一份記憶，兩種答題方式','Two answer formats from one file')+'</h2>'+flag(correct,tx('三題全對','All three correct'),tx('有題目答錯','At least one error'))+'</div>'+
+    '<p>'+tx('沿用上方的錄音與第一題，另選一道正解相反的題目。最後一題沒有選項，直接生成一個字或數字。','Keep the recording and first question above. Choose another question with the opposite target. The last prompt asks for a word or number without offering any options.')+'</p>'+
+    '<div class="controls mixedControls">'+control('mixedRead',tx('是非題讀法','Binary policy'),methodNames,mixedRead)+
+    control('mixedOther',tx('第二題','Second question'),[tx('第一種搭配','Pair 1'),tx('第二種搭配','Pair 2')],mixedOther)+
+    control('mixedPrompt',tx('生成題','Generated answer'),[tx('第一題','Question 1'),tx('第二題','Question 2')],mixedPrompt)+'</div>'+
+    '<p class="small">SHA-256 &nbsp; <code>'+esc(file)+'…</code> · '+tx('三題共用','Shared by all three')+'</p>'+
+    join(binary,x=>line(x.q,tone(x.a,x.truth),tx('正解 ','Target ')+yn(x.truth),size(x.more)))+
+    line(word.prompt,tag(esc(word.text.trim()||tx('無回答','Empty')),word.correct?'pass':'fail'),tx('三人參考回答 ','References ')+word.reference.join(' / '),size(true))+
+    (db.words?'<button id="wordMore">'+tx('查看這道短答的所有對照','Inspect all short-answer controls')+' →</button>':'')+
+    '<p class="small">'+tx('80 段錄音上，三題全對的比例為 ','On 80 recordings, joint success is ')+
+    '<b>'+summary[0].toFixed(2)+'%</b> ['+summary.slice(1).map(x=>x.toFixed(2)).join(', ')+']'+tx('。舊寫入方式為 ',' and the original write gives ')+
+    data.mixed.summary.matched[0].toFixed(2)+'%'+tx('。','.')+'</p><p class="small note">'+tx('統計涵蓋每種問法搭配。生成題固定讀取全檔，正規化後整段符合任一參考回答才算答對。右側為每次請求讀取的資料量。','The summary uses every eligible combination. The word answer always uses the full record and must match an entire normalized reference. Sizes show bytes read on each request.')+'</p></div>';
+}
+function bindMixed(){
+  if($('wordMore'))$('wordMore').onclick=()=>{
+    const {bins,sources}=fetchCases(), trial=bins[fetchKind][fetchIndex];
+    const id=db.words.files.findIndex(d=>d.key===sources[trial.g].key);
+    view='words';wordCode=wordFilter=0;wordItem=id*2+mixedPrompt;draw();
+    $('wordPrompt').scrollIntoView({block:'start'});
+  };
+  for(const key of ['mixedRead','mixedOther','mixedPrompt']){
+    if(!$(key))continue;
+    $(key).onchange=e=>{
+      if(key==='mixedRead')mixedRead=+e.target.value;
+      if(key==='mixedOther')mixedOther=+e.target.value;
+      if(key==='mixedPrompt')mixedPrompt=+e.target.value;
+      draw();$(key).focus({preventScroll:true});
+    };
+  }
+}
+
+function suffixPanel(){
+  const {info,data,sources,bins,human}=fetchCases(), rates=data.indicators, threshold=info.threshold;
+  const fmt=v=>v.toLocaleString('en-US'), pv=x=>x.toFixed(2)+'%', rangeCI=v=>'['+v.slice(1).map(pv).join(', ')+']';
+  const val=x=>'<strong>'+pv(x[0])+'</strong>';
+  const sign=x=>(x>0?'+':'')+Number(x.toFixed(4));
+  $('subtitle').textContent=tx('先讀一半。當模型對兩個選項打分接近時，才取回另一半。','Fetch half first. Request the remaining bytes only for a close decision.');
+  $('archive').textContent=local().bytes/1024+' KiB · '+method(local().method)+' · '+tx('固定門檻 ','Fixed cutoff ')+threshold;
+  put('summary',meter(tx('平均少傳的資料量','Bytes saved per query'),val(rates.saved),rangeCI(rates.saved))+
+    meter(tx('最終答案與全檔不同','Final answer differs from full'),val(rates.drift),rangeCI(rates.drift))+
+    meter(tx('隨機補讀同樣次數，與全檔不同','Random selection at the same cost'),val(rates.random),rangeCI(rates.random)));
+  if(!bins[fetchKind].length)fetchKind=0;
+  const list=bins[fetchKind];
+  if(fetchIndex>=list.length)fetchIndex=0;
+  const viewSize=local().bytes/2048, current=list[fetchIndex], c=sources[current.g];
+  const {a,b,take,truth,first,last,v,q,s,o}=current, outcome=take?b:a;
+  const old=tx('前半檔','First half'), full=tx('完整檔','Full record'), now=tx('按需補讀','Selective');
+  const labels=fetchLabels(), title=labels[current.kind];
+  const controls=control('suffixSet',tx('評估集','Source groups'),fetchSets().map(fetchTitle),fetchCohort)+
+    control('suffixFilter',tx('依結果查看','Filter by outcome'),labels.map((s,i)=>s+' · '+fmt(bins[i].length)),fetchKind)+
+    '<div class="stack"><button id="tailPrev">'+tx('上一題','Previous')+'</button><button id="tailNext">'+tx('下一題','Next')+'</button></div>'+
+    '<label>'+tx('目前序號','Case number')+' / '+fmt(list.length)+'<input id="tailN" type="number" min="1" max="'+list.length+'" value="'+(fetchIndex+1)+'"></label>';
+  const send=tx('取回後半檔','Fetch the suffix'),stop=tx('停在半檔','Stop here');
+  const center=take?send:stop;
+  const sizeTag=(i,used)=>'<div class="'+(used?'used':'')+'"><strong>'+i+'</strong> '+viewSize+' KiB</div>';
+  function benefit(){
+    if(!data.accuracy)return '';
+    const {estimates:z,crossed,passed}=data.accuracy;
+    const pp=x=> (x>0?'+':'')+x.toFixed(2);
+    const interval=a=>'['+a.map(pp).join(', ')+']';
+    const net=z.pair_change_random;
+    const labels=[tx('分層隨機','Random'),now,tx('事後上限','Best possible')];
+    return '<div class="panel" id="extraAccuracy"><div class="lead"><h2>'+tx('多讀的機會給對題了嗎？','Which requests benefit from more bytes?')+'</h2>'+
+      tag(tx('相同次數','Equal counts'))+'</div><p>'+(human?
+      tx('每段錄音有四個人寫的問題。同一段裡，一個正解為是、一個為否，兩題都要答對。以每段錄音、寫入器和選項排列分層。','Each recording has four human questions. The reader must answer both a positive and a negative question correctly. We match counts per file, writer and option order.'):
+      tx('替換一個聲源的兩段錄音必須同時答對。以每組四段錄音、寫入器和選項排列分層。','Both recordings in a sound substitution must be correct. We match counts per quartet, writer and option order.'))+'</p>'+
+      '<div class="tailCompare">'+table([tx('補讀方式','Rule'),tx('成對率','Pair'),tx('95% 區間','95% interval')],
+      join(['random','selective','oracle'],(key,i)=>row([labels[i],pv(z['pair_'+key][0]),rangeCI(z['pair_'+key])],i===1)))+'</div>'+
+      '<p>'+tx('相對隨機的差距為 ','Gain over random ')+tag(pp(net[0])+' pp',passed?'pass':'')+' '+interval(net.slice(1))+
+      tx('。連寫入器一起重抽為 ',' with crossed interval ')+interval(crossed)+tx('。','.')+'</p>'+
+      '<p class="small">'+tx('以全部單題為分母，補讀後由錯轉對 ','All requests, corrected ')+pv(z.fixed[0])+tx('，由對轉錯 ', ', newly incorrect ')+pv(z.harmed[0])+tx('。','.')+'</p>'+
+      '<p class="small note">'+tx('分層隨機是固定次數、不放回抽樣的精確期望。此處的事後上限知道正解。上方的一致性上限只知道答案會不會變。','Random is the exact expectation without replacement. This best case uses the correct answers. The agreement oracle above only knows which decisions change.')+'</p></div>';
+  }
+  const rule=data.tests.groups, policies=['matched','planes','selective','adaptive'];
+  const mark=v=>flag(v,tx('達標','Pass'),tx('未達標','Fail'));
+  put('work',highlightFetch()+'<div class="panel"><div class="lead"><h2>'+tx('這一題需要多讀嗎？','Does this question need the second half?')+'</h2>'+
+    tag(fetchTitle(fetchSets()[fetchCohort]))+'</div><div class="controls tailControls">'+controls+'</div>'+
+    '<div class="small">'+esc(c.key)+' / '+(v+1)+' · '+esc(c.wav[v])+' · '+(model==='qwen'?tx('種子 ','Seed ')+db.seeds[s]+' · ':'')+(o?'A No · B Yes':'A Yes · B No')+'</div>'+
+    '<h3 class="tailQ">'+esc(c.q[q])+'</h3><div class="tailSlots">'+sizeTag(old,true)+sizeTag(tx('後半檔','Second half'),take)+'</div>'+
+    '<div class="lead"><b>'+center+'</b><span class="small">'+tx('前半檔分數差 ','First gap ')+sign(Math.abs(first)).replace('+','')+(take?' &lt; ':' ≥ ')+threshold+' · '+(take?2:1)+tx(' 次計算',' reader evaluation'+(take?'s':''))+'</span></div>'+
+    '<div class="tailCompare">'+table([tx('讀取','Read'),tx('是減否','Yes − no'),tx('回答','Answer'),tx('取回量','Fetched')],
+      row([old,sign(first),tone(a,truth),viewSize+' KiB'])+row([now,sign(take?last:first),tone(outcome,truth),viewSize*(take?2:1)+' KiB'],true)+
+      row([full,sign(last),tone(b,truth),viewSize*2+' KiB']))+'</div>'+
+    '<div class="stack">'+tag(title)+tag(tx('正解 ','Target ')+yn(truth))+'<button id="tailPlay">▶ '+tx('聽本段','Play clip')+'</button></div>'+
+    '<p class="small note">'+tx('第一步只比較前半檔兩個選項的分數，差距小於門檻才取回後半檔。全檔答案另行測量，用來檢查停止決定。補讀可能把原本答對的題目改錯。','The first decision uses only scores from the first half. A gap below the cutoff triggers another read. Separately measured full answers audit each stopping decision. A second evaluation can introduce an error.')+'</p></div>'+showCache(c,data,current,bins)+showMixed(sources,data,current,threshold)+
+    '<div class="panel"><div class="lead"><h2>'+tx('補讀次數相同，答案和全檔差多少？','How many disagreements remain at the same cost?')+'</h2>'+tag(fmt(bins[0].length)+tx(' 次判斷',' decisions'))+'</div>'+
+    '<p>'+tx('以下是所選資料集的全部判斷。每個方法都先取回半份檔案，補讀時增加一次計算。平均補讀率為 ','Across the selected cohort, each request uses at least half a file. Each continuation costs one more evaluation. The continuation rate is ')+pv(rates.fetch[0])+tx('。','.')+'</p>'+
+    '<div class="tailRates">'+join(['half_drift','random','drift','oracle'],(key,i)=>{
+      const value=rates[key][0],name=[tx('全部停在半檔','Stop at half'),tx('隨機補讀','Random'),now,tx('事先知道哪些會改答','Hindsight')][i];
+      return '<div><span>'+name+'</span><div><i class="'+(i===2?'highlight':'')+'" style="width:'+100*value/Math.max(.01,rates.half_drift[0])+'%"></i></div><b>'+pv(value)+'</b></div>'
+    })+'</div><p class="small note">'+tx('長條是與全檔答案不同的比例，越短越好。後三列在每個分層內補讀同樣多次。事後上限假設事先知道哪些答案會變。','Bars show disagreement with the full record. Shorter is better. The last three rows use exactly the same number of suffixes within each stratum. Hindsight knows which decisions change. It does not use the correct answers.')+'</p>'+
+    '<div class="tailCompare">'+table([tx('方法','Method'),tx('換題成對率','New pair'),tx('組別區間','Group interval')],
+       join(policies,(key,i)=>row([['Matched',old,now,full][i],pv(data.paired[key][0]),rangeCI(data.paired[key])],i===2)))+'</div>'+
+    (db.pilot?'':'<div class="stack">'+tx('傳輸與一致性 ','Efficiency ')+mark(rule.efficient)+tx('題目表現 ','Task ')+mark(rule.task)+'</div>')+
+    '<p class="small note">'+tx('效率條件要求平均節省量的下界至少 30%，與全檔不同的上界至多 2.5%，並且優於同次數的隨機補讀。任務另外檢查原題保留、換題成對增益和換題單題率。','Efficiency requires a lower endpoint of at least 30% saved, an upper endpoint of at most 2.5% disagreement and a positive reduction over random. The separate task test checks original retention, new paired gain and new single accuracy.')+(human?tx('真人題另須勝過純文字和錯置錄音。','Human questions also require gains over text alone and exchanging recordings.'):'')+'</p></div>'+benefit());
+  bindBudget();bindMixed();bindCache();
+  function refresh(id){draw();$(id).focus({preventScroll:true})}
+  $('suffixSet').onchange=e=>{fetchCohort=+e.target.value;fetchIndex=fetchKind=0;refresh('suffixSet')};
+  for(let n=0;n<bins.length;n++)$('suffixFilter').options[n].disabled=!bins[n].length;
+  $('suffixFilter').onchange=e=>{fetchKind=+e.target.value;fetchIndex=0;refresh('suffixFilter')};
+  $('tailN').onchange=e=>{fetchIndex=Math.floor(Math.max(1,Math.min(list.length,+e.target.value||1)))-1;refresh('tailN')};
+  $('tailNext').onclick=()=>{fetchIndex=(fetchIndex+1)%list.length;refresh('tailNext')};
+  $('tailPrev').onclick=()=>{fetchIndex=(fetchIndex+list.length-1)%list.length;refresh('tailPrev')};
+  $('tailPlay').onclick=()=>recPlay(c.paths[v]);
+  put('notes','<div class="small note">'+(human?tx('本次採用 Clotho-AQA 訓練清單中未在前面使用的 80 段錄音。只用於評估。按配成對的錄音分 40 組重抽，未重用舊錄音的上傳者。','These 80 recordings from the Clotho-AQA training list are for evaluation only. We resample 40 matched pairs. Their uploaders are distinct from those in the earlier sample.'):tx('統計單位是整組來源。選項、題目和寫入器會重複使用同一段錄音。每次請求都從空快取開始。檔案仍須完整保存。','Intervals resample intact groups of sources. Many decisions reuse the same recording. Each request starts with a cold record cache. The archive must retain the full file.'))+'</div>');
+  put('foot','<div>'+tx('門檻固定在舊開發組分數差的第 20 百分位。','The cutoff is fixed at the 20th percentile of earlier development gaps.')+'</div><code>'+info.lock+'</code>');
+}
+
+function prefixPanel(){
+  const data=local().prefix, lengths=[8,4,2,1], labels=['⅛','¼','½',tx('全檔','Full')];
+  put('work',highlightFetch()+
+    '<div class="panel"><div class="lead"><h2>'+tx('一份記憶能讀到哪裡？','How far into the file should we read?')+'</h2>'+
+       tag(tx('開發集，128 段','128 development clips'))+'</div>'+
+    '<p>'+tx('寫入時把每段錄音的特徵分解成多個成分。先傳每個重要成分的高位元，再逐步補足精度。拖曳下方滑桿，觀察同一檔案只取前面一段時，哪些成分仍然可用。','Each recording is encoded as a sequence of components. Send the high bits of important components early, then refine their precision. Move the slider to see what can be recovered when only a prefix arrives.')+'</p>'+
+    '<div class="prefixPick">'+control('fileID',tx('開發檔案','Development record'),data.rows.map((v,i)=>String(i+1).padStart(3,'0')+' · '+v.wave),byteRow)+
+    '<div><label id="levelLabel" for="level"></label><input type="range" id="level" class="slot" min="0" max="3" value="'+byteStep+'" step="1">'+
+    '<div class="audit-ends">'+join(labels,x=>'<span>'+x+'</span>')+'</div></div></div>'+
+    '<div id="streams"></div></div><div class="panel" id="reconstruction"></div>');
+  bindBudget();
+  function update(){
+    const sample=data.rows[byteRow],current=sample.steps[byteStep],full=sample.steps[3].planes,actual=local().bytes/lengths[byteStep],
+      header=6+full.length*3,shift=sample.h,peak=Math.max(...full),total=x=>x.reduce((a,b)=>a+b,0);
+    const percent=x=>x.toFixed(2)+'%', whole=tx('依序完整傳完','Complete in order'), fast=tx('先傳高位元','High bits first');
+    put('levelLabel',tx('取得的長度　','Bytes fetched　')+'<strong>'+labels[byteStep]+' · '+(actual/1024)+' KiB</strong>');
+    $('level').setAttribute('aria-valuetext',(actual/1024)+' KiB');
+    function strip(title,key){
+      let sent=current[key],rank=sent.filter(x=>x>0).length;
+      let used=total(sent)*(sample.t+sample.k)+rank*sample.t*shift+8*header;
+      let detail=tx('啟用 '+rank+' / '+full.length+' 個成分','Active components '+rank+' / '+full.length);
+      return '<div class="prefixBar '+key+'"><div class="lead"><strong>'+title+'</strong><span>'+detail+'</span></div>'+
+       '<div class="barsBits" role="img" aria-label="'+esc(detail+' · '+sent.join(', '))+'">'+
+       join(full,(n,i)=>'<div title="'+(i+1)+'　'+sent[i]+' / '+n+'" style="height:'+100*n/peak+'%"><i style="height:'+100*sent[i]/n+'%"></i></div>')+
+       '</div><div class="audit-ends"><span>1</span><span>'+tx('成分序號','Component index')+'</span><span>'+full.length+'</span></div>'+
+       '<div class="small">'+tx('此段未用到 ','Unused at this tier ')+(8*actual-used)+' bits · '+tx('這段錄音的誤差 ','Error for this clip ')+percent(current.loss[key==='planes'?0:1])+'</div></div>';
+    }
+    put('streams','<div class="prefixFacts">'+tx('標頭 ','Header ')+header+' B　·　'+tx('保留 ','Kept ')+actual.toLocaleString('en-US')+' / '+local().bytes.toLocaleString('en-US')+' B　·　'+tx('還原全檔後 SHA-256 前綴 ','Restored SHA-256 prefix ')+sample.id+'</div>'+
+      strip(fast,'planes')+strip(whole,'whole')+
+      '<p class="small">'+tx('每根柱子代表一個成分。顏色表示每個通道已取得的位元數，灰色表示尚未使用的部分。最高的柱子有 '+peak+' 位元。每個啟用的成分在時間軸另多 '+shift+' 位元。','Each bar is one component. Color gives bits available per channel coordinate. Gray shows the remainder. The tallest bar represents '+peak+' bits. Each active component uses '+shift+' additional bit'+(shift===1?'':'s')+' on its time axis.')+'</p>');
+    const mean=data.means[byteStep],nested=byteStep!==3;
+    put('reconstruction','<div class="lead"><h2>'+tx('還原出的特徵差多少？','How closely do the features match?')+'</h2>'+tag(tx('越低越好','Lower is better'))+'</div>'+
+      table([tx('讀取方式','Method'),tx('此錄音','This clip'),tx('128 段平均','128-clip mean')],join([fast,whole,tx('從原特徵重編','Encode afresh')],(name,i)=>row([name,percent(current.loss[i]),percent(mean[i])],!i)))+
+      '<p>'+ (nested ? tx('前兩列只用指定長度的檔案。最後一列允許重新取得原始特徵，針對該長度再編碼。','The first two rows use only the bytes fetched. The last row can go back to the original features and encode a new file at this length.') :
+       tx('收到全檔後，兩種順序都可以逐位元還原成同一份壓縮檔。寫入時的量化誤差仍會保留。','At full length both orders recover the same compressed file, bit for bit. Quantization at write time still introduces error.'))+'</p>'+
+       '<p class="small note">'+tx('每段的相對平方誤差是還原前後的差平方和除以原特徵的平方和。這項指標只比較聲學特徵，答題準確率要另外測量。','Relative squared error is the squared reconstruction difference divided by the original squared norm. This comparison concerns acoustic features. Answer accuracy requires a separate test.')+'</p>');
+    remember();
+  }
+  $('level').oninput=e=>{byteStep=Number(e.target.value);update()};
+  $('fileID').onchange=e=>{byteRow=Number(e.target.value);update()};
+  update();
+  put('notes','<p class="small note">'+tx('此處使用兩個模型各 128 段開發錄音、每段各自編碼的記憶。檔案從頭連續讀取，未用到的幾個位元可能屬於下一層。讀取較少位元不會改變模型接收的位置數。','Each model has 128 earlier per-recording codes. Files are read sequentially from the start. Some unused bits may belong to the next tier. Fetching fewer bits leaves the number of model input positions unchanged.')+'</p>');
+}
+
+
+function jointCheck(){
+  if(!db.onebit||!$('jointQuestion'))return;
+  const x=db.onebit;
+  const choices=['qwen/repeat','qwen/novel','dasheng/repeat','dasheng/novel'];
+  const names=[tx('Qwen · 曾留出','Qwen · Repeated'),tx('Qwen · 全新','Qwen · New'),
+    tx('MiDashengLM · 曾留出','MiDashengLM · Repeated'),tx('MiDashengLM · 全新','MiDashengLM · New')];
+  function show(){
+    const yes=jointKnown&&x.yes;
+    const content=join(choices,(key,i)=>{
+      const [ask,got]=x.cells[key];
+      return row([names[i],ask+'%',yes?tag('≥ '+got.toFixed(2)+'%','pass'):'—']);
+    });
+    const question=tx('兩個模型在同批 192 組錄音的原題成對率，合計有到 ','Was the pooled old score on both models and all 192 groups at least ')+x.target+'%'+tx(' 嗎？','?');
+    put('jointQuestion','<div class="lead"><h2>'+tx('一次確認，同時檢查兩個模型','One confirmation for both models')+'</h2>'+
+      tag(tx('事後分析','Retrospective'))+'</div><p>'+question+'</p>'+
+      '<div class="lead"><button id="jointToggle" aria-pressed="'+jointKnown+'">'+(jointKnown?
+        tx('隱藏答覆','Hide reply'):tx('向持有答案的人確認','Ask the benchmark owner'))+'</button><div role="status">'+
+      (yes?tag(tx('有，十二項都通過','Yes, all 12 pass'),'pass'):tag(tx('尚未確認','Unconfirmed')))+'</div></div>'+
+      '<p class="small">'+tx('表中門檻由兩種可能的正解計算。只要收到肯定答覆，就能用其餘三組最高可能成績，推回每一組至少要有多高。','Each threshold uses the two possible orientations. With a yes, the largest possible rates of the other three cells imply a lower bound for each cell.')+'</p>'+
+      table([tx('模型與聲音名稱','Model and vocabulary'),tx('需要','Requires'),tx('推得','Implied')],content)+
+      '<p class="small note">'+tx('四組各自檢查完整、半份和按需讀取的三項準確率條件。每組錄音、每個模型的權重相同。若答覆為否，仍不能判定失敗。','Each cell tests the three accuracy conditions for full, half and selective reads. Every quartet and model has equal weight. A no leaves the outcome open.')+'</p>'+
+      '<p class="small" id="jointCount">'+(yes&&x.log2?tx(
+        '兩個模型共用答案時，符合條件的配置仍有約 2<sup>'+x.log2+'</sup> 種。這只占全部 2<sup>384</sup> 種配置的極小部分。一個肯定答覆可以透露很多資訊。',
+        'With shared labels about 2<sup>'+x.log2+'</sup> keys remain possible. This is a tiny fraction of 2<sup>384</sup>. One affirmative reply can reveal a lot.') :
+        tx('若把每題的正解都反過來，計數表完全相同，新題單題率卻會從高於一半變成低於一半。只看這些表無法做決定。','Reversing every label leaves these counts unchanged and flips single accuracy across 50%. The tables alone cannot settle the decision.'))+'</p>'+
+      (db.pilot?'':'<a class="small" href="data:application/zip;base64,'+x.archive+'" download="one-bit-check.zip">'+tx('下載獨立檢查程式與計數表','Download the standalone checker and counts')+'</a>'));
+    $('jointToggle').onclick=()=>{jointKnown=!jointKnown;certFocus=true;show();remember();$('jointToggle').focus({preventScroll:true})};
+  }
+  show();
+}
+
+let jointKnown=false;
+let certSet=0,certMethod=0,certDraw=0,certLimit=null,certFocus=false;
+function certPanel(){
+  const v=local().aggregate;
+  if(!v)return;
+  const info=v[certSet],data=info.models[certMethod][certDraw],first=data.floor;
+  const title=tx('只給舊成績，能判定新方法嗎','Can an old score certify a new reader?');
+  const limit=info.limit;
+  if(certLimit===null||certLimit>limit)certLimit=first===null?limit:first;
+  put('certify','<div class="lead"><h2>'+title+'</h2>'+tag(tx('事後分析','Retrospective'))+'</div>'+
+    '<p>'+tx('遮住每題正解，保留每一組錄音中誰和誰配對、兩個系統的選項，以及舊模型原題成對率至少有多高。把滑桿往左拉，看看少知道一點會怎樣。','Hide individual answers. Keep only the pairing structure, the systems’ choices and a lower bound on Matched original accuracy on these files. Move left to disclose less.')+'</p>'+
+    '<div class="controls review-controls">'+
+    control('certSet',tx('聲音名稱','Sound names'),[tx('曾留出 · 128 組','Repeated · 128 groups'),tx('全新 · 64 組','New · 64 groups')],certSet)+
+    control('certMethod',tx('記憶讀取','Read rule'),[tx('按需讀取','Selective'),tx('完整讀取','Full Adaptive'),tx('讀一半','Half'),tx('固定投影','Frame')],certMethod)+
+    control('certDraw',tx('重抽單位','Resampling'),[tx('錄音組','Quartets'),tx('錄音組與種子','Quartets and fits')],certDraw)+'</div>'+
+    '<div class="lead"><label for="certSlider" id="certLabel"></label><span id="certStatus" role="status"></span></div>'+
+    '<input type="range" class="slot" id="certSlider" min="0" max="'+limit+'" value="'+certLimit+'" step="1">'+
+    '<div class="bar"><button id="certNone">'+tx('不給分數','Hide score')+'</button>'+
+    (first===null?'':'<button id="certFirst">'+tx('剛好能判定 ','First conclusive floor ')+first+'%</button>')+
+    '<button id="certMax">'+tx('公布整數下界 ','Disclose whole percent ')+limit+'%</button></div>'+
+    '<div id="certData"></div>'+
+    '<p class="small note">'+tx('每個數值都是對同一個 95% 區間下端點的界限。判定使用未四捨五入的數字。資料持有者仍需知道同一批錄音的舊成績。只有在配對結構成立時才能這樣計算。','Each range encloses the lower endpoint of a 95% interval. Decisions use unrounded values. The owner must know the old score on this exact sample. The calculation assumes the complementary pairing structure.')+'</p>');
+  function setBound(k){
+    certLimit=k;
+    $('certSlider').value=String(k);
+    const [status,forced,low,up]=data.rates[k];
+    const mark=status==='pass'?tag(tx('必定通過','Guaranteed pass'),'pass'):
+      status==='fail'?tag(tx('必定失敗','Guaranteed failure'),'fail'):tag(tx('還不能判定','Unresolved'));
+    $('certLabel').textContent=tx('舊方法原題成對率至少 ','Original pair rate at least ')+k+'%';
+    put('certStatus',mark);
+    const names=[tx('新題增益','New gain'),tx('原題改變','Old change'),tx('新題單次正確率','New single')];
+    const thresholds=['> 0 pp','≥ −5 pp','> 50%'];
+    const format=(z,i)=>(z<0?'−':(i!==2&&z>0?'+':''))+Math.abs(z).toFixed(2)+(i===2?'%':' pp');
+    let extra='';
+    if(data.opposite&&k===limit){
+      const [u,w]=data.opposite;
+      extra='<p class="note">'+tx('確實有兩份可能的答案表。兩者的舊成績同為 ','Two possible answer keys give the same old score of ')+u[0].toFixed(3)+'%'+
+        tx('，原題改變的區間下界卻是 ',' but the lower endpoints on old pairs are ')+format(u[1],1)+tx(' 與 ',' and ')+format(w[1],1)+
+        tx('。一份通過，一份失敗。這兩份都是示例。','. One passes, one fails. Both keys are hypothetical.')+'</p>';
+    }
+    put('certData','<p class="small">'+tx('這個下界能確定正解方向的目標段有 ','Assignments forced by this floor ')+
+      '<b>'+forced+' / '+2*info.n+'</b>'+tx('。其餘每段都還有兩種可能，但選擇要符合總成績。','. Every other slot allows either orientation individually. The complete key must respect the total.')+'</p>'+
+      table([tx('指標','Outcome'),tx('下端點可能範圍','Bounds on lower endpoint'),tx('要求','Requires')],
+         join(names,(n,i)=>row([n,format(low[i],i)+' … '+format(up[i],i),thresholds[i]])))+extra);
+  }
+  const show=k=>{certFocus=true;setBound(k);remember()};
+  $('certSlider').oninput=e=>show(Number(e.target.value));
+  $('certNone').onclick=()=>show(0);
+  $('certMax').onclick=()=>show(limit);
+  if($('certFirst'))$('certFirst').onclick=()=>show(first);
+  for(const id of ['certSet','certMethod','certDraw'])$(id).onchange=e=>{
+    const k=Number(e.target.value);
+    if(id==='certSet')certSet=k;
+    if(id==='certMethod')certMethod=k;
+    if(id==='certDraw')certDraw=k;
+    certFocus=true;certLimit=null;certPanel();remember();$(id).focus({preventScroll:true});
+  };
+  setBound(certLimit);
+}
+
+function budget(){
+  const v=local(),b=v.budget;
+  if(!b){put('work','<div class="panel">Development records pending.</div>');put('notes','');return}
+  if(!scheme||!b.rows[scheme])scheme=b.selected||'rebind_1';
+  const keys=Object.keys(b.rows).sort((x,y)=>Number(y.split('_')[1])-Number(x.split('_')[1])||x.localeCompare(y));
+  const r=b.rows[scheme];
+  let content=join(keys,k=>{
+    let a=b.rows[k],ok=a.u<=5;
+    return '<tr class="choice '+(k===scheme?'selected ':'')+(k===b.selected?'rowChosen':'')+'" data-key="'+k+'">'+cells([
+       '<button aria-pressed="'+(k===scheme)+'">'+labelkey(k)+'</button>',pp(a.u),pp(a.d),pp(a.loss),
+       k===b.selected?tag(tx('採用','Selected'),'pass'):flag(ok,tx('合格','Eligible'),tx('超出','Above limit'))])+'</tr>';
+  });
+  const sel=b.selected?labelkey(b.selected):tx('沒有合格的設定','No setting qualified');
+  let details='';
+  if(r.old){
+    details='<div class="panel"><div class="lead"><h2>'+tx('帶到新錄音會怎樣','How it transfers')+'</h2>'+tag(labelkey(scheme))+'</div>'+
+    '<div class="grid2"><div><div class="small">'+tx('原題成對率改變','Change on original pairs')+'</div><div class="metric"><strong>'+ci(r.old)+' pp</strong></div>'+
+    '<div class="small">'+tx('95% 區間下界需 ≥ −5','Lower 95% endpoint must be ≥ −5')+'</div></div>'+
+    '<div><div class="small">'+tx('新題成對率改變','Change on new pairs')+'</div><div class="metric"><strong>'+ci(r.new)+' pp</strong></div>'+
+    '<div class="small">'+tx('95% 區間下界需 > 0','Lower 95% endpoint must be > 0')+'</div></div></div>'+
+    flag(r.passed,tx('三項皆通過','All three pass'),tx('未全數通過','Some criteria fail'))+' &nbsp; '+tx('新題成對率 ','New paired accuracy ')+pct(r.p)+
+    '<p class="small">'+tx('第三項要求新題單次正確率的 95% 區間下界高於 50%。上方表格採用的容量已在開發組決定。瀏覽其他候選不會改變該決定。','The third requirement is a lower 95% endpoint above 50% for single-answer accuracy on new questions. Browsing alternatives does not change the development choice.')+'</p></div>';
+  }
+  put('work',(v.prefix?highlightFetch():'')+'<div class="panel"><div class="lead"><h2>'+tx('隱藏正解，保住原題','Protect original answers with the truth hidden')+'</h2>'+tag(sel,'pass')+'</div>'+
+    '<p>'+tx('開發組有 32 組、64 個目標段。挑選容量時隱藏哪個聲音出現在哪段錄音，但保留正解互補的結構和兩個系統的回答。先保留原題最壞損失不超過 5 個百分點的設定，再選容量最小的，同容量優先 Direct。','The 32 development quartets have 64 target slots. The selector knows the complementary pairings and the two systems’ decisions. It is not given the correct orientation. Keep a worst-case loss of at most 5 points, then choose the smallest record. Direct wins size ties.')+'</p>'+
+    '<div class="small note">'+tx('點選設定查看計算。表中為開發組的損失，單位是百分點。負數代表改善。','Select a setting to see the calculation. Development losses are in percentage points. Negative values indicate gains.')+'</div>'+
+    table([tx('設定','Setting'),tx('損失上限 U','Bound U'),tx('粗上限 d','Coarse d'),tx('揭曉正解後','Actual loss'),tx('開發判定','Decision')],content,'wide')+
+    '<p class="small">'+tx('粗上限 d 計算原系統曾給相異答案、而候選改動至少一個答案的配對比例。上限 U 再考慮同一段的正解必須一致。','The coarse bound d counts pairs on which Matched gave distinct answers and the candidate changed at least one. U also enforces a consistent truth for the entire slot.')+'</p></div>'+
+    '<p class="small note">'+tx('共用投影表 ','The shared table adds ')+(r.shared/1048576).toFixed(1)+' MiB'+
+    (r.minimum?tx('。以目前設定累積到 '+r.minimum+' 段錄音後，含投影表的總空間才不超過 Matched。','. Including this table, the selected row needs at least '+r.minimum+' recordings to match or beat Matched in total storage.'):tx('。每段錄音跟 Matched 一樣大，因此總計會多出一份表。','. Per recording storage equals Matched so the shared cost always adds overhead.'))+'</p>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('兩種可能的正解','Two possible answers')+'</h2>'+tag(labelkey(scheme))+'</div>'+
+    '<label class="small" for="probe" id="which"></label><input class="slot" id="probe" type="range" min="0" max="'+(r.slots.length-1)+'" step="1" value="'+probe+'"><div id="calc"></div></div>'+details+
+    (db.onebit?'<div class="panel" id="jointQuestion"></div>':'')+
+    (v.aggregate?'<div class="panel" id="certify"></div>':'')+
+    (v.audit?'<div class="panel" id="disclosures"></div>':'')+
+    (v.library?'<div class="panel" id="library"></div>':'')
+  );
+  for(let tr of document.querySelectorAll('tr[data-key]'))tr.onclick=()=>{
+    scheme=tr.dataset.key;budget();remember();document.querySelector('.choice.selected button').focus({preventScroll:true});
+  };
+  $('probe').oninput=e=>{probe=Number(e.target.value);formula();remember()};
+  bindBudget();formula();jointCheck();certPanel();audit();library();
+  put('notes','<div class="small note">'+tx('這個上限只保證眼前整組資料，不保證下一批錄音。訓練與建構開發資料仍有使用標籤。只有挑選容量的計算看不到正解方向。若一律相信原系統答對率較高的方向，兩個模型各自都能猜對 64 段。','The upper bound holds on the measured set. It is not a guarantee on future recordings. Labels were used in training and to build the development data. Only the selector is denied the correct orientation. Trusting the orientation favored by the original model recovers all 64 development slots for either model.')+'</div>');
+}
+function efficiency(){
+  const c=local().cost,h=head||local().method;
+  const access=(Array.isArray(c.rates[h])?c.rates[h]:[]).map(r=>row([(local().bytes/1024/r.div)+' KiB',
+    pct(r.feature[0]),pct(r.opus[0]),ci(r.gain)+' pp'],r.div===8)).join('');
+  const shorter=c.positions.map(z=>row([String(z.length)+(z.selected?' ◆':''),pct(z.p[0]),
+    ci(z.change)+' pp',z.median.toFixed(1)+' ms',flag(z.passed,tx('是','Yes'),tx('否','No'))],z.selected)).join('');
+  put('work','<div class="panel"><div class="lead"><h2>'+tx('同樣的空間可以存多少？','What fits in the same space?')+
+    '</h2><div id="speed-head" class="stack">'+button('direct','Direct',h==='direct')+button('rebind','Rebind',h==='rebind')+'</div></div>'+
+    '<p class="small">'+tx('每個容量都比較同一種讀法。左欄存投影係數，右欄存可還原聲音的 Opus 封包。兩者每筆實際占用完全相同，包含長度與延遲資訊。','Within each row, the decoder rule and total bytes are identical. Store projected coefficients or replayable Opus packets. All length and delay fields count.')+'</p>'+
+    table([tx('每段錄音','Per file'),tx('特徵成對率','Feature pairs'),tx('Opus 成對率','Opus pairs'),tx('特徵 − Opus，95% 區間','Feature − Opus, 95% interval')],access)+
+    '<p class="small note">'+tx('每欄是新題兩段錄音都答對的比率。綠底標出預先指定的八分之一容量。','Rates require a correct answer on both recordings. Shading marks the planned one-eighth capacity comparison.')+'</p></div>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('重複詢問要花多久？','How much time do repeated requests take?')+'</h2>'+tag(method(h))+'</div>'+
+    '<label class="small note" id="howmany" for="horizon"></label><input class="slot" id="horizon" type="range" min="1" max="8" step="1" value="'+requests+'">'+
+    '<div id="time-rows"></div><p class="small note">'+tx('使用 128 段舊錄音的完整容量測速。每段計算寫入加上單次讀取乘題數，再取中位數。Opus 這裡用標準 Ogg 音檔，和上表的封包版不同。完整音訊已在主記憶體，無轉存成本。','Full-budget timings on 128 development recordings. We take the median of ingestion plus the number of requests times one read. This timing uses standard Ogg Opus, distinct from the packet comparison above. Raw audio starts in host memory and has no conversion cost.')+
+    ' '+esc(c.hardware)+'</p></div>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('如何分配八分之一容量？','How to spend one eighth of the budget?')+'</h2>'+
+    tag(method(local().method)+' · '+c.small.bytes/1024+' KiB')+'</div>'+
+    '<p class="small">'+tx('這張表固定讀法。Frame 保留每個時間點最主要的聲學成分。Pool 先平均鄰近時間片。Factor 為每段錄音找出一組時間和聲學方向，兩者都放進檔案。Opus 存可播放的聲音。','The reader is fixed in this table. Frame keeps leading components at each time. Pool averages adjacent times first. Factor stores fitted time and channel directions for each recording. Opus stores playable audio.')+'</p>'+
+    '<div id="eighth-results"></div><p class="small note" id="eighth-note"></p></div>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('存一樣多，少讀幾個位置','Same file, shorter decoder input')+'</h2>'+tag(method(local().method))+'</div>'+
+    '<p class="small">'+tx('此表固定使用開發時選定的讀法。把還原的時間片分段平均，再送入模型。◆ 標示透過開發資料選定的長度，4 與 16 是事先指定的壓力測試。','Here the rule is fixed at development time. Average temporal segments before projection. ◆ identifies a choice made on development data. Four and sixteen are fixed stress tests.')+'</p>'+
+    table([tx('音訊位置','Positions'),tx('新題成對率','New pairs'),tx('原題相對 Matched','Old vs. Matched'),tx('讀一次','One read'),tx('通過','Pass')],shorter)+
+    '<p class="small note">'+tx('位置數不包括文字。Rebind 先在寫入器中使用表內長度，再用四個位置讀取。最後一組時間來自另一輪同步測速，包含切段，適合在這張表內比較。','Lengths exclude text. Rebind adds four reader positions after the sequence shown here. The new synchronized timing includes segmentation. Compare times within this last table.')+
+    ' '+esc(c.speed_device)+'</p></div>');
+  setList('speed-head',k=>{head=k;efficiency();remember();document.querySelector('#speed-head [aria-pressed=true]').focus({preventScroll:true})});
+  const timing=()=>{
+    const median=a=>{a.sort((x,y)=>x-y);return (a[Math.floor((a.length-1)/2)]+a[Math.floor(a.length/2)])/2};
+    $('howmany').textContent=tx('同一段錄音，共 '+requests+' 題','Requests per recording · '+requests);
+    const specs=[['matched','Matched'],['q4_'+h,tx('4-bit 特徵','4-bit frames')],['opus_'+h,'Ogg Opus'],['raw_'+h,tx('完整音訊','Raw audio')]];
+    const values=specs.map(([k,label])=>{
+      const rows=c.service[k];
+      return [label,median(rows.map(a=>a[0])),median(rows.map(a=>a[1])),median(rows.map(a=>a[0]+requests*a[1]))];
+    });
+    const cap=Math.max(...values.map(a=>a[3]));
+    const items=values.map(([label,w,r,t],i)=>row([label,w?w.toFixed(1):'—',r.toFixed(1),'<strong>'+t.toFixed(1)+'</strong><div class="sbar"><span style="width:'+100*t/cap+'%"></span></div>'],i===1)).join('');
+    put('time-rows',table([tx('方法','Method'),tx('建檔 (ms)','Write (ms)'),tx('讀一次 (ms)','Read (ms)'),tx('估計總時間 (ms)','Projected total (ms)')],items));
+    const rows=Object.keys(c.small.rows).map(k=>{
+       const y=c.small.rows[k],v=y.times;
+       const value=fn=>v?median(v.map(fn)).toFixed(1):'—';
+       return row([k==='opus'?'Opus':k[0].toUpperCase()+k.slice(1),pct(y.p[0]),ci(y.change)+' pp',
+         y.unknown?pct(y.unknown[0]):'—',value(a=>a[1]),value(a=>a[0]+requests*a[1]),
+         flag(y.passed,tx('是','Yes'),tx('否','No'))],k===c.small.selected);
+    }).join('');
+    put('eighth-results',table([tx('格式','Format'),tx('新題成對率','New pairs'),tx('原題相對 Matched','Old vs. Matched'),
+      tx('未見名稱','Withheld names'),tx('讀一次 (ms)','Read (ms)'),
+      tx(requests+' 題總計 (ms)','Total for '+requests+' (ms)'),tx('通過','Pass')],rows,'wide'));
+    put('eighth-note',tx('綠底是開發組決定的八分之一方案。「通過」按熟悉名稱的三個條件判斷。「未見名稱」只列該批新題成對率。時間使用上方滑桿的題數，含首次建檔，另行同步測速。破折號代表未測量。','Shading marks the specified eighth-size read. Pass refers to the three familiar-name tests. The withheld-name column gives new paired accuracy only. Times come from a separate synchronized run. Totals include ingestion and follow the slider above. A dash means unmeasured.')+' '+esc(c.small.device));
+  };
+  $('horizon').oninput=e=>{requests=Number(e.target.value);timing();remember()};
+  timing();
+  put('notes','<div class="small note">'+tx('耗時包含解碼與所有模型呼叫。測量時模型已載入，文字嵌入已在記憶體，沒有跨題重用的音訊快取。結果會受硬體與負載影響。','Measurements include decoding and all model calls. Models and text embeddings are warm. No acoustic cache is reused between requests. Hardware and load affect timings.')+'</div>');
+}
+let example=0,firstQuestion=0,pairIndex=0;
+function requestsFor(n){
+  const info=db.human[n],data=local().human.cases[n],k=local().method;
+  const [i,j,l]=info.pairs[firstQuestion][pairIndex];
+  const answer=(key,q)=>{
+    const m=data.yn[key];
+    return Boolean((m[m.length===1?0:seed][i]>>(2*q+layout))&1);
+  };
+  const reply=(key,q)=>{
+    const v=data.word[key];
+    const idx=key==='matched'?4*seed+i:v.length>2?seed:0;
+    return v[2*idx+q];
+  };
+  const bothCorrect=key=>answer(key,j)&&!answer(key,l);
+  return {info,data,k,i,j,l,answer,reply,bothCorrect};
+}
+function recordDecision(n){
+  const {data,j,l}=requestsFor(n);
+  const bit=(v,q)=>Boolean((v>>(2*q+layout))&1);
+  const at=(k,q)=>{
+    if(k==='matched')return bit(data.yn.matched[seed][q],q);
+    const codes=data.records[k];
+    return bit(codes[codes.length===1?0:seed],q);
+  };
+  const win=k=>at(k,j)&&!at(k,l);
+  const base=win('matched'),f=win('frame'),a=win('adaptive');
+  return {at,win,restored:base&&!f&&a,displaced:base&&f&&!a};
+}
+function compareNatural(){
+  const {additional}=local().human;
+  if(!additional)return '';
+  const {methods,counts,change}=additional;
+  const {info,j,l}=requestsFor(example),{at,win}=recordDecision(example);
+  const keys=['frame','uniform','adaptive','opus'];
+  const titles={frame:tx('Frame 重測','Frame repeat'),uniform:tx('固定位元','Constant'),adaptive:'Adaptive',opus:'Opus'};
+  const good=v=>flag(v,tx('通過','Pass'),tx('失敗','Fail'));
+  const h=tx('兩題皆對','Both correct');
+  const letters=(k)=>[tone(at(k,j),true),tone(at(k,l),false)];
+  return '<div class="panel" id="humanFormats"><div class="lead"><h2>'+tx('換個存法，哪些原題救得回來？','Which original pairs does a new record recover?')+'</h2>'+
+    tag(tx('事後分析，同一批錄音','Post hoc · same recordings'))+'</div>'+
+    '<p class="small note">'+tx('以下只比較是非題。這裡讓 Matched 看著各題重新寫入。先找它兩題都答對的例子，再看 Frame 重測與 Adaptive 各自保住哪些。四種格式的容量相同，讀法都用 ','Binary questions only. The original Matched reference gets a fresh write for each question. Among pairs it answers correctly, we check which ones Frame and Adaptive retain. All four records have equal sizes and use ')+method(local().method)+tx('。','.')+'</p>'+
+    '<p class="sentence">'+tag(esc(info.key))+' '+tag('Q'+(j+1))+' '+esc(info.stem[j])+' '+tag('Yes')+'</p>'+
+    '<p class="sentence">'+tag(esc(info.key))+' '+tag('Q'+(l+1))+' '+esc(info.stem[l])+' '+tag('No')+'</p>'+
+    table([tx('本段錄音','This recording'),'Q'+(j+1),'Q'+(l+1),h,tx('交換後皆對','Both on swap')],
+      row(['Matched',...letters('matched'),good(win('matched')),'—'])+
+      join(keys,k=>row([titles[k],...letters(k),good(win(k)),good(win('swap_'+k))],k==='adaptive')),'natTrial')+
+    '<div class="stack"><button id="natFixed"></button><button id="natLost"></button></div>'+
+    '<div class="small note">'+tx('按鈕只找 Matched 原本答對的組合，固定上方選項。交換後仍用本段的題目和正解。','The buttons keep the current settings and search among original Matched successes. The swap keeps this recording’s questions and labels.')+'</div>'+
+    table([tx('全部 198 段','All 198 recordings'),h,tx('交換後皆對','Both on swap'),tx('相對 Matched 原題 (pp)','Original Δ vs. Matched (pp)'),tx('五項條件','Five tests')],
+      join(keys,k=>{const q=methods[k];return row([titles[k],pct(q.rate),pct(q.swap),ci(q.old),good(q.passed)],k==='adaptive')}),'natRates')+
+    '<p class="small note">'+tx('在所有重複比較中，Frame 失去原本答對的 ','Across all repeated judgments, Frame lost ')+counts.opportunities+tx(' 組。Adaptive 救回 ',' original wins. Adaptive restored ')+counts.restored+tx(' 組，另失去 Frame 留住的 ',' and displaced ')+counts.displaced+
+      tx(' 組。計入原本答錯的組合後，相對 Frame 的總差距為 ',' that Frame retained. Including original errors, the total change against Frame was ')+ci(change)+tx(' 個百分點。區間以 99 對錄音為單位。',' pp. Intervals resample 99 recording pairs.')+'</p></div>';
+}
+function findNatural(focus){
+  if(!local().human.additional)return;
+  for(const [id,field,title] of [['natFixed','restored',tx('Adaptive 救回','Restored by Adaptive')],['natLost','displaced',tx('Adaptive 失去','Displaced by Adaptive')]]){
+    const ids=range(db.human.length).filter(n=>recordDecision(n)[field]);
+    $(id).textContent=title+' ('+ids.length+'/'+db.human.length+')';
+    $(id).disabled=!ids.length;
+    $(id).onclick=()=>{example=ids.find(n=>n>example)??ids[0];focus(id)};
+  }
+}
+function humanSound(n,files=db.human){
+  const audio=$('audio'),file=files[n];
+  audio.onerror=()=>{audio.hidden=true;$('audio-msg').textContent=tx('封存包不含音訊。請從原始工作目錄開啟本機檔案。','Audio is not bundled. Open the local version with the original cache.')};
+  if(location.protocol!=='file:'){audio.onerror();return}
+  $('audio-msg').textContent=tx('本機錄音 ','Local audio ')+file.key;
+  audio.hidden=false;
+  audio.src=(db.pilot?'../':'')+file.path.split('/').map(encodeURIComponent).join('/');
+  audio.play().then(()=>audio.scrollIntoView({block:'nearest'})).catch(()=>audio.onerror());
+}
+function natural(){
+  const {info,data,k,i,j,l,answer,reply,bothCorrect}=requestsFor(example);
+  const h=local().human,swap=db.human[info.other];
+  const label=info.key+' · '+info.sec.toFixed(1)+' s';
+  const methods=['matched',k,'text','swap_'+k,'full'];
+  function identity(name){
+    return name==='full'?tx('原始音訊','Original audio'):name==='text'?tx('純文字','Text only'):
+      name.startsWith('swap_')?tx('交換檔案','Swapped')+' · '+method(name.slice(5)):method(name);
+  }
+  function spelling([s,ok]){
+    const rendered=s.trim().length?esc(s):tx('（空白）','(empty)');
+    return flag(ok,'✓ '+rendered,'× '+rendered);
+  }
+  function scored(stat){
+    return both(pct(stat.before),pct(stat.after));
+  }
+  const art=(u,v)=>flag(u,tx(v+' 通過',v+' passed'),tx(v+' 未通過',v+' failed'));
+  $('subtitle').textContent=tx('同一份記憶能回答人寫的新問題，也能改用單字作答嗎？','Can the same file answer human questions, even when the response changes from yes or no to a word?');
+  $('archive').textContent=tx('同一檔案 ','One file · ')+(local().bytes/1024)+' KiB · '+tx('是非題 ','Binary · ')+method(k)+' · '+tx('簡答題 ','Words · ')+'Direct';
+  put('summary',meter(tx('新題，同一錄音兩題都對','Same recording · both new questions'),scored(h.paired),ci(h.paired.change)+' pp')+
+     meter(tx('簡答題，符合任一份參考','Short answers · any reference'),scored(h.open),ci(h.open.change)+' pp')+
+     meter(tx('額外測試，各模型獨立判定','Additional tests · this model'),'<b>198</b> '+tx('段錄音','recordings'),
+      art(h.paired.passed,tx('是非','Binary'))+' '+art(h.open.passed,tx('簡答','Words'))));
+  const headings=[tx('讀法','Reader'),'Q'+(j+1),'Q'+(l+1),tx('兩題都對','Both correct')];
+  const grid=join(methods,m=>row([identity(m),tone(answer(m,j),true),tone(answer(m,l),false),
+     flag(bothCorrect(m),tx('通過','Pass'),tx('失敗','Fail'))],m===k));
+  const dict=['matched','direct','rebind','text','swap_direct','full'];
+  const responses=join(dict,m=>row([identity(m),spelling(reply(m,0)),spelling(reply(m,1))],m==='direct'));
+  const utterance=(key,n,truth)=>'<p class="sentence">'+tag(key)+' '+esc(info.stem[n])+' '+tag(yn(truth))+'</p>';
+  put('work','<div class="panel"><div class="lead"><h2>Clotho-AQA · '+esc(label)+'</h2>'+tag(info.old?tx('早期研究也用過','In earlier inventory'):tx('早期清單之外','Outside earlier inventory'))+'</div>'+
+    '<div class="controls">'+control('clip',tx('錄音編號','Recording'),db.human.map(c=>c.key+' · '+c.sec.toFixed(1)+' s'),example)+
+    control('seed',tx('寫入器種子','Writer seed'),db.seeds,seed)+
+    control('layout',tx('選項順序','Answer order'),['A Yes · B No','A No · B Yes'],layout)+
+    control('whichpair',tx('追問組合','Follow-up pair'),info.pairs[firstQuestion].map(([a,b,c])=>'Q'+(b+1)+' + Q'+(c+1)),pairIndex)+
+    control('humaninitial',tx('寫入問題','Initial question'),info.stem.map((v,r)=>'Q'+(r+1)+' · '+v),firstQuestion,'double')+
+    '<div class="double stack"><button id="nextclip">'+tx('下一段','Next file')+'</button><button id="pairjump">'+tx('查看交換對象','View swap partner')+'</button></div></div>'+
+    '<div class="small note">'+tx('原版 Frame 檔案指紋 ','Original Frame file hash · ')+'<code>'+esc(data.packet)+'</code> · SHA-256'+tx(' 前 16 碼',' prefix')+'</div>'+
+    '<div class="stack"><button id="here-audio">▶ '+tx('聽原錄音','Play original')+' · '+esc(info.key)+'</button><button id="swap-audio">▶ '+tx('聽交換錄音','Play exchanged file')+' · '+esc(swap.key)+'</button><button id="realplus"></button><button id="realminus"></button></div></div>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('同一錄音，兩個相反答案','One recording, two opposite answers')+'</h2>'+tag(method(k))+'</div>'+
+    utterance(tx('寫入 ','Write ')+'Q'+(i+1),i,Boolean(info.bits[i]))+utterance('Q'+(j+1),j,true)+utterance('Q'+(l+1),l,false)+
+    table(headings,grid)+'<p class="small note">'+tx('題目旁是三位標註者的多數答案。Matched 為第一題寫入記憶，Direct 和 Rebind 使用與問題無關的聲學特徵。交換時保留題目與正解，只用另一段相近長度的錄音作答。','The labels are majority votes from three annotators. Matched stores a state for the initial question. Direct and Rebind read a question-independent record. The swap uses a different recording of similar length, keeping the prompts and labels.')+'</p></div>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('從同一份檔案生成簡答','Generate words from those same bytes')+'</h2>'+tag('Direct')+'</div>'+
+    join(info.questions,(q,r)=>'<p class="sentence">'+tag('Q'+(r+5))+' '+esc(q)+'</p><div class="small">'+tx('三份參考答案　','Three references · ')+join(info.refs[r],s=>tag(esc(s))+' ')+'</div>')+
+    table([tx('讀法','Reader'),'Q5','Q6'],responses,'responses')+
+    '<p class="small note">'+tx('上限八個 token。完整生成經大小寫、標點、空白與數字正規化後，符合任一份人工參考就算答對。Matched 沿用上面的是非題寫入。Direct 是這個簡答測試事前指定的讀法。','At most eight generated tokens. The entire response must match a human reference after normalization of case, punctuation, whitespace and numbers. Matched uses the selected binary write. The specified short-answer read is Direct.')+'</p></div>'+compareNatural());
+  const focus=key=>{draw();$(key).focus({preventScroll:true})};
+  for(const [id,fn] of Object.entries({clip:n=>example=n,seed:n=>seed=n,layout:n=>layout=n,
+      whichpair:n=>pairIndex=n,humaninitial:n=>firstQuestion=n})){
+    $(id).onchange=e=>{fn(Number(e.target.value));focus(id)};
+  }
+  $('nextclip').onclick=()=>{example=(example+1)%db.human.length;focus('nextclip')};
+  findNatural(focus);
+  $('pairjump').onclick=()=>{example=info.other;focus('pairjump')};
+  $('here-audio').onclick=()=>humanSound(example);
+  $('swap-audio').onclick=()=>humanSound(info.other);
+  for(const [key,win,label] of [['realplus',true,tx('改為兩題都對','Pair gained')],['realminus',false,tx('原本兩題都對','Pair lost')]]){
+    const indices=range(db.human.length).filter(n=>{
+      const z=requestsFor(n);
+      return z.bothCorrect(z.k)===win&&z.bothCorrect('matched')!==win;
+    });
+    $(key).disabled=!indices.length;
+    $(key).textContent=label+' ('+indices.length+'/'+db.human.length+')';
+    $(key).onclick=()=>{example=indices.find(r=>r>example)??indices[0];focus(key)};
+  }
+  put('notes','<div class="small note">'+tx('上方總覽用全部 198 段錄音與所有指定組合。篩選按鈕只計算目前設定。131 段曾在專案早期使用。人寫的題目是獨立問句。','Overview uses all 198 recordings and all specified combinations. Filters use current settings. An earlier project inventory included 131 of the recordings. These are standalone human questions.')+'</div>'+
+    '<details><summary>'+tx('判定標準與資料授權','Criteria and data license')+'</summary><p class="small note">'+tx('是非題比較兩道追問同時答對的比率，須優於 Matched、純文字與交換檔案，保住原題且單題正確率高於一半。簡答題也須優於三者，且相對完整音訊最多退步五個百分點。每項都看 95% 區間下界，原題保留也是五點門檻。','Binary success requires improvement over Matched, text and exchanged records, retention within five points on original pairs and single accuracy above 50%. Short answers must beat all three alternatives and retain performance within five points of full audio. Each test uses lower 95% endpoints.')+'</p><pre class="small">'+esc(db.attribution)+'</pre></details>');
+  put('foot','<div>'+tx('總覽比較 Matched 到固定讀法。括號是按 99 對交換錄音重抽 20,000 次的 95% 區間。','Overview compares Matched with the fixed reader. Intervals resample all 99 exchange pairs 20,000 times.')+'</div><code>Clotho-AQA · 198</code>');
+}
+
+
+let rankSet=0, rankIndex=0, cutoffRule='native', manualCut=0;
+const precision=x=>Number(x.toFixed(5)).toString();
+function describeRank(d){
+  if(d.name==='earlier')return tx('舊錄音，開發用','Earlier test, used for development');
+  if(d.name==='repeat')return tx('獨立錄音，相同題名','Independent, repeated names');
+  return tx('獨立錄音，新增題名','Independent, new names');
+}
+function thresholdHit(d,cs,i,choice,trialValue=0){
+  const j=d.rows[i][1], x=cs.scores[i],item=cs.entries[j];
+  const cutoff=choice==='native'?0:choice==='global'?cs.best:choice==='specific'?item.best:
+       choice==='bank'?item.bank:trialValue;
+  const strict=choice==='bank'||Boolean(layout);
+  const above=z=>z>cutoff||(!strict&&z===cutoff);
+  return {pos:above(x[0]),neg:above(x[1]),pair:above(x[0])&&!above(x[1]),
+          order:x[0]>x[1],cutoff,strict};
+}
+let segment=0;
+function scanPrefix(score,ref,size){
+  let lower=0,higher=0,stop=0;
+  for(let i=0;i<size;i++){
+    if(ref[i]<score)lower++;
+    else higher++;
+    if(!stop&&(lower===24||higher===8))stop=i+1;
+  }
+  const answer=lower>=24?'yes':higher>=8?'no':'unknown';
+  return {lower,higher,answer,stop};
+}
+function scanPanel(scores,ref){
+  put('scan','<div class="lead"><h2>'+tx('只問一次，要讀幾段參考錄音？','How soon can the reader stop?')+'</h2>'+
+    '<div class="stack" id="scanFile">'+button(0,tx('有目標音','Present'),!segment)+button(1,tx('無目標音','Absent'),segment===1)+'</div></div>'+
+    '<p class="small">'+tx('把參考錄音的分數與目標檔案逐一比較。只要有 24 段分數較低，就答「是」。有 8 段分數相同或更高，就答「否」。','Use the 31-file rule. Compare each reference with the selected file. Answer yes after 24 lower scores or no after eight higher or equal scores.')+'</p>'+
+    '<div class="scanRow" id="scanRow" aria-hidden="true"></div>'+
+    '<div class="scanLine small"><span id="scanLow"></span><span id="scanHigh"></span></div>'+
+    '<label for="scanCount" class="scanLine"><span id="scanValue"></span><strong id="scanCurrent"></strong></label>'+
+    '<input type="range" id="scanCount" min="0" max="31" step="1">'+
+    '<div id="scanState" class="scanLine" role="status"></div>'+
+    '<div class="stack"><button id="scanReset">'+tx('從頭開始','Reset')+'</button>'+
+    '<button id="scanStep">'+tx('再讀一段','Read one more')+'</button>'+
+    '<button id="scanStop">'+tx('跳到答案確定時','First decisive read')+'</button>'+
+    '<button id="scanFull">'+tx('讀完全部','Read all 31')+'</button></div>'+
+    '<p class="small note">'+tx('顏色深的外框標出最早能確定答案的位置。提早停止省下的是參考錄音的推論次數。目標檔案仍需讀一次。','The outline marks the first decisive read. Savings count reference evaluations. The target still needs one read.')+'</p>');
+  const score=scores[segment],end=scanPrefix(score,ref,31);
+  function update(n){
+    const {lower,higher,answer,stop}=scanPrefix(score,ref,n);
+    $('scanCount').value=n;
+    put('scanRow',join(ref,(s,j)=>j<n?'<span title="'+(j+1)+' · '+precision(s)+'" class="'+(s<score?'below':'high')+(j+1===stop?' decide':'')+'">'+(s<score?'↓':'≥')+'</span>':'<span>·</span>'));
+    $('scanLow').textContent='↓ '+tx('較低 '+lower+' 段（需 24）','Lower · '+lower+' (need 24)');
+    $('scanHigh').textContent='≥ '+tx('不低於目標 '+higher+' 段（需 8）','At least as high · '+higher+' (need 8)');
+    $('scanCurrent').textContent=tx('已讀 ','Read ')+n+' / 31';
+    $('scanValue').textContent=tx('目標分數 ','Target score ')+precision(score);
+    $('scanState').dataset.value=answer;
+    const result=(answer==='yes'?tx('答「是」','Yes'):tx('答「否」','No'))+
+          ((segment===0)===(answer==='yes')?tx('，正確',' · Correct'):tx('，錯誤',' · Incorrect'));
+    put('scanState','<strong>'+(stop?result:tx('還不能確定','Both outcomes possible'))+'</strong>'+
+      '<span>'+(stop?tx('第 '+stop+' 段就能確定，可省 '+(31-stop)+' 次','Decided at '+stop+' · '+(31-stop)+' reads saved'):tx('還有 '+(31-n)+' 段未讀',(31-n)+' unread references'))+'</span>');
+    $('scanStep').disabled=n===31;
+  }
+  setList('scanFile',v=>{segment=Number(v);scanPanel(scores,ref);$('scanFile').querySelector('[aria-pressed="true"]').focus({preventScroll:true})});
+  $('scanReset').onclick=()=>update(0);
+  $('scanStep').onclick=()=>update(Number($('scanCount').value)+1);
+  $('scanStop').onclick=()=>update(end.stop);
+  $('scanFull').onclick=()=>update(31);
+  $('scanCount').oninput=e=>update(Number(e.target.value));
+  update(end.stop);
+}
+function rankPanel(){
+  const d=db.ranking[rankSet],cs=d.config[2*seed+layout],len=d.rows.length;
+  if(rankIndex>=len)rankIndex=0;
+  if(!d.bank&&cutoffRule==='bank')cutoffRule='native';
+  const [g,j,i0,i1]=d.rows[rankIndex],z=cs.scores[rankIndex];
+  const hit=(i,choice)=>thresholdHit(d,cs,i,choice,manualCut);
+  const ids=range(len),record=d.stems[j],ordered=z[0]>z[1];
+  const marks={native:tx('原門檻','Native'),global:tx('共用上限','Global oracle'),
+    specific:tx('逐題上限','Question oracle'),bank:tx('31 段參考','31 references'),manual:tx('自行調整','Manual')};
+  const keys=['native','global','specific',...(d.bank?['bank']:[])];
+  const label=describeRank(d);
+  const scale=Math.ceil(Math.max(1,...cs.scores.flat().map(Math.abs),...cs.entries.map(u=>Math.abs(u.bank||0))))+1;
+  manualCut=Math.max(-scale,Math.min(scale,manualCut));
+  const adjust=x=>50+50*x/scale;
+  const short=v=>v.replace(/^Can you hear /i,'').replace(/\?$/,'');
+  const cases=ids.map(k=>'G'+ord(d.rows[k][0])+' · '+(k%8+1)+' / 8 · '+short(d.stems[d.rows[k][1]]));
+  const chartRow=(which,score,title)=>'<div class="stripRow"><div class="leftMargin">'+title+'</div>'+
+    '<div class="strip"><span class="stripZero"></span>'+(ordered?'<span class="stripOK" style="left:'+adjust(z[1])+'%;width:'+(adjust(z[0])-adjust(z[1]))+'%"></span>':'')+
+    '<span class="stripCut"></span><span class="marker '+which+'" style="left:'+adjust(score)+'%"></span></div>'+
+    '<div class="stripValue"><b>'+esc(precision(score))+'</b> <span id="selected-'+which+'"></span></div></div>';
+  $('title').textContent=tx('聽出差別，為何還會答錯？','The scores differ. Why is one answer wrong?');
+  $('subtitle').textContent=tx('同一題的兩份錄音，只更換目標聲音。找出讓正例答是、負例答否的門檻。','Change only the target sound. Find a cutoff that accepts the positive file and rejects the negative one.');
+  put('models',tag('Qwen2-Audio')+' '+tag('Frame · Rebind'));
+  put('archive',esc(label)+' · '+d.groups+tx(' 組 · ',' groups · ')+d.stems.length+tx(' 個名稱',' names'));
+  put('summary',meter(tx('原始成對正確率','Native paired accuracy'),'<strong>'+pct(d.rates.native)+'</strong>',tx('所有種子和選項順序','All fits and option orders'))+
+    meter(tx('共用門檻上限','Best common offset'),'<strong>'+pct(d.rates.global)+'</strong>',tx('看正解，每個種子與順序分開算','Uses labels, one per fit and order'))+
+    meter(d.bank?tx('獨立參考錄音','Reference rule'):tx('正例分數較高','Positive ranks higher'),'<strong>'+pct(d.rates[d.bank?'bank':'ordered'])+'</strong>',
+      d.bank?tx('31 段背景音估計門檻','Threshold from 31 other files'):tx('只看相對順序','Strict ordering only')));
+  const labelRow=layout?tx('相等答否','Tie gives no'):tx('相等答是','Tie gives yes');
+  put('work','<div class="panel">'+
+    '<div class="controls rankFilters">'+control('rkData',tx('資料','Recordings'),db.ranking.map(describeRank),rankSet)+
+    control('rkSeed',tx('種子','Writer seed'),db.seeds,seed)+
+    control('rkOrder',tx('選項','Options'),['A Yes · B No','A No · B Yes'],layout)+
+    control('rkPair',tx('組別與替換','Group and substitution'),cases,rankIndex)+'</div>'+
+    '<div class="rankTitle"><h2>'+esc(record)+'</h2>'+flag(ordered,tx('正例分數較高','Positive ranks higher'),tx('無法用門檻分開','No separating cutoff'))+'</div>'+
+    '<div class="stripKey"><span>'+tx('分數為答是與答否的 logit 之差','Score is the yes logit minus the no logit')+'</span>'+
+    '<span><i class="colour goodZone"></i>'+tx('兩段都答對的範圍','Correct on both')+'</span>'+
+    '<span><i class="colour cutoffZone"></i>'+tx('選定門檻','Selected cutoff')+'</span></div>'+
+    '<div class="stripBody">'+chartRow('pos',z[0],tx('有目標音','Present')+' · '+(i0+1))+
+    chartRow('neg',z[1],tx('無目標音','Absent')+' · '+(i1+1))+
+    '<div class="stripRow axis"><span></span><div class="stripLabels"><span>−'+scale+'</span><span>0</span><span>+'+scale+'</span></div></div></div>'+
+    '<div class="stack" id="cutButtons">'+join([...keys,'manual'],k=>button(k,marks[k],k===cutoffRule))+'</div>'+
+    '<div class="rankSlider"><label for="cutoffRange">'+tx('分數門檻','Score cutoff')+' <output id="cutValue"></output></label>'+
+    '<input type="range" id="cutoffRange" min="'+(-scale)+'" max="'+scale+'" step="0.001" value="'+manualCut+'"><span id="cutTie" class="small"></span></div>'+
+    '<div id="cutStatus" class="cutStatus" role="status"></div>'+
+    '<div class="stack rankJump"><button id="rkNext">'+tx('下一對','Next pair')+' →</button><button id="rkChange"></button><button id="rkMiss"></button></div></div>'+
+    '<div class="panel"><div class="lead"><h2>'+tx('換門檻會改變哪些結果？','How many pairs can a cutoff fix?')+'</h2>'+tag(tx('種子 ','Fit ')+db.seeds[seed]+' · '+len+tx(' 對',' pairs'))+'</div>'+
+    '<div id="cutTable"></div><p class="small note">'+tx('所有方法都讀取同一批 32 KiB 檔案。上方三個數字平均所有設定，這張表固定目前的種子與選項順序。兩個上限都使用測試正解。手動模式對所有題目套用同一門檻。','All rules use the same 32 KiB files. The top three numbers average all settings. This table uses the chosen fit and order. Both oracles use test labels. Manual mode applies the same offset to every question.')+'</p></div>'+
+    (d.bank?'<section class="panel" id="scan"></section>':''));
+  if(d.bank)scanPanel(z,cs.entries[j].references);
+  const focus=id=>{draw();$(id).focus({preventScroll:true})};
+  $('rkData').onchange=e=>{rankSet=Number(e.target.value);rankIndex=0;cutoffRule='native';manualCut=0;focus('rkData')};
+  $('rkSeed').onchange=e=>{seed=Number(e.target.value);focus('rkSeed')};
+  $('rkOrder').onchange=e=>{layout=Number(e.target.value);focus('rkOrder')};
+  $('rkPair').onchange=e=>{rankIndex=Number(e.target.value);focus('rkPair')};
+  $('rkNext').onclick=()=>{rankIndex=(rankIndex+1)%len;focus('rkNext')};
+  const wins=d.bank?ids.filter(i=>hit(i,'bank').pair&&!hit(i,'native').pair):ids.filter(i=>hit(i,'native').order&&!hit(i,'native').pair);
+  const losses=d.bank?ids.filter(i=>!hit(i,'bank').pair&&hit(i,'native').pair):ids.filter(i=>!hit(i,'native').order);
+  for(const [key,list,name] of [
+    ['rkChange',wins,d.bank?tx('校正後兩段都對','Gained by calibration'):tx('順序對、判斷錯','Right order, wrong pair')],
+    ['rkMiss',losses,d.bank?tx('校正後反而失敗','Lost by calibration'):tx('順序錯或同分','Reversed or tied')]]){
+    $(key).textContent=name+' ('+list.length+')';$(key).disabled=!list.length;
+    $(key).onclick=()=>{rankIndex=list.find(n=>n>rankIndex)??list[0];cutoffRule=d.bank?'bank':'native';focus(key)};
+  }
+  function refreshRank(){
+    const current=hit(rankIndex,cutoffRule), b=current.cutoff;
+    for(const el of document.querySelectorAll('.stripCut'))el.style.left=adjust(b)+'%';
+    for(const el of document.querySelectorAll('#cutButtons button'))el.setAttribute('aria-pressed',String(el.dataset.key===cutoffRule));
+    $('cutoffRange').value=b;
+    $('cutValue').textContent=precision(b);
+    $('cutTie').textContent=cutoffRule==='bank'?tx('相等答否','Tie gives no'):labelRow;
+    put('selected-pos',tone(current.pos,true));put('selected-neg',tone(current.neg,false));
+    const valid=(current.strict?'[':'(')+precision(z[1])+', '+precision(z[0])+(current.strict?')':']');
+    put('cutStatus',flag(current.pair,tx('兩段都對','Both correct'),tx('未通過','Pair failed'))+
+      '<span>'+(ordered?tx('有效門檻 ','Valid cutoffs ')+'<code>'+valid+'</code>':tx('無論怎麼移動門檻，都無法讓這對錄音同時答對。','No threshold gets both of these recordings right.'))+'</span>');
+    const rows=join([...keys,...(cutoffRule==='manual'?['manual']:[])],k=>{
+      const v=hit(rankIndex,k),count=ids.reduce((n,i)=>n+Number(hit(i,k).pair),0);
+      return row([marks[k],precision(v.cutoff),tone(v.pos,true),tone(v.neg,false),count+' / '+len,pct(100*count/len)],k===cutoffRule);
+    });
+    put('cutTable',table([tx('規則','Rule'),tx('這題門檻','Here'),tx('正例','Present'),tx('負例','Absent'),tx('兩段都對','Correct pairs'),tx('成對率','Rate')],rows));
+  }
+  setList('cutButtons',k=>{if(k==='manual')manualCut=hit(rankIndex,cutoffRule).cutoff;cutoffRule=k;refreshRank();remember()});
+  $('cutoffRange').oninput=e=>{manualCut=Number(e.target.value);cutoffRule='manual';refreshRank();remember()};
+  refreshRank();
+  put('notes','<p class="small note">'+tx('每個組別只算 8 個聲音替換。這些題名未用於訓練寫入器。最早的 64 組已用來發展後續方法。','Each group has eight sound substitutions. The writer was trained without these names. The earlier 64 groups informed later development.')+
+    (d.bank?tx(' 參考法只問另外 31 段固定錄音，取同題分數第 24 小的值。建立共用門檻時每題多讀 31 次，共用錄音檔佔 992 KiB。',' The reference uses the 24th smallest margin from 31 separate recordings. A reusable cutoff costs 31 additional reads per question and 992 KiB of shared files.'):'')+'</p>');
+  put('foot','<code>Qwen2-Audio &nbsp; · &nbsp; '+d.groups+' × 8 &nbsp; · &nbsp; '+db.tag+'</code>');
+}
+
+let recPool=0, recMethod=0, recFilter=0, recTrial=0;
+const recNames=()=>db.recovery.names.slice(2);
+const recSets=()=>Object.keys(db.recovery.pools);
+const recCaption=k=>({matched:'Matched',frame:'Frame',uniform:tx('固定位元','Uniform'),adaptive:tx('自適應','Adaptive'),opus:'Opus'})[k];
+const recCategories=['restored','displaced','other_gain','other_loss','unrecovered','restored_unordered','stable','all'];
+const recLabels=()=>[tx('救回原本會的題','Restored'),tx('丟失原本會的題','Displaced'),tx('原本答錯，新增答對','Other gain'),
+    tx('原本答錯，再次失分','Other loss'),tx('舊題仍未救回','Still lost'),tx('救回原本排序錯的題','Restored despite misordering'),
+    tx('三種都答對','All three succeeded'),tx('所有判斷','Every trial')];
+function recAt(d,t,k){
+  const g=Math.floor(t/96), r=t%96, fit=Math.floor((r%12)/2), o=r%2, pair=Math.floor(r/12);
+  const [p,n,j]=db.recovery.relations[pair];
+  const read=name=>{
+    const w=d.records[g].scores[db.recovery.names.indexOf(name)],a=w[w.length===1?0:fit][o];
+    const yes=m=>o===0?m>=0:m>0;
+    const y=a[4*p+j],z=a[4*n+j];
+    return {pos:y,neg:z,a:yes(y),b:yes(z),ok:yes(y)&&!yes(z)};
+  };
+  const old=read('matched').ok, frame=read('frame'), now=read(k).ok, f=frame.ok, ordered=frame.pos>frame.neg;
+  const flags={restored:old&&!f&&now,displaced:old&&f&&!now,other_gain:!old&&!f&&now,other_loss:!old&&f&&!now,
+    opportunities:old&&!f,opportunities_ordered:old&&!f&&ordered,restored_ordered:old&&!f&&now&&ordered,
+    restored_unordered:old&&!f&&now&&!ordered,unrecovered:old&&!f&&!now,stable:old&&f&&now,all:true};
+  return {g,p,n,j,fit,o,pair,flags,read,ordered};
+}
+let mixOpen=false,mixAxis=0,mixBudget=50;
+const mixKeys=['retention','gain','single'];
+const recPrior=(d,t)=>{
+  const w=parseInt(d.records[Math.floor(t/96)].prior[t%96],16);
+  return [[Boolean(w&1),Boolean(w&2)],[Boolean(w&4),Boolean(w&8)]];
+};
+function shiftedNames(d,k,axis,budget){
+  const count=d.names.counts;
+  const ordered=Object.entries(count).map(([q,r])=>{
+    const score=[r[k]-r.old,r[k]-r.prior,r[k+'_single']][axis]*100/(48*r.n);
+    return {q,n:r.n,value:score,weight:r.n/(4*d.names.groups)};
+  }).sort((a,b)=>a.value-b.value||(a.q<b.q?-1:a.q>b.q?1:0));
+  let left=budget/100,worst=ordered[0];
+  for(const x of ordered.slice().reverse()){
+    if(x.value===worst.value||left<=0)break;
+    const move=Math.min(x.weight,left);
+    x.weight-=move;worst.weight+=move;left-=move;
+  }
+  const value=ordered.reduce((s,r)=>s+r.weight*r.value,0);
+  return {value,worst,ordered};
+}
+function mixBlock(){
+  return '<section class="panel"><details id="mixPanel" '+(mixOpen?'open':'')+'><summary>'+
+    tx('如果更多人專問某一種聲音呢？','What if requests concentrate on one sound?')+'</summary>'+
+    '<p class="small note">'+tx('固定每種目標聲音用到的錄音、配對與模型。調整能移給其他名稱的提問比例，在這個範圍內找最差平均。只能說明這批錄音的觀測值，沒有重算信賴區間。',
+    'Hold the recordings, pairings and model fixed within each target name. Choose how much question frequency can move between names. We find the lowest average possible under this change. These are observed rates without confidence intervals.')+'</p>'+
+    '<div class="controls mix-controls">'+control('mixAxis',tx('檢查項目','Measure'),[tx('原題成對變化','Original pair change'),tx('換題成對變化','New pair change'),tx('換題單題率','New single accuracy')],mixAxis)+
+    '<label>'+tx('最多挪動的比例','Maximum share moved')+'<div class="mix-input"><input id="mixRange" type="range" min="0" max="100" step="1" value="'+mixBudget+'"><output id="mixBudget" for="mixRange"></output></div></label></div>'+
+    '<div id="mixResults" aria-live="polite"></div><div class="controls mix-controls">'+
+    '<label>'+tx('題目依表現由低到高排列','Questions, lowest score first')+'<select id="mixName"></select></label>'+
+    '<div class="mix-input"><button id="mixJump">'+tx('查看這一題的配對','Inspect a pair')+' →</button></div></div>'+
+    '<div class="small note" id="mixContext"></div></details></section>';
+}
+function setupMix(d,k,data,change){
+  const panel=$('mixPanel'), menu=$('mixName');
+  panel.ontoggle=()=>{if(panel.isConnected){mixOpen=panel.open;remember()}};
+  const number=x=>(mixAxis===2?x.toFixed(2)+'%':(x>1e-8?'+':'')+x.toFixed(2)+' pp');
+  function present(reset){
+    const result=shiftedNames(d,k,mixAxis,mixBudget), v=d.names.methods[k].tests[mixKeys[mixAxis]];
+    const summary=(label,value,detail)=>meter(label,'<strong>'+number(value)+'</strong>',detail);
+    const limits=['≥ −5 pp','> 0 pp','> 50%'];
+    let info;
+    if(v.radius==null)info=tx('任何比例都能達到點估計門檻。','Every mix meets this point criterion.');
+    else{
+      const [a,b=1]=v.radius.split('/').map(Number);
+      info=tx('首次碰到門檻所需的挪動量約 ','Boundary at about ')+(100*a/b).toFixed(2)+'%'+
+        tx('。等於門檻時，只有原題保留仍達標。',' moved. At equality, only retention meets its criterion.');
+    }
+    $('mixBudget').value=mixBudget+'%';
+    const names=result.ordered;
+    put('mixResults','<div class="mix-cards">'+
+      summary(tx('原本題目比例','Observed mix'),v.original,recCaption(k))+
+      summary(tx('每個名稱一樣多','Equal by name'),v.macro,names.length+tx(' 個名稱',' names'))+
+      summary(tx('調整後最差平均','Worst average'),result.value,tx('點估計條件 ','Point criterion ')+limits[mixAxis])+
+      '</div><p class="small note">'+info+' '+tx('單看各名稱有 ','By name, ')+v.qualifying+' / '+names.length+tx(' 個達標。',' meet this criterion.')+'</p>');
+    const ok=[result.value>=-5-1e-10,result.value>1e-10,result.value>50+1e-10][mixAxis];
+    $('mixResults').querySelector('.meter:last-child').classList.toggle('mixLow',!ok);
+    if(reset)put('mixName',join(names,(r,i)=>'<option value="'+i+'">'+esc(r.q)+'</option>'));
+    const details=()=>{
+      const r=names[Number(menu.value)];
+      $('mixContext').textContent=r.q+' · '+number(r.value)+' · '+r.n+tx(' 組 · 出題比例 ',' groups · share ')+
+        (25*r.n/d.names.groups).toFixed(2)+'% → '+(100*r.weight).toFixed(2)+'%';
+    };
+    menu.onchange=details;details();
+    $('mixJump').onclick=()=>{
+      const q=names[Number(menu.value)].q;
+      let best=-1,idx=0;
+      for(let t=0;t<d.n;t++){
+        const v=recAt(d,t,k);
+        if(data.sources[v.g].q[v.j]!==q)continue;
+        const r=v.read(k),prior=recPrior(d,t).filter(([a,b])=>a&&!b).length;
+        const score=mixAxis===2?Number(!r.a)+Number(r.b):2*Number(!r.ok)+(mixAxis===0?Number(v.read('matched').ok):prior/2);
+        if(score>best){best=score;idx=t}
+      }
+      recFilter=7;recTrial=idx;mixOpen=true;change('recNo',true);
+    };
+  }
+  $('mixRange').oninput=e=>{mixBudget=Number(e.target.value);present(false);remember()};
+  $('mixAxis').onchange=e=>{mixAxis=Number(e.target.value);present(true);remember()};
+  present(true);
+}
+function recInitial(d,t,v,s){
+  const first=v.j<2?2:0;
+  return '<details id="priorPair"><summary>'+tx('原記憶先寫了別題，這一對會怎麼答？','Matched after writing a different question')+'</summary>'+
+    '<p class="small note">'+tx('上方 Matched 為原題。下面兩列改用另外一個聲源的兩種初始問題，接著仍問上方同一題。','Matched above uses the current question at write time. Here either question on the other source comes first, then we ask the same target as above.')+'</p>'+
+    table([tx('初始問題','Initial prompt'),tx('有','Present'),tx('無','Absent'),tx('成對','Pair')],
+      join(recPrior(d,t),([a,b],j)=>row([esc(s.q[first+j]),tone(a,true),tone(b,false),flag(a&&!b,'✓','×')])) )+'</details>';
+}
+function recCost(card,id){
+  const a=card.left,b=card.right,rank=a.length,header=48+24*rank;
+  const sum=ls=>ls.reduce((x,y)=>x+y,0);
+  const left=sum(a)*card.frames, right=sum(b)*card.axes;
+  const bits=header+left+right+card.extra;
+  const group=v=>v.toLocaleString('en-US');
+  const format=(x,y,i)=>tx('第 ','Rank ')+(i+1)+' · '+x+' + '+y+' bits';
+  return '<article class="record rec-card"><h3>'+id+' · '+tx('保留 ','Retain ')+rank+tx(' 個方向',' directions')+'</h3>'+
+    '<div class="rec-bits" role="img" aria-label="'+tx('時間和通道位元數','Time and channel bit widths')+'">'+
+    join(a,(x,i)=>'<span title="'+format(x,b[i],i)+'"><i style="height:'+100*x/19+'%"></i><i style="height:'+100*b[i]/19+'%"></i></span>')+
+    '</div><div class="small">'+tx('深色為時間，淺色為通道，按照奇異值由大至小。','Time is dark, channels light, in descending order of singular value.')+'</div>'+
+    '<div class="rec-keys"><b>'+tx('時間','Time')+'</b> '+group(left)+' bits &nbsp; <b>'+tx('通道','Channel')+'</b> '+group(right)+' bits<br>'+
+    tx('標頭和係數 ','Header and coefficients ')+group(header)+tx(' 位元，補齊 ',' bits, padding ')+group(card.extra)+' bits<br>'+
+    '<strong>'+group(bits)+' bits = '+group(bits/8)+' bytes</strong></div>'+
+    '<details><summary>'+tx('逐項位元與檔案雜湊','Bit widths and file hashes')+'</summary>'+
+    '<div class="small rec-keys">T = '+card.frames+' · K = '+card.axes+' · '+tx('固定精度的方向數 ','Uniform rank ')+card.rank+
+    '<br>T · '+a.join(' ')+'<br>K · '+b.join(' ')+'<br>SHA-256<br>'+
+    join(card.digest,(s,i)=>recCaption(db.recovery.names[i+1])+' <code>'+s+'</code><br>')+'</div></details></article>';
+}
+function recPlay(path){
+  const sound=$('audio');
+  sound.onerror=()=>{sound.hidden=true;$('audio-msg').textContent=tx('音訊需另備本機的 WAV 快取。所有分數均可離線檢視。','Restore the local WAV cache to play audio. Scores are available offline.')};
+  if(location.protocol!=='file:'){sound.onerror();return}
+  $('audio-msg').textContent=tx('本機錄音 ','Local audio ')+path.split('/').pop();
+  sound.hidden=false;
+  sound.src=(db.pilot?'../':'')+path;
+  sound.play().then(()=>sound.scrollIntoView({block:'nearest'})).catch(()=>sound.onerror());
+}
+function recoveryPanel(){
+  const pool=recSets()[recPool], data=db.recovery.pools[pool], d=data.models[model], k=recNames()[recMethod], spec=d.methods[k];
+  const c=spec.counts,x=spec.effects,title=recCaption(k),label=recLabels();
+  const fmt=v=>v.toLocaleString('en-US'), rate=u=>pct(d.rates[u][0]);
+  const poolTitle=s=>s==='repeat'?tx('128 組 · 21 個先前測過的名稱','128 groups · 21 earlier names'):
+    s==='novel'?tx('64 組 · 35 個新名稱','64 groups · 35 new names'):tx('16 組 · 早期開發','16 groups · development');
+  const dev=pool==='screen';
+  const total=fmt(d.n), accuracy=t=>pp(t[0])+' pp', interval=t=>'['+t.slice(1).map(pp).join(', ')+'] pp';
+  const countKey=recCategories[recFilter],list=[];
+  for(let t=0;t<d.n;t++){if(recAt(d,t,k).flags[countKey])list.push(t)}
+  if(recTrial>=list.length)recTrial=0;
+  const card=(j,a,b,y,ab,cd)=>{
+    const hi=Math.max(1,c.restored+c.displaced,c.other_gain+c.other_loss);
+    const piece=(z,cls)=>'<div class="'+cls+'" style="width:'+100*z/hi+'%"></div>';
+    const link=(i,n,cls,sign)=>'<button class="rec-'+cls+'" data-mode="'+i+'" '+(n?'':'disabled')+'>'+label[i]+' <span class="rec-count">'+sign+fmt(n)+'</span></button>';
+    return '<section class="recover-item"><div class="rec-entry"><strong>'+j+'</strong><span class="rec-nums">'+accuracy(y)+'</span></div>'+
+      '<div class="rec-meter" aria-hidden="true">'+piece(a,'plus')+piece(b,'minus')+'</div><div class="rec-entry">'+link(ab,a,'gain','+')+link(cd,b,'loss','−')+'</div>'+
+      '<div class="small">'+tx('淨變化的 95% 區間 ','95% interval for net change ')+interval(y)+'</div></section>';
+  };
+  const choose=control('recPool',tx('來源與名稱','Sources and names'),recSets().map(poolTitle),recPool)+
+    control('recMethod',tx('與 Frame 比較','Compare with Frame'),recNames().map(recCaption),recMethod)+
+    control('recFilter',tx('逐題篩選','Trial filter'),label,recFilter)+
+    '<div><span class="small">'+tx('符合篩選的判斷','Matching trials')+'</span><div class="rec-nums"><strong>'+fmt(list.length)+'</strong> / '+total+'</div></div>';
+  const intro=tx('同樣一題，換一次聲音。每次都要兩段答對。先用原本的 Matched 劃分會答與不會答的題，再比較兩種檔案。',
+    'Keep one question and change one sound. Both answers must be correct. Split trials by original Matched success, then compare the two records.');
+  put('summary',meter(tx('原題成對正確率','Original paired accuracy'),' <strong>'+rate('matched')+'</strong>','Matched · '+tx('完整聲學特徵寫入','Write from full features'))+
+    meter('Frame → '+title,both(rate('frame'),rate(k)),ci(x.net)+' pp')+
+    meter(tx('舊題救回數 / 失去的機會','Restored / originally lost'),'<strong>'+fmt(c.restored)+' / '+fmt(c.opportunities)+'</strong>',
+        tx('另有 ','Also displaced ')+fmt(c.displaced)+tx(' 次從正確變錯誤',' original successes')));
+  let story='<section class="panel"><div class="lead"><h2>'+tx('進步來自哪些題？','Which pairs account for the gain?')+'</h2>'+
+    tag(dev?tx('僅開發資料','Development only'):poolTitle(pool))+'</div><p>'+intro+'</p>'+
+    '<div class="grid2">'+card(tx('Matched 兩段都答對','Matched solved the pair'),c.restored,c.displaced,x.old_effect,0,1)+
+    card(tx('Matched 至少錯一段','Matched missed a file'),c.other_gain,c.other_loss,x.other_effect,2,3)+'</div>'+
+    '<div class="small">'+tx('彩色長條是改變結果的次數，兩欄使用同一尺度。選取下方數字可檢查該組判斷。淨變化都除以完整的 ','Bars count changed results on the same scale. Select any count to inspect those trials. Both changes use all ')+total+
+    tx(' 次判斷。',' trials.')+'</div></section>'+
+    '<section class="panel"><div class="controls recover-config">'+choose+'</div>';
+  if(list.length){
+    const i=list[recTrial], v=recAt(d,i,k), s=data.sources[v.g], clip=d.records[v.g];
+    const ab=v.o===0?'A = Yes':'B = Yes', id=t=>String.fromCharCode(65+t);
+    const point=(ok,w,y)=>tone(ok,y)+' <code>'+w.toFixed(3)+'</code>';
+    const play=(r,t)=>'<button class="play" data-mixture="'+r+'">▷ '+t+' · '+id(r)+' &nbsp; <code>'+s.wav[r]+'</code></button>';
+    const line=key=>{
+      const r=v.read(key);
+      return row([recCaption(key),point(r.a,r.pos,true),point(r.b,r.neg,false),flag(r.ok,'✓','×'),rate(key)],key===k);
+    };
+    const outcome=recCategories.findIndex(h=>v.flags[h]);
+    const verdict=outcome===7?tx('其他未改變','Other unchanged'):label[outcome];
+    const sorted=v.ordered?tx('Frame 分數的順序正確。這一對存在能答對兩段的門檻。','Frame ranks the two files correctly. At least one threshold can solve this pair.'):
+      tx('Frame 的正例分數沒有高於反例。即使用正解選門檻，也無法只靠這兩個分數答對兩段。','The positive Frame score fails to exceed the negative. No common offset on these two scores can solve this pair, even using labels.');
+    const fit=tx('種子 ','Seed ')+db.seeds[v.fit];
+    story+='<div id="recDetail"><div class="recover-nav"><button id="recPrev" aria-label="'+tx('上一筆','Previous')+'">←</button>'+
+      '<label class="small">'+tx('第 ','Trial ')+'<input type="number" id="recNo" min="1" max="'+list.length+'" value="'+(recTrial+1)+'"> / '+fmt(list.length)+'</label>'+
+      '<button id="recNext" aria-label="'+tx('下一筆','Next')+'">→</button>'+tag(verdict)+'<code>'+esc(s.key)+' · '+fit+' · '+ab+'</code></div>'+
+      '<h3 id="recQuestion">'+esc(s.q[v.j])+'</h3>'+
+      '<div class="small">'+tx('正例與反例只更換目標聲源。分數為 Yes 減 No，平手選 A。最後一欄總計整批原題。','Only the target source changes. Scores are yes minus no. A wins ties. The last column uses all original pairs.')+'</div>'+
+      table([tx('方法','Method'),tx('有目標','Positive'),tx('無目標','Negative'),tx('成對','Pair'),tx('整批','All')],
+            join(db.recovery.names,line))+recInitial(d,i,v,s)+
+      '<p class="explain">'+sorted+'</p><p class="small">'+tx('在這批救回的 ','Among the ')+fmt(c.restored)+tx(' 次中，有 ',' restored trials in this cohort, ')+fmt(c.restored_unordered)+tx(' 次的 Frame 原始排序錯誤或同分。',' had an incorrect Frame ordering or a tie.')+'</p>'+
+      '<div class="pair-play">'+play(v.p,tx('有目標','Positive'))+play(v.n,tx('無目標','Negative'))+'</div></div>';
+    if(clip.files.length){
+      story+='<details id="recFile"><summary>'+tx('逐筆驗算自適應記憶的大小','Check the adaptive file sizes')+'</summary>'+
+        '<div class="grid2">'+recCost(clip.files[v.p],id(v.p))+recCost(clip.files[v.n],id(v.n))+'</div></details>';
+    }
+  }else story+='<p class="explain">'+tx('目前的組合沒有符合條件的判斷。選取其他篩選條件可繼續檢查。','No trial matches this selection. Choose another filter to inspect the other decisions.')+'</p>';
+  story+='</section>';
+  if(!dev){
+    const first=spec.new,second=spec.original,third=spec.single;
+    const check=(name,v,test,unit)=>row([name,unit==='pp'?accuracy(v):pct(v[0]),unit==='pp'?interval(v):'['+v.slice(1).map(pct).join(', ')+']',
+      flag(test,tx('通過','Pass'),tx('未通過','Fail'))]);
+    story+='<section class="panel"><div class="lead"><h2>'+title+' · '+tx('相對 Matched 的三項檢查','Three tests against Matched')+'</h2>'+
+      flag(spec.passed,tx('三項通過','All pass'),tx('未全數通過','Some fail'))+'</div>'+
+      table([tx('檢查','Test'),tx('估計','Estimate'),tx('95% 區間','95% interval'),tx('結果','Result')],
+        check(tx('新題成對，區間下界 > 0','New paired gain, lower > 0'),first,first[1]>0,'pp')+
+        check(tx('原題成對，區間下界 ≥ −5','Old paired change, lower ≥ −5'),second,second[1]>=-5,'pp')+
+        check(tx('新題單題，區間下界 > 50%','New single, lower > 50%'),third,third[1]>50,'%'))+
+      '<p class="small">'+tx('在推論前選定自適應方法。固定精度與 Opus 是對照。判定取未四捨五入的下界。若再重抽種子，','Adaptive was chosen before inference. Uniform and Opus are controls. Decisions use unrounded limits. Resampling fits too gives ')+
+      (spec.crossed?tx('三項都通過。','a pass on all three.'):tx('未全數通過。','a failure on at least one.'))+'</p></section>';
+  }
+  if(!dev)story+=mixBlock();
+  put('work',story);
+  if(!dev)setupMix(d,k,data,change);
+  function change(key,focus){draw();if($(key))$(key).focus({preventScroll:true});if(focus)$('recQuestion')?.scrollIntoView({block:'nearest'})}
+  $('recPool').onchange=e=>{recPool=+e.target.value;recTrial=0;change('recPool')};
+  $('recMethod').onchange=e=>{recMethod=+e.target.value;recTrial=0;change('recMethod')};
+  $('recFilter').onchange=e=>{recFilter=+e.target.value;recTrial=0;change('recFilter')};
+  for(const btn of document.querySelectorAll('[data-mode]'))btn.onclick=()=>{recFilter=Number(btn.dataset.mode);recTrial=0;change('recFilter',true)};
+  if(list.length){
+    const select=(i,id)=>{recTrial=(i+list.length)%list.length;change(id)};
+    $('recPrev').onclick=()=>select(recTrial-1,'recPrev');
+    $('recNext').onclick=()=>select(recTrial+1,'recNext');
+    $('recNo').onchange=e=>select(Math.floor(Math.max(1,Math.min(Number(e.target.value)||1,list.length)))-1,'recNo');
+    for(const btn of document.querySelectorAll('[data-mixture]')){
+      btn.onclick=()=>recPlay(data.sources[Math.floor(list[recTrial]/96)].paths[Number(btn.dataset.mixture)]);
+    }
+  }
+  put('notes','<p class="small note">'+tx('這些名稱均未用於訓練寫入器。每組 8 對 × 6 個寫入器 × 2 種選項順序。','The writer was trained without these names. Each group has eight pairs, six writer fits and two answer orders. ')+
+    tx('MiDashengLM 的 Direct 只跑一份，與六個 Matched 寫入器配對。區間按整組來源重抽。原始錄音與檔案雜湊只列前 12 碼。','Each MiDashengLM Direct prediction is reused against the six Matched fits. Intervals resample whole groups. File hashes show 12 hexadecimal digits.')+'</p>');
+  put('foot','<code>'+local().name+' &nbsp; · &nbsp; '+data.sources.length+' × 96 &nbsp; · &nbsp; '+db.recovery.pin+'</code>');
+}
+
+/*@@ANSWERS@@*/
+function remember(){
+  const data={tab:view,m:model,g:group+1,s:db.seeds[seed],o:layout,a:slot,b:keep,i:initial,t:target,lang:en?'en':'zh'};
+  if(view==='read'&&fourShown)data.four=fourFile+1;
+  if(view==='suffix'){
+    if(cacheOpen){data.order=cacheOrder+1;data.fixed=cacheFixed}
+    data.pool=fetchCohort;data.filter=fetchKind;data.case=fetchIndex+1;
+    if(fetchSets()[fetchCohort]==='human'){data.word=mixedPrompt;data.next=mixedOther;data.filemode=mixedRead}
+  }
+  if(view==='prefix'){data.file=byteRow+1;data.layer=byteStep}
+  if(view==='budget'){data.count=fileCount;data.r=scheme;data.u=probe+1;data.src=stage;data.width=byWidth;data.err=tolerance;data.step=opened}
+  if(view==='budget'&&local().aggregate&&certFocus){
+    data.cert=1;data.reply=jointKnown?1:0;data.cohort=certSet;data.code=certMethod;data.reps=certDraw;data.floor=certLimit;
+  }
+  if(view==='recover'){data.pool=recPool;data.codec=recMethod;data.focus=recFilter;data.case=recTrial+1;if(mixOpen){data.mix=mixBudget;data.axis=mixAxis}}
+  if(view==='rank'){data.pool=rankSet;data.pair=rankIndex;data.rule=cutoffRule;if(cutoffRule==='manual')data.cut=manualCut}
+  if(view==='cost'){data.h=requests;data.path=head||local().method}
+  if(view==='words'&&tieOpen){
+    data.ties=tieKey===local().words.ties.minimum.key?'low':tieKey===local().words.ties.maximum.key?'high':tieKey;
+    data.prompt=tieAt+1;
+  }
+  if(view==='words'){data.file=wordCode;data.bucket=wordFilter;data.item=wordItem+1;data.first=wordInitial+1}
+  if(view==='human'){data.clip=db.human[example].key;data.w=firstQuestion+1;data.p=pairIndex+1}
+  const anchor='#'+new URLSearchParams(data);
+  if(location.hash!==anchor){try{history.replaceState(null,'',anchor)}catch{}}
+}
+function restore(){
+  const p=new URLSearchParams(location.hash.slice(1));
+  const num=(k,hi,lo=0)=>{const n=Number(p.get(k));return Number.isInteger(n)&&n>=lo&&n<=hi?n:lo};
+  model=Object.hasOwn(db.models,p.get('m'))?p.get('m'):'qwen';
+  en=p.get('lang')==='en';
+  view=p.get('tab')==='budget'?'budget':(p.get('tab')==='cost'&&local().cost?'cost':'read');
+  fourShown=p.get('four')==='1'||p.get('four')==='2';fourFile=num('four',2,1)-1;
+  if(p.get('tab')==='prefix' && local().prefix){view='prefix';byteRow=num('file',128,1)-1;byteStep=p.has('layer')?num('layer',3):2}
+  if(p.get('tab')==='human'&&local().human)view='human';
+  if(p.get('tab')==='words'&&db.words){
+    const choice=p.get('ties')||'';
+    tieOpen=['low','high'].includes(choice)||(/^[012]{119}$/.test(choice));
+    tieKey=choice==='low'?local().words.ties.minimum.key:choice==='high'?local().words.ties.maximum.key:tieOpen?choice:'';
+    tieAt=p.has('prompt')?num('prompt',328,1)-1:-1;
+    view='words';wordCode=num('file',2);wordFilter=num('bucket',6);
+    wordItem=num('item',328,1)-1;wordInitial=num('first',4,1)-1;
+  }
+  if(p.get('tab')==='suffix'&&local().suffix){
+    cacheFixed=num('fixed',1);cacheOpen=num('order',24)>0;cacheOrder=num('order',24,1)-1;
+    mixedPrompt=num('word',1);mixedOther=num('next',1);mixedRead=num('filemode',1);
+    view='suffix';fetchCohort=num('pool',fetchSets().length-1);fetchKind=num('filter',5);fetchIndex=num('case',24576,1)-1;
+  }
+  if(p.get('tab')==='recover'&&db.recovery){
+    view='recover';recPool=num('pool',recSets().length-1);recMethod=num('codec',recNames().length-1);
+    recFilter=num('focus',recCategories.length-1);recTrial=num('case',12288,1)-1;
+    mixOpen=p.has('mix');mixBudget=mixOpen?num('mix',100):50;mixAxis=num('axis',2);
+  }
+  if(p.get('tab')==='rank'&&db.ranking){
+    view='rank';rankSet=num('pool',db.ranking.length-1);
+    rankIndex=num('pair',db.ranking[rankSet].rows.length-1);
+    cutoffRule=['native','global','specific','bank','manual'].includes(p.get('rule'))?p.get('rule'):'native';
+    manualCut=Number.isFinite(Number(p.get('cut')))?Number(p.get('cut')):0;
+  }
+  example=db.human?Math.max(0,db.human.findIndex(a=>a.key===p.get('clip'))):0;
+  firstQuestion=num('w',4,1)-1;pairIndex=num('p',2,1)-1;
+  group=num('g',db.groups.length,1)-1;seed=Math.max(0,db.seeds.indexOf(num('s',1000)));
+  layout=num('o',1);slot=num('a',1);keep=num('b',1);initial=num('i',1);target=num('t',1);
+  scheme=local().budget&&Object.hasOwn(local().budget.rows,p.get('r'))?p.get('r'):'';
+  certFocus=view==='budget'&&Boolean(local().aggregate)&&p.get('cert')==='1';
+  jointKnown=p.get('reply')==='1';
+  certSet=num('cohort',1);certMethod=num('code',3);certDraw=num('reps',1);
+  certLimit=certFocus&&p.has('floor')?num('floor',100):null;
+  stage=p.get('src')==='test'&&local().audit?.test?'test':'dev';
+  fileCount=p.has('count')?num('count',640,1):320;
+  opened=num('step',160);tolerance=num('err',1);byWidth=num('width',1);
+  probe=num('u',64,1)-1;requests=p.has('h')?num('h',8,1):4;
+  head=['direct','rebind'].includes(p.get('path'))?p.get('path'):'';
+}
+function draw(){
+  $('audio').pause();$('audio').ontimeupdate=null;$('audio').onerror=null;$('audio').onended=null;$('audio').hidden=true;$('audio-msg').textContent='';
+  document.documentElement.lang=en?'en':'zh-Hant';
+  $('title').textContent=tx('換個問題，記憶還有用嗎？','Can the same memory answer a new question?');
+  $('subtitle').textContent=tx('一個聲音被換掉，另一個保持不變。答對兩段錄音才算成功。','Change one sound, keep the other fixed, and require a correct answer on both recordings.');
+  $('language').textContent=tx('English','中文');
+  $('pilot').hidden=!db.pilot;
+  put('views',button('read',tx('01　逐題驗證','01　Check decisions'),view==='read')+button('budget',tx('02　選擇容量','02　Choose storage'),['budget','prefix','suffix'].includes(view))+(local().cost?button('cost',tx('03　讀取成本','03　Cost'),view==='cost'):'')+(local().human?button('human',tx('04　人寫的問題','04　Human questions'),view==='human'||view==='words'):'')+(db.ranking?button('rank',tx('05　分數與門檻','05　Score thresholds'),view==='rank'):'')+(db.recovery?button('recover',tx('06　救回哪些題','06　Restored pairs'),view==='recover'):''));
+  setList('views',k=>{view=k;draw();document.querySelector('#views [aria-pressed=true]').focus({preventScroll:true})});
+  overview();
+  put('humanNav','');
+  if(db.words&&(view==='human'||view==='words')){
+    put('humanNav',button('human',tx('198 段 · 初試','198 files · first study'),view==='human')+
+      button('words',tx('328 題 · 短答','328 prompts · short answers'),view==='words')+
+      button('mixed',tx('80 段 · 混合提問','80 files · mixed answers'),false));
+    setList('humanNav',k=>{
+      if(k==='mixed'){
+        view='suffix';fetchCohort=fetchSets().indexOf('human');fetchIndex=fetchKind=0;
+        draw();$('sameRecord').scrollIntoView({block:'start'});
+      }else{
+        view=k;draw();document.querySelector('#humanNav [aria-pressed=true]').focus({preventScroll:true});
+      }
+    });
+  }
+  if(view==='words'){wordsPanel();remember();return}
+  if(view==='suffix'){suffixPanel();remember();return}
+  if(view==='recover'){recoveryPanel();remember();return}
+  if(view==='rank'){rankPanel();remember();return}
+  if(view==='human'){natural();remember();return}
+  if(view==='prefix')prefixPanel();else if(view==='read')reading();else if(view==='budget')budget();else efficiency();
+  remember();
+  put('foot','<div>'+(db.pilot?tx('開發資料預覽。以下識別碼為方案雜湊。','Development preview. The identifier below is the plan digest.'):tx('整體數值為先後混音的完整測試組，從 Matched 到固定讀法。方括號為按整組聲源重抽 20,000 次的 95% 區間。','Overview compares Matched and the fixed rule on the complete sequential primary test. Brackets give 95% intervals from 20,000 source-group resamples.'))+'</div>'+
+   '<code>FSD50K &nbsp; · &nbsp; '+db.groups.length+' × 4 &nbsp; · &nbsp; '+db.tag+'</code>'+
+   (db.pilot?'':'<div><a href="article.pdf">'+tx('主文','Article')+'</a> &nbsp; / &nbsp; <a href="reuse.pdf">'+tx('含附錄','With supplement')+'</a> &nbsp; / &nbsp; <a href="poster.pdf">'+tx('海報','Poster')+'</a></div>'));
+}
+$('language').onclick=()=>{en=!en;draw()};
+function loadHash(){
+  restore();draw();
+  if(view==='words'&&tieOpen)$('adjudicate')?.scrollIntoView({block:'start'});
+  if(view==='recover'&&mixOpen)$('mixPanel')?.scrollIntoView({block:'start'});
+  if(certFocus)$(db.onebit?'jointQuestion':'certify')?.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',loadHash);
+loadHash();
+</script>
+</body>
+</html>

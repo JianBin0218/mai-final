@@ -1,0 +1,13 @@
+\section{Related work}
+
+\paragraph{What is known at write time?}
+Question-aware audio token selection uses an available question to identify relevant evidence~\cite{audioscorer}. Audio token merging and pruning can also use local similarity before any question arrives~\cite{ltbm,asr}. Wang et al.~\cite{transfer} explicitly build a reusable audiovisual memory for later queries. In text, later questions can expose limitations of compaction targeted to the present one~\cite{later}. We ask which training signal makes a writer's decision travel to a different event and when this behavior precludes accurate reuse.
+
+\paragraph{Where is compression paid for?}
+Work on hidden-state decompression~\cite{sedem} and coding visual-token streams~\cite{splitvision} separates stored representations from the sequence consumed by the model. We use this distinction to compare two question assignments on the very same acoustic code. Coding singular vectors at different rates~\cite{ranade,deltacome} and reading a file at intermediate sizes~\cite{ebcot,soundstream} both have precedents. Lan et al.~\cite{progressftx} use uncertainty to stop a feature transmission for classification. Here the same ordered bytes serve different questions. We measure how often a partial read can recover a particular full-read answer, alongside its accuracy against the key.
+
+\paragraph{Which test exposes the error?}
+Complementary image pairs and shifts in answer priors expose shortcuts in visual question answering~\cite{vqa2,vqacp}. Audio studies test sensitivity to sound edits~\cite{lee,trace} and training choices~\cite{cho}. Our crossed design controls which event changes, which question changes, and which answers remain fixed. Unlike effects of a prior answer in dialogue~\cite{song,armstrong}, the writer has never seen an answer string. We study a behavioral relation between questions and decisions. The tests do not identify a unique internal representation of a sound or of truth~\cite{binding,contexttruth}.
+
+\paragraph{What can be guaranteed?}
+Ivry~\cite{ivry} compares audio compression errors to an uncompressed model for each required question family. Adversarial label learning trains against the worst labels consistent with weak constraints~\cite{arachie}. Partial identification gives performance bounds when labels are incomplete~\cite{partial}. Our substitutions admit two assignments shared across fits and layouts. This yields a sharp bound on the loss of paired accuracy. Adding a single constraint on the previous system lets us bound the bootstrap endpoints of several new systems at once.

@@ -1,0 +1,100 @@
+{
+  "intersection": {
+    "direct": {
+      "crossed": false,
+      "groups": false
+    },
+    "rebind": {
+      "crossed": false,
+      "groups": false
+    }
+  },
+  "models": {
+    "dasheng": {
+      "direct": {
+        "crossed": {
+          "lower": {
+            "full": -5.303030303030304,
+            "matched": 13.404882154882158,
+            "swap_direct": 16.666666666666668,
+            "text": 12.373737373737374
+          },
+          "passed": false
+        },
+        "groups": {
+          "lower": {
+            "full": -5.303030303030304,
+            "matched": 13.48905723905724,
+            "swap_direct": 16.666666666666668,
+            "text": 12.373737373737374
+          },
+          "passed": false
+        }
+      },
+      "rebind": {
+        "crossed": {
+          "lower": {
+            "full": -23.274410774410775,
+            "matched": -0.6628787878787881,
+            "swap_rebind": -1.1102230246251565e-16,
+            "text": -2.567340067340067
+          },
+          "passed": false
+        },
+        "groups": {
+          "lower": {
+            "full": -22.98085016835017,
+            "matched": -0.0631313131313131,
+            "swap_rebind": 0.7154882154882157,
+            "text": -2.272727272727273
+          },
+          "passed": false
+        }
+      }
+    },
+    "qwen": {
+      "direct": {
+        "crossed": {
+          "lower": {
+            "full": -7.828282828282829,
+            "matched": 12.331386784511785,
+            "swap_direct": 8.585858585858587,
+            "text": 13.636363636363637
+          },
+          "passed": false
+        },
+        "groups": {
+          "lower": {
+            "full": -7.828282828282829,
+            "matched": 12.625999579124581,
+            "swap_direct": 8.585858585858587,
+            "text": 13.636363636363637
+          },
+          "passed": false
+        }
+      },
+      "rebind": {
+        "crossed": {
+          "lower": {
+            "full": -21.464646464646467,
+            "matched": 2.072811447811448,
+            "swap_rebind": 1.2626262626262628,
+            "text": 2.313762626262627
+          },
+          "passed": false
+        },
+        "groups": {
+          "lower": {
+            "full": -21.127946127946128,
+            "matched": 2.3042929292929295,
+            "swap_rebind": 2.0622895622895623,
+            "text": 2.861952861952863
+          },
+          "passed": false
+        }
+      }
+    }
+  },
+  "primary": "direct",
+  "stamp": "477eb6765239de6598e92de586e2c7d99ad28f430f2ccbd58110214e61b8fa01"
+}

@@ -1,0 +1,26 @@
+\section{Delay the question until the read}
+\label{sec:method}
+\input{paths}
+
+\paragraph{What to store.}
+The usual system computes $R(W(A(x),q_0),q)$ and saves the output of $W$. Instead we store a code for $A(x)\in\mathbb R^{T\times D}$ before receiving any question (Fig.~\ref{fig:paths}). Every full record uses $8D$ bytes, equal to four BF16 vectors, including headers and padding. That is 32~KiB on Qwen and 28~KiB on MiDashengLM. A fresh process with waveform access disabled recovers $\hat A$. No previous question, answer, event list or indicator of question novelty is supplied.
+
+\paragraph{Two readers.}
+\arm{Rebind} computes $R(W(\hat A,q),q)$ using the original \arm{Matched} writer. Its four output vectors live for one request. \arm{Direct} computes $R(\hat A,q)$. For our 10.25-second mixtures, $T$ is 256 for Qwen and 51 for MiDashengLM. We process all $T$ positions in the writer or the reader respectively. To isolate the effect of timing we also give the writer the initial question after decoding, $R(W(\hat A,q_0),q)$. This control gets $q_0$ for free. It uses the same record, inputs, calls and four reader positions as \arm{Rebind}, changing only the stem supplied to $W$.
+
+\paragraph{First code and reader choice.}
+\arm{Frame} projects each frame onto principal axes fitted to 6,144 training frames and quantizes the standardized coefficients to four bits (Appendix~\ref{app:frame}). The shared transform occupies 16.5 or 14.5~MiB. On the first 32 quartets of the earlier FSD50K study, \arm{Rebind} versus \arm{Direct} obtained 73.9\% versus 46.9\% on new pairs for Qwen, and 68.7\% versus 80.1\% for MiDashengLM. We fixed \arm{Rebind} for Qwen and \arm{Direct} for MiDashengLM throughout.
+
+\paragraph{A code specific to each recording.}
+After observing \arm{Frame}'s transfer loss, we developed \arm{Adaptive}. It spends bytes on the directions as well as their weights. Qwen's own frozen projection gives 1,280 coordinates per frame using an orthonormal basis for its column space. MiDashengLM uses its 3,584 channels directly. We compute the singular vectors of this matrix, rotate each with a fixed signed cosine transform and quantize both sides.
+
+For component $i$ with singular value $\sigma_i$, let $c_{ib}$ and $d_{ib}$ be the cosines between each direction and its reconstruction at precision setting $b$. For a leading rank $r$ we maximize
+\begin{equation}
+ \sum_{i=1}^{r}\sigma_i^2 c_{i b_i}^2 d_{i b_i}^2
+ \quad\text{subject to the file budget.}
+\end{equation}
+Each channel coordinate gets $b_i\in\{1,\dots,8\}$ bits and each time coordinate one or three more, respectively. A dynamic program solves this additive approximation. We refit all amplitudes jointly after rounding (Appendix~\ref{app:adaptive}). No corpus-fitted transform is needed.
+
+\input{progress_figure}
+\paragraph{Progressive access.}
+We reorder the bits of the complete file, placing selected high bits of both directions first. The precision table is paid up front. Early bytes can introduce more directions or refine existing ones (Fig.~\ref{fig:planes}). At half size, conditional centroids estimate the unknown low bits of each available coordinate (Appendix~\ref{app:prefix}). At full size, inversion recovers the original file exactly. We first evaluate the current question on half the bytes. If the absolute gap between the two option logits is below a fixed cutoff, we fetch the rest and evaluate again. For continuation fraction $p$, mean transfer is $4D(1+p)$ bytes per request. There are $1+p$ evaluations, each using $T$ acoustic positions. The record still occupies $8D$ bytes.

@@ -1,0 +1,46 @@
+\section{When does delaying the question work?}
+\label{sec:findings}
+\input{fresh}
+
+\paragraph{What accounts for the gain?}
+Start with the same \arm{Frame} file on both sides of the comparison in Fig.~\ref{fig:pairs}. Asking the writer to extract evidence for the current question changes $P$ on Qwen from \rnum{new/qwen/early}\% to \rnum{new/qwen/rebind}\%, a gain of \rnum{new/qwen/gain} pp. On MiDashengLM it changes $P$ from \rnum{new/dasheng/early}\% to \rnum{new/dasheng/rebind}\%, a gain of \rnum{new/dasheng/gain} pp. The answers to original questions coincide exactly. Extra positions and a second model call cannot explain this difference because both sides already use them.
+
+Return to the two clips in Fig.~\ref{fig:case}. On the same compressed file, Early 4-bit reproduces each of the four original replies. \arm{Rebind} distinguishes typing from an engine. The example illustrates why replacing the file alone can fail.
+
+\paragraph{How much gain does the bound explain?}
+On these 80 quartets, Qwen's stored vectors give $M=65.16\%$ and a row ceiling $C=\rnum{new/qwen/cap}\%$. Any reader independent of the first question that loses at most five points on $M$ must score at least $60.16\%$ on $P$. Even granting the original system its entire ceiling, the guaranteed gain is \rnum{new/qwen/guarantee} pp. With $C=\rnum{new/dasheng/cap}\%$, the analogous minimum on MiDashengLM is \rnum{new/dasheng/guarantee} pp. These are deterministic implications of observed responses. To use the bound for a new code we still have to measure retention. A code that always says yes has $M=P=0$ and gives no guarantee (Appendix~\ref{app:bounds}).
+
+\paragraph{Can the file replace four vectors?}
+The comparison that matters for a user starts one step earlier. \arm{Matched} stores the result of the first judgment. Against that system, the fixed policies improve $P$ by \rnum{new/qwen/primary} pp on Qwen and \rnum{new/dasheng/primary} pp on MiDashengLM (Table~\ref{tab:primary}). Both preserve $M$ within the required margin. Both also pass when we resample writer fits along with recordings. The improvement survives simultaneous mixtures of the same sources.
+
+For Qwen, passing restored frames directly to the reader scores only 40.4\% on paired questions. On MiDashengLM the direct read actually adds 7.0 pp over \arm{Rebind}. This is why the gain against stored vectors differs from the controlled timing effect. For example, on MiDashengLM the comparison to four stored vectors includes the switch to a different reader. We use the same-file control to isolate the effect of the writer's question.
+
+The change matters beyond the average over pairs. Suppose we write a single record and ask all four questions about that recording in independent calls. The fraction with \emph{all four} answers correct rises from \rnum{qwen/robust/familiar_seq/all_four/baseline/two}\% to \rnum{qwen/robust/familiar_seq/all_four/current/two}\% on Qwen and from \rnum{dasheng/robust/familiar_seq/all_four/baseline/two}\% to \rnum{dasheng/robust/familiar_seq/all_four/current/two}\% on MiDashengLM.
+
+\subsection{A failure on new names}
+The last two rows of Table~\ref{tab:primary} show why measuring $P$ alone would mislead. On names withheld from writer training, Qwen gains more than 30 pp on follow-ups. Yet the change on original questions is \rnum{new/loss} pp. The old writer, given the original features and the right question, distinguished substantially more pairs. We also observe a loss for overlapping sources and for the unmodified domestic recordings (Appendix~\ref{app:controls}).
+
+\paragraph{Could a different decision threshold suffice?}
+For a pair to be correct with a common threshold, the positive recording must have a larger yes-minus-no logit than the negative recording. Among the \rnum{diagnostic/lost} previously correct Qwen pair decisions lost to \arm{Frame}, \rnum{diagnostic/lost_and_still_ordered} still satisfy that ordering. These counts include repeated fits and layouts. The difficulty is that different pairs need different thresholds. Even choosing the best cutoff per fit and layout using every label on these 64 quartets gives only \rnum{diagnostic/global}\%. That is below the 45.9\% needed to retain the old point estimate within five points.
+
+\paragraph{Changing the record.}
+We therefore changed which directions receive space in the file. For Qwen on new recordings with the same withheld vocabulary, \arm{Frame} fails again. The \arm{Adaptive} file improves paired accuracy over \arm{Frame} by \rnum{new/qwen/repeat/vsframe} pp. On 35 additional names the gain is \rnum{new/qwen/novel/vsframe} pp. Qwen now keeps its original score on both cohorts within the specified margin (Table~\ref{tab:fresh}). On the new names that original score itself is only about one pair in three.
+
+A net gain can hide replacements of one correct pair by another. Among Qwen's previously correct pairs lost by \arm{Frame}, the new code restores \rnum{new/repeat/restored} of \rnum{new/repeat/opportunities} decisions on the repeated names and \rnum{new/novel/restored} of \rnum{new/novel/opportunities} on the new ones. It also drops \rnum{new/repeat/displaced} and \rnum{new/novel/displaced} previously correct pairs that \arm{Frame} retained. The counts include repeated layouts and fits. Appendix~\ref{app:recovery} separates these effects.
+
+Three comparisons limit the interpretation. Constant precision with directions fitted per recording recovers most of Qwen's loss. The incremental gain from adapting precision is reliable only on the repeated names for Qwen. MiDashengLM's point estimate is higher with the original shared basis in both cohorts. Finally, at equal file size the only interval for \arm{Adaptive} versus Opus excluding zero favors MiDashengLM on new names. The case for delaying the question is stronger than the case for any one codec.
+
+\input{answers}
+\subsection{Does one file support human questions?}
+Human questions can refer to different aspects of the same audio without coming in complementary pairs. We require two different follow-ups to be correct on one recording. To count as a success, a method must also beat text alone and exchanging files in addition to meeting the three earlier criteria.
+
+On the 198 recordings used to investigate the first code, Qwen originally lost 7.3 pp on original pairs. Replacing \arm{Frame} by \arm{Adaptive} on those same recordings brings the change to $\rnum{natural/qwen/contrasts/adaptive-matched/match_pair/signed}$ pp. The independent test uses 80 more recordings. With the fixed partial retrieval rule, both readers meet all five requirements (Table~\ref{tab:answers}). Exchanging the retrieved file with one of similar duration reduces paired accuracy to \rnum{new/qwen/swap}\% and \rnum{new/dasheng/swap}\%. Keeping just the first half of the correct recording also passes all five checks.
+
+\paragraph{Short generated answers.}
+A yes/no shortcut cannot by itself supply the name of a sound. We therefore ask the models to generate a short answer using the same stored features. Both use \arm{Direct} for this test. We score the entire response against any of three human answers after normalization. The first comparison on 396 questions from the earlier 198 files failed to establish retention against raw audio for \arm{Frame} on either model. We kept the scoring rule and tested \arm{Adaptive} on 328 previously unscored questions.
+
+Both readers now come within five points of the raw-input model by the lower interval endpoint and outperform the old writer, text alone and a different recording. Overall match remains below 50\%. Matching any of three references is forgiving. Requiring a single accepted answer can change the conclusion (Appendix~\ref{app:people}).
+
+On the subset of 80 files used for both formats, a stricter test counts a success only when two new binary answers and one generated answer are all correct. With full \arm{Adaptive} the success rate rises from 1.45\% to 21.63\% for Qwen and from 5.61\% to 38.83\% for MiDashengLM. Each call starts from the same file with a fresh prompt. This exploratory comparison tests whether one record supports more than one kind of output.
+
+The correct answers can also differ between methods with similar scores. Qwen answers \rnum{account/qwen/adaptive/full_correct} of the 328 questions correctly with raw audio. \arm{Adaptive} keeps \rnum{account/qwen/adaptive/kept} of those answers and corrects \rnum{account/qwen/adaptive/fixed} other mistakes. Opus keeps \rnum{account/qwen/opus/kept} and corrects \rnum{account/qwen/opus/fixed}. Preserving the behavior of the raw model can preserve its mistakes.

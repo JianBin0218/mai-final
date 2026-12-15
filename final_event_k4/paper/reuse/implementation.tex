@@ -1,0 +1,61 @@
+\section{From waveform to answer}
+\label{app:details}
+
+\subsection{Training schedule}
+We use 48 ESC-50 quartets with 192 distinct parent sources. We peak-normalize the original training clips to 0.9 and separate the slots by 250\,ms. In each pass we visit every mixture once. Each fit takes 384 updates and receives 1,536 individual reader targets. The two passes reverse option layout for each recording. The counts of ordered pairs of truths for the writer and reader are as follows.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Assignment& NN & NY & YN & YY\\
+\midrule
+\arm{Agree}   &768&0&0&768\\
+\arm{Balanced}&384&384&384&384\\
+\arm{Oppose}  &0&768&768&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+For given texts from opposite slots, the four recordings cover all four truth pairs. \arm{Agree} assigns one text to the other on two recordings, twice each. \arm{Oppose} does the same on the other two recordings. Each of the four possibilities occurs once under \arm{Balanced}, in the same pass for that text pair. In that pass each question receives each option order twice. Thus the text-pair counts also match within layouts. The assignment changes which conditional gradients reach which writers. It need not preserve the optimization trajectory.
+
+The six seeds are 17, 23, 41, 53, 67 and 79. We use the same initial parameters across assignments within a seed and model. Each query vector starts as independent Gaussian noise with the standard deviation of the embedding table. Bias starts at zero. The scale starts at the ratio of acoustic-feature to query-state RMS measured on 16 fixed training waveforms without a question. We train with AdamW, learning rate $10^{-3}$, no weight decay and gradient norm clipping at 1. Writer scale and bias are applied in float32. The reader takes BF16 inputs. Hence four quantized-to-BF16 vectors reproduce the input format used by \arm{Matched}.
+
+\subsection{Sampling new sounds}
+The first FSD50K test used 256 sources in 64 quartets. This data subsequently became development material. The additional 576 FSD50K sources were drawn from both official partitions. In the familiar-name cohort 227 came from development and 93 from evaluation. These counts were 167 and 89 for the withheld names. We require between 0.30 and 5 seconds per source, one mapped label in the relevant vocabulary, and a known uploader. Extra tags are possible. We exclude familiar tags from the withheld pool. For close mappings such as knock to a knock on a wooden door, we require a supporting tag (door in this example). The material itself need not be annotated.
+
+We exclude known prior source identifiers and uploaders where available, including inventories from ESC-50, FSD50K, UrbanSound8K~\cite{urban} and Clotho~\cite{clotho}. We hash uploader names after case folding. A seeded greedy search favors underrepresented labels, requires four distinct event names per group and excludes cross-slot pairs used in training. For withheld names we limit close alternatives among music and voice events. We publish exact source IDs, names, tags, prompt mappings and allocation code. An ID or decoded waveform check can miss modified duplicates and cannot rule out exposure during pretraining.
+
+Each short source is centered in a five-second window and normalized to unit RMS including padding. Let $a$ and $b$ denote the largest absolute samples in the first and second pair of padded sources. For the whole quartet we multiply by $0.94/(a+b)$ before quantizing at 16 bits and 44.1\,kHz. We render both concatenated and centered simultaneous versions. A fixed gain prevents the choice of the other source from changing the amplitude of the retained source.
+
+We draw DESED triads from single-label files with distinct video IDs. A question about sound $i$ is evaluated on files labeled $i$ and $j$. A third name $k$ absent from both annotations supplies the initial question on a redirect. We rotate all six ordered choices and omit the grid score for this design. There are 47 vacuum cleaners, 42 running water recordings, 20 alarms or bells, 14 frying sounds, 12 dogs, four shavers or toothbrushes, four blenders and one cat. Durations are 10 seconds for 136 recordings, nine for three, seven for three, and five for two. We keep the original waveforms. Across the additional FSD50K and DESED cohorts all 720 parents have distinct decoded audio and none match 3,184 prior distinct 44.1\,kHz waveforms in the audit. No group was excluded. The 1,296 evaluated files have distinct digests. The human-question check has its own inventory.
+
+\subsection{Implementation details}
+\paragraph{Which bytes count?}
+For $B$ bytes and $b$ bits per coefficient we use $\min(1056,\lfloor 8B/(Tb)\rfloor)$ coefficients per frame. In the four-bit code, the first coefficient takes the low nibble of the first byte. Value 15 is unused. The footer stores $T$ as a little-endian unsigned integer. When the budget is full we replace the final two bytes, and decode those positions as zero coefficients. Each record is padded if necessary. The rank, scale, rule, width and transforms are shared or recoverable from $T$ and the record format. We count the data for an individual example separately from model weights, shared tables and file-system indexing. Compression of hidden states makes no privacy guarantee.
+
+The eight-bit alternative rounds $26a$ after standardization and clips the result to $[-127,127]$. The BF16 alternative stores unstandardized centered projections. Both carry the same length footer. For the 10.25-second Qwen recordings these ranks are 128 and 64, compared with 256 for four-bit packing. For MiDashengLM the ranks are 562 and 281, compared with 1,056 at the rank cap. Comparisons between precisions therefore also change rank. Temporal pooling uses four adaptive means of the original projected sequence and no projection basis.
+
+\paragraph{Earlier split format.}
+We compare to an earlier project system with three distinct fits (seeds 17, 23, 41). It retains a signed BF16 coordinate for the initial question, read by thresholding at zero on an exact repeat. A separately fitted PCA represents 64 temporal bins, with 255 coefficients each on Qwen and 223 on MiDashengLM. A different question uses this acoustic record in the direct reader. The coordinate and bins fit in $8D$ bytes. The method also retains the original question text for the equality test, an additional 21 to 34 bytes in UTF-8 on the primary cohort. We compare to its own three writers and keep these trials separate from the six-seed analysis.
+
+\paragraph{Frozen computations.}
+The writer caches the common causal prefix only for batching. The suffix is independent across prompts. We never aggregate the two option orders to choose an answer. We run encoding and retrieval in separate processes. On retrieval the raw audio path is disabled. Auxiliary records, including the older method's coordinate, are supplied only to their designated controls. As a numerical check we also score the diagonal in a different batch, and the first question of the first file in every group in isolation.
+
+\paragraph{Shared storage and collection size.}
+Suppose a collection of $N$ recordings uses $B$ bytes each with a shared table of $H$ bytes. Relative to four BF16 vectors per recording, its total is no larger when $N(8D-B)\ge H$. This accounting keeps common weights out and gives no credit for dropping the writer on a direct read. Our full table files occupy 17,322,858 bytes for Qwen and 15,158,122 for MiDashengLM, including the NumPy container. At the primary size $B=8D$ the table adds overhead for any finite collection. With the full table and half, quarter or eighth size, the thresholds are 1,058, 705 and 605 recordings, respectively, for either model.
+
+A packed collection instead includes a 64-byte header, a center, scales and a basis for the largest used prefix of $k$ columns. Its overhead is $H=64+4(D+k+Dk)$. The record size determines the offset of each row. We store no question or source name. At 10.25 seconds and one eighth size, \emph{Frame} needs 32 axes for Qwen and 140 for MiDashengLM. Its thresholds are 19 and 81 recordings. The \emph{Factor} method (Appendix~\ref{app:factor}) needs every axis of the original record, even at a lower rate. Qwen at quarter size needs 256 columns and breaks even at 172 recordings. We verified all rows and actually read the smaller tables.
+
+\input{collection_table}
+
+The waveform comparator uses a 64-byte collection header. Subtracting it from the exact feature archive size and allocating the remainder uniformly by integer partition gives 21,353 or 21,354 bytes per Qwen stream and 9,902 or 9,903 per MiDashengLM stream. Each row includes its own framing. Relative to the separate earlier low-rate reads, \rnum{qwen/total/flips} of \rnum{qwen/total/decisions} Qwen decisions and \rnum{dasheng/total/flips} of \rnum{dasheng/total/decisions} MiDashengLM decisions changed. On Qwen the paired 95\% interval against Opus widens to \rnum{qwen/total/contrasts/code-opus/redirect_pair/X} when resampling the six writers with the groups. MiDashengLM uses no writer on either path.
+
+We measured Qwen on \rnum{qwen/total/hardware} and MiDashengLM on \rnum{dasheng/total/hardware}. Compare times only within rows. Each timing starts on one recording without a cached acoustic prefix, with the model and transformations resident. It excludes disk and once-per-collection header creation. It includes all encoding, transfer and decoding per recording. We randomized order on 128 earlier recordings after four warm-ups.
+
+\paragraph{Device change.}
+The first MiDashengLM write ran on an RTX PRO 5000 Blackwell. The separate read of all 80 primary groups ran on an RTX A6000. The process ended after these and 21 additional groups. We verified the 101 complete outputs before resuming on the remaining groups. A separate integer recount of all primary estimates at this boundary preceded inspection of the remaining strata. We specified a further check of all 320 primary waveforms in one process before inspecting the results. The new pass reproduced \rnum{repeat/same_audio} input tensors and \rnum{repeat/same_code} four-bit files exactly. Reusing the original files changed \rnum{repeat/stored/changes} of \rnum{repeat/stored/total} decisions relative to the first read. The complete one-device replication changed \rnum{repeat/fresh/changes} such decisions and \rnum{repeat/matched/changes} of \rnum{repeat/matched/total} Matched decisions. Its estimates versus the contemporaneous Matched were $\Delta M=\rnum{repeat/contrasts/fresh-matched/match_pair/signed}$ \rnum{repeat/contrasts/fresh-matched/match_pair/CI} and $\Delta P=\rnum{repeat/contrasts/fresh-matched/redirect_pair/signed}$ \rnum{repeat/contrasts/fresh-matched/redirect_pair/CI}. This check uses the same cases.
+
+\paragraph{When all questions are known in advance.}
+A closed vocabulary admits a much cheaper solution. For one fixed model and fit, tabulate the binary decisions on all 49 training stems at ingestion, for both option orders. The table takes 98 bits or 13 bytes per recording with a shared index. Storing the decisions of uncompressed rewrites would, by construction, return those same decisions on all 24 familiar stems. This argument assumes fixed deterministic decisions, charges 49 writer queries and 98 decisions up front and requires no additional model at retrieval. We do not time a separate implementation. The familiar-name comparison alone cannot show the need for a reusable acoustic record.
+
+With literal lookup before adding answer options, the same table covers none of the 32 withheld stems and three of the eight DESED stems (180 of 432 file--question combinations). None of the 1,892 binary or 946 short-answer Clotho questions matches a training stem verbatim. The latter also require a different answer type. This is a scope check for an exact dictionary, with no claim about a semantic retriever or a hand-built ontology.
+
+\input{frame_details}

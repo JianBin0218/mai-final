@@ -1,0 +1,218 @@
+{
+  "checks": {
+    "final_event_k4/reuse/dasheng/development.json": "a9e7a601ea037342431ae41cc7c71915fe05a838e3b3c1fb58a4f9570748f7d3",
+    "final_event_k4/reuse/dasheng/pilot_dev.json": "ef1084e676e1f9d742c2811bcf9e4a2858929d5a8631277835ee4f4d002d5048",
+    "final_event_k4/reuse/potential.json": "cf9c0fb671d13e15b355e11fdc35b830cc889c1ce38875006e6a92e6b3bd81cd",
+    "final_event_k4/reuse/qwen/development.json": "79d3a6a7fb831180dc0581761b56cc791a7b87f7afc6158520c20a97b05e5f65",
+    "final_event_k4/reuse/qwen/pilot_dev.json": "c6e64a3aa2c5ebbd6d0ea1945b73b4a19b4fc5487af79631d31098af1166aaa8"
+  },
+  "choices": {
+    "dasheng": {
+      "criterion": "development complementary-pair accuracy, tie to direct",
+      "direct": 0.80078125,
+      "groups": 32,
+      "method": "direct",
+      "rebind": 0.6871744791666665
+    },
+    "qwen": {
+      "criterion": "development complementary-pair accuracy, tie to direct",
+      "direct": 0.46875,
+      "groups": 32,
+      "method": "rebind",
+      "rebind": 0.7389322916666665
+    }
+  },
+  "clotho": {
+    "common_identifiers": 0,
+    "common_pcm": 0,
+    "fsd_common_authors": 8,
+    "summary": {
+      "all": {
+        "authors": 345,
+        "binary_questions": 1892,
+        "n": 473,
+        "prior": 257,
+        "range_seconds": [
+          15.034489795918367,
+          29.975555555555555
+        ],
+        "unanimous": 61,
+        "unknown_id": 3,
+        "yes": 1068
+      },
+      "balanced": {
+        "authors": 198,
+        "binary_questions": 992,
+        "n": 248,
+        "prior": 165,
+        "range_seconds": [
+          15.181111111111111,
+          29.934285714285714
+        ],
+        "unanimous": 48,
+        "unknown_id": 2,
+        "yes": 496
+      },
+      "unique": {
+        "authors": 198,
+        "binary_questions": 792,
+        "n": 198,
+        "prior": 131,
+        "range_seconds": [
+          15.181111111111111,
+          29.934285714285714
+        ],
+        "unanimous": 39,
+        "unknown_id": 1,
+        "yes": 396
+      }
+    },
+    "swaps": 99
+  },
+  "family": "d40b788947eaccefa582fe845fabb3c548e2d25b922ee5e5b4fe12f70b02dfb6",
+  "human": "01c99d56b2a4bf10dce58a685845ab1614f02b9b77c3d6c04d60e9c4e834140e",
+  "inputs": 111,
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "offsets": {
+    "dasheng": {
+      "bf_direct": [
+        -1.875,
+        -0.6875
+      ],
+      "direct": [
+        -1.75,
+        -0.875
+      ],
+      "full": [
+        -1.8125,
+        -0.8125
+      ],
+      "legacy_acoustic": [
+        -1.375,
+        -0.5625
+      ],
+      "matched": [
+        -0.875,
+        -0.375
+      ],
+      "pool4": [
+        -3.125,
+        -1.8125
+      ],
+      "q4_early": [
+        -0.75,
+        -0.25
+      ]
+    },
+    "qwen": {
+      "bf_direct": [
+        1.25,
+        2.25
+      ],
+      "direct": [
+        1.125,
+        2.625
+      ],
+      "full": [
+        1.0,
+        2.625
+      ],
+      "legacy_acoustic": [
+        1.5,
+        3.0
+      ],
+      "matched": [
+        -2.5625,
+        -1.6875
+      ],
+      "pool4": [
+        0.5625,
+        2.3125
+      ],
+      "q4_early": [
+        -2.0,
+        -1.03125
+      ]
+    }
+  },
+  "sources": {
+    "fsd_uploaders": 576,
+    "parents": 720,
+    "rendered": 1296,
+    "sources_by_name": {
+      "domestic": {
+        "Alarm_bell_ringing": 20,
+        "Blender": 4,
+        "Cat": 1,
+        "Dog": 12,
+        "Electric_shaver_toothbrush": 4,
+        "Frying": 14,
+        "Running_water": 42,
+        "Vacuum_cleaner": 47
+      },
+      "familiar": {
+        "breathing": 26,
+        "car_horn": 4,
+        "cat": 18,
+        "chirping_birds": 17,
+        "clapping": 25,
+        "clock_tick": 11,
+        "coughing": 23,
+        "crickets": 2,
+        "crow": 1,
+        "dog": 7,
+        "door_wood_knock": 25,
+        "engine": 19,
+        "fireworks": 6,
+        "footsteps": 27,
+        "frog": 8,
+        "glass_breaking": 25,
+        "keyboard_typing": 24,
+        "laughing": 26,
+        "sea_waves": 3,
+        "siren": 1,
+        "sneezing": 6,
+        "train": 9,
+        "water_drops": 2,
+        "wind": 5
+      },
+      "unseen": {
+        "Accordion": 2,
+        "Bicycle_bell": 5,
+        "Burping_and_eructation": 9,
+        "Camera": 9,
+        "Chewing_and_mastication": 10,
+        "Coin_(dropping)": 10,
+        "Crumpling_and_crinkling": 9,
+        "Cutlery_and_silverware": 9,
+        "Cymbal": 9,
+        "Drill": 5,
+        "Drum": 9,
+        "Finger_snapping": 10,
+        "Gong": 4,
+        "Guitar": 10,
+        "Harmonica": 9,
+        "Harp": 2,
+        "Motorcycle": 3,
+        "Organ": 10,
+        "Piano": 9,
+        "Printer": 6,
+        "Scissors": 9,
+        "Screaming": 10,
+        "Singing": 9,
+        "Skateboard": 6,
+        "Speech": 10,
+        "Splash_and_splatter": 10,
+        "Tambourine": 9,
+        "Tearing": 10,
+        "Telephone": 10,
+        "Trumpet": 8,
+        "Whispering": 6,
+        "Zipper_(clothing)": 10
+      }
+    },
+    "training_pairs": 182,
+    "training_vocabulary": 49,
+    "videos": 144
+  }
+}

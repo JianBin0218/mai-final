@@ -1,0 +1,89 @@
+{
+  "answers": {
+    "answers": [
+      {
+        "above_cutoff": 0.6875,
+        "answer": "yes",
+        "raw_AB_logits": [
+          20.0,
+          12.625
+        ],
+        "sha256": "423c3fc17d5af75af7eced23358f47ac7b7a18594dceab7e0202e94a3f7a7612",
+        "yes_margin": 7.375
+      },
+      {
+        "above_cutoff": -3.0,
+        "answer": "no",
+        "raw_AB_logits": [
+          17.875,
+          14.1875
+        ],
+        "sha256": "e4c45d8963aa6cfff7e92b3b7b7b8b6743f7c948638ef542d6ea2b778089e877",
+        "yes_margin": 3.6875
+      }
+    ],
+    "codec": "frame",
+    "configuration": "e245bea423ad140755ab7f64e592086348b9866230405d8107dc74d732ea73cc",
+    "cutoff": 6.6875,
+    "format": "qwen-background-v1",
+    "model": "qwen",
+    "profile": "final_event_k4/cache/reuse/query-reference-8qcy_ddk/calibration.json",
+    "profile_bytes": 417,
+    "question": "Can you hear splashing?",
+    "reader_ms": 1482.769139111042,
+    "reference_reads": 0,
+    "seed": 17,
+    "yes_option": "A"
+  },
+  "case": "unseen-00",
+  "indices": [
+    0,
+    4
+  ],
+  "once": {
+    "answer": "yes",
+    "at_least_target": 0,
+    "codec": "frame",
+    "configuration": "e245bea423ad140755ab7f64e592086348b9866230405d8107dc74d732ea73cc",
+    "format": "qwen-background-v1",
+    "model": "qwen",
+    "order": 24,
+    "ordered_digest": "89a3092165c7de59d27bc95c5845e6748434c4bc51c00590cd0d0c2dcab25f3e",
+    "question": "Can you hear splashing?",
+    "raw_AB_logits": [
+      20.0,
+      12.625
+    ],
+    "reader_ms": 3789.99131009914,
+    "reference_bytes": 1015808,
+    "reference_digest": "c46447029f78873f907eb35db2f6b1b9899f723186ccaa5ee7b03c49236988a0",
+    "reference_reads": 24,
+    "references": 31,
+    "seed": 17,
+    "sha256": "423c3fc17d5af75af7eced23358f47ac7b7a18594dceab7e0202e94a3f7a7612",
+    "skipped": 7,
+    "strictly_lower": 24,
+    "tail_fraction_bounds": [
+      0.03125,
+      0.25
+    ],
+    "yes_margin": 7.375,
+    "yes_option": "A"
+  },
+  "profile": {
+    "checksum": "d3f0c560437e3df19d33d0bbef50a6aba0a93381c323fde0f9d16bb15a8a66ab",
+    "codec": "frame",
+    "configuration": "e245bea423ad140755ab7f64e592086348b9866230405d8107dc74d732ea73cc",
+    "cutoff": 6.6875,
+    "format": "qwen-background-v1",
+    "model": "qwen",
+    "order": 24,
+    "question": "Can you hear splashing?",
+    "reference_digest": "c46447029f78873f907eb35db2f6b1b9899f723186ccaa5ee7b03c49236988a0",
+    "references": 31,
+    "seed": 17,
+    "yes_option": "A"
+  },
+  "reference": "c16878f54f3756d95aca25a33556f5c064486856f5498ea45de4a310de245849",
+  "threshold_ms": 5643.429906107485
+}

@@ -1,0 +1,52 @@
+\section{Secondary test protocols}
+\label{app:tests}
+\input{methods_table}
+
+\subsection{Order, sampling and scoring}
+
+We fixed each primary protocol before collecting its test outcomes. The additional bounds, rate selection, calibration and external checks were developed during collection of the second study, before opening results on its new examples. The archived protocols and hashes document these local decisions. They are not a public preregistration.
+
+All intervals are percentile intervals over 20,000 replicates. For a contrast $b_{gs}$ on source groups $g$ and fits $s$ let $w$ be normalized counts of groups drawn with replacement. For the main interval we evaluate $w^\top b v$ with $v$ uniform over fits. For the crossed check we independently draw fit counts once per replicate and use the same fit weights across groups and methods. NumPy generator seeds are 2026121202 and 2026121203 for the first study and 2026121410 and 2026121411 for the second study. A deterministic method receives no extra weight from repeated comparisons. The intervals reflect variation under the recorded sampling scheme. They condition on the vocabulary, selected models and development choices.
+
+For 80 source groups and six fits, the primary comparison includes 7,680 original and 15,360 new paired trials per model and fitted arm. These are repeated measurements on the same 80 groups. For each retained source and target there are two initial questions in the new condition. A deterministic current-question reader makes the same prediction for both initial questions.
+
+\paragraph{Score calibration.}
+For each ordering of the options, let $m$ denote the logit for yes minus that for no. We subtract the median of $m$ on the 32 development quartets from the yes logit. For the Direct four-bit reader, the offsets in yes-first and yes-last order are 1.125 and 2.625 on Qwen and $-1.75$ and $-0.875$ on MiDashengLM. Calibration exploits balanced prevalence but uses no individual gold label. In leave-one-quartet-out analysis, Qwen Direct moves from 46.9 to 71.1\% paired accuracy and MiDashengLM from 80.1 to 77.1\%. We transfer the full-development offsets unchanged. Writer-based comparators use pooled diagonal margins across six seeds. The Opus comparator uses the raw full-audio Direct offsets.
+
+\paragraph{Option and event checks.}
+We require the same file pair to be correct under \emph{both} answer orders. In a separate check, we require all four questions on one file to be answered correctly from a single initial write. The latter includes the original question and its same-slot alternative. We also average outcome changes within target name before averaging names equally. Some names have only one parent. We show the range of changes obtained when removing, in turn, all groups involving each name.
+
+\subsection{Recorded and replayable audio}
+\input{packet_table}
+
+Our Opus comparator fits a complete mono Ogg stream into the model-specific allowance. We resample at 16\,kHz and use a seven-step binary search over the compression setting after checking the endpoints. All 320 primary files per model fit at 16\,kHz. Size includes the container. The same stream serves every possible current question. Each new request includes waveform decoding, feature extraction, and whichever read rule is under test. We count performance relative to both the same rule on original audio and the stored four-vector baseline.
+
+For a second comparison, we give the waveform the entire allowance at every rate, including sizes below the reach of the Ogg interface. We use libopus 1.6.1 in mono audio mode with 60\,ms frames at 16\,kHz and complexity 10. Four bytes store the number of input samples and two store encoder delay. We append enough zeros to recover the entire recording. For a payload budget $b$ and $n$ packets, packet $i$ ends at $\lfloor ib/n\rfloor$. We set the constant bitrate for each packet accordingly. This layout avoids a per-packet index and gives the decoder enough information to recover the 164,000 samples. The same 171 packets serve both read rules for a 10.25-second recording at a given byte cap. We highlight one eighth capacity (4 and 3.5~KiB), using the development rule for each model. Evidence of an advantage over this waveform implementation requires a positive lower limit in both models.
+
+The runtime test uses all 128 sequential recordings in the 32 earlier development groups. The model is already loaded, input bytes are in host memory and prompt embeddings are cached. No acoustic prefix survives a timing boundary. We time each stage with a synchronized device and a host clock. For each recording we randomize the order of ingestion methods and of retrieval methods. There are four warmup cases. We measure one option order and a single question at a time with writer seed 17. To project a total for $h$ requests we sum the ingestion time and $h$ times the observed retrieval time for each recording before taking the median. This projection excludes queueing, batching and cross-request caching.
+
+\subsection{Human questions}
+\input{human_table}
+\label{app:human}
+
+Each Clotho-AQA test recording has four human binary questions. We keep majority answers from three votes. On all 473 recordings, 1,068 of 1,892 answers are yes. The recordings span 15.03 to 29.98 seconds. We also evaluate the subset with two yes and two no answers (248 files). We select one file per case-folded uploader in the metadata by the minimum SHA-256 of a fixed prefix and filename. Sorting by duration and pairing neighbors with ties broken by the same digest yields 99 disjoint pairs of files. One of the 198 files lacks a source link. The PCM hashes are all distinct.
+
+For each of the four initial questions, choose a different positive question and a different negative one. There are eight triples. Each follow-up occurs with an initial yes and with an initial no. A new trial requires both follow-ups to be correct on the same recording from the same write. For the original comparison each follow-up instead receives its own write. The two options are always evaluated in separate calls. For the exchange control we move the compressed records in both directions between the duration-matched neighbors, leaving prompts and correct answers fixed.
+
+The external criterion adds two requirements to the three in Sec.~\ref{sec:design}. The lower 95\% limits of the changes in new both-correct accuracy relative to text-only and exchanged input must each exceed zero. We resample the 99 intact pairs and also repeat with crossed seeds. For coverage checks on other sets of recordings, we resample intact uploaders and weight recordings equally.
+
+\paragraph{Overlap with earlier inventories.}
+A different earlier project experiment used 257 of the 473 files. This includes 165 balanced recordings and 131 in the 198-file subset. We report the remaining recordings separately. The new FSD inventory and Clotho-AQA share eight uploader hashes when matching names against the Clotho manufacturer field. We found no common known source ID or identical decoded waveform. We repeat the FSD comparison after dropping every affected quartet, and the human test after removing entire exchange pairs involving these uploaders. A second check also removes pairs involving the nine other uploaders shared with the earlier FSD study.
+
+\input{word_table}
+\paragraph{A change of response format.}
+The same test set contains 946 human questions with free responses, two per recording. We keep the exact bytes written for the binary experiment, including the fixed swaps. We append ``Answer with a single English word or number. Output only the answer.'' and decode greedily over the entire vocabulary for at most eight tokens. The main read here is \arm{Direct} on both models. We also test \arm{Rebind} with the new question. For \arm{Matched} we average over the four initial binary questions. No response is used to choose a read rule.
+
+The score requires the entire normalized generation to match at least one of the three normalized references. We normalize Unicode (NFKC), fold case, convert punctuation to word boundaries, collapse whitespace and map standalone English numbers from zero to twenty to digits. Empty responses miss. Articles and inflections count. The stricter checks use literal matches and the fraction of matching annotators. On the 99 exchange pairs, we require a positive lower limit versus \arm{Matched}, text alone and exchanged records and a lower limit of at least $-5$ points versus full audio. We estimate coverage separately on all questions, those outside the earlier recording inventory, and items with majority and unanimous references.
+
+\subsection{Different text decoders}
+
+The two main models use Qwen-family text decoders. We additionally test MERaLiON-2-3B~\cite{meralion} and Voxtral Mini 3B~\cite{voxtral} with three archived writers per model (17, 23, 41). These two were the highest scoring remaining models in a previous development panel. Both scored only 23 of 128 full-audio pairs on that panel. MERaLiON passed the panel's earlier screening rule and Voxtral did not. We retain both to measure the attainable absolute performance.
+
+We fit each shared transform on the same 192 training waveforms and use the four-bit code with the corresponding hidden width. We preserve the model-specific prompts, including MERaLiON's instruction before the sound. Voxtral uses a constant silent placeholder to obtain the token scaffold in retrieval. Its tokens agree with those of the native processor on a training file. This placeholder has no information about the test sound. Both models use \arm{Rebind} for the planned comparison, with \arm{Direct} also reported. We use the sequential familiar and withheld cohorts only. These models did not receive the training-assignment intervention.
+\input{timing_effects}

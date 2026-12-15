@@ -1,6 +1,14 @@
-# Is a Decision in Audio Memory Bound to the Sound It Describes?
+# When to Bind a Question to Audio Memory
 
-[Current manuscript](paper/study/study.pdf) · [Poster](paper/study/poster.pdf) · [Source and guide](paper/study/README.md) · [Offline viewer](paper/study/explorer.html) · [Recreate the course ZIP](../README.md#recreate-the-course-zip) · [Release verification](paper/study/release.json) · [Full source verification](paper/study/source-replay.json) · [研究摘要](coupling/README.md) · [口頭報告](paper/study/PRESENTATION.md)
+[Course paper · 17 pages](paper/submission/report.pdf) · [Build and package](paper/submission/README.md) · [Technical report · 56 pages](paper/reuse/reuse.pdf) · [A0 poster](paper/reuse/poster.pdf) · [Interactive examples](paper/reuse/explorer.html) · [CPU replay](paper/reuse/REPLAY.md) · [中文成果](reuse/README.md) · [展示講稿](paper/reuse/PRESENTATION.md)
+
+The [course paper](paper/submission/report.pdf) contains the full argument with eight main pages, two reference pages and seven selected appendix pages. The training intervention below explains the failure. The [new study](paper/reuse/README.md) stores the acoustic evidence before any question and delays the decision until retrieval. The same byte allocation allows two frozen models to answer both sides of a source substitution with a new question. On familiar names the respective rates rise from 6.78% to 65.74% and 5.40% to 69.69%. [A second code](reuse/FOLLOWUP.md) addresses a loss on Qwen's withheld names. The [reader](reuse/INTERFACE.md) can also read a literal half-file, request more on demand or keep bytes while preserving independent replies. The working input sequence is longer than four acoustic positions.
+
+Start with the [bilingual tour](paper/reuse/tour/start.html). The [complete empirical bootstrap](paper/reuse/tour/EXACT.md) independently checks the primary decision from saved answers. See [the evidence by claim](paper/reuse/REPLAY.md#how-to-check-a-claim), [course release verification](paper/submission/release.json), [technical archive verification](paper/reuse/release.json), [source checks](paper/reuse/source-replay.json) and [the run record](reuse/RUN_LOG.md).
+
+## Earlier study · Is a Decision in Audio Memory Bound to the Sound It Describes?
+
+[Assignment manuscript](paper/study/study.pdf) · [Poster](paper/study/poster.pdf) · [Source and guide](paper/study/README.md) · [Offline viewer](paper/study/explorer.html) · [Recreate the course ZIP](../README.md#recreate-the-course-zip) · [Release verification](paper/study/release.json) · [Full source verification](paper/study/source-replay.json) · [研究摘要](coupling/README.md) · [口頭報告](paper/study/PRESENTATION.md)
 
 ## Training assignment and unedited replies · 13 December 2026
 

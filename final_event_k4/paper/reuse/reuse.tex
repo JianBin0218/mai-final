@@ -1,0 +1,69 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[pagenumbers]{cvpr}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{balance}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\definecolor{navy}{HTML}{153349}
+\definecolor{teal}{HTML}{006E68}
+\definecolor{orange}{HTML}{B24A22}
+\definecolor{gold}{HTML}{916419}
+\definecolor{graytext}{HTML}{506474}
+\definecolor{pale}{HTML}{E0F1ED}
+\definecolor{peach}{HTML}{FAE8DF}
+\definecolor{gridcolor}{HTML}{CFDAD9}
+\definecolor{slate}{HTML}{153349}
+\definecolor{warm}{HTML}{B24A22}
+\definecolor{cool}{HTML}{006E68}
+\definecolor{quiet}{HTML}{506474}
+\usepackage[colorlinks,breaklinks,allcolors=teal]{hyperref}
+\input{identity}
+\hypersetup{pdftitle={When to Bind a Question to Audio Memory},
+pdfauthor={\projectauthor},pdfsubject={Delayed question binding for fixed-size audio memories}}
+\def\confName{Multimodal AI Final Project}
+\def\confYear{2026}
+\makeatletter
+\newcommand{\rows}[1]{\@@input #1.tex }
+\makeatother
+\newcommand{\yes}{\ensuremath{\mathsf{Y}}}
+\newcommand{\no}{\ensuremath{\mathsf{N}}}
+\newcommand{\arm}[1]{\textsc{#1}}
+\newcommand{\rnum}[1]{\ifcsname stat/#1\endcsname\csname stat/#1\endcsname\else\PackageError{reuse}{Missing number #1}{}\fi}
+\newcommand{\Pzero}{P_{\mathrm{old}}}
+\newcommand{\Mzero}{M_{\mathrm{old}}}
+\newcommand{\Pc}{P_{\mathrm{new}}}
+\newcommand{\Mc}{M_{\mathrm{new}}}
+\newcommand{\Czero}{C_{\mathrm{old}}}
+\newcommand{\midtab}{\centering\small\setlength{\tabcolsep}{3.0pt}}
+\setcounter{dbltopnumber}{2}
+\input{first_numbers}
+\input{numbers}
+\title{When to Bind a Question to Audio Memory}
+\author{\projectauthor}
+\ifdefined\ShortArticle
+\input{article-links}
+\fi
+\begin{document}
+\maketitle
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+\input{motivation}
+\input{literature}
+\input{training}
+\input{limits}
+\input{encoding}
+\input{evaluation}
+\input{results}
+\input{discussion}
+{\small\interlinepenalty=10000\bibliographystyle{ieeenat_fullname}\bibliography{reuse}}
+\balance
+\clearpage
+\nobalance
+\ifdefined\ShortArticle
+\else
+\appendix
+\input{supplement}
+\fi
+\end{document}

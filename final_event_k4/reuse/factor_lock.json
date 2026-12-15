@@ -1,0 +1,215 @@
+{
+  "dasheng": {
+    "counts": "7782f971c46511481d2f7a52ccaa2001ae27c6c4f77da175de403fb7be02fc4e",
+    "previous": "direct_8",
+    "rule": "direct",
+    "small": "frame_8",
+    "source": "c83ac1fb797f26c2133e981b3c683d974fda9dbf155ff7b1b4c94f14c5033e5f",
+    "table": {
+      "factor_2": {
+        "U": 2.5390625,
+        "counts": {
+          "changed": 635,
+          "d": 134,
+          "different": 610,
+          "total": 3072,
+          "worst": 78
+        },
+        "loss": -11.848958333333334,
+        "paired": 79.6875
+      },
+      "factor_4": {
+        "U": 1.85546875,
+        "counts": {
+          "changed": 631,
+          "d": 139,
+          "different": 612,
+          "total": 3072,
+          "worst": 57
+        },
+        "loss": -11.263020833333334,
+        "paired": 79.1015625
+      },
+      "factor_8": {
+        "U": 1.6927083333333333,
+        "counts": {
+          "changed": 691,
+          "d": 143,
+          "different": 668,
+          "total": 3072,
+          "worst": 52
+        },
+        "loss": -12.825520833333334,
+        "paired": 80.6640625
+      },
+      "frame_1": {
+        "U": 1.9856770833333333,
+        "counts": {
+          "changed": 623,
+          "d": 124,
+          "different": 597,
+          "total": 3072,
+          "worst": 61
+        },
+        "loss": -12.239583333333334,
+        "paired": 80.078125
+      },
+      "frame_2": {
+        "U": 2.63671875,
+        "counts": {
+          "changed": 643,
+          "d": 140,
+          "different": 614,
+          "total": 3072,
+          "worst": 81
+        },
+        "loss": -11.848958333333334,
+        "paired": 79.6875
+      },
+      "frame_4": {
+        "U": 2.3111979166666665,
+        "counts": {
+          "changed": 699,
+          "d": 143,
+          "different": 669,
+          "total": 3072,
+          "worst": 71
+        },
+        "loss": -13.216145833333334,
+        "paired": 81.0546875
+      },
+      "frame_8": {
+        "U": 2.24609375,
+        "counts": {
+          "changed": 713,
+          "d": 148,
+          "different": 678,
+          "total": 3072,
+          "worst": 69
+        },
+        "loss": -13.216145833333334,
+        "paired": 81.0546875
+      },
+      "pool_8": {
+        "U": 3.02734375,
+        "counts": {
+          "changed": 737,
+          "d": 199,
+          "different": 701,
+          "total": 3072,
+          "worst": 93
+        },
+        "loss": -10.481770833333334,
+        "paired": 78.3203125
+      }
+    },
+    "winner": "frame_8"
+  },
+  "qwen": {
+    "counts": "e9091c8346fc3cbe70a8d40fda0f94fdcd2be3da8dae4ab6648c354b94285fbb",
+    "previous": "rebind_1",
+    "rule": "rebind",
+    "small": "factor_8",
+    "source": "c0a6010b67f8d26f4d791ce31f6ae6f4e9e20103033883818da4d9dad592cddb",
+    "table": {
+      "factor_2": {
+        "U": 4.622395833333333,
+        "counts": {
+          "changed": 484,
+          "d": 212,
+          "different": 477,
+          "total": 3072,
+          "worst": 142
+        },
+        "loss": -0.9765625,
+        "paired": 72.78645833333333
+      },
+      "factor_4": {
+        "U": 4.752604166666667,
+        "counts": {
+          "changed": 517,
+          "d": 230,
+          "different": 508,
+          "total": 3072,
+          "worst": 146
+        },
+        "loss": -0.8463541666666666,
+        "paired": 72.65625
+      },
+      "factor_8": {
+        "U": 6.022135416666667,
+        "counts": {
+          "changed": 595,
+          "d": 273,
+          "different": 585,
+          "total": 3072,
+          "worst": 185
+        },
+        "loss": -0.5533854166666666,
+        "paired": 72.36328125
+      },
+      "frame_1": {
+        "U": 3.9388020833333335,
+        "counts": {
+          "changed": 462,
+          "d": 182,
+          "different": 455,
+          "total": 3072,
+          "worst": 121
+        },
+        "loss": -2.1484375,
+        "paired": 73.95833333333333
+      },
+      "frame_2": {
+        "U": 6.022135416666667,
+        "counts": {
+          "changed": 648,
+          "d": 298,
+          "different": 639,
+          "total": 3072,
+          "worst": 185
+        },
+        "loss": -0.3255208333333333,
+        "paired": 72.13541666666667
+      },
+      "frame_4": {
+        "U": 13.053385416666666,
+        "counts": {
+          "changed": 899,
+          "d": 536,
+          "different": 870,
+          "total": 3072,
+          "worst": 401
+        },
+        "loss": 8.10546875,
+        "paired": 63.704427083333336
+      },
+      "frame_8": {
+        "U": 35.709635416666664,
+        "counts": {
+          "changed": 1663,
+          "d": 1237,
+          "different": 1555,
+          "total": 3072,
+          "worst": 1097
+        },
+        "loss": 34.798177083333336,
+        "paired": 37.01171875
+      },
+      "pool_8": {
+        "U": 13.411458333333334,
+        "counts": {
+          "changed": 867,
+          "d": 535,
+          "different": 848,
+          "total": 3072,
+          "worst": 412
+        },
+        "loss": 8.430989583333334,
+        "paired": 63.37890625
+      }
+    },
+    "winner": "factor_4"
+  },
+  "stamp": "8bf81caae8683a7d0209eca0293c3dcdfb88d4821bbf3be48aea753c671380b7"
+}

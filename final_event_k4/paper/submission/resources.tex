@@ -1,0 +1,46 @@
+\apppage{Storage, positions and time per request}{resources}{%
+\begin{panel}
+\sformat
+\caption{\textbf{How many acoustic inputs are needed at retrieval?} The same full-size \arm{Frame} files serve all lengths. Bold marks the choice on 32 earlier quartets. $U$ is its development loss bound in pp. Test scores use 80 new familiar-name quartets, changes from \arm{Matched} in pp and 95\% group intervals. Time is the synchronized median for one request on the earlier files (RTX A6000).}
+\label{tab:length}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrrllrc@{}}
+\toprule
+Model & Length & Reconstruction & $U$ & $P$ & $\Delta M$ & $\Delta P$ & ms & Pass\\
+\midrule
+\rows{short_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\tformat
+\caption{\textbf{Does a feature file beat storing a waveform?} $P$ (\%) on the primary quartets. Raw recomputes from the original waveform. Opus uses the full byte allowance including framing. Intervals for \arm{Frame} minus Opus (pp) use groups alone and groups crossed with fits. Each row uses the same read operation for all inputs.}
+\label{tab:opus}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrcc@{}}
+\toprule
+Model & Read & Raw & Opus & Frame & vs.\ Opus & vs.\ Opus (crossed)\\
+\midrule
+\rows{opus_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Shortening the sequence.}
+Unpack all $T$ coefficient vectors $z_t$ and average contiguous segments before inverting the projection. A linear projection commutes with averaging. Uniform partitions use boundaries $\lfloor \ell T/n\rfloor$ for length $n$. For the least-squares partition set $p_j=\sum_{t<j} z_t$. Minimize the error by maximizing
+\begin{equation*}
+ \sum_{[i,j)} \frac{\|p_j-p_i\|^2}{j-i}
+\end{equation*}
+over $n$ consecutive segments. We use dynamic programming over segment count and final index. Retain the earlier midpoint of each segment for rotary positions and the original location of the text. Proportional attention~\cite{tome} adds $\log l$ to the attention score of a key representing $l$ visible frames. At the midpoint itself count only the visible part. This approximates the longer computation.
+
+\paragraph{Choosing a length.}
+Each slot has two possible orientations of the answers to its complementary questions. For each orientation compute the loss of original paired accuracy relative to \arm{Matched} given the decisions. Maximize over the two orientations within each slot, holding the orientation common to every layout, fit and other source. Average these maxima across slots for $U$. This bounds the development loss using only the observed decisions and swap structure.
+
+Choose the shortest length with $U\le5$ pp, favoring uniform partitions and then ordinary positions on ties. Test lengths four and sixteen regardless. On Qwen the length counts inputs to the writer, followed by four vectors in the reader. On MiDashengLM it counts reader inputs. The development choices in Table~\ref{tab:length} are two feasible lengths. We have no proof of minimality.
+
+\paragraph{What is timed?}
+For Table~\ref{tab:length} we include unpacking from host memory, CPU reduction, projection and all model work through the two output logits. For the separate projections in Sec.~\ref{sec:discussion} both models run on one RTX PRO 5000 Blackwell. We warm up on four files, randomize method order on 128 earlier files, synchronize the device and use fit 17 with one layout. We add one write to four times one read on each file, then take the median. Models and prompt embeddings are resident. Batching, queues, loading weights and reuse across requests are excluded.
+
+\paragraph{Waveform control.}
+Use libopus 1.6.1 with mono 16\,kHz audio, 60\,ms packets and complexity ten. Reserve four bytes for sample count and two for delay. For $b$ payload bytes and $n$ packets, packet $i$ ends at $\lfloor ib/n\rfloor$. This exhausts the same 32 or 28\,KiB per recording. Opus can be played and reused with other encoders. Its four paired comparisons in Table~\ref{tab:opus} all include zero. Charging for the shared \arm{Frame} tables further increases the cost of features for a small collection.
+\end{twoparts}

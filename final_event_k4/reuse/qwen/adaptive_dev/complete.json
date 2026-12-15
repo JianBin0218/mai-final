@@ -1,0 +1,40 @@
+{
+  "files": {
+    "unseen-00.json.gz": "54eaf147e0eadb23f649dd26795a6d6345db16473e903e97687e498be99faaaf",
+    "unseen-01.json.gz": "5a24145732b829f516f2b0e0aa06f4309c53b58e5361b206a46eaf5f17662bd1",
+    "unseen-02.json.gz": "1f7c46c7cc07e00444dcd313633faa52589f6883053cf73eb1fc5fdb9c6628ae",
+    "unseen-03.json.gz": "58e3eaff1490ed547feb328ea8c1e6695eed1b9c2119897dab463a33eb20aeeb",
+    "unseen-04.json.gz": "3d6ac7870587d5588cce38a213b5d209b3ec1e5832c630d774b3fb0e4df75e05",
+    "unseen-05.json.gz": "21a342461a50bf44355e582b28592e1383dd1cd99be78ed298413e4e5826bd78",
+    "unseen-06.json.gz": "102d42104e9e949e539fa62fc1a4cefa177d6711fd6ef212a6cd6b8295f6a32e",
+    "unseen-07.json.gz": "2184c75c455fbe194f34c687ab8179d74a341fe108b5e52cf3981f7217aae02f",
+    "unseen-08.json.gz": "4233ebb716a1d59faf4daecaad922083f4e1b8c06bdbd693e4e8e8c59e6a685c",
+    "unseen-09.json.gz": "817777a121cd23672f077a659f389afb1eac439ac97e1df2e14a828f880384a9",
+    "unseen-10.json.gz": "685d299d645af1f129de1a738da96b90281d6ecb6b79de2f039cd57ae3e6d958",
+    "unseen-11.json.gz": "3046e4a97b32ffdcf114a26e7799ca3e26e3f39a2b01ec9d698317a571a0625b",
+    "unseen-12.json.gz": "f11fec004348134934175a07836f01724173f1c9f9544dd0bca761962ddf82f9",
+    "unseen-13.json.gz": "1ca82002972bf0d20ebfafef4153f01efa29d36409ba486b6afb5ce28a32f68d",
+    "unseen-14.json.gz": "ce3592970630d76b623aa55bda4dc31005e8b674974ae677236076700c4c870e",
+    "unseen-15.json.gz": "4389222798c78bae1ec0f66fb45708b0225aec340e0570f7ebdbe69e28363a50"
+  },
+  "hardware": {
+    "id": "GPU-2af6bb9c-de1f-820f-2ffa-b0888104a600",
+    "name": "NVIDIA RTX PRO 5000 Blackwell",
+    "torch": "2.11.0+cu130"
+  },
+  "job": {
+    "code": {
+      "ADAPTIVE.md": "164121df9eba1421c369e59f1d3f1ce2568a82a72b650f0ee3675ac424276b1b",
+      "adaptive.py": "eef76f3a7437c8bb076753983ffe4ab803fdc8d4e3bb77d7e71b0a32331244a1",
+      "adaptive_pilot.py": "80d5cc112731f4f6fc6d5c3483539db1efe22a2fe2cbf5c5d43c616e27eeac2b",
+      "adaptive_report.py": "9bccc8fc585e08146a25b573fefda52574c48e845a2956912b7ea25fa216c2ba",
+      "packet_opus.py": "46fbc12300a97e1b4bf78e1be48ca28a4fc00b5213fb4ad7895fda8370570561",
+      "test_adaptive.py": "3010bd06ebd80d38a173a8631247ca822fcad7b2a1902149712ffca1d2cd23b4"
+    },
+    "groups": 16,
+    "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+    "method": "rebind",
+    "model": "qwen"
+  },
+  "seconds": 186.86074932594784
+}

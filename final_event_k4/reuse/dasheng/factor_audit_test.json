@@ -1,0 +1,66 @@
+{
+  "errors": "average per-file error fraction on projected, partially standardized and standardized coefficients",
+  "parts": {
+    "familiar": {
+      "factor_2": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.08814956362866369,
+          0.12204799380759727,
+          0.14020293549872978
+        ]
+      },
+      "factor_4": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.20173605318713114,
+          0.2803743637949287,
+          0.3197685801361904
+        ]
+      },
+      "factor_8": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.35538750583042267,
+          0.46453480378464407,
+          0.5150512643327516
+        ]
+      },
+      "frame_8": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.32487722860358026,
+          0.7020079880014912,
+          0.9049901417833459
+        ]
+      },
+      "pool_8": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.5242582891894482,
+          0.671786801978304,
+          0.7999798795586152
+        ]
+      }
+    },
+    "unseen": {
+      "factor_8": {
+        "files": 256,
+        "mean_relative_mse": [
+          0.34177296276651836,
+          0.4257895118421086,
+          0.4641114035759045
+        ]
+      },
+      "frame_8": {
+        "files": 256,
+        "mean_relative_mse": [
+          0.36687504619210676,
+          0.7287730610200943,
+          0.9125056413320115
+        ]
+      }
+    }
+  },
+  "plan": "8bf81caae8683a7d0209eca0293c3dcdfb88d4821bbf3be48aea753c671380b7"
+}

@@ -1,0 +1,23 @@
+# Can a half-file answer tell us when to fetch the rest?
+
+This is a secondary CPU analysis of the very same progressive reads in [the half-file study](PROGRESSIVE.md). It does not change the stored packet, the selected half, any reader, any model output, or any earlier decision. No new evaluation cohort or GPU scoring is required. We designed it after looking at the 16 older transfer groups. At design time both independent writing jobs had finished. No reserve answers or reserve pilot statistics had been examined. None of the new half-file reads had been scored.
+
+## What can be decided on one request
+
+Read half of one embedded record, with exactly the policy from [the follow-up](FOLLOWUP.md). Compute the absolute difference between the two raw answer logits. Fetch the suffix **only** when this gap is strictly below a fixed threshold for the model. In that case repeat the same computation with the restored full packet and return its answer. Otherwise return the first answer. An exact answer tie favors A, as in the original experiment. The rule gets a single question and one answer layout. No second prompt, other recording, participant label, previous question, suffix hash, full-file score or held-out batch statistic enters that choice.
+
+Set one threshold per model to the linearly interpolated 20th percentile of the absolute half-file gaps over all 64 earlier transfer mixtures, four questions, both orders and the applicable fits. We inspected how well several fractions concentrated disagreements on the development data. At about 20% extra calls, disagreement with full retrieval was below 1% there for both models. We fix this operating point before testing. The deployed rule needs one scalar in addition to the same weights and code. We do not retune the fraction on either cohort.
+
+Count application bytes for a cold request with no cached state. A stop consumes half the file and one evaluation of the fixed reader. Fetching the suffix consumes the entire file in total and two evaluations. Rebind internally makes a writer and a reader pass per evaluation. Transport framing, filesystem read-ahead, the cutoff and model memory are outside the recording bytes. All records still occupy their full space. This experiment concerns transfer volume. It gives no latency or storage saving claim.
+
+## An answer guarantee on the evaluated pairs
+
+Let d be the fraction of individual choices on which this rule differs from a full read. For the same set of recordings, questions, orders and fits, the change in single accuracy lies in [−d,d]. In the substitution design every question for a given clip, order and fit appears with the same weight as an endpoint of a pair. A change to a paired success requires a change on at least one endpoint. The absolute change of either paired rate is therefore at most 2d for **any** answer key. This statement holds on every group resample as well. We report the tighter fraction of pairs with any differing endpoint. These are finite-sample inequalities and do not guarantee behavior on future inputs.
+
+## Same-budget comparison and decisions
+
+Within each quartet, fit and option order there are 16 individual requests. Let k be the number of suffixes fetched by the rule and h the number of half/full disagreements. Fetching k requests uniformly without replacement leaves h(16−k)/16 expected disagreements. Compute this expectation exactly rather than sampling. A retrospective oracle knowing where the decisions differ leaves max(h−k,0). The oracle optimizes agreement, not correctness. These references see the stratum total k for matching only. The live rule does not know k.
+
+Resample complete source groups as in the independent study, with the same 20,000 draws and the same crossed sensitivity check. Run separately on the 128 prior-name groups and the 64 new-name groups, for each model. For an efficiency claim require the lower 95% endpoint on bytes saved to be at least 30% of the full file, the upper endpoint on residual disagreement to be at most 2.5%, and a strictly positive lower endpoint on the reduction in disagreement versus random at exactly the same number of extra calls. The 2.5% limit implies a five-point bound for the paired scores on the corresponding resamples. A task claim also requires the three primary tests against Matched. A joint claim within a cohort requires both models. We retain negative comparisons, including any change in actual paired accuracy versus stopping at half or always fetching all bytes.
+
+The comparison asks whether a partially decoded record signals sensitivity to more bytes. It gives no evidence for choosing a recording before any acoustic evidence has been read, or for predicting when a change will be correct.

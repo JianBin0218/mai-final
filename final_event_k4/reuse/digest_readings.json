@@ -1,0 +1,7445 @@
+{
+  "cpu": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "files": 128,
+  "opus": "libopus 1.6.1",
+  "programs": {
+    "digest_time.py": "206b474e1fcc9b69bc46050e7c023b75a2efeead65ab79e18488feec85a5226d",
+    "followup_time.py": "a19b97eb88b4d95411524195ca205e4106056e9f9bc3c3d6b739ce29239c07fc",
+    "packet_opus.py": "46fbc12300a97e1b4bf78e1be48ca28a4fc00b5213fb4ad7895fda8370570561",
+    "small_time.py": "0fc0d948bd7559160fa06c22311a1ec073857ddc644b054dad60c97054495660"
+  },
+  "rounds": 4,
+  "rows": [
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12274719,
+          10725838
+        ],
+        [
+          "plain",
+          12789303,
+          10557508
+        ],
+        [
+          "audit",
+          12654891,
+          10626747
+        ],
+        [
+          "audit",
+          12634187,
+          12118976
+        ]
+      ],
+      "packet": "9bf95d1c14381dc3cc535c8d285ff899df6a9a1a282d8a1095e0070e234a69e5",
+      "pcm": "8a945ecda3127d853817c87a39c0849564b5a3f0fd3375853ad3da1801eb34c8",
+      "samples": 164000,
+      "wave": "6880d9940a387aa69e80473ac83ab303b6d3ebb4820cae4cdcdc04eeaaf61216"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          20382333,
+          11532254
+        ],
+        [
+          "plain",
+          17267633,
+          15658886
+        ],
+        [
+          "audit",
+          14109777,
+          11206368
+        ],
+        [
+          "audit",
+          15061677,
+          10644906
+        ]
+      ],
+      "packet": "b60760c03e611c592ed02d8984d4c3212e59ee6d0504783e9bf1b809e2c56c12",
+      "pcm": "f71e6c52d0a610a9faa32880ec3eb1371887383bc08e7fe75f3c54d428121f86",
+      "samples": 164000,
+      "wave": "6880d9940a387aa69e80473ac83ab303b6d3ebb4820cae4cdcdc04eeaaf61216"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11097266,
+          8916050
+        ],
+        [
+          "plain",
+          11034382,
+          8995308
+        ],
+        [
+          "plain",
+          10603219,
+          9090077
+        ],
+        [
+          "audit",
+          12029047,
+          8882405
+        ]
+      ],
+      "packet": "5d1f025d15a65617cbe70682fe58b0ea5fdd8cecdfc78b1bbf0e24362ab67eeb",
+      "pcm": "fb204db989050a9df06ecbd1ad35152b66fb3117044964f33080b27fff552977",
+      "samples": 164000,
+      "wave": "fdcc6c6b21508795545e8cdb227070d51f62e13a4f8310f24084e8d93de78069"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10329421,
+          8516311
+        ],
+        [
+          "plain",
+          11132119,
+          17143584
+        ],
+        [
+          "audit",
+          10661706,
+          9055641
+        ],
+        [
+          "plain",
+          11194437,
+          9166065
+        ]
+      ],
+      "packet": "7e7899c2ed293df6f729b11fcf9316be6594f0d23c19e3d8a0af78ecaef60798",
+      "pcm": "2fadefa3bf6677e962a6e7320f3ccea3f3f8f7d971ec384ef046000cd9ce48d1",
+      "samples": 164000,
+      "wave": "fdcc6c6b21508795545e8cdb227070d51f62e13a4f8310f24084e8d93de78069"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12477508,
+          10202863
+        ],
+        [
+          "audit",
+          12322371,
+          10827803
+        ],
+        [
+          "plain",
+          11714053,
+          10084720
+        ],
+        [
+          "plain",
+          11654183,
+          9422807
+        ]
+      ],
+      "packet": "23d8492753504cda40fc3809d02ca64844bf6c74f0e117b4a3bba26b8099060a",
+      "pcm": "2f03f26de2129675b84166e3335af446603f79072ccb10b39d3b4d5fa2e46b27",
+      "samples": 164000,
+      "wave": "ff4370871ae8e182c54fab7d7b924655db13b8eaabce821b516a58d4d7447582"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11014229,
+          10011923
+        ],
+        [
+          "audit",
+          11259546,
+          9487965
+        ],
+        [
+          "audit",
+          11199807,
+          9719976
+        ],
+        [
+          "audit",
+          11545183,
+          9665789
+        ]
+      ],
+      "packet": "7e1de029eb5774425f03458c1310668f49ff964c6b3c9d72d0755e9a4053cb61",
+      "pcm": "ad996ad4d257aa4c5319b392b54590a05b127d84315a0f676674a53456c235da",
+      "samples": 164000,
+      "wave": "ff4370871ae8e182c54fab7d7b924655db13b8eaabce821b516a58d4d7447582"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          8928343,
+          8167311
+        ],
+        [
+          "plain",
+          9431687,
+          7580347
+        ],
+        [
+          "plain",
+          9641710,
+          7810924
+        ],
+        [
+          "audit",
+          9672105,
+          7595278
+        ]
+      ],
+      "packet": "d3c7c7a71ba3ae08b56203957b432631658604ec3b255fce75a8a9b0d558966c",
+      "pcm": "f1a1a3200c26f92855955afbe28e12456f426a551004d1dc809c9817131f59c0",
+      "samples": 164000,
+      "wave": "a40fc4e31022c6fc358ac181d6d99b88e2ab5beac9d49c23550b32ba8f21c000"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          9349640,
+          7687449
+        ],
+        [
+          "audit",
+          9498481,
+          7575791
+        ],
+        [
+          "audit",
+          9366146,
+          6940720
+        ],
+        [
+          "plain",
+          9336490,
+          7673914
+        ]
+      ],
+      "packet": "d1cbb7f36d48ab2bccf09d3bafa540cb5ab4431602990c90dd9442f91cfb5eb9",
+      "pcm": "2fe0ce2d9b28f6eaebf35823a062c4b9575b0550e146dc5b155d3b8f407d8a64",
+      "samples": 164000,
+      "wave": "a40fc4e31022c6fc358ac181d6d99b88e2ab5beac9d49c23550b32ba8f21c000"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13027035,
+          11124864
+        ],
+        [
+          "audit",
+          12902337,
+          10325275
+        ],
+        [
+          "plain",
+          11947843,
+          10298881
+        ],
+        [
+          "plain",
+          13753885,
+          10110815
+        ]
+      ],
+      "packet": "a1ece29040d661ebd31a7203d9b03e2f5864266790f2a26d0a27249aa513ecd2",
+      "pcm": "de356aaf97412ba1ba9c33b186f60abb7198d8b50654507c5be6952355871eee",
+      "samples": 164000,
+      "wave": "40898b856b31549a617dba441a514e86cc030b0e22194fff0fbeda1669dba6e5"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11999219,
+          9746381
+        ],
+        [
+          "audit",
+          12903845,
+          10988678
+        ],
+        [
+          "audit",
+          12664018,
+          10147425
+        ],
+        [
+          "plain",
+          13276004,
+          10738147
+        ]
+      ],
+      "packet": "cb7d6b24bca562406fd2e2b7ed27168c3f042554fcdeba1cc20dcea709777e68",
+      "pcm": "bed53c7b3f853b857da602b1fd3a5ced838325fd032dadcefb84cd45e2c277e2",
+      "samples": 164000,
+      "wave": "40898b856b31549a617dba441a514e86cc030b0e22194fff0fbeda1669dba6e5"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13557270,
+          9849154
+        ],
+        [
+          "audit",
+          12410300,
+          13306669
+        ],
+        [
+          "plain",
+          18900078,
+          15449083
+        ],
+        [
+          "plain",
+          18845684,
+          15340555
+        ]
+      ],
+      "packet": "e81afc156b090dae4209418d4597278c838a04390fa21801c41ef0da5c032ebc",
+      "pcm": "41cbc0595c0148127055e8662b55b16f26bc32d9a6770cb2e5d0c058d6089e3d",
+      "samples": 164000,
+      "wave": "b7e0967f0dad6e39a0eb48af61b33fed2ea973c5eb503856fb01d1248edf45aa"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11789802,
+          10119772
+        ],
+        [
+          "audit",
+          21573107,
+          11515220
+        ],
+        [
+          "audit",
+          27002979,
+          9587288
+        ],
+        [
+          "plain",
+          11118083,
+          8907281
+        ]
+      ],
+      "packet": "1603dcd7c6c5900371355548569d08a3bc4bd579c3517546b13c25cbdb7b1075",
+      "pcm": "d44fa62bb2de42991f17d2d320ebf14334e1e63133e8da6d556ec151fb4734e9",
+      "samples": 164000,
+      "wave": "b7e0967f0dad6e39a0eb48af61b33fed2ea973c5eb503856fb01d1248edf45aa"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13418939,
+          15514692
+        ],
+        [
+          "audit",
+          17041618,
+          11717861
+        ],
+        [
+          "audit",
+          13351889,
+          11707159
+        ],
+        [
+          "plain",
+          13325761,
+          11561423
+        ]
+      ],
+      "packet": "57509b18af734069b93b92288f2441ccca31ac5f63d81ff7b2f7b2e2e5ced8f0",
+      "pcm": "7cfcb8c3903127e48a5445e1913491a718ce17435fe01905dcde3cb9369403ea",
+      "samples": 164000,
+      "wave": "c79f13155cf0ddbb84412a9b6ce7de47cd25842c342950295e4c43b0af03c234"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13047895,
+          11146158
+        ],
+        [
+          "audit",
+          12949914,
+          11353328
+        ],
+        [
+          "audit",
+          13031118,
+          11052608
+        ],
+        [
+          "audit",
+          13286985,
+          11360071
+        ]
+      ],
+      "packet": "498fed1b4a58e8d4871b4b935bd94b9156810278d60f1adb3c1796d2412f2781",
+      "pcm": "06a541180d7bf715ad38d6d80dc29c8f9e3f4b6a323e324853426139b9d58b3d",
+      "samples": 164000,
+      "wave": "c79f13155cf0ddbb84412a9b6ce7de47cd25842c342950295e4c43b0af03c234"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10879383,
+          9799541
+        ],
+        [
+          "audit",
+          10454017,
+          9140691
+        ],
+        [
+          "plain",
+          10722437,
+          9129212
+        ],
+        [
+          "plain",
+          9419633,
+          7302986
+        ]
+      ],
+      "packet": "c28aaed3e275620a5f26f5ab03bc37eafb28662138f7ae3240f7ad768ba71dd8",
+      "pcm": "6150824a3cc74b1c5574618ef9bcc1e387bc2617331636528623954c95801e6f",
+      "samples": 164000,
+      "wave": "5fc53d658d381272f82ab4f3bd33b19653d2fc9228e8e027091f47464e3cf6cd"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11890265,
+          10231594
+        ],
+        [
+          "audit",
+          12335449,
+          10279902
+        ],
+        [
+          "plain",
+          13022800,
+          10320102
+        ],
+        [
+          "plain",
+          9411541,
+          10583833
+        ]
+      ],
+      "packet": "570c4396804f883087f2ce63d2c43f42d6436eec74e6eff30150440ec051da86",
+      "pcm": "ffbc1a6695c70c88cccb83434cb719d76cab87ab97b22cac4d11c32c32348fa4",
+      "samples": 164000,
+      "wave": "5fc53d658d381272f82ab4f3bd33b19653d2fc9228e8e027091f47464e3cf6cd"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12229686,
+          9877850
+        ],
+        [
+          "plain",
+          12050880,
+          9866081
+        ],
+        [
+          "plain",
+          10731907,
+          9091146
+        ],
+        [
+          "plain",
+          10919360,
+          8446944
+        ]
+      ],
+      "packet": "8ed4038bc2e9c1a253576892495e61d17a890f797c8d00a43b52666b20b69d11",
+      "pcm": "cc1b558b17a50985e8419846286e56b5fc4c4a2926725983d7f3d78e79ef3232",
+      "samples": 164000,
+      "wave": "3cd0e86430de1996f7ce2622e84342a1731bed06ba902564f4e433ece06b81c9"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          18044788,
+          14194923
+        ],
+        [
+          "audit",
+          17821744,
+          13253725
+        ],
+        [
+          "plain",
+          12747905,
+          9407885
+        ],
+        [
+          "plain",
+          18245117,
+          14278400
+        ]
+      ],
+      "packet": "b3de645d5621a3fc3bac44872459c41ea1d34acfbfd197b92b83cc0524f5927a",
+      "pcm": "1e1d19172adad56ea119b150880b6624b6d083cddb24a57204d2da95c041c399",
+      "samples": 164000,
+      "wave": "3cd0e86430de1996f7ce2622e84342a1731bed06ba902564f4e433ece06b81c9"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11194620,
+          9246437
+        ],
+        [
+          "audit",
+          11100741,
+          9538894
+        ],
+        [
+          "audit",
+          16983038,
+          11456438
+        ],
+        [
+          "plain",
+          14494983,
+          11966182
+        ]
+      ],
+      "packet": "bf956165f7f3d7dbf75dff55e99179090c67fd92abea6bf936835404f3f0708f",
+      "pcm": "279aa41d2dfe639172ef9a095ad206a00636adcf9970ccb54d46a9655c6f3fa4",
+      "samples": 164000,
+      "wave": "45e011f5101549cd49309c6ec825971c9cf3a025644b0047f479e0556adf9101"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10629159,
+          9034409
+        ],
+        [
+          "audit",
+          10877100,
+          8903966
+        ],
+        [
+          "plain",
+          10840681,
+          9159259
+        ],
+        [
+          "plain",
+          10782337,
+          8795631
+        ]
+      ],
+      "packet": "1b8f8e6ffbb3109176ee67472a15114b6ae9833454d208174997a3cd61d91bea",
+      "pcm": "23d375d7555d83476146565f1b4ef73953b4adf4e30b4ea3bc2cd6ac97f81260",
+      "samples": 164000,
+      "wave": "45e011f5101549cd49309c6ec825971c9cf3a025644b0047f479e0556adf9101"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10416376,
+          9006774
+        ],
+        [
+          "plain",
+          10366238,
+          8885992
+        ],
+        [
+          "plain",
+          10575293,
+          8305185
+        ],
+        [
+          "audit",
+          10364442,
+          8770379
+        ]
+      ],
+      "packet": "c747bf67f896c6cfbb5804c30b33f9627815fdd25b7c6f04fa82fe61f2484c44",
+      "pcm": "3b93a9f7ab0e1b6a137ba5bb8a435828998a74bb2e9576847196a92dd1bdd194",
+      "samples": 164000,
+      "wave": "47cceb888cf527374e38d9f7641b0608a2940e16b14bcd052b402c1534d3d4b0"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          9905334,
+          7876821
+        ],
+        [
+          "audit",
+          9561964,
+          7996971
+        ],
+        [
+          "audit",
+          9574665,
+          8139979
+        ],
+        [
+          "plain",
+          16149708,
+          8299402
+        ]
+      ],
+      "packet": "60cc71b76684482db52092acc38ffe3dbdeed50cbc576e4774ea382efce2d3f4",
+      "pcm": "438004a8b6e44942bd369ceee0e95c5d692fe7eecfeaca2dcc0290b33dd5dc4d",
+      "samples": 164000,
+      "wave": "47cceb888cf527374e38d9f7641b0608a2940e16b14bcd052b402c1534d3d4b0"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10788239,
+          8666302
+        ],
+        [
+          "audit",
+          10635242,
+          8532929
+        ],
+        [
+          "audit",
+          10719435,
+          8523820
+        ],
+        [
+          "plain",
+          10651713,
+          8508399
+        ]
+      ],
+      "packet": "a36fddcd691c8b8af83310ca7461d0ab678ad7cec1cb7d1fd8c5b4f2cc96b3a8",
+      "pcm": "cbb99bf84de070deb14478e4af801658a825a3bad8df9a28bebd584247b767b4",
+      "samples": 164000,
+      "wave": "dadcfbaff3f3f84a9862a611dff7f4a37f1ce08cbf11eec89771487e4d5dcef8"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13053626,
+          12856228
+        ],
+        [
+          "audit",
+          10532611,
+          8480925
+        ],
+        [
+          "audit",
+          10499299,
+          8340852
+        ],
+        [
+          "audit",
+          10463443,
+          8438298
+        ]
+      ],
+      "packet": "0996cb56b47bb56eb5ed1a131e15143942a0b0dd10df0b7f377ae91d0d3d6fcc",
+      "pcm": "d9c1a3480ca8b50f06e1d7b481eb32db61e94b820a0f02c5f3609360fe23b987",
+      "samples": 164000,
+      "wave": "dadcfbaff3f3f84a9862a611dff7f4a37f1ce08cbf11eec89771487e4d5dcef8"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          14826990,
+          12788368
+        ],
+        [
+          "audit",
+          15222868,
+          13217832
+        ],
+        [
+          "audit",
+          17742268,
+          12857627
+        ],
+        [
+          "audit",
+          14843035,
+          12571363
+        ]
+      ],
+      "packet": "4cd7f57d9c0a5652de917b004e3f54f8b17c574fc63865aad3f9279909d81516",
+      "pcm": "2f94d8506acf7b1464931408427e0bdc071a91246976812f05574c7f207f5e65",
+      "samples": 164000,
+      "wave": "c3b0a5a3e9f1f6f5dff0ee19a8886bf6c5694c16444aadb86fe1d4465886f0c9"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          16987334,
+          18177655
+        ],
+        [
+          "audit",
+          16775541,
+          14162637
+        ],
+        [
+          "audit",
+          17335478,
+          17082062
+        ],
+        [
+          "plain",
+          24309636,
+          20488423
+        ]
+      ],
+      "packet": "12d7604b47921b8d41694f22ce918a780e3d9ef31239464898275a0e32e1e726",
+      "pcm": "a18d96bdc7666b3f86a4aff48efca29a84c157dfe4f61f0faf1910d0eeb2b997",
+      "samples": 164000,
+      "wave": "c3b0a5a3e9f1f6f5dff0ee19a8886bf6c5694c16444aadb86fe1d4465886f0c9"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13917593,
+          13506505
+        ],
+        [
+          "plain",
+          21493373,
+          13985247
+        ],
+        [
+          "plain",
+          22035799,
+          18515445
+        ],
+        [
+          "audit",
+          22312107,
+          12436652
+        ]
+      ],
+      "packet": "81b0c38b6f864d782732c114911249f7b28c548d32cc2b60e9632c8ae92edf2e",
+      "pcm": "1c51f3eb8e8ca5587b86e9cdc7b9a0dd4483684318743c69f45257cf6118366d",
+      "samples": 164000,
+      "wave": "72098b2af442dd44fb820b38fd29fe9fab4fee6ae73ad8b6b89a091e5dd250d5"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          17013785,
+          11779485
+        ],
+        [
+          "plain",
+          18815495,
+          13622471
+        ],
+        [
+          "audit",
+          14014738,
+          13827935
+        ],
+        [
+          "audit",
+          15027403,
+          18276334
+        ]
+      ],
+      "packet": "ba5881a650640faad9d22741c009653951e8b1ff3b5c7c144577b13d9ea54c68",
+      "pcm": "3c5781f2c03218075bacfc0a3068ee3afcd18f1841a487c084e7123f99ca21eb",
+      "samples": 164000,
+      "wave": "72098b2af442dd44fb820b38fd29fe9fab4fee6ae73ad8b6b89a091e5dd250d5"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          19944503,
+          16193843
+        ],
+        [
+          "plain",
+          13488585,
+          11772502
+        ],
+        [
+          "audit",
+          14373959,
+          15518502
+        ],
+        [
+          "plain",
+          12830009,
+          12540400
+        ]
+      ],
+      "packet": "eb15421936c4f6a183a598642f2248b04bb1edbbd28eacb8c47b6c032e0ec9a3",
+      "pcm": "68c0ef2451120e006e6645e9a7f48fb48bd2aaec376705e4a97a628e16c0f05d",
+      "samples": 164000,
+      "wave": "9504d585c4f2024f50ff0a7b71dfa031ac57acc2302480828ae1640994ea0ae5"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          16482193,
+          15763145
+        ],
+        [
+          "audit",
+          19799868,
+          15957326
+        ],
+        [
+          "audit",
+          19669063,
+          12316522
+        ],
+        [
+          "plain",
+          15340855,
+          12235316
+        ]
+      ],
+      "packet": "b102e4420684da5caab949bb1d6533fe78034a7c528016a9d2ff0ef3a29004ce",
+      "pcm": "9faeafae3b2552c357668876358e21500a93b7d4287b8e90fc5aa184e3a4d0b8",
+      "samples": 164000,
+      "wave": "9504d585c4f2024f50ff0a7b71dfa031ac57acc2302480828ae1640994ea0ae5"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11403053,
+          19513946
+        ],
+        [
+          "audit",
+          11252200,
+          9313250
+        ],
+        [
+          "audit",
+          11631592,
+          9268103
+        ],
+        [
+          "plain",
+          11295056,
+          9391019
+        ]
+      ],
+      "packet": "4d9931c15ec5a2668ea5a1ca5b8418c667f8adcd2f44d179220b3b299902a4cc",
+      "pcm": "26ff7b3246b23a5131194741ae4e93886d03f51ad97db4e66e9751c3b61760b8",
+      "samples": 164000,
+      "wave": "4f0a3bf52d7eda7793c4d93ab9c7953a0376e9e49a3f41fa3a871399e2678cfb"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11760840,
+          10243759
+        ],
+        [
+          "audit",
+          11351707,
+          9984741
+        ],
+        [
+          "plain",
+          13697955,
+          13790030
+        ],
+        [
+          "audit",
+          16215693,
+          11310031
+        ]
+      ],
+      "packet": "cca8d0a27ebe80b619167fac9c7c68c8232b2375f0f7fc63fe5bf4189922a834",
+      "pcm": "04bbd939c36642e63afc5e82381c21e607712485f0af57d7a68193ff15549677",
+      "samples": 164000,
+      "wave": "4f0a3bf52d7eda7793c4d93ab9c7953a0376e9e49a3f41fa3a871399e2678cfb"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          18097689,
+          14116215
+        ],
+        [
+          "audit",
+          17505730,
+          14656150
+        ],
+        [
+          "audit",
+          19196439,
+          20070533
+        ],
+        [
+          "audit",
+          23109538,
+          12979578
+        ]
+      ],
+      "packet": "14c5bcbc0b73c31fd42486e5ed00b94ad6e2ec8a3ba4a76653d3888875d3c9f7",
+      "pcm": "93d23aae53654bab21ee5b81eb4acb0264be3a74f7737c6cc00f733617e3f030",
+      "samples": 164000,
+      "wave": "174bd51f7f37533025b0a1c3cfefa51428c2d5d4e71fcc261926dc1ca2e55b38"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          15824486,
+          16888672
+        ],
+        [
+          "audit",
+          16718418,
+          13057463
+        ],
+        [
+          "plain",
+          16678555,
+          14072101
+        ],
+        [
+          "audit",
+          16764247,
+          12995168
+        ]
+      ],
+      "packet": "9560f7e9af952b201a72666affca94fa929e11e512be97e8dd701b4aac124502",
+      "pcm": "ec4ee8e779402dc5f2c618a37f73e92dbd1f62551eb3cbdbbc3abdd19488352e",
+      "samples": 164000,
+      "wave": "174bd51f7f37533025b0a1c3cfefa51428c2d5d4e71fcc261926dc1ca2e55b38"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          21821923,
+          18621458
+        ],
+        [
+          "plain",
+          21840370,
+          18876141
+        ],
+        [
+          "plain",
+          16577771,
+          17770557
+        ],
+        [
+          "audit",
+          13743791,
+          17151959
+        ]
+      ],
+      "packet": "b846523ad12ccfda1258b9770e9e23e86325c9bda655d1d31b8cc8e04b160646",
+      "pcm": "4782d528a7366b7b32af97c27a49e98262e24162640e9c02555b5fb18f0f0284",
+      "samples": 164000,
+      "wave": "9782d7a5015c1c785867174cad493cb67dbbf85bf999d19827ae2fe62c052808"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          18405516,
+          11397610
+        ],
+        [
+          "audit",
+          17130310,
+          15577135
+        ],
+        [
+          "plain",
+          20632247,
+          13196885
+        ],
+        [
+          "plain",
+          22226951,
+          18685376
+        ]
+      ],
+      "packet": "c750e31aa1a6150af774d78552bb072ec5c58e36ea00122d23bc34bf2381ccc2",
+      "pcm": "3c12430a61f9767b3abc1e01dff5e47e184c9d679615f69759cf4d0b9a43e3e4",
+      "samples": 164000,
+      "wave": "9782d7a5015c1c785867174cad493cb67dbbf85bf999d19827ae2fe62c052808"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13697635,
+          15675901
+        ],
+        [
+          "audit",
+          11990237,
+          11439930
+        ],
+        [
+          "plain",
+          15156795,
+          14071501
+        ],
+        [
+          "audit",
+          14282546,
+          12565773
+        ]
+      ],
+      "packet": "ebe86828cc4a7b6750603c132c75f048638521541c424f16cdc2c9292bb2c76f",
+      "pcm": "d05bce4716852335061176daf15a6958f50cf7f5f4ad5fa1ed50ef1e06a12b91",
+      "samples": 164000,
+      "wave": "100ac0b90b77e33695690079230c8a1fb53dba6860adb18c7fb40e6eacf206ff"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          19378347,
+          15467136
+        ],
+        [
+          "audit",
+          12634358,
+          10437719
+        ],
+        [
+          "plain",
+          14810289,
+          14282070
+        ],
+        [
+          "plain",
+          14613238,
+          13491762
+        ]
+      ],
+      "packet": "0719b7f0d7cd260972ffaaf26f10cda7c92cb8c51b1f6ac933fd58fe8f444a44",
+      "pcm": "72a5c0d05eaa0e9fc1e009ed8a48a2cd3fcbfe36aeaabf464a3350100c4c4995",
+      "samples": 164000,
+      "wave": "100ac0b90b77e33695690079230c8a1fb53dba6860adb18c7fb40e6eacf206ff"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          23269629,
+          17901842
+        ],
+        [
+          "plain",
+          23384220,
+          19837044
+        ],
+        [
+          "audit",
+          23677079,
+          19770151
+        ],
+        [
+          "audit",
+          23309307,
+          19591342
+        ]
+      ],
+      "packet": "17860c0840f41388cc8a878f820bc2c1e8412d6c81775dfadf13cd2c91479add",
+      "pcm": "a32e861c1f89166bcb152b8ebc89d5d556e54602c251a30defdac4ab3f30ebd2",
+      "samples": 164000,
+      "wave": "98e05ae9efcdbe49e0bf8a9ceb0b0d735f82a110e328a77e18a8884359e0543d"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          18320849,
+          11691782
+        ],
+        [
+          "plain",
+          13755078,
+          11862656
+        ],
+        [
+          "audit",
+          13694254,
+          12087042
+        ],
+        [
+          "audit",
+          14136764,
+          11739551
+        ]
+      ],
+      "packet": "47f9a36deb641483a12262cb9c6e85e2cdb4a7c06fa677046b2bee3dff5f2c2d",
+      "pcm": "d44fce1d56d95985e0787aad7606c19206b35b68d53643a3f408846c43031a77",
+      "samples": 164000,
+      "wave": "98e05ae9efcdbe49e0bf8a9ceb0b0d735f82a110e328a77e18a8884359e0543d"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          17821611,
+          14020828
+        ],
+        [
+          "audit",
+          17889649,
+          14192539
+        ],
+        [
+          "plain",
+          17670751,
+          14192633
+        ],
+        [
+          "plain",
+          17671427,
+          14032934
+        ]
+      ],
+      "packet": "2ed7fd50f03a10fd8ebcdd49afecbc645ca721a0337567574c591030f8b4deec",
+      "pcm": "bdbd710874c424542e5e8dbc10a7492b65a47973bbe0e4645e8921b22f4554af",
+      "samples": 164000,
+      "wave": "fb3f0a855f2b507ef649dc6d3d56c1a303b11b2db51205a03449907e022367be"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11397393,
+          10440026
+        ],
+        [
+          "audit",
+          11555063,
+          8962645
+        ],
+        [
+          "plain",
+          12027518,
+          9492450
+        ],
+        [
+          "plain",
+          16291894,
+          11649571
+        ]
+      ],
+      "packet": "a4a96f86b008ba3bd48b886207854143eb332df1a59b9e1f64708f531f8feb57",
+      "pcm": "9125f2dedd626a4d8ba71fb2b0b9c7fdd7dd8e468be4b5d7a638e1c67d9af9ac",
+      "samples": 164000,
+      "wave": "fb3f0a855f2b507ef649dc6d3d56c1a303b11b2db51205a03449907e022367be"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13680173,
+          11872222
+        ],
+        [
+          "audit",
+          15143481,
+          11947010
+        ],
+        [
+          "plain",
+          14752404,
+          11651227
+        ],
+        [
+          "audit",
+          15682045,
+          11890483
+        ]
+      ],
+      "packet": "47ad2aa2cace062c1721859fc97559c5b0a0f7a08217c3cd220700c26ca6e552",
+      "pcm": "479b15406ffd28aa0320d5d917f4b6d1f0eac9a9244bb9f030d0d112f225b2b5",
+      "samples": 164000,
+      "wave": "a57128ea8f9014e5aa01efee183f173ecd5609cf391ec97ba538e62cd5ff01ab"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11789090,
+          10592989
+        ],
+        [
+          "plain",
+          13028419,
+          11541397
+        ],
+        [
+          "plain",
+          13272821,
+          9526079
+        ],
+        [
+          "plain",
+          18847111,
+          15060659
+        ]
+      ],
+      "packet": "f3b305a9160b1764abf185327960314072227fb0a5eef5e0f2bffd82e4a3db87",
+      "pcm": "92dd8407744b839ddd1b4cb5abf118b5f9562d534e88cc859f6ebbde1b6ab339",
+      "samples": 164000,
+      "wave": "a57128ea8f9014e5aa01efee183f173ecd5609cf391ec97ba538e62cd5ff01ab"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14130971,
+          11941704
+        ],
+        [
+          "audit",
+          14072756,
+          12021505
+        ],
+        [
+          "plain",
+          14288688,
+          12071114
+        ],
+        [
+          "audit",
+          13877298,
+          11822251
+        ]
+      ],
+      "packet": "50b06052765fa0512f1055310cd72c3fc71202328ef98e76c50b9ae06dd0840b",
+      "pcm": "e0f0ffccede99aa5771b8ca41e4a76dfc92aa45b44a56e88adb5172622c39c2f",
+      "samples": 164000,
+      "wave": "9def81e1cec5752cee5b6f6811f4b831e43d69bc5e727de694b32a2e58b65e83"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          22502031,
+          18990080
+        ],
+        [
+          "plain",
+          19355756,
+          19019367
+        ],
+        [
+          "audit",
+          14285948,
+          12338736
+        ],
+        [
+          "audit",
+          14145942,
+          11665636
+        ]
+      ],
+      "packet": "056a3a952be0628298062cc10b2c215316494f2910a95c1e9063a067831edf44",
+      "pcm": "39bccf706e994a4a9a1ea3ed2f398e652eb9f9d3e5b58a9da13360e0f245a183",
+      "samples": 164000,
+      "wave": "9def81e1cec5752cee5b6f6811f4b831e43d69bc5e727de694b32a2e58b65e83"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13638797,
+          11545549
+        ],
+        [
+          "audit",
+          13643895,
+          12092270
+        ],
+        [
+          "audit",
+          14081093,
+          11910449
+        ],
+        [
+          "plain",
+          14529746,
+          11922398
+        ]
+      ],
+      "packet": "d2e38acb0dec2f1628b9e7a9ad7e6d48164db77e83424be2bd51dff4b024baab",
+      "pcm": "6903ba169e1a6d53028d9fcbe497a578bdb66801d0ff08fcb58794e54c384633",
+      "samples": 164000,
+      "wave": "54c73d456b34c5024113d845641b608cfc4b05e3f70dcdcf6030812891e33635"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13782864,
+          11540353
+        ],
+        [
+          "audit",
+          13641721,
+          16008346
+        ],
+        [
+          "audit",
+          16152057,
+          11138838
+        ],
+        [
+          "audit",
+          13271049,
+          11198458
+        ]
+      ],
+      "packet": "de1ad15a0eb1680c70d7417a1837870429b0b1dfdda3a750f38acca4be4c01c1",
+      "pcm": "7c90115e6686a9c2c7686d9d97b4ddae7f9817601f3fb99feee8cae69bef6248",
+      "samples": 164000,
+      "wave": "54c73d456b34c5024113d845641b608cfc4b05e3f70dcdcf6030812891e33635"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15429934,
+          15804896
+        ],
+        [
+          "audit",
+          25917146,
+          22053089
+        ],
+        [
+          "audit",
+          25848467,
+          22077145
+        ],
+        [
+          "plain",
+          25749835,
+          22062683
+        ]
+      ],
+      "packet": "cffedb0381a78758cc8b2b6fc2239cec1339225ed0d99038cb6d330c25658428",
+      "pcm": "bb6bbd55fb01232ac10f9be15dc8765b2e8db4a16911c8f4f8db4bc5db6e1455",
+      "samples": 164000,
+      "wave": "f4fd4974f2190cb88ecd8f3feae86b9b727ed0ecce357780c130929a7ce8aeec"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          15165053,
+          13601812
+        ],
+        [
+          "plain",
+          15477822,
+          13216403
+        ],
+        [
+          "audit",
+          15295652,
+          13042945
+        ],
+        [
+          "plain",
+          15630613,
+          13283192
+        ]
+      ],
+      "packet": "921170e6ac5db7e4cf8da46449532cd4e3031e08f2caf79ebc7b9de1f752a654",
+      "pcm": "e3897339443b87ea103c3286b2e150106d6f5f587df944f2130f947feaa70e33",
+      "samples": 164000,
+      "wave": "f4fd4974f2190cb88ecd8f3feae86b9b727ed0ecce357780c130929a7ce8aeec"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12691314,
+          11066918
+        ],
+        [
+          "plain",
+          12807940,
+          11389491
+        ],
+        [
+          "audit",
+          12911558,
+          10914157
+        ],
+        [
+          "audit",
+          12732123,
+          11181879
+        ]
+      ],
+      "packet": "920b54c185981ff9a67499e7a3b6d836a5b2e749822611d1163dccfa117a0579",
+      "pcm": "2558bcce2786f898203c074a6ded036fd07a63d533d9d0797826b233eb26a538",
+      "samples": 164000,
+      "wave": "d3dd2cdb6d22e0f6da571b31b4d37e1794587c245abe38c0cb7e5e9f2f83200d"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12029809,
+          10521269
+        ],
+        [
+          "audit",
+          11836132,
+          11747468
+        ],
+        [
+          "audit",
+          12268897,
+          10264434
+        ],
+        [
+          "audit",
+          12067809,
+          10689907
+        ]
+      ],
+      "packet": "7a13e81aeb92edbc410cc351a65a1e6a7f6861718f76f53f17fb7ab9357c1062",
+      "pcm": "bdecb0809e30603c08cb379ee82645215908cc4587200ea0fdb0104b1eaa2c78",
+      "samples": 164000,
+      "wave": "d3dd2cdb6d22e0f6da571b31b4d37e1794587c245abe38c0cb7e5e9f2f83200d"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12533068,
+          10062273
+        ],
+        [
+          "audit",
+          11814529,
+          10098819
+        ],
+        [
+          "plain",
+          11749795,
+          9776435
+        ],
+        [
+          "audit",
+          11557339,
+          9919326
+        ]
+      ],
+      "packet": "f8c402814a3a486781b937574f19e048c4acf9c21f0d421a0892791fd9b1f9d1",
+      "pcm": "0ac6373412a0fa89d3e2d7f356fdaed0777c18d50b49e30dd93879c228a82d38",
+      "samples": 164000,
+      "wave": "9411f0309fa55970ceec2763bac229320c2a800dd50a2ae37947343d8fc21b17"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11997940,
+          10480092
+        ],
+        [
+          "audit",
+          12210147,
+          10217241
+        ],
+        [
+          "audit",
+          11856499,
+          10195787
+        ],
+        [
+          "plain",
+          11676242,
+          10283022
+        ]
+      ],
+      "packet": "984b3c55bdcfeb1001499c0fc4a21baa6984750bfd8240a583b1487b608b1df3",
+      "pcm": "5248d0ef3c07fb3bd662c0cc45e15c086b4ce885d3888b2d36347ab235e5ce33",
+      "samples": 164000,
+      "wave": "9411f0309fa55970ceec2763bac229320c2a800dd50a2ae37947343d8fc21b17"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14676829,
+          12517885
+        ],
+        [
+          "audit",
+          14022132,
+          11679278
+        ],
+        [
+          "audit",
+          13903904,
+          15220229
+        ],
+        [
+          "plain",
+          15276307,
+          12403681
+        ]
+      ],
+      "packet": "c86d21fd75d352be470792d5d63f8fa4a5153ebba11f55e13eaa37128d02d8b1",
+      "pcm": "950d6f7ed71458d6b105f8b181c6738313d8bf87278f4537ed7f8fb153332e8c",
+      "samples": 164000,
+      "wave": "aabae78c2440bdbc9a8916e5e8d22e7d6b41bdfee52f77a578c3c314ad72e42e"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          15522160,
+          11885392
+        ],
+        [
+          "audit",
+          13006372,
+          10977675
+        ],
+        [
+          "plain",
+          12545096,
+          11063702
+        ],
+        [
+          "audit",
+          12971803,
+          11599229
+        ]
+      ],
+      "packet": "a89cd89db76c4b889e2cfc6dfa4adc233e2cedfe4bf93c1bbeb7bee1f85898e3",
+      "pcm": "5b2b2d212ba3437e0d0f8a614db926068041ac478ce499e825b41c2b3002b2f8",
+      "samples": 164000,
+      "wave": "aabae78c2440bdbc9a8916e5e8d22e7d6b41bdfee52f77a578c3c314ad72e42e"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11301291,
+          9964103
+        ],
+        [
+          "plain",
+          11864527,
+          10377404
+        ],
+        [
+          "audit",
+          12620603,
+          11324087
+        ],
+        [
+          "plain",
+          11629934,
+          9902473
+        ]
+      ],
+      "packet": "afa961f74d4e88bd7fa27231d84058468185465e23b4d1ddb06989f1c1af486e",
+      "pcm": "2d605ee385892558203556041c089797479960349605dfe40ec3b126ce543b45",
+      "samples": 164000,
+      "wave": "88788dd5a6e9a8548741525f7ed32ded9958f1511474738ae9191c836a065e33"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11357190,
+          9374269
+        ],
+        [
+          "audit",
+          11284406,
+          9566420
+        ],
+        [
+          "audit",
+          11381029,
+          9542129
+        ],
+        [
+          "audit",
+          11081629,
+          9741215
+        ]
+      ],
+      "packet": "a56aaabe8bdbd6bd9aa73b09fa68eaee2b4c4ded48ef76e87bfd3bc52589302c",
+      "pcm": "e0c1d45dbf7110267f121f9693752f2d2977d1f876a486923e820b3214e92629",
+      "samples": 164000,
+      "wave": "88788dd5a6e9a8548741525f7ed32ded9958f1511474738ae9191c836a065e33"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15972945,
+          9290193
+        ],
+        [
+          "audit",
+          21262471,
+          9794402
+        ],
+        [
+          "plain",
+          10483147,
+          8794783
+        ],
+        [
+          "audit",
+          11535352,
+          8805168
+        ]
+      ],
+      "packet": "16054cf732a4b661a311b5f7a6a0745e45dfcffad49cfad4d3a2b094d36bb03b",
+      "pcm": "3ba951cce24064d90d57b737413606955f485509c24db669eb296d2032e7ef8e",
+      "samples": 164000,
+      "wave": "487ae67ffdf18ae3527779b99bb46ed47ea81a6e5e183dca397e18e17db1c527"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12978492,
+          9762337
+        ],
+        [
+          "plain",
+          10693592,
+          8395046
+        ],
+        [
+          "audit",
+          12327449,
+          10631288
+        ],
+        [
+          "plain",
+          9990180,
+          8573552
+        ]
+      ],
+      "packet": "7f7177c99501b533cf151d791841b505d015648ffd4bd9af3f41208116a08a27",
+      "pcm": "bedffe35edc3c5d968dd8a1abd9743ccbf0b79cff5cc55d3456d0af1a050f943",
+      "samples": 164000,
+      "wave": "487ae67ffdf18ae3527779b99bb46ed47ea81a6e5e183dca397e18e17db1c527"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13090327,
+          11333248
+        ],
+        [
+          "plain",
+          13931674,
+          11608053
+        ],
+        [
+          "audit",
+          14300171,
+          12148287
+        ],
+        [
+          "plain",
+          13056357,
+          13802087
+        ]
+      ],
+      "packet": "f77f285d8a730505c8dd0e80a5a623968aa1507f9f2e87b1dfb39b6455565a58",
+      "pcm": "eab9ff6923a8374512350574eb12604b46e4236227993c3a15c21928588ebae3",
+      "samples": 164000,
+      "wave": "01fbbfe4d9c66b119cfdc79066856451d3596f366106794678a86cff895ddf91"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14875345,
+          13188348
+        ],
+        [
+          "audit",
+          14986726,
+          11105891
+        ],
+        [
+          "audit",
+          13546000,
+          11222915
+        ],
+        [
+          "audit",
+          15058281,
+          12526323
+        ]
+      ],
+      "packet": "cdfefc3d07965f2dbfef02a1f883b9901ed573a929fd847b3a35f76b6958b290",
+      "pcm": "136af1e62c04460d22cda100b4861ca69a12e3d634391bd50c99e32c7cd74ee5",
+      "samples": 164000,
+      "wave": "01fbbfe4d9c66b119cfdc79066856451d3596f366106794678a86cff895ddf91"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          14083541,
+          12982236
+        ],
+        [
+          "plain",
+          14004508,
+          11284274
+        ],
+        [
+          "audit",
+          14769053,
+          14723446
+        ],
+        [
+          "audit",
+          15239249,
+          13322816
+        ]
+      ],
+      "packet": "bd106139d877b5a3f3f264843aed93eac0eb09c765b5e985393fb8865bd62a36",
+      "pcm": "330936752494ac1043c949f11955a78f2c4510c52f10a32381d1fbcae0b2b20b",
+      "samples": 164000,
+      "wave": "31d55b574da0a22d588e1287edc449c11006dcc3fd0898309fead65d74371499"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12816706,
+          10559349
+        ],
+        [
+          "audit",
+          12495743,
+          10992600
+        ],
+        [
+          "plain",
+          14936735,
+          10434464
+        ],
+        [
+          "audit",
+          12458749,
+          10803057
+        ]
+      ],
+      "packet": "8276268c2aa09f32702a533c0b3545bea3d98afb514f1c05df7bbe3bd55531a0",
+      "pcm": "6ed3713c192bb5115f9f20a37b32cf1686c68388e97c9695dade56b49179eddb",
+      "samples": 164000,
+      "wave": "31d55b574da0a22d588e1287edc449c11006dcc3fd0898309fead65d74371499"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          16589802,
+          10851605
+        ],
+        [
+          "plain",
+          17645387,
+          13776179
+        ],
+        [
+          "audit",
+          19397621,
+          15672288
+        ],
+        [
+          "plain",
+          19061665,
+          15596665
+        ]
+      ],
+      "packet": "4b41965acb0955e742cf9f56fa6994321fa7d52355e953765c2d3f0e7bface2f",
+      "pcm": "35ddc2af73a75183a70013ddf0f2e1aa2aaa29a3aa5d587e86e848e6d909956d",
+      "samples": 164000,
+      "wave": "1c3996304f4113b8bb0811d3432b3a34aabb00bc81f106cec7c5bba2339e5a94"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12214842,
+          9974461
+        ],
+        [
+          "plain",
+          11916699,
+          9870552
+        ],
+        [
+          "plain",
+          12340152,
+          9944293
+        ],
+        [
+          "audit",
+          15349726,
+          13252811
+        ]
+      ],
+      "packet": "62f04162ed4b95bfc7f0a30a1b3210105c9519c1db6bc56f52856845fba720d9",
+      "pcm": "ddabb8a70a580aced392ecd0b22d643aea2d1f4f3af96fffc4d2be78599d86c0",
+      "samples": 164000,
+      "wave": "1c3996304f4113b8bb0811d3432b3a34aabb00bc81f106cec7c5bba2339e5a94"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          24929513,
+          21143486
+        ],
+        [
+          "plain",
+          22136920,
+          14175389
+        ],
+        [
+          "plain",
+          18544298,
+          19523233
+        ],
+        [
+          "plain",
+          18742691,
+          16162717
+        ]
+      ],
+      "packet": "95403e851e9b372a8a4a6f28ace00c9f5dae7751816b4219e02ac0ace5b9edde",
+      "pcm": "44550e46fe5f8dd073cfba434f59e95e3237899fede9e7208d7691f41ddcfb3f",
+      "samples": 164000,
+      "wave": "39ff20bb260a9e61b538d345985c1de8b0503f3ddd4aa3deeebeafb7adcfa88c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          24246175,
+          20373620
+        ],
+        [
+          "plain",
+          24180630,
+          20606738
+        ],
+        [
+          "plain",
+          24113642,
+          20434829
+        ],
+        [
+          "audit",
+          24360573,
+          20578355
+        ]
+      ],
+      "packet": "8752df5ca912008283752afe5ea7ca26657365996dfc661f259dc9ac22e80d7a",
+      "pcm": "d939447019951e2e659c89d8ac9fe646daaf5bb8c23a1bcb78b26f65995a92d4",
+      "samples": 164000,
+      "wave": "39ff20bb260a9e61b538d345985c1de8b0503f3ddd4aa3deeebeafb7adcfa88c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13820723,
+          10030813
+        ],
+        [
+          "plain",
+          12120120,
+          9889545
+        ],
+        [
+          "plain",
+          12452298,
+          9835485
+        ],
+        [
+          "audit",
+          12992589,
+          13889758
+        ]
+      ],
+      "packet": "d973ba63047e3885cf5da7976a5dde9f00e5d87693d99c7fbc6d4c814203f885",
+      "pcm": "e53d190946f484af7e99bc8f8fdc474bb729d3f8ae7b2f8413d40fd225a8cd2a",
+      "samples": 164000,
+      "wave": "042d4e55ccd892cca4334f3afa9ca6955a436b4756a744c4f198c8d0a8bf3afe"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12512271,
+          14620603
+        ],
+        [
+          "audit",
+          12527518,
+          10572663
+        ],
+        [
+          "audit",
+          11821509,
+          9663232
+        ],
+        [
+          "plain",
+          12220727,
+          9437766
+        ]
+      ],
+      "packet": "26064c7fc57c33f47b578998b7061cdb387e23c8eb27af1e4b32b4af25d60645",
+      "pcm": "e51ad8fec30b5b03766de6326c69ee9216e9217ffa9482a59a3bb7622cf522b8",
+      "samples": 164000,
+      "wave": "042d4e55ccd892cca4334f3afa9ca6955a436b4756a744c4f198c8d0a8bf3afe"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12256687,
+          11217961
+        ],
+        [
+          "audit",
+          13122676,
+          11673560
+        ],
+        [
+          "plain",
+          16879882,
+          12882829
+        ],
+        [
+          "audit",
+          16850255,
+          12195507
+        ]
+      ],
+      "packet": "be22c7326c6fe931ea8fa13dbaff7b4c9e5821994856accaf0b2ffb61bbc1a98",
+      "pcm": "4b827a8baf26b81449d9ba9e26795eab567bc299aa48742deeb85bea76a46d82",
+      "samples": 164000,
+      "wave": "9720c70c6230c28521798fb87fcd04fb89546b01e4d1c70d03a66104d94d73cc"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          15647037,
+          9771167
+        ],
+        [
+          "plain",
+          13841861,
+          9656042
+        ],
+        [
+          "plain",
+          19401873,
+          13503781
+        ],
+        [
+          "audit",
+          19553268,
+          15763704
+        ]
+      ],
+      "packet": "e9e3e749faf94463ad09b7a299fbd5d7c9e9038d24a7d02ed8b5ea6dd883a89f",
+      "pcm": "868549931ab2626deb9fcc656cd1b80068218703ffc933bbcc49cf1ce2f1945a",
+      "samples": 164000,
+      "wave": "9720c70c6230c28521798fb87fcd04fb89546b01e4d1c70d03a66104d94d73cc"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          22816482,
+          16365767
+        ],
+        [
+          "audit",
+          17509001,
+          13017102
+        ],
+        [
+          "plain",
+          18173723,
+          12596255
+        ],
+        [
+          "audit",
+          18089686,
+          17825892
+        ]
+      ],
+      "packet": "ae8cd308fb3aa7c6760eb8920e6a3e20ff79bb40732e32e9678d657fd496bff7",
+      "pcm": "e68783250c6110f71f52bf66e166a48faf2fe3def6cd3aee1db828e7ddadfb72",
+      "samples": 164000,
+      "wave": "aca8af02d62f8760ef4d3f1a54f0a884558bf93b89ebc5766ef9e460c045db73"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          23041338,
+          19434764
+        ],
+        [
+          "audit",
+          24369596,
+          17634977
+        ],
+        [
+          "plain",
+          15255356,
+          12950051
+        ],
+        [
+          "audit",
+          15345669,
+          13523342
+        ]
+      ],
+      "packet": "aa332d3884e83adccb5fb9cdc59fcbe8ce65231dc0c65df953d99c573c3c7ba7",
+      "pcm": "30e43371105e56e90daa818fa8733e8149f56ba5093d50c1ec314dfc93ca6b15",
+      "samples": 164000,
+      "wave": "aca8af02d62f8760ef4d3f1a54f0a884558bf93b89ebc5766ef9e460c045db73"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11928476,
+          11937924
+        ],
+        [
+          "audit",
+          17012270,
+          10953340
+        ],
+        [
+          "plain",
+          15775557,
+          13209987
+        ],
+        [
+          "audit",
+          15983130,
+          12854307
+        ]
+      ],
+      "packet": "2dfeb2a57217b5f693722b35dcc76641da3ffeb84cce78161d6cf3de40dba5bb",
+      "pcm": "a730b138973c6f52237a000e6b1f3a8a9c4bd9c2221419c962eb9dad642b1baf",
+      "samples": 164000,
+      "wave": "d66781dbaa5a58d40aef6c51d654fa0d6f830e78f57faaa1d88d813813c4d293"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12234886,
+          10205927
+        ],
+        [
+          "audit",
+          15693375,
+          10802524
+        ],
+        [
+          "plain",
+          13495759,
+          10879904
+        ],
+        [
+          "audit",
+          13366167,
+          10793414
+        ]
+      ],
+      "packet": "728928fa309cbe9c7fed3c1926d8d38641523a35e98a1c358281158aaa659514",
+      "pcm": "fb52934e85666bc82387ed1af6c8ab073ee242af11fc278f543db835e55175c2",
+      "samples": 164000,
+      "wave": "d66781dbaa5a58d40aef6c51d654fa0d6f830e78f57faaa1d88d813813c4d293"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13232952,
+          10718157
+        ],
+        [
+          "audit",
+          13183168,
+          10376437
+        ],
+        [
+          "audit",
+          14097642,
+          10930356
+        ],
+        [
+          "plain",
+          17099972,
+          10462254
+        ]
+      ],
+      "packet": "36d2edd9777d2afb9e5bef48680733efc33475f755bb8dc0b437003a6eb267c2",
+      "pcm": "56514eff107a7a4fd0cd0929b24cf693e6788b5167c3aa927d89aa427ae6afd5",
+      "samples": 164000,
+      "wave": "3fe3aebf8c215cf16e141413bf342d8569c27080c8be3e9e6c78b3dc8a69a84c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12989985,
+          11198728
+        ],
+        [
+          "plain",
+          12857635,
+          12908633
+        ],
+        [
+          "plain",
+          12741973,
+          10269762
+        ],
+        [
+          "audit",
+          13424499,
+          10729803
+        ]
+      ],
+      "packet": "6e88c3a9f6c42c82475160f9d83d1c841e9ed700afba08a150fab476495ba634",
+      "pcm": "8fa276f60ffd22c9d0d367d1303f932432018e95d02efc74763e20ace8ed629f",
+      "samples": 164000,
+      "wave": "3fe3aebf8c215cf16e141413bf342d8569c27080c8be3e9e6c78b3dc8a69a84c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13441189,
+          14951256
+        ],
+        [
+          "audit",
+          14193365,
+          11940047
+        ],
+        [
+          "audit",
+          16404410,
+          12663353
+        ],
+        [
+          "audit",
+          17411880,
+          11294487
+        ]
+      ],
+      "packet": "c0e1e8a91108355dc44babfab9f94131b85f49f453b8d415bc70cade30a1fa4d",
+      "pcm": "c69e01d7dc7398fa0cc00f032162215981eff810de09b193c0d5e518a4d14ddf",
+      "samples": 164000,
+      "wave": "15a725a72a6d508bd6b18503a30f951c47b8281b35030c85b61dfb985b467e39"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12977253,
+          11034115
+        ],
+        [
+          "audit",
+          13659209,
+          11625318
+        ],
+        [
+          "plain",
+          13932285,
+          13238938
+        ],
+        [
+          "plain",
+          15570957,
+          11488453
+        ]
+      ],
+      "packet": "6d5e8780a5c35608b515f724a4608838d6fcfc088ee9b7b23c0ca915773ff9b2",
+      "pcm": "5a8c710323d40f08f93804aa100b570ff94e3be82ef9c530c2bba691a7b3a8d3",
+      "samples": 164000,
+      "wave": "15a725a72a6d508bd6b18503a30f951c47b8281b35030c85b61dfb985b467e39"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12930604,
+          10319319
+        ],
+        [
+          "audit",
+          18094012,
+          11553679
+        ],
+        [
+          "audit",
+          12308406,
+          10027758
+        ],
+        [
+          "audit",
+          12282712,
+          10179471
+        ]
+      ],
+      "packet": "ec164d7dda07880548456056134a5dd0c3823a6705dc6fc448c60dbb1baaebd0",
+      "pcm": "db801ea61732631fb0e7bcad1d5f5a2b624babf1e69fa2db1d760a80274b6dda",
+      "samples": 164000,
+      "wave": "27c722f57cc583ed7534a78fac6220c22070eadefec16c312c60da775fbe6afe"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          16163955,
+          12471748
+        ],
+        [
+          "audit",
+          18684527,
+          14930682
+        ],
+        [
+          "plain",
+          17929452,
+          14871416
+        ],
+        [
+          "plain",
+          18735247,
+          14212660
+        ]
+      ],
+      "packet": "ac9f7f2de79fa2a5e861c9b3a72e363d818550c9a7f077bc7fa6dbaddb30d6fc",
+      "pcm": "e75f8e7997733f5ded32f02331885492b9049b417f7f43190fb10849306475d1",
+      "samples": 164000,
+      "wave": "27c722f57cc583ed7534a78fac6220c22070eadefec16c312c60da775fbe6afe"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          21340081,
+          17208637
+        ],
+        [
+          "audit",
+          20957306,
+          17245401
+        ],
+        [
+          "plain",
+          20926122,
+          17253959
+        ],
+        [
+          "audit",
+          20930380,
+          16315445
+        ]
+      ],
+      "packet": "7b94dc7d3b1285891c54201808343beb5cdd4a3e2b21208abbaf067c747fd395",
+      "pcm": "17434714d2f330113b19c1bb56b76f16334bb60253ea0f1738b4513a6eb4b4f7",
+      "samples": 164000,
+      "wave": "c35f713164ba62a342f4e524e7bb8429daee9992a1b76e0b2088ef299c9d4036"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          16575625,
+          10458267
+        ],
+        [
+          "audit",
+          16522953,
+          14346239
+        ],
+        [
+          "plain",
+          18782458,
+          13298196
+        ],
+        [
+          "audit",
+          20731184,
+          16858620
+        ]
+      ],
+      "packet": "18f2b296fe62f71fa38c969d286b4c0adbd9f27aaa8ca6ff95d9ae00bcdfe051",
+      "pcm": "1bf7916ff10396be32da3acdcbe7a20e07c5177c165ea4bdb8a7564e26e29169",
+      "samples": 164000,
+      "wave": "c35f713164ba62a342f4e524e7bb8429daee9992a1b76e0b2088ef299c9d4036"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          24375979,
+          20081301
+        ],
+        [
+          "plain",
+          14262440,
+          13635129
+        ],
+        [
+          "plain",
+          18057340,
+          17266592
+        ],
+        [
+          "plain",
+          17703060,
+          16507302
+        ]
+      ],
+      "packet": "74a54e7e696a6ce1658e7485d5f8f5f646b76b8668e8937494268f5a834682e1",
+      "pcm": "7d7d5d3582760f66d79abf868c462a04fb1d7c28e1fbd16ad194a119574119f4",
+      "samples": 164000,
+      "wave": "de23b4925cbb2274d3350b953d39794515d221f6533e6d0922f035979faba167"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          23130114,
+          17078995
+        ],
+        [
+          "plain",
+          23365299,
+          19676777
+        ],
+        [
+          "plain",
+          23295218,
+          19642080
+        ],
+        [
+          "plain",
+          23025215,
+          19643407
+        ]
+      ],
+      "packet": "553d59286655aa2a1e4059ab08833e189fe28b905de87fa185ca4202589e26ac",
+      "pcm": "942c07a657c3514e9691f4c0d977c75026f0a5f5cc504d1d1ec43dc325feb85f",
+      "samples": 164000,
+      "wave": "de23b4925cbb2274d3350b953d39794515d221f6533e6d0922f035979faba167"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12098003,
+          9771477
+        ],
+        [
+          "plain",
+          12320725,
+          11007049
+        ],
+        [
+          "audit",
+          11847064,
+          9630290
+        ],
+        [
+          "audit",
+          12283927,
+          11519073
+        ]
+      ],
+      "packet": "84cba8371662401e805ab26d5aeb12750e224126cf7ee62554cfd73bc9f05398",
+      "pcm": "0906992bc5f27d36de170dc9eef3b0427360eafd1c233867ea89a921e1770fba",
+      "samples": 164000,
+      "wave": "e6d0b2f73e8ed9b3436be51cbd7559bea8d2ac490d1a1f1259b735031a558270"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          17952555,
+          14307552
+        ],
+        [
+          "plain",
+          17925957,
+          14216962
+        ],
+        [
+          "plain",
+          17801843,
+          13981787
+        ],
+        [
+          "audit",
+          17856063,
+          14462292
+        ]
+      ],
+      "packet": "ce366d88899906e73a2789dc5c90f00a8197bd96dc00c7096643d108d338884e",
+      "pcm": "916c7e9d6f915faa1fb7e18d6544371af21f1446c2d8f45184a521ee8560f703",
+      "samples": 164000,
+      "wave": "e6d0b2f73e8ed9b3436be51cbd7559bea8d2ac490d1a1f1259b735031a558270"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12915308,
+          11206327
+        ],
+        [
+          "audit",
+          12810676,
+          12310144
+        ],
+        [
+          "plain",
+          19286613,
+          11219343
+        ],
+        [
+          "plain",
+          19261504,
+          16529527
+        ]
+      ],
+      "packet": "6f88a0851da417bbed95d6662f7a38f66f604397d9e4ecf31cffedd98083c0de",
+      "pcm": "79cdb3ead7f4437bb6d7c0708ce08211709bf74edcfb45c3cc339ed870fed6df",
+      "samples": 164000,
+      "wave": "142bcba83175ff58d02b37be313dedd1df0f6d98caba67941450c7def52a85d2"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12704829,
+          10603284
+        ],
+        [
+          "plain",
+          12517071,
+          10688758
+        ],
+        [
+          "plain",
+          13011421,
+          10462573
+        ],
+        [
+          "plain",
+          14006637,
+          11818512
+        ]
+      ],
+      "packet": "e572a8f0214bb557b362f4205a3b6c3298db3174ab113569045394c52dbef60f",
+      "pcm": "acfb91ca0e974d69fa00a0b01da99bf7db09799f55db07f97a7097194692ccd4",
+      "samples": 164000,
+      "wave": "142bcba83175ff58d02b37be313dedd1df0f6d98caba67941450c7def52a85d2"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13393239,
+          13919527
+        ],
+        [
+          "audit",
+          11037903,
+          9192582
+        ],
+        [
+          "plain",
+          11205731,
+          9111084
+        ],
+        [
+          "audit",
+          11240930,
+          8884504
+        ]
+      ],
+      "packet": "8f918e33b40a18c8e6ae3f6aedc89110f22aef234f04eea10823b07d73f5bfab",
+      "pcm": "7618b5ae3a0f32772a6ba56733f67e3a5a1e091068886b1b13961f71c6a8625d",
+      "samples": 164000,
+      "wave": "d4f3177d7ea652eb3923d198472398e32374e0db14b0f7b8cfadbc76cd355555"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10705966,
+          8549073
+        ],
+        [
+          "plain",
+          11385305,
+          8435732
+        ],
+        [
+          "audit",
+          12519944,
+          12588893
+        ],
+        [
+          "audit",
+          16329516,
+          8874378
+        ]
+      ],
+      "packet": "d0fb12cd32566d3e43f999e4e3fffade672b667436c9e5380b1b99b032b7937b",
+      "pcm": "2bf490a7cf0691bffc6c0369ded7c27dfaea67e53fa20512ea8e5bd5029e5b71",
+      "samples": 164000,
+      "wave": "d4f3177d7ea652eb3923d198472398e32374e0db14b0f7b8cfadbc76cd355555"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          18846485,
+          14781699
+        ],
+        [
+          "plain",
+          18558841,
+          14562765
+        ],
+        [
+          "audit",
+          18365451,
+          14565553
+        ],
+        [
+          "plain",
+          18342037,
+          14679326
+        ]
+      ],
+      "packet": "dd2ce42b383c46bc2ba3bcde93b6410349f3f41154dd4531b1e3c61b26e4f4cf",
+      "pcm": "53f0b5fc6f2d17fdb13f8d213e813764bd7da2789328556f5cdc985c6986cb36",
+      "samples": 164000,
+      "wave": "3ac862eec91f6a39eb2e47704732b3b041c043defa6b90c9c63a4c59b3b2ca65"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13086395,
+          10108591
+        ],
+        [
+          "plain",
+          16761940,
+          10700805
+        ],
+        [
+          "audit",
+          12869150,
+          11911931
+        ],
+        [
+          "audit",
+          15774272,
+          12766454
+        ]
+      ],
+      "packet": "6c3c962c695118e0ae9b772d6d99902ebc1084e8000371f9ca3395ddd147c458",
+      "pcm": "9935c13335192b1b71f20189473a27eb8dc93789ffd83a0a94a7b82f56e8d168",
+      "samples": 164000,
+      "wave": "3ac862eec91f6a39eb2e47704732b3b041c043defa6b90c9c63a4c59b3b2ca65"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          16278337,
+          13537905
+        ],
+        [
+          "plain",
+          16427637,
+          13501850
+        ],
+        [
+          "plain",
+          16002978,
+          13478464
+        ],
+        [
+          "audit",
+          16068594,
+          14138183
+        ]
+      ],
+      "packet": "1cee7b7e7b0b0a2e5ceabdee9ea5bf14c436aad315318f24ada74421670b7fb9",
+      "pcm": "eac190cdeb3ed5f0826800a3f4cd608224c8d9c924c5b4387ee730ff9e368847",
+      "samples": 164000,
+      "wave": "2d3d6c0246a3c1b98b981dd85bc1b9b6af4ab9420969fc2172390af73246bbf0"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          15989435,
+          13619954
+        ],
+        [
+          "plain",
+          15612086,
+          13133832
+        ],
+        [
+          "audit",
+          15012545,
+          12981904
+        ],
+        [
+          "audit",
+          14470439,
+          16576759
+        ]
+      ],
+      "packet": "12fd76ca3028e9cd6c0e73f1b7a225d25d7dde2a4a02c6d5b8fadde5e0ff1703",
+      "pcm": "701c88d8f761a69efa5692849f36f23d2aa1ebc39704774ce7fa4e7ea7e07b14",
+      "samples": 164000,
+      "wave": "2d3d6c0246a3c1b98b981dd85bc1b9b6af4ab9420969fc2172390af73246bbf0"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          17586168,
+          15296030
+        ],
+        [
+          "plain",
+          18114039,
+          15246631
+        ],
+        [
+          "audit",
+          15908465,
+          11998788
+        ],
+        [
+          "plain",
+          13982217,
+          11807748
+        ]
+      ],
+      "packet": "f81bc9edc827c0333c301509d6034cc39a6334693e8da5281af0e5b2ea10c3f5",
+      "pcm": "7cbd8581063b8fb7ec12e387cf7da5a318d2182a7e9c4fb4e240c7a18c8aba0c",
+      "samples": 164000,
+      "wave": "e0c9cf0d46807371933a3214254d4f39004d95146e7b577391a5f732d2a5c7f8"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          21892737,
+          15117586
+        ],
+        [
+          "plain",
+          13335436,
+          14938392
+        ],
+        [
+          "plain",
+          25200175,
+          13501555
+        ],
+        [
+          "plain",
+          12498412,
+          10513484
+        ]
+      ],
+      "packet": "837289a818e10674e5e9bfea82e34fda9ac32bccdd14c6a3989462640afa9723",
+      "pcm": "6f12f2d977689b883accf6f4fd7f441eff87044e7e13dff66a8d0659af108df5",
+      "samples": 164000,
+      "wave": "e0c9cf0d46807371933a3214254d4f39004d95146e7b577391a5f732d2a5c7f8"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          17762754,
+          11794118
+        ],
+        [
+          "plain",
+          18949573,
+          14022970
+        ],
+        [
+          "plain",
+          14114691,
+          14087063
+        ],
+        [
+          "plain",
+          11554999,
+          9329437
+        ]
+      ],
+      "packet": "0eaddc1621d10205353316be8b214ce094db6ed06773cdb4fd6016d5a88bc54c",
+      "pcm": "cb20f235f33dca15cea34bc79f30639df9e9a36f8b6a122eca7c7b670f0d0b8f",
+      "samples": 164000,
+      "wave": "46bf3af6dd13539d6a5642147b41073ad7254ba7409cef40e0b22ca24339f5da"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11420705,
+          8761134
+        ],
+        [
+          "audit",
+          11098280,
+          9020000
+        ],
+        [
+          "plain",
+          10935652,
+          8830164
+        ],
+        [
+          "audit",
+          11039603,
+          12432609
+        ]
+      ],
+      "packet": "cd0a8f151c21f8f95950ef0064044f829319a67b0563779b4951c68955c0a0cd",
+      "pcm": "b4d52ac7a085e3b97f7baa95b50cfc922e968907ffc3b4ad5ac5a336b162be5f",
+      "samples": 164000,
+      "wave": "46bf3af6dd13539d6a5642147b41073ad7254ba7409cef40e0b22ca24339f5da"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          24358693,
+          20261629
+        ],
+        [
+          "audit",
+          18424731,
+          12413730
+        ],
+        [
+          "audit",
+          14735427,
+          16820888
+        ],
+        [
+          "plain",
+          17962691,
+          16573663
+        ]
+      ],
+      "packet": "7840969840dd275bb195c9652c7e1f1749da128265cc3eb2044588bf5e8adce5",
+      "pcm": "466cb0b00a6962002390a0708cbd25a4a4c7557a6518216dac88f40d5e3e40b2",
+      "samples": 164000,
+      "wave": "d6baf4fb03df7d032b8c34c1b40b046b82d23990e2ffc2b8950f083f394e0575"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          21927649,
+          18026380
+        ],
+        [
+          "plain",
+          19417314,
+          17129425
+        ],
+        [
+          "plain",
+          16465968,
+          16035663
+        ],
+        [
+          "audit",
+          16571715,
+          14211238
+        ]
+      ],
+      "packet": "18d145f93506b32127dbaf434ad4e6fe8ff517fde51413b9ad0c7095bb3a70a5",
+      "pcm": "de822c0dd03cd9cb69423f85d052a90a3d13b18a84621ece53f81380c61af228",
+      "samples": 164000,
+      "wave": "d6baf4fb03df7d032b8c34c1b40b046b82d23990e2ffc2b8950f083f394e0575"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          15259363,
+          11664638
+        ],
+        [
+          "audit",
+          22038180,
+          18254097
+        ],
+        [
+          "audit",
+          21921572,
+          18249869
+        ],
+        [
+          "audit",
+          21954120,
+          18362333
+        ]
+      ],
+      "packet": "23baa43de6d5efcdbb62d15f2f1c797e80abc0d5481c01b6517d24ae8aa9fdd5",
+      "pcm": "dae78cff2da2804e10ee821e0ea3384975c028ab0654b41c4562315cd3be66c2",
+      "samples": 164000,
+      "wave": "82c7da9c5bebf0616cccf36a8b9b172ca4e0ae1f5440989c628e2fdd3a366068"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          15086582,
+          17978356
+        ],
+        [
+          "audit",
+          13565987,
+          11361557
+        ],
+        [
+          "plain",
+          13753745,
+          11401859
+        ],
+        [
+          "audit",
+          13537766,
+          11399723
+        ]
+      ],
+      "packet": "0fc985e69d055b07ebba03fc55392f0a65bd7e72a7a347a8f7a86749c9c27313",
+      "pcm": "e5f4ed9272a01a406c3144251e6d893fea257a219cf741a641d577e0e913b3b7",
+      "samples": 164000,
+      "wave": "82c7da9c5bebf0616cccf36a8b9b172ca4e0ae1f5440989c628e2fdd3a366068"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13300971,
+          11263251
+        ],
+        [
+          "audit",
+          13505574,
+          11989321
+        ],
+        [
+          "audit",
+          13153907,
+          11419648
+        ],
+        [
+          "plain",
+          14262964,
+          11383118
+        ]
+      ],
+      "packet": "3b128a0b5b4121a7b626199bc8e397d83a310c22e7116fc4590f04f1d35c5d76",
+      "pcm": "b050cdf1c2ed82c9a0ce803ee51911cafb2b1d5ca4fba90c753e8e84d1f536c8",
+      "samples": 164000,
+      "wave": "60e413b928b8a24812806df098023878603d3d5a5b0de73e87e5ee6ecc5821f1"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12626600,
+          10845481
+        ],
+        [
+          "plain",
+          13055028,
+          11040951
+        ],
+        [
+          "audit",
+          12745776,
+          12275758
+        ],
+        [
+          "plain",
+          12728136,
+          11049247
+        ]
+      ],
+      "packet": "702be41518baab551152571b5c1b49062ba773419c2c15902d26b1aa2a352f86",
+      "pcm": "0131b50f27f3337d2bd49a236771d792351dff34077b8b76225ddceac848d9f5",
+      "samples": 164000,
+      "wave": "60e413b928b8a24812806df098023878603d3d5a5b0de73e87e5ee6ecc5821f1"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10309831,
+          8656292
+        ],
+        [
+          "plain",
+          12415052,
+          8255915
+        ],
+        [
+          "plain",
+          13800823,
+          12797931
+        ],
+        [
+          "plain",
+          10652425,
+          11058171
+        ]
+      ],
+      "packet": "8252f1c42b99e9f169775e75ee7aa271fc906c47fff0c62b935bcef147158b8e",
+      "pcm": "f7adcbcb4b1a0da0ec35e1f628b3c03ba125f43e04a8e6ee35ff036feefbbd5d",
+      "samples": 164000,
+      "wave": "1370886d2876c5c99cf0ac47bf862bb905a3a67944bf15f3351d530daaff465c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          16824667,
+          10890522
+        ],
+        [
+          "plain",
+          12685874,
+          9486404
+        ],
+        [
+          "audit",
+          14716329,
+          13177118
+        ],
+        [
+          "plain",
+          11752171,
+          10974653
+        ]
+      ],
+      "packet": "7416ff3810ea32c7f82694b8a1b719cba137693ea9d7158725b4e43fa3661e96",
+      "pcm": "586d65ac1b5a070bf0f284682f6d46b4b7b41461adfc3db4cc2b45b986c9c50d",
+      "samples": 164000,
+      "wave": "1370886d2876c5c99cf0ac47bf862bb905a3a67944bf15f3351d530daaff465c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12465135,
+          11004767
+        ],
+        [
+          "plain",
+          16986437,
+          12952676
+        ],
+        [
+          "plain",
+          18125244,
+          14379351
+        ],
+        [
+          "audit",
+          18241459,
+          14571866
+        ]
+      ],
+      "packet": "8909fbce00f0acb9ca0e4c52695233a6d48f7331a19a3afb7f57cf457d34090c",
+      "pcm": "0400ea56003630f0a7b53e565081e583b914902a59e0bed7119f22848a507ab8",
+      "samples": 164000,
+      "wave": "15aac051060df3371399fb29d98424f1f10eb0defedb083d73456e3190fc767e"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12776363,
+          10029668
+        ],
+        [
+          "audit",
+          12331093,
+          9706325
+        ],
+        [
+          "audit",
+          12263595,
+          9024275
+        ],
+        [
+          "audit",
+          12569239,
+          13498264
+        ]
+      ],
+      "packet": "51719b73e894a7c8b7a4e88bafbd1e497dbf87d2920d60a5808ecd22b55e9bd8",
+      "pcm": "bca77b5d3237da99da2e0e24b3be9730fc0040631511e1a5b2c5adff0cd19f17",
+      "samples": 164000,
+      "wave": "15aac051060df3371399fb29d98424f1f10eb0defedb083d73456e3190fc767e"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14851163,
+          8695348
+        ],
+        [
+          "audit",
+          10407651,
+          9121971
+        ],
+        [
+          "plain",
+          10567419,
+          9297256
+        ],
+        [
+          "plain",
+          10579906,
+          8928273
+        ]
+      ],
+      "packet": "9c1425169bbbe03f9fade94c943abd2e1e411ae1c7e672206ed091da9b78ea6e",
+      "pcm": "8c3a2282f475684dd117876ad3ad0d8c105cf4149a182636fd3015e3d89897a3",
+      "samples": 164000,
+      "wave": "6d89d20628dad8f687b4934061a3290b985f8b5bdabf08e9c45b981639c2f824"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10244208,
+          9178809
+        ],
+        [
+          "audit",
+          10915776,
+          9502317
+        ],
+        [
+          "audit",
+          11524104,
+          9607562
+        ],
+        [
+          "plain",
+          11472164,
+          9641756
+        ]
+      ],
+      "packet": "190f55f6b68e8eadd843c4373438e78b92a9787d36ccffd9d67f21adb7148bb0",
+      "pcm": "57a8792c06b328521f2302f813bb35670a857f4c17ad04b96e68a9884a9988f9",
+      "samples": 164000,
+      "wave": "6d89d20628dad8f687b4934061a3290b985f8b5bdabf08e9c45b981639c2f824"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11433100,
+          9501292
+        ],
+        [
+          "plain",
+          11011426,
+          9356489
+        ],
+        [
+          "plain",
+          11253261,
+          8760891
+        ],
+        [
+          "plain",
+          10716026,
+          9570447
+        ]
+      ],
+      "packet": "811c81d349f3dcac6cad5cac1567995f56be0cf4de0efca706ed4640953e55b4",
+      "pcm": "0423d4404c8619a4b8df1f96b1ab0cfdae9e265950d2745ca832a5873532dd88",
+      "samples": 164000,
+      "wave": "5f676ab303e9e9a1d0b4aa783d1702c66c55ca4ae0b5e754ab8e313503e9fe9c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10541754,
+          9048661
+        ],
+        [
+          "audit",
+          10174873,
+          8076623
+        ],
+        [
+          "plain",
+          10515712,
+          8513595
+        ],
+        [
+          "plain",
+          10303244,
+          9113914
+        ]
+      ],
+      "packet": "fe97b24e86ed4a0da43e388f5e2d03eb2b911dd1b6406c155c6b22ee0279b167",
+      "pcm": "4ab818e92ad41d17609871ab0e799878d8ed040bb8eb82618b42d97945ce3aa1",
+      "samples": 164000,
+      "wave": "5f676ab303e9e9a1d0b4aa783d1702c66c55ca4ae0b5e754ab8e313503e9fe9c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15828378,
+          14466067
+        ],
+        [
+          "plain",
+          11349974,
+          9706530
+        ],
+        [
+          "audit",
+          11629042,
+          10183622
+        ],
+        [
+          "audit",
+          10913985,
+          9409381
+        ]
+      ],
+      "packet": "1ccfdfede1738af3ea828193de8e52c6498ac48a1046b09ac58088b3057b3ad2",
+      "pcm": "a9010bcefcf8591ea8c4b1937ba4eaaf6a1392052adc8b39c37e9c112bafd081",
+      "samples": 164000,
+      "wave": "5b201e1fb60d492d936ba4c226900ee6f0973241ec142a0f1e8993cd101de630"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11738554,
+          9040593
+        ],
+        [
+          "plain",
+          11231476,
+          8527192
+        ],
+        [
+          "audit",
+          11816763,
+          9598860
+        ],
+        [
+          "audit",
+          11910693,
+          9892723
+        ]
+      ],
+      "packet": "16fffd19a49631ac34fdbc4536b3c8f86405828d5c4673e5931929417f178c51",
+      "pcm": "b02ecfee5589345ec670391523dd8ee274ab95fca6372991a61ae980e9131b49",
+      "samples": 164000,
+      "wave": "5b201e1fb60d492d936ba4c226900ee6f0973241ec142a0f1e8993cd101de630"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11695345,
+          9296115
+        ],
+        [
+          "plain",
+          12850350,
+          10081998
+        ],
+        [
+          "audit",
+          12301090,
+          9507750
+        ],
+        [
+          "audit",
+          11076674,
+          9986063
+        ]
+      ],
+      "packet": "4e33e7bac7cb0635a60a9731112e9a5530fe5ad5a27e790fa1a3f246a1a6adf9",
+      "pcm": "3948a128bcfd331a29f97b467b7f753b8fe921e8273284b20c9f372d5f9b14d8",
+      "samples": 164000,
+      "wave": "ffda8319efdd8b05c73427e2250cf107ce899979824ac09c3c34fe25678a7f2c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11270230,
+          10139996
+        ],
+        [
+          "plain",
+          12113050,
+          9566411
+        ],
+        [
+          "audit",
+          11893267,
+          10760654
+        ],
+        [
+          "audit",
+          11357000,
+          9353242
+        ]
+      ],
+      "packet": "d733e4c73fedd3a922390143044f85602e4505b39b3db1d2f3436beb37fc088b",
+      "pcm": "a970ae93b20801df8cd790aab8e5976cf7253c20ee5659294adb636ad6235d7a",
+      "samples": 164000,
+      "wave": "ffda8319efdd8b05c73427e2250cf107ce899979824ac09c3c34fe25678a7f2c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11339724,
+          9595396
+        ],
+        [
+          "plain",
+          10956065,
+          9305532
+        ],
+        [
+          "audit",
+          11177257,
+          9305074
+        ],
+        [
+          "plain",
+          11084517,
+          9248414
+        ]
+      ],
+      "packet": "8f2fc5a241d00570b7373aabe7d5ee24103a975d83f44628bfccb4d2ad74db74",
+      "pcm": "e671478649317d62e806323359c7230934b78ce809e3a793484600cd6991927c",
+      "samples": 164000,
+      "wave": "80ce0356b5139101e42734bc059f635419dc2422e802ab86d22d2a092c8efbef"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10591148,
+          8781744
+        ],
+        [
+          "plain",
+          10483888,
+          8661438
+        ],
+        [
+          "plain",
+          11016358,
+          8747134
+        ],
+        [
+          "audit",
+          10520641,
+          15062587
+        ]
+      ],
+      "packet": "581813304368bcb299ae379bda1463bbd0d1adec9ab31097a1da6b49c264a5c4",
+      "pcm": "ede3591b26ef79f4479cb6650b7872b8a240d26a4bd97bd8d0457e52f3d9f22a",
+      "samples": 164000,
+      "wave": "80ce0356b5139101e42734bc059f635419dc2422e802ab86d22d2a092c8efbef"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          14875759,
+          13168786
+        ],
+        [
+          "audit",
+          14534755,
+          12542811
+        ],
+        [
+          "audit",
+          14402829,
+          12536926
+        ],
+        [
+          "audit",
+          14253087,
+          12733919
+        ]
+      ],
+      "packet": "428fc1a1cca559d66d6f17f6ea7409c91d837f54dbf5e8806669368f096a7ad3",
+      "pcm": "19383a7c1751022ef9ba9c512336c9876240a589ca3482ed76a4ed36a3c7fa0d",
+      "samples": 164000,
+      "wave": "b9770e0aff59ac6dde661368d81f95078f98899899b39874393496826b099af0"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14348873,
+          12410173
+        ],
+        [
+          "plain",
+          14426095,
+          12547460
+        ],
+        [
+          "plain",
+          14262748,
+          12468013
+        ],
+        [
+          "plain",
+          14156837,
+          12543558
+        ]
+      ],
+      "packet": "633069349a2e3ea41e75d22d7db08b811e4628b39f068d00a7417f7d9613adb2",
+      "pcm": "195f9704f3a958783319acff123dc448305dcf15058575683201231ecd077c04",
+      "samples": 164000,
+      "wave": "b9770e0aff59ac6dde661368d81f95078f98899899b39874393496826b099af0"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13305249,
+          11889259
+        ],
+        [
+          "audit",
+          12986685,
+          15946862
+        ],
+        [
+          "audit",
+          13258948,
+          11278054
+        ],
+        [
+          "audit",
+          12903903,
+          11460174
+        ]
+      ],
+      "packet": "cbcbc2a79dc232e646ccde1023403b9a5cedf8eb836905b22bd4a2ccea507f3f",
+      "pcm": "2d8dcb7631462fc8e250a68b57b0aff9a66d3e4d749c3da989d38d520f6295c8",
+      "samples": 164000,
+      "wave": "ec7c7b472d8890404ba6b9aabd1b7ce3eefd9e4b5e73f1fe136c92e2b5f140c2"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13558231,
+          11112972
+        ],
+        [
+          "plain",
+          14167460,
+          11412391
+        ],
+        [
+          "audit",
+          13755598,
+          11616393
+        ],
+        [
+          "audit",
+          12299646,
+          11128847
+        ]
+      ],
+      "packet": "2bea7ba3553d0a9e7b0b76a95e61833278eac7c613caf4e5270f05291280cfc2",
+      "pcm": "3a6dd5b619239ae34fd551753a6faf7d11a14a67a26181beb9641f8464cfec24",
+      "samples": 164000,
+      "wave": "ec7c7b472d8890404ba6b9aabd1b7ce3eefd9e4b5e73f1fe136c92e2b5f140c2"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15074883,
+          16973004
+        ],
+        [
+          "audit",
+          14150045,
+          7943242
+        ],
+        [
+          "audit",
+          9900473,
+          7905992
+        ],
+        [
+          "audit",
+          9732600,
+          8004972
+        ]
+      ],
+      "packet": "c83bc86ad35d48c0802de6ce349c715fcab63b2776338f919bfd4f3c1f0cd58b",
+      "pcm": "c49e5b55b22f4ed71bbd4ccf9addc03f09656273779c8c92a2a183085f55cada",
+      "samples": 164000,
+      "wave": "d1a037d85920ebbb0f3b90320d52c5e753b764d19f2813b96b1766afd409e8af"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          9457380,
+          7960960
+        ],
+        [
+          "audit",
+          9823812,
+          8126988
+        ],
+        [
+          "audit",
+          9619959,
+          8373365
+        ],
+        [
+          "audit",
+          9579872,
+          7652419
+        ]
+      ],
+      "packet": "4e2ac303bc4bcbca5682a79bf49471ee8aa7cc66d477be10b30a195050494938",
+      "pcm": "e6fcb96998432b35c0bad57ca7222ca9515fb0d8400660e12dca92217586ab6a",
+      "samples": 164000,
+      "wave": "d1a037d85920ebbb0f3b90320d52c5e753b764d19f2813b96b1766afd409e8af"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          18051085,
+          11380960
+        ],
+        [
+          "plain",
+          20732549,
+          16357858
+        ],
+        [
+          "plain",
+          13460840,
+          11509127
+        ],
+        [
+          "plain",
+          12243565,
+          11235871
+        ]
+      ],
+      "packet": "c28798fd9ca581ed0ead410cc8e889f7b1ad8b6a6bd26c7b18f62d9b8eaf4c80",
+      "pcm": "3a116ab986cd2d2b78bd14795cec9357db81b043670069bf606180ef76daa28e",
+      "samples": 164000,
+      "wave": "a6bf2a0a686be87553416a14d20501d98474ffa32166c87f0b6788b428a2a2da"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13219596,
+          12395688
+        ],
+        [
+          "audit",
+          12724891,
+          10559769
+        ],
+        [
+          "audit",
+          12677375,
+          10748844
+        ],
+        [
+          "plain",
+          12653515,
+          10700335
+        ]
+      ],
+      "packet": "ee0d1617146ce93fbfb38f0aaee92c0448ba68ae3842541c75374df266471816",
+      "pcm": "63401c18973f6c1c6545a87dc96dc9915f78ce1123944bf856fd4a2757cb5d85",
+      "samples": 164000,
+      "wave": "a6bf2a0a686be87553416a14d20501d98474ffa32166c87f0b6788b428a2a2da"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15672267,
+          14979689
+        ],
+        [
+          "plain",
+          18585035,
+          15138532
+        ],
+        [
+          "audit",
+          18570435,
+          14887462
+        ],
+        [
+          "audit",
+          18553093,
+          14925047
+        ]
+      ],
+      "packet": "d06c2e159f57c9120d5d1b411474eb93e28ccec7de0c52a623b65a93b6ef9a72",
+      "pcm": "f18ee33482e058887f6ec84df0bc0aeee2cec6ad279c4baa6eac8a62878aad25",
+      "samples": 164000,
+      "wave": "51acd33afa7ed70ff93f36d11fe8133de3e87f99b0083a29d90c76dfe14ea3b1"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          18051817,
+          14357023
+        ],
+        [
+          "audit",
+          17450446,
+          9897840
+        ],
+        [
+          "plain",
+          12599468,
+          9897864
+        ],
+        [
+          "audit",
+          12648429,
+          12510936
+        ]
+      ],
+      "packet": "2123ec2bc46f3a77c45c407c47ec115b334b6effdf050d8c06c21b466adb1e7c",
+      "pcm": "6dc1860eeb3f44745f98e080a1dcc9084c6a6c563a79a2073467cee311d69693",
+      "samples": 164000,
+      "wave": "51acd33afa7ed70ff93f36d11fe8133de3e87f99b0083a29d90c76dfe14ea3b1"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          18256628,
+          17434380
+        ],
+        [
+          "audit",
+          16898048,
+          17909599
+        ],
+        [
+          "plain",
+          24979827,
+          21423580
+        ],
+        [
+          "audit",
+          24956442,
+          21381411
+        ]
+      ],
+      "packet": "b8946900a8fcf46f9867306f259a8e88b0cf2e785cc6843be8a60ecce3a409b7",
+      "pcm": "01c2b603c398946f5d9c9e942c53442d06d71fd88603d03de165014e36b977b5",
+      "samples": 164000,
+      "wave": "68f4ee5d1a81de72b9cdacb98c23bdb83d55e3843aa31889329fbd8c2b22533f"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          19859819,
+          13525428
+        ],
+        [
+          "audit",
+          24456892,
+          20963902
+        ],
+        [
+          "plain",
+          20128353,
+          20925976
+        ],
+        [
+          "plain",
+          17079540,
+          14515797
+        ]
+      ],
+      "packet": "f5ecd2b666c493b6ca811c11c5b759dc2f205114a95638a1e81e77ae34c94395",
+      "pcm": "3f57c534e2341fc814a8354187f4580e03ddb287725c9cbbf8591ae37c7ec489",
+      "samples": 164000,
+      "wave": "68f4ee5d1a81de72b9cdacb98c23bdb83d55e3843aa31889329fbd8c2b22533f"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14098048,
+          10884130
+        ],
+        [
+          "plain",
+          13817822,
+          11572466
+        ],
+        [
+          "audit",
+          13768277,
+          10927699
+        ],
+        [
+          "plain",
+          12129625,
+          10058278
+        ]
+      ],
+      "packet": "95e07d69bbc0aaa426fbc800e90fa359524ddc449130f04b84bd849a71feba43",
+      "pcm": "29dd619351f8abdd6fcef2cc89bb2a2856b846436ae537bef7631a5d95477635",
+      "samples": 164000,
+      "wave": "d6d44025adb9c62d5250ca9f0ec9c2f7b8479962765ee8b0b8c9cbb82f53623d"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13200451,
+          10981736
+        ],
+        [
+          "plain",
+          12358820,
+          10492657
+        ],
+        [
+          "audit",
+          13064557,
+          9903540
+        ],
+        [
+          "plain",
+          18644266,
+          10033656
+        ]
+      ],
+      "packet": "a2abe8fb5b4af75d4830bdcb5cd83026bfcf66e859a30f77dbc49822781d0c15",
+      "pcm": "3cfe2a5e6840e9fd44a7d7929d81bc7dddf1e700b57d4a22b44eb3da5f8d4bbe",
+      "samples": 164000,
+      "wave": "d6d44025adb9c62d5250ca9f0ec9c2f7b8479962765ee8b0b8c9cbb82f53623d"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15507736,
+          13097961
+        ],
+        [
+          "audit",
+          15595141,
+          13309973
+        ],
+        [
+          "audit",
+          16342100,
+          15386445
+        ],
+        [
+          "audit",
+          13902596,
+          11944421
+        ]
+      ],
+      "packet": "3d62087771a0190ef256aa527b73caf12521ef62efe77817cf7c5f42076d2e78",
+      "pcm": "08fc69efeefe6738ea15ef1e7050382c3d5a3ce4628dcd4e887a9900f3bd5ecf",
+      "samples": 164000,
+      "wave": "f9aa94dd6872679859b66ddcefd5814ff467b5bf3d7d9078f09f43e372174866"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          13483589,
+          11746710
+        ],
+        [
+          "plain",
+          13506937,
+          11665581
+        ],
+        [
+          "plain",
+          13884091,
+          11819795
+        ],
+        [
+          "audit",
+          13354683,
+          11749578
+        ]
+      ],
+      "packet": "d4a06cf6c596cbfdfd30e81a7caf8871fa3b7c1a0e467bade6bb04b3f3b87860",
+      "pcm": "e7e37e40dac4f71820d8355358101cbce7dfc3feef10944d061532d813d81593",
+      "samples": 164000,
+      "wave": "f9aa94dd6872679859b66ddcefd5814ff467b5bf3d7d9078f09f43e372174866"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14171872,
+          12568524
+        ],
+        [
+          "audit",
+          14312696,
+          12568629
+        ],
+        [
+          "plain",
+          14220368,
+          13349803
+        ],
+        [
+          "plain",
+          14163022,
+          12164318
+        ]
+      ],
+      "packet": "cca71594434b9927a5c59ea110963183b453580efe7e7a2065881ef263722239",
+      "pcm": "9d10750585b4bd0d05f451575702a21be3842ef5f6a749ce9734f3a9f55101d8",
+      "samples": 164000,
+      "wave": "e5ae10c5aafb215bf345c60400b26b6943ad6fddde33edf5890b7cad30427d8c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          13766923,
+          12201479
+        ],
+        [
+          "plain",
+          13783159,
+          11965109
+        ],
+        [
+          "plain",
+          15089765,
+          12106239
+        ],
+        [
+          "plain",
+          13754200,
+          12111465
+        ]
+      ],
+      "packet": "d774d1ac27ffbf315cb08ef123dbaf2d6e0c9ce3f5a3e9851978a54c0d6ff5c1",
+      "pcm": "16439f1b6297c9b6965aa88c4fb2d285fc1cf0f7c5911974e73de55ef55d19de",
+      "samples": 164000,
+      "wave": "e5ae10c5aafb215bf345c60400b26b6943ad6fddde33edf5890b7cad30427d8c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13154534,
+          11455634
+        ],
+        [
+          "audit",
+          13095268,
+          11356603
+        ],
+        [
+          "plain",
+          13091061,
+          11439788
+        ],
+        [
+          "audit",
+          13208171,
+          11776205
+        ]
+      ],
+      "packet": "35234041802628de5369909f6a523b5b5d56ed4bc0d6bcd574057574b9ace69c",
+      "pcm": "a401796973a1bc7ccde9a36af52b5bc118f558e70e048591b3f0c9685034eaa4",
+      "samples": 164000,
+      "wave": "86c01625b5ab39730a0e707e7f44ef792ccb67b2d54517858fbd891d5bef9bb1"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13337895,
+          14355595
+        ],
+        [
+          "audit",
+          13138732,
+          11781597
+        ],
+        [
+          "plain",
+          13836841,
+          11261481
+        ],
+        [
+          "plain",
+          12770771,
+          12634240
+        ]
+      ],
+      "packet": "c61197e50825be5263ed8193f30e4b59a4172cebba46c96b08a47994ae30cd04",
+      "pcm": "e7062079d6bcb1ff1318ec15867bfa7e6ea168219616b851f4d343f6c85da958",
+      "samples": 164000,
+      "wave": "86c01625b5ab39730a0e707e7f44ef792ccb67b2d54517858fbd891d5bef9bb1"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          14466032,
+          12602600
+        ],
+        [
+          "audit",
+          13837967,
+          12467243
+        ],
+        [
+          "plain",
+          18014800,
+          12121420
+        ],
+        [
+          "plain",
+          14472378,
+          11947847
+        ]
+      ],
+      "packet": "1160ca7f4a95fdb29de29c3beb412a9de47b1d731d8cb1f8e503e1bb891e9b23",
+      "pcm": "5be05addbe531eace1672e3a5a1798190f140f8ce7f729cdd90c0c3f5c0a3ff6",
+      "samples": 164000,
+      "wave": "8f2fc7ad2b2ae51095ad6d4cfb1e3bbe9e6910eed28d7ccab7d7d8c94f6ec05c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          13210879,
+          12271934
+        ],
+        [
+          "plain",
+          13658515,
+          12040374
+        ],
+        [
+          "audit",
+          13619045,
+          11739814
+        ],
+        [
+          "audit",
+          13655157,
+          11874680
+        ]
+      ],
+      "packet": "4eb89d218ab3189b7546a38998d49556d0f9e9f55ff17b7f6ac714cc0b89507d",
+      "pcm": "4be5e77f2dbdbbb2a7a29966c09fda970a6e45b7e3385e66459bf264e18e20c3",
+      "samples": 164000,
+      "wave": "8f2fc7ad2b2ae51095ad6d4cfb1e3bbe9e6910eed28d7ccab7d7d8c94f6ec05c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10707380,
+          9108246
+        ],
+        [
+          "plain",
+          10494631,
+          8614701
+        ],
+        [
+          "plain",
+          10693168,
+          8711441
+        ],
+        [
+          "plain",
+          10813675,
+          9121461
+        ]
+      ],
+      "packet": "9531bcbb9f707e0780fb74551526f0e565f6df4f15e64271f8c3c24363561e4a",
+      "pcm": "9a5a2cce5191671c892b4cde8f08f678819d2bd4c20b73aec1c0caa31ca1a5c4",
+      "samples": 164000,
+      "wave": "af667e32f392a5b0dece0d2b95449df8ee074906d3cce7f5f17a387b9393109f"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10540143,
+          8465525
+        ],
+        [
+          "plain",
+          10483438,
+          8432935
+        ],
+        [
+          "plain",
+          10384845,
+          8599382
+        ],
+        [
+          "audit",
+          10327798,
+          8823848
+        ]
+      ],
+      "packet": "3618837ed8f4d2c951e0fb71516f421f255ee2efa4022ac570be016b32b224b6",
+      "pcm": "38bed4c9eac41b591559d1ad6a453063cfbeb2aab3324efc3d619c9affbfe4ac",
+      "samples": 164000,
+      "wave": "af667e32f392a5b0dece0d2b95449df8ee074906d3cce7f5f17a387b9393109f"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13747908,
+          12462255
+        ],
+        [
+          "plain",
+          13497593,
+          11820023
+        ],
+        [
+          "plain",
+          13131369,
+          11849577
+        ],
+        [
+          "plain",
+          13374089,
+          11046126
+        ]
+      ],
+      "packet": "333c1722f7deb997a10501ed01d13b9c58e22168dcc6bb8b396fb53e7847e213",
+      "pcm": "5a9fa66acf596964871a8f0ee9d1fa281d3c89395b64e5a8a27ddbec4d4bf338",
+      "samples": 164000,
+      "wave": "bd7c93a898163d829dea620bbfe0080d9afd1a74612c1e03c5761fecb137a20f"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          13163851,
+          11641955
+        ],
+        [
+          "audit",
+          13277252,
+          12119360
+        ],
+        [
+          "plain",
+          14084691,
+          11816284
+        ],
+        [
+          "audit",
+          12951707,
+          11220675
+        ]
+      ],
+      "packet": "1317b9bec677fb688ade4206083f448bd9e70c89a8ec9faa9a2db60a7282f603",
+      "pcm": "e6755412f2ae286991c6062c1c7ed899d4406fb82e06d7c07ac1f29735d05884",
+      "samples": 164000,
+      "wave": "bd7c93a898163d829dea620bbfe0080d9afd1a74612c1e03c5761fecb137a20f"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13067577,
+          11539674
+        ],
+        [
+          "audit",
+          13029321,
+          11091312
+        ],
+        [
+          "plain",
+          13192324,
+          11404627
+        ],
+        [
+          "audit",
+          13941598,
+          12177150
+        ]
+      ],
+      "packet": "7886569ca18854884df3cb13073a0ee4eb7b3040ebd647f710e24d9e5634f398",
+      "pcm": "e56bf10f4b49cef45cd8ce9de26fc287756f8e6fe578433585cc66df84672b60",
+      "samples": 164000,
+      "wave": "32906e46c536ce3725019206557a3f1ae34e23c51cc347deee2be5fed81863bf"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12165598,
+          10683064
+        ],
+        [
+          "audit",
+          12332933,
+          10467775
+        ],
+        [
+          "plain",
+          11966601,
+          10290974
+        ],
+        [
+          "audit",
+          12000239,
+          9981728
+        ]
+      ],
+      "packet": "5f2d3e0161e3e86d827cefa0d225aef342e5bf6b234a09155140ac385cf5bedf",
+      "pcm": "82f5d2b7cbfeb61bfd6214b2f6a33e3ebc3ac9ba1ea1b2d4acbcf38202b8a9e1",
+      "samples": 164000,
+      "wave": "32906e46c536ce3725019206557a3f1ae34e23c51cc347deee2be5fed81863bf"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13329189,
+          11552859
+        ],
+        [
+          "plain",
+          13227752,
+          11463538
+        ],
+        [
+          "audit",
+          13466048,
+          11651555
+        ],
+        [
+          "audit",
+          13063073,
+          18717076
+        ]
+      ],
+      "packet": "6031463eb6ad665c2691f2df57e6494fdd6b044f27f300cbcb0f14ed200a1f9e",
+      "pcm": "2f03b1c00262649de2cac5307d5b84f15c9539f4470e2f3707d87f8844e4f065",
+      "samples": 164000,
+      "wave": "e7c80910d71decc400b6bbb698a3afaa1663f2e73504cf63cc81bb9a6f58eed1"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          15098226,
+          11987530
+        ],
+        [
+          "audit",
+          15258920,
+          13054276
+        ],
+        [
+          "plain",
+          22795593,
+          18874400
+        ],
+        [
+          "audit",
+          17153207,
+          14598623
+        ]
+      ],
+      "packet": "8ffb2b7a70b1660babc847911322efa27ea66dc30acb543b41743f7749984af2",
+      "pcm": "3afb3dddbbe09958323a5665d9eae1aeb49b8c3a4ec08e45e6f554174c3c0929",
+      "samples": 164000,
+      "wave": "e7c80910d71decc400b6bbb698a3afaa1663f2e73504cf63cc81bb9a6f58eed1"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13154076,
+          33092690
+        ],
+        [
+          "audit",
+          14393323,
+          13902530
+        ],
+        [
+          "audit",
+          26933319,
+          10747293
+        ],
+        [
+          "audit",
+          12585337,
+          10767819
+        ]
+      ],
+      "packet": "1126adc2e967c4d73ac6644d4ce4acfdcdb82aacecff30da075e81b4748fce94",
+      "pcm": "2cc7d5d7e42a4deb9ce5ae544dc430a3cecee38336bf8077ee9f57ff9a3ad0bf",
+      "samples": 164000,
+      "wave": "69cd47512b376d648cb4d70d3df9cd0817bc352199e77a72f3d81de4f101bdfc"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12482471,
+          10653843
+        ],
+        [
+          "audit",
+          11818038,
+          10479626
+        ],
+        [
+          "plain",
+          13275649,
+          10525159
+        ],
+        [
+          "plain",
+          13208825,
+          10364787
+        ]
+      ],
+      "packet": "5181d5fdf66802684f46d9b4b05075d61bdb41032dac8633ec0a39deb4f40d38",
+      "pcm": "7623fd1b4bf667e887b9a138ad4fbad72a957584ac2b5cad5977d4b3e7c4e186",
+      "samples": 164000,
+      "wave": "69cd47512b376d648cb4d70d3df9cd0817bc352199e77a72f3d81de4f101bdfc"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12302491,
+          10698788
+        ],
+        [
+          "plain",
+          12179681,
+          10224443
+        ],
+        [
+          "plain",
+          12513256,
+          10565187
+        ],
+        [
+          "plain",
+          12246309,
+          10398947
+        ]
+      ],
+      "packet": "a1a761acf664e43ea6240d6c2547a0df2da2dfa29e12b2ef3a2409ae12792875",
+      "pcm": "7cf490afde9dd6737fa9365ce428ab765766804b02a5ce1c6dd9dbf2ad5e8a7b",
+      "samples": 164000,
+      "wave": "26d21f079dd451ff8596af1a1c5c3315027aad6e008c38a75246c6e2d4469b89"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12102643,
+          10372028
+        ],
+        [
+          "plain",
+          11973314,
+          10292332
+        ],
+        [
+          "plain",
+          11706388,
+          10035502
+        ],
+        [
+          "plain",
+          11483421,
+          9906033
+        ]
+      ],
+      "packet": "7d80a7b049e50370a5a3390108da8e335b31c720efcb90221821bc3b5256c7ab",
+      "pcm": "db77dfa38bcefa76c73760aad093cf9dc558738d6ca9f4d9bf28170765225577",
+      "samples": 164000,
+      "wave": "26d21f079dd451ff8596af1a1c5c3315027aad6e008c38a75246c6e2d4469b89"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10110292,
+          8441268
+        ],
+        [
+          "plain",
+          9998195,
+          8113669
+        ],
+        [
+          "plain",
+          10009305,
+          8414753
+        ],
+        [
+          "plain",
+          9982739,
+          8480458
+        ]
+      ],
+      "packet": "110e6e317854e5091cab751f71445c34287a988b5712ed497c874fdc33db424a",
+      "pcm": "074d570d172625fde3529bb19ba296d3c7f5f425ac937313d63861d4eb95cde1",
+      "samples": 164000,
+      "wave": "84e2f56dc2dc3b9bc7c097f931773e49ee1f3994e114e185d553e45b8c7ce6c2"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10525124,
+          7938029
+        ],
+        [
+          "plain",
+          9914983,
+          8100755
+        ],
+        [
+          "audit",
+          9826926,
+          7736902
+        ],
+        [
+          "plain",
+          9711523,
+          7759679
+        ]
+      ],
+      "packet": "393cd7a1f32128c6da61323c991aaabb440c56d64244818a3fe566ba0012dd38",
+      "pcm": "ccd79e3ddbb1160bf130c207a5cb3c5254e6c4531e55a3b5b818027da937f483",
+      "samples": 164000,
+      "wave": "84e2f56dc2dc3b9bc7c097f931773e49ee1f3994e114e185d553e45b8c7ce6c2"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10623000,
+          7561076
+        ],
+        [
+          "plain",
+          10035847,
+          7990149
+        ],
+        [
+          "plain",
+          9824349,
+          8220641
+        ],
+        [
+          "plain",
+          10347714,
+          8359316
+        ]
+      ],
+      "packet": "762e48811dbbf4a8032a975a96fe8efd3895855bb286d372ef856440432660b4",
+      "pcm": "ce029a956db24671d880ca1a68cb12304586774aa918a1c9627e4afa32f8b80f",
+      "samples": 164000,
+      "wave": "e60fd40f591fccc0138680d157b9f2218a191adf3f8ebe8a45508f5ed9882b3e"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          8843856,
+          8342686
+        ],
+        [
+          "plain",
+          9455620,
+          8037313
+        ],
+        [
+          "plain",
+          9156315,
+          8035602
+        ],
+        [
+          "plain",
+          9318898,
+          8151329
+        ]
+      ],
+      "packet": "ea692966cf070a0408d40bd83a0d2dbef3ad50441be2afc46aa7e21c6c909cd7",
+      "pcm": "fa3789e022f72b79d358b8622622580452dbb2a46e33941692f760dca35c39c3",
+      "samples": 164000,
+      "wave": "e60fd40f591fccc0138680d157b9f2218a191adf3f8ebe8a45508f5ed9882b3e"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13045958,
+          12534849
+        ],
+        [
+          "audit",
+          13810614,
+          11501362
+        ],
+        [
+          "plain",
+          12894893,
+          11420459
+        ],
+        [
+          "plain",
+          13306151,
+          11440852
+        ]
+      ],
+      "packet": "c6c4d2d032710137fd5c0f8e2da1eca0d42a1959004cae41eefc0f8ad6767815",
+      "pcm": "a407a73aacb37e1a50019ec0a36059460f998c7099738be6d9e3e7dc558b2e9a",
+      "samples": 164000,
+      "wave": "489b7a22899ef016f986cd8af4d9000fb78c4ee16d79bf2802c6066d0996b1ff"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12734201,
+          11587912
+        ],
+        [
+          "audit",
+          12631461,
+          10733950
+        ],
+        [
+          "plain",
+          13401376,
+          11281000
+        ],
+        [
+          "plain",
+          13886299,
+          11680531
+        ]
+      ],
+      "packet": "b7baa89c5b403c514fa275819554c9938c2aa7dffbcfb1ecb77940bd4a7dc9f6",
+      "pcm": "6681d04ce56c7bbeb1a4c8fa67d18364b44ad0b58e95a2076a5f199f66e38a7a",
+      "samples": 164000,
+      "wave": "489b7a22899ef016f986cd8af4d9000fb78c4ee16d79bf2802c6066d0996b1ff"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11006753,
+          9993571
+        ],
+        [
+          "plain",
+          10428485,
+          9445406
+        ],
+        [
+          "plain",
+          9813584,
+          8719431
+        ],
+        [
+          "audit",
+          10530023,
+          9073805
+        ]
+      ],
+      "packet": "7c3c2c0e6c17300f76d63d2562ed2d50a33423ebf6b0c93d2c6a71352788c896",
+      "pcm": "2f0e87b97574b141ff74909950336b1c769cd414fe0b63a83d29317b76b449ac",
+      "samples": 164000,
+      "wave": "eeb8c1f87a34b3f80feb6ea0d3a1929b1d14beaa07df06ef4ad98cdc4cf26fd8"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10570797,
+          8099833
+        ],
+        [
+          "plain",
+          11155806,
+          8564845
+        ],
+        [
+          "audit",
+          11106106,
+          9282375
+        ],
+        [
+          "audit",
+          9546431,
+          8359928
+        ]
+      ],
+      "packet": "0f2208f2c7aba6f26fb496d8b03d5a648fd24f30d29e9df1bc948c69de3e46ba",
+      "pcm": "fc9e0977e88d5ac8552dfb8edb6373c753ac6f02e292dfee071dc96ffc35e1d4",
+      "samples": 164000,
+      "wave": "eeb8c1f87a34b3f80feb6ea0d3a1929b1d14beaa07df06ef4ad98cdc4cf26fd8"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11051381,
+          10437148
+        ],
+        [
+          "audit",
+          11238707,
+          10339411
+        ],
+        [
+          "audit",
+          11449839,
+          9950555
+        ],
+        [
+          "audit",
+          12200761,
+          10839959
+        ]
+      ],
+      "packet": "4cb2ea3e3ab0b6a3fa1279d9167c363ceb986f03f553f13148ea1571d13db02d",
+      "pcm": "b45a37c8e655dcfef46589b8c5ad717aa150cc389683b4c49d35b90d1e211e1e",
+      "samples": 164000,
+      "wave": "c5a092a25f0b20444d8229b15564416acc8c5b802d74f2eebe621a2dc681e930"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10979502,
+          8934703
+        ],
+        [
+          "plain",
+          10051224,
+          8874311
+        ],
+        [
+          "plain",
+          10625457,
+          8897863
+        ],
+        [
+          "audit",
+          9916314,
+          9389535
+        ]
+      ],
+      "packet": "2a6abbfc2a9f1f064b182d5820c1e80b38789663def729c15d9a5b51ea829fdb",
+      "pcm": "c60dbdee75ca2570c2d6f2584282d3e0b9872625cf772351d18c32fb721df76f",
+      "samples": 164000,
+      "wave": "c5a092a25f0b20444d8229b15564416acc8c5b802d74f2eebe621a2dc681e930"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          16833242,
+          9209155
+        ],
+        [
+          "audit",
+          11239074,
+          9360228
+        ],
+        [
+          "audit",
+          11445075,
+          9567412
+        ],
+        [
+          "audit",
+          11130306,
+          9636061
+        ]
+      ],
+      "packet": "d5a9e100d34f7c2a555b7a768748742557658a7da4564ca8f455d4d2f5c21d8f",
+      "pcm": "90d8e5ff4c98e05ac463c53fec337ba6d354677562901621d7dcdcd0962d2e16",
+      "samples": 164000,
+      "wave": "5adac59138bd6e763492f23c17bb6033cde78b874a79d0269b57b356521d4af4"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11282198,
+          8885413
+        ],
+        [
+          "plain",
+          11122768,
+          9169262
+        ],
+        [
+          "plain",
+          19168591,
+          9235441
+        ],
+        [
+          "audit",
+          10783053,
+          9018867
+        ]
+      ],
+      "packet": "60e2de7ca5cf567f17ca5cf7ec06e9d3db831c1a91ea0e93567a49f3f2a9c361",
+      "pcm": "6bf31652504425955652375f61f3bd79c19342b13bedbdba08408f5e186c1333",
+      "samples": 164000,
+      "wave": "5adac59138bd6e763492f23c17bb6033cde78b874a79d0269b57b356521d4af4"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12769763,
+          10589211
+        ],
+        [
+          "audit",
+          12349922,
+          11232383
+        ],
+        [
+          "audit",
+          12722176,
+          10421556
+        ],
+        [
+          "audit",
+          12502953,
+          10838653
+        ]
+      ],
+      "packet": "1065e6a5d6278b3b9a8b2945ad64f76e1d146fa8d957b13d6592bc6ff16d1ed9",
+      "pcm": "8c9747e21e17fba12ee30ca6007ec6c535b78c982d43eb90d510e8bbc5a2bf58",
+      "samples": 164000,
+      "wave": "7f474ddeedced78d951d894b766ca06d0cdffa2b3e1c264ad18cf4c7ccd4377e"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11900501,
+          10395486
+        ],
+        [
+          "audit",
+          11859645,
+          10546691
+        ],
+        [
+          "audit",
+          11787144,
+          10362062
+        ],
+        [
+          "plain",
+          12053394,
+          10184137
+        ]
+      ],
+      "packet": "2d848cc0b0dec7d409e3d105a5b245593c9c6eeeabad17210bf1005f4bba7f1c",
+      "pcm": "5359e360f703a77e835df837607b6c1b17c8eeb5510e2f139694b1aa201ebfe9",
+      "samples": 164000,
+      "wave": "7f474ddeedced78d951d894b766ca06d0cdffa2b3e1c264ad18cf4c7ccd4377e"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10691445,
+          9000661
+        ],
+        [
+          "plain",
+          11034424,
+          8431583
+        ],
+        [
+          "audit",
+          10522772,
+          9226359
+        ],
+        [
+          "audit",
+          10116806,
+          9424077
+        ]
+      ],
+      "packet": "1f94baf56927b97671e4ae07e28834367cfa182b680481c2df6b556d81e804f9",
+      "pcm": "2de1f0aa34023067ec2f926e5cb60958381a5c5c28ae362a5a72df473a64b614",
+      "samples": 164000,
+      "wave": "da899eca8ba59679d08c1447674acbd2f6d27673c5530004d8bc4dae9eee301e"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          9827881,
+          8261047
+        ],
+        [
+          "audit",
+          10336393,
+          8576261
+        ],
+        [
+          "plain",
+          9901697,
+          8723926
+        ],
+        [
+          "audit",
+          10297052,
+          9042193
+        ]
+      ],
+      "packet": "797d35bf9b4894dd13f1d19e97d19556287d8b109c646f0adb673a8d82352c42",
+      "pcm": "ff2a40f4bd437e900da352968b2c41046c58bf76a511434fd00c6274deaa71f4",
+      "samples": 164000,
+      "wave": "da899eca8ba59679d08c1447674acbd2f6d27673c5530004d8bc4dae9eee301e"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11014043,
+          9868467
+        ],
+        [
+          "plain",
+          10733757,
+          9242180
+        ],
+        [
+          "plain",
+          11238938,
+          9813559
+        ],
+        [
+          "plain",
+          11633424,
+          9716450
+        ]
+      ],
+      "packet": "78414a242e9856ebc531ca1a2a2521f0df4a7da029731f8599be4a3188c2dace",
+      "pcm": "c068369c193961587c5125b5f552b55f3bebb83376989b84e57e028018febc77",
+      "samples": 164000,
+      "wave": "8cb98d88f82380f419378ec37508a85f909897f3f5eb5214b990f3cb5f432401"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10722653,
+          9928312
+        ],
+        [
+          "audit",
+          11300402,
+          9750161
+        ],
+        [
+          "plain",
+          11306784,
+          9729234
+        ],
+        [
+          "plain",
+          11388876,
+          9729841
+        ]
+      ],
+      "packet": "6106c34d7c88cc21bb5d42da4b03fa5dc33e1bcc944b2b19c4546ad5123376e8",
+      "pcm": "3f0e3571d417588078b213f64ad3f1ed5f62e6ecfcd8ed6b970acf031f1a693e",
+      "samples": 164000,
+      "wave": "8cb98d88f82380f419378ec37508a85f909897f3f5eb5214b990f3cb5f432401"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13829582,
+          12117185
+        ],
+        [
+          "plain",
+          13385596,
+          12222080
+        ],
+        [
+          "plain",
+          13610221,
+          11938379
+        ],
+        [
+          "audit",
+          12733754,
+          10826357
+        ]
+      ],
+      "packet": "30c47053e31f76abed1c40fd4bdd322c01bb72d8940010dbdb33a96b933cdec3",
+      "pcm": "ded94b801b2f4521ae05b13e62fe353c2ad842d84b29aa7e49bbb4f75c2661d0",
+      "samples": 164000,
+      "wave": "bd7291f342f63ab05dbbd5cdabd1ef0d62203be91b36a6fe013ae298af44746b"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          13190080,
+          11730627
+        ],
+        [
+          "plain",
+          17601623,
+          11412120
+        ],
+        [
+          "plain",
+          14098995,
+          11589013
+        ],
+        [
+          "plain",
+          13080078,
+          11178615
+        ]
+      ],
+      "packet": "439751247476b046d6964b179c493c70d20c26789d7c01d815c13690a9b01c95",
+      "pcm": "1d2c5eccf3563938fa0785c3ac2aba46897435ff9243febe6c22a837c5d92bd2",
+      "samples": 164000,
+      "wave": "bd7291f342f63ab05dbbd5cdabd1ef0d62203be91b36a6fe013ae298af44746b"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          19150863,
+          17349606
+        ],
+        [
+          "audit",
+          20938687,
+          12930319
+        ],
+        [
+          "audit",
+          17223739,
+          16441075
+        ],
+        [
+          "audit",
+          17054119,
+          15941433
+        ]
+      ],
+      "packet": "a70cd101e853c0bc81ca99441508113eea297966062b1e2f37fae0a78da8deac",
+      "pcm": "0028536593847a2f0cb95137099c3dcaf4256fabcd28abdeaf48c59d08dfd6c3",
+      "samples": 164000,
+      "wave": "67fbb63780fa2059b2a2b6cac9900794f196f7dd47d9ea8f2821c583ef40f534"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          17751442,
+          15950165
+        ],
+        [
+          "plain",
+          20550384,
+          15023023
+        ],
+        [
+          "audit",
+          18507514,
+          15692722
+        ],
+        [
+          "audit",
+          17830234,
+          16249822
+        ]
+      ],
+      "packet": "d1a482ccd31bb36e861bf880952dcda02b66796acd5332508c910ab6c1c9edc1",
+      "pcm": "222a065f30d88e8d59015e0245141adf1c67e7f93a1a8bea904912bb2522c3ea",
+      "samples": 164000,
+      "wave": "67fbb63780fa2059b2a2b6cac9900794f196f7dd47d9ea8f2821c583ef40f534"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14796744,
+          12199937
+        ],
+        [
+          "plain",
+          15362572,
+          12187719
+        ],
+        [
+          "audit",
+          15235170,
+          12267446
+        ],
+        [
+          "audit",
+          14153486,
+          11749016
+        ]
+      ],
+      "packet": "50d4ea71693a7a487c616e0c18db96c474edd88f609bdec2e24f5e27af736118",
+      "pcm": "ea855a209f9f8c0d0784f93450720f444c17ddbd12b6737bae1a82a5d1d4959e",
+      "samples": 164000,
+      "wave": "14564cf6bee357c1b09ee5fee6fdbf7cda2d99e821d99991d21a103f8ffd7823"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11299842,
+          9182736
+        ],
+        [
+          "plain",
+          12243486,
+          10535714
+        ],
+        [
+          "plain",
+          10405557,
+          8753836
+        ],
+        [
+          "audit",
+          9683622,
+          7934963
+        ]
+      ],
+      "packet": "b7fb512e3a474f59ed6aa95c80273087986dee4f8874ad87c507c0e7dc77304a",
+      "pcm": "d60b4585ed6e4a304b14bf03e8e6336d2d5675d06894ea720a657b46dad7a8c5",
+      "samples": 164000,
+      "wave": "14564cf6bee357c1b09ee5fee6fdbf7cda2d99e821d99991d21a103f8ffd7823"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          21012805,
+          14354340
+        ],
+        [
+          "plain",
+          19069562,
+          15305201
+        ],
+        [
+          "audit",
+          24031976,
+          18392028
+        ],
+        [
+          "plain",
+          18651340,
+          14952398
+        ]
+      ],
+      "packet": "625489a3af44040f53cd99c4def888d8d1ba5981fb2e33af7ea8f4999f2f2ce4",
+      "pcm": "cdf7bdb520b20b3afcda8286450243e9d633bf8f880c7f61811f9a4ca0e4dd56",
+      "samples": 164000,
+      "wave": "96f2b5c2d1a98cef0d8073fed225cdd00b2db6ad248a658de42bc205cd8bda6c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12430415,
+          11189003
+        ],
+        [
+          "plain",
+          12606590,
+          11024705
+        ],
+        [
+          "plain",
+          12070257,
+          9789016
+        ],
+        [
+          "plain",
+          12253033,
+          10408827
+        ]
+      ],
+      "packet": "ead8af957a2a95a4dad480679feb80c61aa0dc76f31119e1d7643aa5c531e743",
+      "pcm": "50e52b5ebf7acb058319fa0a074b25bdb0d2202a708faea67321172ab33d85b5",
+      "samples": 164000,
+      "wave": "96f2b5c2d1a98cef0d8073fed225cdd00b2db6ad248a658de42bc205cd8bda6c"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10571635,
+          9323599
+        ],
+        [
+          "plain",
+          10757475,
+          9270951
+        ],
+        [
+          "audit",
+          10115277,
+          8838933
+        ],
+        [
+          "plain",
+          10673024,
+          8577340
+        ]
+      ],
+      "packet": "a5305e044e18f30fb774ee77854104716ca10741cafb0224cdba331b03c89069",
+      "pcm": "4b40b4db02cf7a273f76e5c9e400bb950d4860ca474faf379fa67aaf15bb8bc6",
+      "samples": 164000,
+      "wave": "25b39a4d3c86795948e285ddbe66a38985ed01daa5badb92fe1f43f921ae2d42"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14639363,
+          13094575
+        ],
+        [
+          "audit",
+          12071047,
+          10147043
+        ],
+        [
+          "plain",
+          10626223,
+          8675772
+        ],
+        [
+          "plain",
+          9536994,
+          9287580
+        ]
+      ],
+      "packet": "87859b6218d7b9314df1dc6b704d6bf455712000234119a36040390fe36dddee",
+      "pcm": "bb960b4d6370cd9ef2ab21c12760822f9449f10b4e286e6eb02f66ae1362b003",
+      "samples": 164000,
+      "wave": "25b39a4d3c86795948e285ddbe66a38985ed01daa5badb92fe1f43f921ae2d42"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13552981,
+          10959467
+        ],
+        [
+          "plain",
+          14167993,
+          11057000
+        ],
+        [
+          "audit",
+          14041250,
+          11479721
+        ],
+        [
+          "audit",
+          14154830,
+          11483204
+        ]
+      ],
+      "packet": "20765084a797f4a69475ccd37db966ec2521f1fe1afd7b7c16cc64112de8756f",
+      "pcm": "71a4886479b58bc6f58b9990168d26a6375162e847e89244cf5069467ddb1902",
+      "samples": 164000,
+      "wave": "3ef8a955b87cefb9b47300ea5336e2b9ecbbfd2821d8922fe01a39dc0421c799"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10550618,
+          8771801
+        ],
+        [
+          "audit",
+          9622484,
+          8514762
+        ],
+        [
+          "plain",
+          10085681,
+          8641388
+        ],
+        [
+          "audit",
+          9743331,
+          7458723
+        ]
+      ],
+      "packet": "504e9b55f95c191f18512b476949eb3a41eb50e4f0bb76529b42bde06054269d",
+      "pcm": "cea2782827b0824cf375803cddf314f684380c62e07f771ab79fb0ca04df4a0a",
+      "samples": 164000,
+      "wave": "3ef8a955b87cefb9b47300ea5336e2b9ecbbfd2821d8922fe01a39dc0421c799"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          17318692,
+          14894382
+        ],
+        [
+          "audit",
+          16360289,
+          13888708
+        ],
+        [
+          "audit",
+          17067898,
+          14313620
+        ],
+        [
+          "audit",
+          18143319,
+          13870488
+        ]
+      ],
+      "packet": "1721fe09248fc8348cf3faf48fc1a3cb7969d896bae65d64eed68e14b6750141",
+      "pcm": "0c50403423d40603983d0a93b472cbcdd0d93db0a5c7614c434e9d880f605107",
+      "samples": 164000,
+      "wave": "1f3ec5306503b1fa4a2e4b983e2db921991dec15f92f55c852bb7c71746f5cb5"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          17539829,
+          14790001
+        ],
+        [
+          "audit",
+          17566604,
+          14704259
+        ],
+        [
+          "plain",
+          16846467,
+          14673551
+        ],
+        [
+          "audit",
+          16741304,
+          14569535
+        ]
+      ],
+      "packet": "7b910bca3f93cdf0d6c5b247bfce95021b4ed5a5820d63ede743a12721fd187a",
+      "pcm": "c4a9150d4ee7518d4f0be34dd0566ee49230012cfcabeca1edd99612af241105",
+      "samples": 164000,
+      "wave": "1f3ec5306503b1fa4a2e4b983e2db921991dec15f92f55c852bb7c71746f5cb5"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10503837,
+          8788760
+        ],
+        [
+          "audit",
+          10456046,
+          8293816
+        ],
+        [
+          "plain",
+          10388611,
+          10224938
+        ],
+        [
+          "plain",
+          10632736,
+          9082584
+        ]
+      ],
+      "packet": "36a58406480d8c49c797d967f517cc9b6a4c3bae3c5b3b62ebd24160f9a92262",
+      "pcm": "34359144491c3e12924de90dd56d234e5471540d56100d42693f48cd21c2ff76",
+      "samples": 164000,
+      "wave": "e1aefeabd3f28003d68a59af59ea139a94adeb5163e750557292c8b041977286"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12991160,
+          10892016
+        ],
+        [
+          "audit",
+          11689391,
+          7745906
+        ],
+        [
+          "plain",
+          8718633,
+          7617970
+        ],
+        [
+          "plain",
+          9071614,
+          7696720
+        ]
+      ],
+      "packet": "fbfd9a62e2a3597aa586ba3985e9ec3e4947ca0db5ede3e3fbb46096f540b0bc",
+      "pcm": "a12067035f6c0c1b433ac125ee295fcea9dce0dfa405b00d57aa4a8776734069",
+      "samples": 164000,
+      "wave": "e1aefeabd3f28003d68a59af59ea139a94adeb5163e750557292c8b041977286"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14468217,
+          10171673
+        ],
+        [
+          "plain",
+          12336553,
+          10715485
+        ],
+        [
+          "audit",
+          12115247,
+          10165789
+        ],
+        [
+          "audit",
+          12520481,
+          12711600
+        ]
+      ],
+      "packet": "cef3127f7478f875f6f9742f727d5d728921fe1e62cd834587fb872f4b0791c6",
+      "pcm": "33223602044d15779c9e4b2b0f966c3e396d49cba4203525b651faa552e0a884",
+      "samples": 164000,
+      "wave": "a9aa9040a14838cfb17f7bd94abafe4057e8cbf58d63eb97122f5fa7caf4ccde"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          16861005,
+          13972364
+        ],
+        [
+          "audit",
+          16759752,
+          13726452
+        ],
+        [
+          "audit",
+          16578782,
+          13826440
+        ],
+        [
+          "audit",
+          16502014,
+          14167042
+        ]
+      ],
+      "packet": "03bff4f6a5ee2a71b94be7c85ccd89358ca3fc30808aaa23028f050ff33ec0bf",
+      "pcm": "270f88c22fe8e6175c207aef0229d4d5184ed32fdd0fa9d83d1e79a7cd1323f6",
+      "samples": 164000,
+      "wave": "a9aa9040a14838cfb17f7bd94abafe4057e8cbf58d63eb97122f5fa7caf4ccde"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12158434,
+          9989441
+        ],
+        [
+          "plain",
+          11845897,
+          9994546
+        ],
+        [
+          "audit",
+          11756500,
+          9787260
+        ],
+        [
+          "plain",
+          11751205,
+          10019774
+        ]
+      ],
+      "packet": "bc8f91944841f56a0c776da1eb540d817443929efd10f6c95227d40c77a682d7",
+      "pcm": "26efc4d36480b6a29ebac7f5693234875618ca284039931a0eaf2c14cd66af2a",
+      "samples": 164000,
+      "wave": "570a3ee86c18cc144dc7ae13714cdde49376c185dc4cabb85724956b749ca5d9"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11624126,
+          10210858
+        ],
+        [
+          "audit",
+          11632320,
+          10092795
+        ],
+        [
+          "audit",
+          11543354,
+          9802957
+        ],
+        [
+          "plain",
+          11563854,
+          9498002
+        ]
+      ],
+      "packet": "64655daccdc7674d182124f8aad9eae2e01c26b6b0261a8644bf89c145d07921",
+      "pcm": "0deebc9085491964323a7956468830b8d239ef2b04361bc83a5ce2aa56fb4ba1",
+      "samples": 164000,
+      "wave": "570a3ee86c18cc144dc7ae13714cdde49376c185dc4cabb85724956b749ca5d9"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12122406,
+          10658038
+        ],
+        [
+          "audit",
+          12222731,
+          10336535
+        ],
+        [
+          "audit",
+          11998259,
+          10317906
+        ],
+        [
+          "audit",
+          12298284,
+          10389991
+        ]
+      ],
+      "packet": "5e4f205e26ab22a558b8c134032bdf2cfa649bbdcbe1bbaee6847f5e447f9ad1",
+      "pcm": "ee9f092f9b558c941b6e381a9d9906bb98e37dd51b7191ddac179d7b83e727c5",
+      "samples": 164000,
+      "wave": "a76c425bf1144b05d9da581b3372b55fa36ff11d0b509e54336eb70ac6729e83"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12074901,
+          9959879
+        ],
+        [
+          "audit",
+          11640676,
+          9717136
+        ],
+        [
+          "audit",
+          11805728,
+          10168517
+        ],
+        [
+          "audit",
+          11897740,
+          10133439
+        ]
+      ],
+      "packet": "ac65c3de00d71c2fddbfb4e91c9d9cc5730f0a669df1d893d27243cbb8c98fdd",
+      "pcm": "c42b5a117b13548406f1628a83a9b6aa2034a5508b76d5282bd4b47b5efe871f",
+      "samples": 164000,
+      "wave": "a76c425bf1144b05d9da581b3372b55fa36ff11d0b509e54336eb70ac6729e83"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          12496495,
+          10888102
+        ],
+        [
+          "plain",
+          12427668,
+          10796290
+        ],
+        [
+          "plain",
+          12486832,
+          10650865
+        ],
+        [
+          "plain",
+          12504667,
+          10965219
+        ]
+      ],
+      "packet": "4ee0e0268c9fea67d86228662ce18b7748c3093b0f2cdfd31cb03da7f2dd79fe",
+      "pcm": "0e6e03e2ee43c0df0a8cf446987ced2a273209a1962258757b298741bebe2001",
+      "samples": 164000,
+      "wave": "9fac96525a288b5772331b4a452f419d98663f9bd6af037fdebbafa75b0d2807"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12318992,
+          10568581
+        ],
+        [
+          "plain",
+          12256355,
+          10246266
+        ],
+        [
+          "audit",
+          13467065,
+          10509560
+        ],
+        [
+          "plain",
+          12028968,
+          10261626
+        ]
+      ],
+      "packet": "362da90a33ff01d36ce5e0d118ade3ee46ad23616479b57aa94f8e7c0b1413e7",
+      "pcm": "4b8a43774c3fb0e3e48de32811cc793162fd0e16d84364f2e4ce6c26f03235c0",
+      "samples": 164000,
+      "wave": "9fac96525a288b5772331b4a452f419d98663f9bd6af037fdebbafa75b0d2807"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11540905,
+          9669820
+        ],
+        [
+          "audit",
+          11754062,
+          9831615
+        ],
+        [
+          "audit",
+          11771908,
+          10085914
+        ],
+        [
+          "plain",
+          11393771,
+          9904962
+        ]
+      ],
+      "packet": "d6c0ed4230b3189ac29039f920b2fbbe4c32cd993e9c091b565632bcb1575d01",
+      "pcm": "29d7f7fd34af91e866f77c282a059057abe69bb8e5baa3884b9e784c952cd1a4",
+      "samples": 164000,
+      "wave": "0e59b14af1e322f5d3535bacd5cb824b7fcd4ee0460747707aac3cb13d8fad5b"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11224331,
+          9510994
+        ],
+        [
+          "plain",
+          11473225,
+          9350722
+        ],
+        [
+          "audit",
+          11249148,
+          9738117
+        ],
+        [
+          "plain",
+          11084156,
+          10638735
+        ]
+      ],
+      "packet": "c2a221fed81ecf20af3ed7adfbf014e3fe8d2e37c09d087397237a3806ec82bf",
+      "pcm": "4c802792f2b425b97d3e76c77c66420ff063059785e7b5801850f7eec48a350d",
+      "samples": 164000,
+      "wave": "0e59b14af1e322f5d3535bacd5cb824b7fcd4ee0460747707aac3cb13d8fad5b"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          15768958,
+          12779399
+        ],
+        [
+          "plain",
+          14563323,
+          13448686
+        ],
+        [
+          "plain",
+          14414090,
+          12707899
+        ],
+        [
+          "audit",
+          14820814,
+          12760458
+        ]
+      ],
+      "packet": "9b19a41195b65993d933f30b4aa95ba0f7dcc6f3360299399df3673f33e46991",
+      "pcm": "9cafe0c1b6c696fbd2a85666ec3a115406cfa23f5f7e623abfa5514e03d6de46",
+      "samples": 164000,
+      "wave": "c6e987e4749b5e7d7e55907422705ce5b8b622a849fbd5e9793d051e326fdbac"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          21606935,
+          11812919
+        ],
+        [
+          "plain",
+          20101898,
+          20546038
+        ],
+        [
+          "plain",
+          16986351,
+          15570364
+        ],
+        [
+          "audit",
+          15529435,
+          15514465
+        ]
+      ],
+      "packet": "006af43ab8f7cdd6436e269dbed22969f6998d167a303edc2d81a614fffb8142",
+      "pcm": "9616e17878f8fdebfda33373d3179795240c8f907f81e54bbe8746a0e33f40bf",
+      "samples": 164000,
+      "wave": "c6e987e4749b5e7d7e55907422705ce5b8b622a849fbd5e9793d051e326fdbac"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11532818,
+          10304969
+        ],
+        [
+          "plain",
+          11527201,
+          9786951
+        ],
+        [
+          "plain",
+          11537030,
+          9781386
+        ],
+        [
+          "plain",
+          11585860,
+          9792515
+        ]
+      ],
+      "packet": "a3be6771e1e98fd4c22e2508bb2c2b217a19d7cadb2e675145e59f8511bed8f8",
+      "pcm": "62a73bd720b809f0f4742a048900ef894b96a167b2cc9bf2083ad62546f6eb47",
+      "samples": 164000,
+      "wave": "2b72e8d922a68c62b70ac3d2b8ff9413bcab274e64b137c43b8386719a35d4ce"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11381105,
+          9711184
+        ],
+        [
+          "plain",
+          12087701,
+          9709010
+        ],
+        [
+          "plain",
+          10709543,
+          9410734
+        ],
+        [
+          "audit",
+          10910064,
+          11759593
+        ]
+      ],
+      "packet": "b99bc33fb4b9ad28ac3e0a4ce14d65de6d88a0a13b295d5fdd08e011d1d1d439",
+      "pcm": "19d7f48ef2a353c9bbdd7612837da636365e45c847c40557eb946d4336632ecc",
+      "samples": 164000,
+      "wave": "2b72e8d922a68c62b70ac3d2b8ff9413bcab274e64b137c43b8386719a35d4ce"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10744157,
+          10759178
+        ],
+        [
+          "plain",
+          10819418,
+          9739999
+        ],
+        [
+          "audit",
+          11124220,
+          10103828
+        ],
+        [
+          "audit",
+          10349558,
+          11882719
+        ]
+      ],
+      "packet": "fd37d81f31ab0750cde11c718155a48b849d5d6a554a45bc4ca5cc58a8e63587",
+      "pcm": "d288296d00b316078ed05223b423f49bf4e39bb6c2bc1c100e04038a3770a067",
+      "samples": 164000,
+      "wave": "6b5ddd7d8a4e18ab0f3ff711050becb7d60590443276022e25c58c047e1b5c5a"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10318406,
+          10385966
+        ],
+        [
+          "audit",
+          10341503,
+          8645086
+        ],
+        [
+          "audit",
+          10204171,
+          8608751
+        ],
+        [
+          "audit",
+          10381147,
+          8435762
+        ]
+      ],
+      "packet": "6cd460b052fd455d5010ecab4c81f457542f528ede4d0bc11ee41df7ff9aaf4e",
+      "pcm": "97771a404af6cab3b4a7615239011dc83af83415f8b5bf24a8c1ce67d2150f8b",
+      "samples": 164000,
+      "wave": "6b5ddd7d8a4e18ab0f3ff711050becb7d60590443276022e25c58c047e1b5c5a"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          14252523,
+          11059800
+        ],
+        [
+          "audit",
+          13217946,
+          10582079
+        ],
+        [
+          "audit",
+          12618419,
+          10764639
+        ],
+        [
+          "plain",
+          12361518,
+          10567259
+        ]
+      ],
+      "packet": "60e748efa0acb12114d8f66a7bf43fcf980c8ffa93cc3426469eb5f74102ea78",
+      "pcm": "920f00cd60ca3f16b7ab7ce34ea935759cad61c8fb80cb6f6dafd65374e61ad5",
+      "samples": 164000,
+      "wave": "9a737c341423dd238ed4e952e051c91babec9e4390ef7e3196673eee6c465ce1"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          15605339,
+          13439558
+        ],
+        [
+          "plain",
+          16883788,
+          13189809
+        ],
+        [
+          "plain",
+          15850295,
+          13148772
+        ],
+        [
+          "plain",
+          12944810,
+          13023715
+        ]
+      ],
+      "packet": "4a4d6faad75a68296e2c036a86191f8e5bb4bb162ac25489379eeaa3223d2576",
+      "pcm": "2b35182a30f47612e58b327dc196d79dde9c28e2547a6b4c79daf47de976f35f",
+      "samples": 164000,
+      "wave": "9a737c341423dd238ed4e952e051c91babec9e4390ef7e3196673eee6c465ce1"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11457992,
+          9850884
+        ],
+        [
+          "plain",
+          11577641,
+          9717693
+        ],
+        [
+          "audit",
+          11491243,
+          9614962
+        ],
+        [
+          "plain",
+          11669928,
+          9510477
+        ]
+      ],
+      "packet": "f0b9552fad2b9d019e463465332b51beefbab23c3f9f01625a4d96d775995d15",
+      "pcm": "d3b68486a6c37c6997c43c93c4b3c934ef4f09a8ad28594963ab88ade26baaf3",
+      "samples": 164000,
+      "wave": "2ab9d68eaeedf4761a4b85b4c185fbd67e2a852299f830e5a31111ddf56916ce"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14978475,
+          12788821
+        ],
+        [
+          "plain",
+          14550035,
+          12006055
+        ],
+        [
+          "plain",
+          12819057,
+          11890694
+        ],
+        [
+          "audit",
+          10985211,
+          8993897
+        ]
+      ],
+      "packet": "0e36eb1e8d8e2b3a6c6a9e80253e459ae21e7bfc2353acaf6797c4f94172975a",
+      "pcm": "1940ff4c7f2c6b090eca65ea10728b2fc5d2fbb5f32da3512747a06c3bb932e1",
+      "samples": 164000,
+      "wave": "2ab9d68eaeedf4761a4b85b4c185fbd67e2a852299f830e5a31111ddf56916ce"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12350457,
+          10284305
+        ],
+        [
+          "audit",
+          12446163,
+          10503002
+        ],
+        [
+          "plain",
+          12166469,
+          11299520
+        ],
+        [
+          "audit",
+          12697211,
+          11073413
+        ]
+      ],
+      "packet": "6935229be0c0b08efc5b8fb57f040e25599b939ab493a75a639aab6e2fffb0de",
+      "pcm": "e50ad6be5b86ccc006dabca651f5a78d04aae5e74ca0b6d4ca1d9115f4fd50df",
+      "samples": 164000,
+      "wave": "465068095d75894d347c7814f7ea1a26fe94185b31551e6d6af41b8dbc864ce3"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          15712400,
+          13028632
+        ],
+        [
+          "audit",
+          16809190,
+          13106826
+        ],
+        [
+          "plain",
+          13237372,
+          12964867
+        ],
+        [
+          "audit",
+          12078840,
+          10310801
+        ]
+      ],
+      "packet": "7f29414c07407490d959061a0eff8e382b47eba305da0e82504ac4eb4e7f0d2d",
+      "pcm": "9b3a24d0b4d8e0f75ec4ff87c46278777ab234536157d65268b7409ac71e4366",
+      "samples": 164000,
+      "wave": "465068095d75894d347c7814f7ea1a26fe94185b31551e6d6af41b8dbc864ce3"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10634908,
+          8915921
+        ],
+        [
+          "audit",
+          17928642,
+          10881598
+        ],
+        [
+          "plain",
+          13229546,
+          11228289
+        ],
+        [
+          "audit",
+          13368777,
+          11200999
+        ]
+      ],
+      "packet": "211728e4d9a47afafd197d0bd8077e9add66fb11d1602b94a7fe1340141ac447",
+      "pcm": "9282aa5bcca1245a86f655e35f8192cbd10f824c5ea916ca8bbf668771333430",
+      "samples": 164000,
+      "wave": "dcc0bc4ead3b3eca0770c4846d3a96ef5d8a984a07587da5043c0177543ec16d"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10163398,
+          8453314
+        ],
+        [
+          "plain",
+          10258848,
+          8346042
+        ],
+        [
+          "plain",
+          10488738,
+          8646494
+        ],
+        [
+          "audit",
+          9962958,
+          8610250
+        ]
+      ],
+      "packet": "933df196fce1bb3039541ab7f99994b67c38b953eb872d743e00764898ebf83c",
+      "pcm": "154955aa60e6f69b5ebec87e4e9831d5599e7c1433f1fbb959c47454632984ab",
+      "samples": 164000,
+      "wave": "dcc0bc4ead3b3eca0770c4846d3a96ef5d8a984a07587da5043c0177543ec16d"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13813212,
+          11846138
+        ],
+        [
+          "plain",
+          17827659,
+          15620939
+        ],
+        [
+          "plain",
+          18153248,
+          15711397
+        ],
+        [
+          "audit",
+          17606479,
+          14710130
+        ]
+      ],
+      "packet": "0a73fc3bd44edc843ba9c68ab38fd9b1cb867238740f427c5fa6a54997227628",
+      "pcm": "d3eab2ecbbe4c85f476b0d85740250c22562ace7a40aae463c1af02b3c02ba7b",
+      "samples": 164000,
+      "wave": "2942db7c4535d62687a8423a8257ca96d2a884612f15f767677b117f0722e1a8"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12997969,
+          12675047
+        ],
+        [
+          "audit",
+          13272450,
+          11233805
+        ],
+        [
+          "audit",
+          12389116,
+          11559708
+        ],
+        [
+          "plain",
+          13643613,
+          11675480
+        ]
+      ],
+      "packet": "966496d89789d02e2bbfdb8d1ed4d000943f60906c18cecdb34117320b6056ae",
+      "pcm": "842fb28bc0230e2e36c06b963880263ab20c3565ec3f132aa8339f92d5dbbef1",
+      "samples": 164000,
+      "wave": "2942db7c4535d62687a8423a8257ca96d2a884612f15f767677b117f0722e1a8"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13620099,
+          11538543
+        ],
+        [
+          "plain",
+          13530502,
+          11332599
+        ],
+        [
+          "plain",
+          14114369,
+          11459465
+        ],
+        [
+          "plain",
+          11078633,
+          11090963
+        ]
+      ],
+      "packet": "72d53c42a9b5a49579425827389c0f6348b10da3df72d71f10ced8a84c1d8bae",
+      "pcm": "4514851361590b7835fae2dbbf81b1b1f51b7d93e2a9311943aa299a0a97e3c7",
+      "samples": 164000,
+      "wave": "6005731181dcc4c87022f3340ca3d9e02ff5484abb6b7345e5d1ba92a1748b5f"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11746866,
+          9529104
+        ],
+        [
+          "audit",
+          10836311,
+          9422629
+        ],
+        [
+          "audit",
+          11861898,
+          9877134
+        ],
+        [
+          "audit",
+          13667826,
+          10267766
+        ]
+      ],
+      "packet": "770b9065dadf5304ce2966c9e87a352f496aa7061a778373f68db6029b256106",
+      "pcm": "b3258c799db11e1e6842c85aad1531f027c2e064d6391cc95098949d47af9c78",
+      "samples": 164000,
+      "wave": "6005731181dcc4c87022f3340ca3d9e02ff5484abb6b7345e5d1ba92a1748b5f"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11592850,
+          9684626
+        ],
+        [
+          "plain",
+          11299708,
+          10267147
+        ],
+        [
+          "audit",
+          11306048,
+          9872479
+        ],
+        [
+          "audit",
+          11732215,
+          9779514
+        ]
+      ],
+      "packet": "b021d82739cb32e2baf2a317ae7391a84ec68b347d92797b88acb37981c12a8f",
+      "pcm": "7d7c9619d479fec5de01afb30146ec640e60bb924a9033204bd63b481dcb3149",
+      "samples": 164000,
+      "wave": "b677aa2a8600eaac072703c3389c37ec6d2b9d9427273fc7c064b39a8bef3332"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10906239,
+          9059165
+        ],
+        [
+          "audit",
+          11005178,
+          9505063
+        ],
+        [
+          "audit",
+          10859999,
+          8901087
+        ],
+        [
+          "plain",
+          11194303,
+          9196140
+        ]
+      ],
+      "packet": "620ce40f4eaa4657da79c09c13651b02d82beed11cae980359ab5aad7c88ba37",
+      "pcm": "7655d36f0d4983c8d2a48ee2c25fb4b52abacdfc466c023105e06c22e6a35099",
+      "samples": 164000,
+      "wave": "b677aa2a8600eaac072703c3389c37ec6d2b9d9427273fc7c064b39a8bef3332"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          9774586,
+          7614478
+        ],
+        [
+          "audit",
+          9218879,
+          7649820
+        ],
+        [
+          "plain",
+          9207679,
+          7633314
+        ],
+        [
+          "plain",
+          9632439,
+          7476750
+        ]
+      ],
+      "packet": "86fb7e6c3476c3207081edaba074bc5198ec47c53ec6c9c40b5987d84952e47f",
+      "pcm": "8149d8523daf7363ef50dfce1f092d6026e67e755476e3e7ccc0bcfa9a88efee",
+      "samples": 164000,
+      "wave": "ffb96bed1cc1ec1d4bd522d32be78ba2cc420d2cc49ccbdef2a5d035c24cb036"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          9062904,
+          7399048
+        ],
+        [
+          "plain",
+          8983385,
+          7331754
+        ],
+        [
+          "audit",
+          9236352,
+          7342252
+        ],
+        [
+          "plain",
+          8859373,
+          7394317
+        ]
+      ],
+      "packet": "2fbfb17b0a83ad7b5122022caed6f5c990ffa142abec699ef926fa877c2a4cd5",
+      "pcm": "9adceac60dd530ba3003dfdfdeadd9647477c7a49cece3992eba2dcefb20c051",
+      "samples": 164000,
+      "wave": "ffb96bed1cc1ec1d4bd522d32be78ba2cc420d2cc49ccbdef2a5d035c24cb036"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12399226,
+          10346154
+        ],
+        [
+          "audit",
+          11677598,
+          10184994
+        ],
+        [
+          "audit",
+          15914173,
+          9942237
+        ],
+        [
+          "audit",
+          11801356,
+          9905023
+        ]
+      ],
+      "packet": "b13a05b3f1f4d381940b5b71780ae07f74222d4d4519d3c2a8b233994584ecbf",
+      "pcm": "ffefa7856cb5b834f3456de5005c847bf51c47fb21dd09446270647524ae7982",
+      "samples": 164000,
+      "wave": "5cea567e934264fb989a292c4ff2d151f10047e25c01fb9853dc8d28061a4244"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10753889,
+          8870512
+        ],
+        [
+          "plain",
+          10559145,
+          8932320
+        ],
+        [
+          "plain",
+          10458121,
+          8799611
+        ],
+        [
+          "audit",
+          10652152,
+          9270659
+        ]
+      ],
+      "packet": "7aefa0483b2dba5e5486a892ecf087aa3a717fd454d85dfc46a8ae0940ef076e",
+      "pcm": "f1a0205b24a9e1d3dd48adb9d191cd564f085b5155c2bf63a1a35d8b9589a83a",
+      "samples": 164000,
+      "wave": "5cea567e934264fb989a292c4ff2d151f10047e25c01fb9853dc8d28061a4244"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11212857,
+          9313305
+        ],
+        [
+          "plain",
+          11079979,
+          9424993
+        ],
+        [
+          "plain",
+          10579592,
+          8954568
+        ],
+        [
+          "plain",
+          10461354,
+          8893082
+        ]
+      ],
+      "packet": "aede4e563b7932af46a6a80bee40c5da44f85907e0d0490fd14986077346ffd9",
+      "pcm": "1f1cac680f01af125ae275b839482a1d75bd4cb3047847ea098dc130c94fca7f",
+      "samples": 164000,
+      "wave": "58747424f428be7d046aea843247e487cb70030d7b9b9f4bae88c77e8c8a5621"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10471371,
+          8915886
+        ],
+        [
+          "plain",
+          10606329,
+          8682700
+        ],
+        [
+          "audit",
+          10735702,
+          9262621
+        ],
+        [
+          "audit",
+          10533851,
+          9165646
+        ]
+      ],
+      "packet": "7cc2668c2426a84c8292b987d00e3f40277dfdef9bd181d5039efa5210472f2c",
+      "pcm": "a7c8ad510ce9a9660aa190c85c5861732a6c6ec9e6f4f3a75ef36a3bb1c64ae3",
+      "samples": 164000,
+      "wave": "58747424f428be7d046aea843247e487cb70030d7b9b9f4bae88c77e8c8a5621"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10594334,
+          9066468
+        ],
+        [
+          "plain",
+          10559058,
+          8646620
+        ],
+        [
+          "plain",
+          10395055,
+          9423752
+        ],
+        [
+          "audit",
+          10790089,
+          8647476
+        ]
+      ],
+      "packet": "ee01e998146dbf9461275fc4a74928892350eaec518654e38d73e4b161acbcbf",
+      "pcm": "62a5b18046c836ef178bb8380742bdc74770583caee2f07907dc252c1ca28e57",
+      "samples": 164000,
+      "wave": "f99cf87c2907a07004d363ffae6f1cdd4e07ca44aaabc249349d94627644d3f8"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          10355866,
+          8667656
+        ],
+        [
+          "audit",
+          10389845,
+          8420964
+        ],
+        [
+          "audit",
+          14212284,
+          8937649
+        ],
+        [
+          "audit",
+          11791585,
+          8710346
+        ]
+      ],
+      "packet": "71fee1c4743397057c8732d617ad00f9779958fd46d3e747ec8a4eb5ef6e97de",
+      "pcm": "1937a5d36a1a6b3669a8c186e821b0a78923c4661f2a3115032c734a7ff7913b",
+      "samples": 164000,
+      "wave": "f99cf87c2907a07004d363ffae6f1cdd4e07ca44aaabc249349d94627644d3f8"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10616249,
+          8497529
+        ],
+        [
+          "audit",
+          10383099,
+          8685571
+        ],
+        [
+          "plain",
+          10032970,
+          8741369
+        ],
+        [
+          "plain",
+          10182264,
+          8485275
+        ]
+      ],
+      "packet": "f2b04d4f5e8e6ffdb54aa719ad39777302a4a9f763672d71bdda9d1c0e567694",
+      "pcm": "1d796e4238a8e27fb4bdf26e128fa4d72e78a7996ace76ef474b38c1f47ebc83",
+      "samples": 164000,
+      "wave": "5b4f2783e11c5fc32e9deb16334b7bf543120d273f60b25237268fa916b7dc7a"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          10912375,
+          8688821
+        ],
+        [
+          "plain",
+          10828915,
+          8749873
+        ],
+        [
+          "audit",
+          10917996,
+          8859273
+        ],
+        [
+          "plain",
+          10337331,
+          8507400
+        ]
+      ],
+      "packet": "9f752852ff45a36fd67f8369bede3fff34d01d2482b7c3599e64c3d11b9a9822",
+      "pcm": "b1386c3362470a450097b48c74038ea7f13b0d6ec2c29b1397690816636e7c4f",
+      "samples": 164000,
+      "wave": "5b4f2783e11c5fc32e9deb16334b7bf543120d273f60b25237268fa916b7dc7a"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10035822,
+          8428011
+        ],
+        [
+          "audit",
+          12343560,
+          8334729
+        ],
+        [
+          "audit",
+          10091779,
+          8904110
+        ],
+        [
+          "plain",
+          10082585,
+          7985906
+        ]
+      ],
+      "packet": "79b6c6bd622d82e7c06730d39c666e6ef651d926784b362b8be3cbe34acdbd91",
+      "pcm": "ec00290e3e6ebdcac996d3d2d531333c07594a4f3d65f787b649a39649e9131e",
+      "samples": 164000,
+      "wave": "cdb01ee5d11908dfc2d4ec5b8e595470dc5bee39ef1d92b865da2a069baeb56d"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          9711150,
+          7809713
+        ],
+        [
+          "audit",
+          9346688,
+          7333596
+        ],
+        [
+          "audit",
+          9349614,
+          7669004
+        ],
+        [
+          "audit",
+          9463628,
+          7957748
+        ]
+      ],
+      "packet": "c70ea2917a6112474fbded4a4948ab32e2187f642db82b9187181d4f14ab18a3",
+      "pcm": "43d9e0cbcfd3b8a3ad738e38dbf47506c5308de10f34bfc1e5f80aecd1781133",
+      "samples": 164000,
+      "wave": "cdb01ee5d11908dfc2d4ec5b8e595470dc5bee39ef1d92b865da2a069baeb56d"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10817566,
+          9177499
+        ],
+        [
+          "plain",
+          10121111,
+          8864506
+        ],
+        [
+          "audit",
+          9652067,
+          8156975
+        ],
+        [
+          "audit",
+          9124081,
+          8230288
+        ]
+      ],
+      "packet": "aa8e3d37a68be2aa683f627f8b8e54e82bb02c4624a0d9240e49115ea135e4f0",
+      "pcm": "decf76ee4249809c1ca28f63b2ae2c5251aa918242dd838f68aa4b847f090af4",
+      "samples": 164000,
+      "wave": "eb9c425fb66194272a600ebb77213c2eeaf389879989a0c7e7c4c955eb063aed"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          12017135,
+          7827094
+        ],
+        [
+          "plain",
+          12571058,
+          10557406
+        ],
+        [
+          "audit",
+          13180469,
+          10879168
+        ],
+        [
+          "plain",
+          13477330,
+          10888786
+        ]
+      ],
+      "packet": "c35c3845857dc6593f95d7d738196f267935c41af83edeb6bb132f85012b2c53",
+      "pcm": "7d07719b69878d9aaa0991257f2a3028651634f3738dccf29950aaedd9432ec3",
+      "samples": 164000,
+      "wave": "eb9c425fb66194272a600ebb77213c2eeaf389879989a0c7e7c4c955eb063aed"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          13853958,
+          11362448
+        ],
+        [
+          "plain",
+          13102511,
+          11214211
+        ],
+        [
+          "audit",
+          12863436,
+          11457340
+        ],
+        [
+          "audit",
+          12851353,
+          11162604
+        ]
+      ],
+      "packet": "d6fca2db6b152ef285aecf7d809a23ea754fc2942cd4bf13ee718eaeb3e3c854",
+      "pcm": "0d3c835e491ea7a0fa5498852c09c3dc10361e60a361590d157f43d5787f546b",
+      "samples": 164000,
+      "wave": "532fcc3a5820b9f174d5271e6221e91115258003c6b17ca92937b1a0add26100"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11886376,
+          10285550
+        ],
+        [
+          "audit",
+          12038651,
+          10602263
+        ],
+        [
+          "plain",
+          11532920,
+          10629441
+        ],
+        [
+          "plain",
+          12503589,
+          10068621
+        ]
+      ],
+      "packet": "1fb0300d366e0f6b94a8953efef0ec1ea25138bcb3fd24c3a80e0dc0cf6b088f",
+      "pcm": "54cfdc1426a1fdbc22f123dbe6674b36268a70cced4110f5d600faa702f17e0f",
+      "samples": 164000,
+      "wave": "532fcc3a5820b9f174d5271e6221e91115258003c6b17ca92937b1a0add26100"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          11401283,
+          9752681
+        ],
+        [
+          "plain",
+          11015998,
+          9291393
+        ],
+        [
+          "plain",
+          11132232,
+          9167884
+        ],
+        [
+          "plain",
+          10085759,
+          9421704
+        ]
+      ],
+      "packet": "6adafaf9e23360538d6dce45b77bc33e2b5f135bc5f56bf9b7161a43dab1ae3a",
+      "pcm": "8b8224b1287dac5f85cc44043d98d03027fd5805be66a7324199ced6a7adefcd",
+      "samples": 164000,
+      "wave": "9730c44819f008fd4aefa4481f89e20ef8194fb05ee0b7d6e7541c9a713fb0ec"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          9719564,
+          7529175
+        ],
+        [
+          "plain",
+          10108613,
+          8102285
+        ],
+        [
+          "plain",
+          10713408,
+          8845419
+        ],
+        [
+          "audit",
+          10011887,
+          8630719
+        ]
+      ],
+      "packet": "79d14659ff12a25f95885a9a98c45bc54eff12d0dd6af5e3a54173bfdccc0854",
+      "pcm": "a8ad945db44c1ea6f456ec7d36aece4d793b1cf2662d3d12294ab87cd655f88a",
+      "samples": 164000,
+      "wave": "9730c44819f008fd4aefa4481f89e20ef8194fb05ee0b7d6e7541c9a713fb0ec"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          10086636,
+          8176411
+        ],
+        [
+          "plain",
+          8568725,
+          8204075
+        ],
+        [
+          "audit",
+          8261318,
+          6569210
+        ],
+        [
+          "audit",
+          9390511,
+          7980867
+        ]
+      ],
+      "packet": "192e735ba5a04d13d34f212463dcbfec2c679976f45de38c325e6f28ddae84a6",
+      "pcm": "0d93e49b06929668e85c9d6bf4adaf67e69b0214904f361d563d559041462f88",
+      "samples": 164000,
+      "wave": "6dfef3fbce0c29121c8ace142e819237b5edb380e1fcf57c10a2e65c38b1fcd2"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          8850103,
+          6534343
+        ],
+        [
+          "audit",
+          8927698,
+          6594293
+        ],
+        [
+          "audit",
+          8594565,
+          7282216
+        ],
+        [
+          "plain",
+          8842173,
+          6324944
+        ]
+      ],
+      "packet": "fb44dea2d1a46e0cb8c17d936630e5e2ca75d4bf4dffd6a03a676fc85614085c",
+      "pcm": "31e0a4b8c43cb724bb2577114ceed7c0bd62325ea4697b5a4509fc8680bb8aad",
+      "samples": 164000,
+      "wave": "6dfef3fbce0c29121c8ace142e819237b5edb380e1fcf57c10a2e65c38b1fcd2"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          14451050,
+          12423120
+        ],
+        [
+          "audit",
+          15885726,
+          12471199
+        ],
+        [
+          "plain",
+          14209777,
+          12421085
+        ],
+        [
+          "plain",
+          15863501,
+          13263442
+        ]
+      ],
+      "packet": "253b23376565048f91082515f301e7972c86bad0338f9e8bf37df68a366e6990",
+      "pcm": "ac10c6d5844b07f31843fe15aa012617f8e19b751f10a75508bed4136afe1d11",
+      "samples": 164000,
+      "wave": "914366d51a5849b0a2aa8ca5a10c83acac42dbcc45c5a278f3059c65a2d303cc"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          13498725,
+          12279888
+        ],
+        [
+          "audit",
+          13124270,
+          16422035
+        ],
+        [
+          "plain",
+          13907652,
+          12053763
+        ],
+        [
+          "plain",
+          13482897,
+          13673007
+        ]
+      ],
+      "packet": "e583af756629111b089b2ea5b19d15af5c7f3744c34eeee5ac34e43f64d32e20",
+      "pcm": "79265b0569933bef54caed8fd78f59c8da691ae85c32a73afdf08b2dbf6deb3a",
+      "samples": 164000,
+      "wave": "914366d51a5849b0a2aa8ca5a10c83acac42dbcc45c5a278f3059c65a2d303cc"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13372197,
+          11409940
+        ],
+        [
+          "audit",
+          13976314,
+          11418835
+        ],
+        [
+          "audit",
+          12769376,
+          12001666
+        ],
+        [
+          "plain",
+          12728739,
+          12208531
+        ]
+      ],
+      "packet": "428773017b0b590a0b16775d22ff23b2240734d18eae6bd98b66bc14817a02d4",
+      "pcm": "812627825bb5cd1cecb0e4f8d2fe8c520aadcef226e4dd99fab54f022d75bc38",
+      "samples": 164000,
+      "wave": "dbba1663f6473ca888f9a885a443de289272ab5ca6ad1d28d10bc2f87b7ac092"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14042023,
+          10945985
+        ],
+        [
+          "audit",
+          13224043,
+          10844288
+        ],
+        [
+          "plain",
+          16800219,
+          10792018
+        ],
+        [
+          "audit",
+          21233286,
+          10916384
+        ]
+      ],
+      "packet": "8654e1b6c04184cf9d4957f5f9a3dc343a69391e7d410775198a161bb5a3c339",
+      "pcm": "93e1fc81c9ed258df8e9c6bf95a01a495d07eb03d382574cebc5fec870d642a6",
+      "samples": 164000,
+      "wave": "dbba1663f6473ca888f9a885a443de289272ab5ca6ad1d28d10bc2f87b7ac092"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          10417147,
+          9052217
+        ],
+        [
+          "audit",
+          10457486,
+          11082341
+        ],
+        [
+          "audit",
+          10267427,
+          8732392
+        ],
+        [
+          "audit",
+          10481722,
+          8796759
+        ]
+      ],
+      "packet": "86e3d71fd700a6909afcec1db80268ff3996db67a6de110bd35d42f36d2b1b1f",
+      "pcm": "0925e6145616fa9ff2a6dc7bf9ec9ffd7c9e00a762d1098deb998ec59839ac45",
+      "samples": 164000,
+      "wave": "00db8104fff18885270e72dd8ae48533f78bdf71c8bfed84f771efc4a7515ca7"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          11480878,
+          8608854
+        ],
+        [
+          "audit",
+          13016230,
+          12124267
+        ],
+        [
+          "audit",
+          13868036,
+          9360521
+        ],
+        [
+          "audit",
+          10510286,
+          9621582
+        ]
+      ],
+      "packet": "0a58c8ce5299f48cdb8bf9cdbd6055fa8f552d833a7986cd6fd66bab462abb23",
+      "pcm": "b2765a354601c767c2feefc34d08984c50103ad5c9724c1792b7f84f0c0cd77e",
+      "samples": 164000,
+      "wave": "00db8104fff18885270e72dd8ae48533f78bdf71c8bfed84f771efc4a7515ca7"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          15157933,
+          10324160
+        ],
+        [
+          "plain",
+          15762090,
+          15828592
+        ],
+        [
+          "audit",
+          11473305,
+          10976720
+        ],
+        [
+          "plain",
+          14183145,
+          9386916
+        ]
+      ],
+      "packet": "264a8875cd57dc8e93054659fcc63e357f2e079068c547cd258613011f68fa76",
+      "pcm": "49ed9e44dff55dab85eb5447e9453bf008e73ef083fe71625b2a51305fb34246",
+      "samples": 164000,
+      "wave": "e071053786e5ac59731e8746ac585b28bbdce2949b549112a4140c2fb9220d75"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          11720871,
+          8905301
+        ],
+        [
+          "plain",
+          14720022,
+          10133984
+        ],
+        [
+          "audit",
+          16236767,
+          9102191
+        ],
+        [
+          "plain",
+          14705693,
+          11044629
+        ]
+      ],
+      "packet": "8629dca7daf4bfaea918a7da5278c119ccc42ca1fa0986914bd99f37073bb16a",
+      "pcm": "b30c1ded65f5f086dbfa39150e17bdfed023b9d947492ea6210760e522fc3f37",
+      "samples": 164000,
+      "wave": "e071053786e5ac59731e8746ac585b28bbdce2949b549112a4140c2fb9220d75"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          13626499,
+          11068255
+        ],
+        [
+          "plain",
+          11485110,
+          8194125
+        ],
+        [
+          "plain",
+          9828688,
+          8420494
+        ],
+        [
+          "audit",
+          10282700,
+          10196678
+        ]
+      ],
+      "packet": "7c4b525aead9b632fc271297197b28efe4e99ac5b11f90e57299b799791efc5f",
+      "pcm": "b1452e530d559232af877e12527c5e8892c133d0cb8b4104ec21c4964a8bf308",
+      "samples": 164000,
+      "wave": "4c40db50c890beac8666b2786eb59495f71471d4b7087c64190a2c3a86aff898"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          12861601,
+          10421481
+        ],
+        [
+          "plain",
+          13169342,
+          10617158
+        ],
+        [
+          "audit",
+          12770519,
+          10499313
+        ],
+        [
+          "plain",
+          13197130,
+          10506509
+        ]
+      ],
+      "packet": "446671de3df33b365c5d3ba3cb4d3ff74780eb518026dbe196d1992d7c3df1e2",
+      "pcm": "c59aba60e2779c370c1733a22fd5f4377edf38b17ebdd2edd35e85a25f26b198",
+      "samples": 164000,
+      "wave": "4c40db50c890beac8666b2786eb59495f71471d4b7087c64190a2c3a86aff898"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11124304,
+          8628041
+        ],
+        [
+          "audit",
+          10619592,
+          8985431
+        ],
+        [
+          "plain",
+          10724215,
+          9129458
+        ],
+        [
+          "audit",
+          10902403,
+          8780376
+        ]
+      ],
+      "packet": "cac1962c045dc7f08f1b624a8e168c2863e1ac18ace701d512fd5a0aebb1137c",
+      "pcm": "24a4c1e80df60c546cc5b698cdbe31fb76633c2897a29fdc224e8bdcdee1f4d1",
+      "samples": 164000,
+      "wave": "53da79ce734a70fa8df76d3a20ff539c094466432f299b82b325a63be820a4e6"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14466808,
+          11210830
+        ],
+        [
+          "plain",
+          14556100,
+          11614271
+        ],
+        [
+          "plain",
+          14317720,
+          11351453
+        ],
+        [
+          "plain",
+          14242211,
+          11352442
+        ]
+      ],
+      "packet": "9d56014d3d48b33fd674e71ee7ba34b9edad06eb54290e3a7b9debd16c47a885",
+      "pcm": "080a5aa3586cd37c7d0b23d02ef14df6be707fb98f3b2859ac60fa2949beb29b",
+      "samples": 164000,
+      "wave": "53da79ce734a70fa8df76d3a20ff539c094466432f299b82b325a63be820a4e6"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "plain",
+          14186965,
+          11953882
+        ],
+        [
+          "plain",
+          14159056,
+          11915701
+        ],
+        [
+          "plain",
+          14212091,
+          11417839
+        ],
+        [
+          "audit",
+          13761554,
+          11303467
+        ]
+      ],
+      "packet": "18667acf14089e9f8f5d8b9a3a6dac670bc268f8249ce9109c8bf24df86b5807",
+      "pcm": "2f9bfa34464185be5bdb48293f76b8dc0ae075916c5fe25fc5b6556b5d58e42b",
+      "samples": 164000,
+      "wave": "23ad0d7e58ffeb4865bf958bc375fdc9befaa0121d5ca1e90024320e610231a5"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          14213098,
+          11494759
+        ],
+        [
+          "audit",
+          14176749,
+          11566095
+        ],
+        [
+          "audit",
+          14436448,
+          10114692
+        ],
+        [
+          "plain",
+          11029820,
+          8377282
+        ]
+      ],
+      "packet": "305dcf64081fd43576f3ab569dce161b9202ccb358efd9d1d28f6e69cc324725",
+      "pcm": "40c903293bc98066d40dd2da3fef9d85a49a2e103c1e339bea77c0dfe31365b6",
+      "samples": 164000,
+      "wave": "23ad0d7e58ffeb4865bf958bc375fdc9befaa0121d5ca1e90024320e610231a5"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          11826839,
+          9416539
+        ],
+        [
+          "audit",
+          11473401,
+          9631147
+        ],
+        [
+          "audit",
+          10691456,
+          9376203
+        ],
+        [
+          "plain",
+          13269552,
+          9838094
+        ]
+      ],
+      "packet": "384f2dbea72b4373bb22f5b03869f150e6a61bad536dc9f017a3cc8d84087fa6",
+      "pcm": "1720737d0ba3057afe7f5b64119dba9d0b41265b7cfd148bdcaa8c1b4b5e331d",
+      "samples": 164000,
+      "wave": "2c8336263400a13745e68a115f3dd98616fb4e676640b68513f3173527224430"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "audit",
+          14094847,
+          10073439
+        ],
+        [
+          "audit",
+          13980051,
+          10426473
+        ],
+        [
+          "audit",
+          14932352,
+          10312661
+        ],
+        [
+          "plain",
+          13392943,
+          10362439
+        ]
+      ],
+      "packet": "a49371b5e4bf0131d0f60342431acd5e8f121b4e989e0f93b57d45d075f796b1",
+      "pcm": "b5b633f6ce72b405f5a01597a09aecae04f417538178764d373e8e5b5ba9e6c2",
+      "samples": 164000,
+      "wave": "2c8336263400a13745e68a115f3dd98616fb4e676640b68513f3173527224430"
+    },
+    {
+      "model": "qwen",
+      "ns": [
+        [
+          "audit",
+          12696056,
+          10504138
+        ],
+        [
+          "audit",
+          12203781,
+          10572430
+        ],
+        [
+          "audit",
+          12240084,
+          10246769
+        ],
+        [
+          "audit",
+          11986868,
+          13091265
+        ]
+      ],
+      "packet": "fb95518c37997cfa6192b1b60cddf515468198a5ddd2495d070f238b5f3d25be",
+      "pcm": "a9753c693a924c20fb7189e19f6b526e3111d3dea160c9ed7d382497499fd0b7",
+      "samples": 164000,
+      "wave": "0379841e21f70bf0a5819b174a20e1d92e7f223985319baa3b6b03ca7a3f733c"
+    },
+    {
+      "model": "dasheng",
+      "ns": [
+        [
+          "plain",
+          14403381,
+          12926553
+        ],
+        [
+          "plain",
+          13153036,
+          11318127
+        ],
+        [
+          "audit",
+          14725310,
+          11271437
+        ],
+        [
+          "audit",
+          14046663,
+          11641483
+        ]
+      ],
+      "packet": "ef4ee91e5df4c9ea388e72aa9c6c75b9168a3ed7f5bd9e4a1f6f9d754b8868c5",
+      "pcm": "942e938d693e49941b7553bdc2d55fb4a4de08d3809e90f0f638c3a0315dfd88",
+      "samples": 164000,
+      "wave": "0379841e21f70bf0a5819b174a20e1d92e7f223985319baa3b6b03ca7a3f733c"
+    }
+  ],
+  "seed": 2026121441,
+  "warmup": 4
+}

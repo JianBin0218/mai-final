@@ -1,0 +1,45 @@
+\apppage{How the acoustic record fits in four vectors' worth of bytes}{records}{}
+\begin{twoparts}
+\paragraph{Frame.}
+Fit a mean, principal axes and the RMS of each centered coefficient using 32 midpoint frames from each of the 192 training mixtures. Given $T$ frames of width $D$, keep the first $k=\min(1056,\lfloor 16D/T\rfloor)$ axes. For each standardized coefficient $a$, store
+\begin{equation}
+ b=\operatorname{sgn}(a)\min(7,\operatorname{round}(3.4\sqrt{|a|})).
+\end{equation}
+Offset $b$ by seven and pack two values per byte. The final two bytes store $T$. Any coefficients they overwrite, at most four, decode to zero. Invert the remaining values as $\operatorname{sgn}(b)(|b|/3.4)^2$, restore the scales and invert the projection. For $T=256$ on Qwen the budget admits 256 axes. For $T=51$ on MiDashengLM the cap of 1,056 binds. Shared tables stay outside the per-file accounting.
+
+\paragraph{Adaptive coordinates.}
+On Qwen write the frozen projection as $W=QR$ with orthonormal columns in $Q$ and positive diagonal in $R$. Remove its bias $b_0$ and set $Z=(A-\mathbf 1 b_0^\top)Q$. This uses the projection's column space up to rounding. We reconstruct by multiplying by $Q^\top$ and adding $b_0$. The FP32 basis takes 20\,MiB and can be derived from the model. For MiDashengLM, $Z=A$. Write $T,K$ for the shape of $Z$ and take a singular value decomposition. The code needs no corpus-specific basis.
+
+\paragraph{Quantizing a direction.}
+We use fixed random signs and an orthonormal type-II discrete cosine transform to spread large coordinates~\cite{quarot}. Spectral coding has also been used for decoder caches~\cite{optshrink}. In a unit vector of length $n$ after rotation, a coordinate $x$ at width $p$ gives integer
+\begin{equation}
+ j=\operatorname{clip}_{[0,2^p-1]}\big(2^{p-1}+\lfloor x\sqrt{n}/s_p\rfloor\big).
+\end{equation}
+For $p=1$ to 11, $s_p$ takes values 1, .996, .586, .335, .188, .104, .057, .031, .0168, .009 and .0048. Center at $j+1/2-2^{p-1}$, normalize the vector and invert the rotation. No learned per-channel scale is needed.
+
+\paragraph{Allocation.}
+Use $b_i$ bits per channel coordinate and $b_i+h$ per time coordinate, with $1\le b_i\le8$. Set $h=1$ for Qwen and 3 for MiDashengLM. A six-byte header encodes format, length and rank. Each component adds one width byte and two amplitude bytes. Rank $r$ with $p=\sum_{i=1}^r b_i$ is feasible if
+\begin{equation}
+ 48+(24+hT)r+(T+K)p\le64D.
+\end{equation}
+Let $G_i(b)$ be term $i$ in Eq.~\eqref{eq:objective}. Set $V(0,0)=0$ and infeasible cells to $-\infty$. Compute
+\begin{equation}
+ V(r,p)=\max_{1\le b\le 8}\{V(r-1,p-b)+G_r(b)\}.
+\end{equation}
+This considers every possible last width. Backtracking from the best feasible cell maximizes the surrogate over leading ranks. The constant control sets $h=0$ and $b_i=3$ for all $i$ and retains the largest feasible rank.
+
+\paragraph{Refitting amplitudes.}
+For decoded directions $u_i,v_i$, minimize $\|Z-\sum_i w_i u_i v_i^\top\|_F^2$. The normal matrix has entries $(u_i^\top u_j)(v_i^\top v_j)$ and the right side has entries $u_i^\top Z v_i$. We store $w_i$ in binary16. This step accounts for the loss of orthogonality after rounding. The bit allocation itself optimizes a separable approximation.
+
+\paragraph{Decoding a prefix.}
+Pay for the entire header and all widths and amplitudes first. For an active component send the $d_i$ most significant channel planes and $d_i+h$ time planes. Give inactive components no planes. Use a leading rank and maximize estimated retained energy at one eighth, one quarter and one half size, with every earlier plane fixed. Appendix~\ref{app:recovery} describes the reward. At full size undo the permutation and recover the exact original bytes.
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\centering
+\captionsetup{type=figure}
+\rows{planes_rows}
+\caption{\textbf{Four prefixes of one Qwen file.} Each bar is a singular component. Dark height counts the channel bits available per coordinate, gray the remaining bits. The number at right counts active components. This is the first development recording.}
+\label{fig:planes}
+\end{minipage}
+\end{twoparts}

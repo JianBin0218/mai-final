@@ -1,0 +1,41 @@
+\apppage{Transfer across mixtures, writer fits and model families}{controls}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Do conclusions survive a change of fit?} Paired success (\%) on new questions for \arm{Matched} and the fixed \arm{Frame} policy. Changes in pp and single-question accuracy (\%) use crossed 95\% intervals over groups and fits. Unmarked synthetic rows are sequential. The group-only decisions agree with all ten crossed decisions.}
+\label{tab:other}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrcccr@{}}
+\toprule
+Model & Sources & Matched & Frame & $\Delta M$ & $\Delta P$ & Single & Pass\\
+\midrule
+\rows{other_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Can the same timing change rescue a poor code?} All rows use \arm{Rebind}. Gap is $\Mzero-\Czero$, Code is the effect of compressing features with the initial question held fixed, and Timing changes the question on the same file. Code plus Timing equals Net before rounding. Changes are in pp. Intervals resample quartets. X adds resampling of fits.}
+\label{tab:decompose}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrccc@{}}
+\toprule
+Model & Names & Gap & Code & Timing & Timing (X) & Net\\
+\midrule
+\rows{decomposition_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Resampling.}
+Let $b_{gs}$ be the mean within-group difference at group $g$ and fit $s$. A replicate is $w^\top b v$ where $w$ is the vector of normalized group counts in a bootstrap sample. For the primary interval $v$ is uniform across fits. For the crossed interval, sample the fits independently with replacement, use their normalized counts for $v$ and keep this draw common to all groups. Take percentiles 2.5 and 97.5 across 20,000 replicates. The first study uses seeds 2026121202 and 2026121203. The primary transfer study uses 2026121410 and 2026121411. These intervals condition on the vocabularies, development choices and models.
+
+The MiDashengLM baseline has more variation between fits. Its six primary changes in $M$ range from $-0.2$ to $+28.5$ pp. Resampling fits widens the interval considerably (Table~\ref{tab:other}). A separate single-device repeat after a device change reproduced all 320 files byte for byte. Eight of 2,560 read decisions changed. The primary changes remained $+7.5$ and $+64.3$ pp after rounding.
+
+\paragraph{Separating two changes.}
+In Table~\ref{tab:decompose} let $a$ denote $P$ for the old writer, $c$ for Early 4-bit and $d$ for \arm{Rebind}. Then $d-a=(c-a)+(d-c)$. On Qwen with familiar names, compression alone changes performance by $-0.01$ pp. Changing the question on the resulting file adds $58.97$ pp. These are paired contrasts. The decomposition was added after observing the outcomes.
+
+\paragraph{Two additional models.}
+For MERaLiON-2-3B~\cite{meralion} and Voxtral Mini 3B~\cite{voxtral}, use the same 192 training files to fit the transforms and three earlier \arm{Matched} writers per model (17, 23, 41). These were the two highest-scoring remaining models on an earlier panel. Both scored just 23 of 128 full-audio pairs there. We keep each model's native prompt. Neither received the assignment intervention.
+
+MERaLiON passes the familiar test under group resampling alone. It fails with fit resampling and loses original accuracy on withheld names. Voxtral loses more from compression than it gains from changing the question, even on familiar names. Both models have negative gaps. Equation~\eqref{eq:sufficient} offers no improvement guarantee for them at zero original loss.
+\end{twoparts}

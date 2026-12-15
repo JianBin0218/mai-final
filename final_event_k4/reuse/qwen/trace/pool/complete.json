@@ -1,0 +1,41 @@
+{
+  "files": {
+    "00.json.gz": "c282f187e0579a74b0507563084e9635ced8a77623fe37929b15fc13a50edd00",
+    "01.json.gz": "e9eb65257e022a6c785a88f2d7df1ba63df6c49c262f6a2f0e16c50e3bb300ca",
+    "02.json.gz": "201bc9b0ca7aef9add233f39586af3a0c88056c2ca9254d65a04ef7d95acb6cd",
+    "03.json.gz": "8232579c7ffc5ff5db223c25d20f3dec984d7d161927537574b2e1baac0e7d4d",
+    "04.json.gz": "5e7aaa315ca2fa249388d361b86c770c45e0d4eb6ce80d5940e60a22e5799906",
+    "05.json.gz": "20bcc74f857597c568532ac072539ade6978bbb579054860b044e0b9d1486bb6",
+    "06.json.gz": "5119fb9b5c18bdf3a911eab8a8dd3a6325f9b43588a5b19256891cc03b0576bc",
+    "07.json.gz": "872855d7b8251460348b6fe62e016a5cf8950ae64162ba56fbab6c8fda16b36b",
+    "08.json.gz": "344893ab9ef38d94957a5a0b21f860775aa5f75397d342bc66bd167e7039d565",
+    "09.json.gz": "39b4cfbb167e8cad21c27387b76233054feb19886c98916f1625580224b11419",
+    "10.json.gz": "dbb08008e681265ab8d86514417f44ded1cfcce12a939d8653d46db374e66729",
+    "11.json.gz": "0cd7f91afb81da28eb058b65dd550466f780b46759095bb13c1e4dbcc3f0446a"
+  },
+  "job": {
+    "batch": 2,
+    "features": "647dea18f3c3906609f537cd9105eb4515ff2041a228e090bcb5345361f33065",
+    "model": "qwen",
+    "n": 12,
+    "programs": {
+      "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1",
+      "trace_memory.py": "57d40c8a1eba0cd1b5ba7a0e4e3157f5f6a20eedb593e460eafb68052d4aa381",
+      "trace_pilot.py": "cbebc4069b80a6f0e2c536848323480995529006f8f5cce00031bef25a68acc1"
+    },
+    "seed": 17,
+    "settings": {
+      "keep": [
+        0,
+        8,
+        20,
+        40
+      ],
+      "lr": 0.065,
+      "start": "pool",
+      "steps": 40
+    }
+  },
+  "peak_mib": 18454,
+  "seconds": 134.68684259685688
+}

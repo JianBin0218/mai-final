@@ -1,0 +1,62 @@
+\subsection{When should the reader fetch the rest?}
+\label{app:suffix}
+
+The first half of the file already gives a usable decision on many requests. We ask how often a second evaluation changes that decision. We designed this secondary analysis after examining the older 16 groups and fixed it before seeing any answer on the 192 additional groups. It reuses exactly the two sets of scores in Table~\ref{tab:halffile}. The demonstration program also implements both branches with an unbuffered stream and one model load.
+
+\paragraph{One cutoff per model.}
+Let $g$ be the absolute difference between the two option logits after reading the first half. If $g<\tau$, obtain the suffix and run the same request on the complete file. Otherwise keep the first answer. We examined how development disagreement varied with the fraction of requests served twice. We then chose the 20th percentile of the earlier $g$ values without looking at the new files' answers. Ties at the cutoff do not trigger a fetch.
+
+For Qwen, $\tau=\rnum{suffix/qwen/threshold}$ selected \rnum{suffix/qwen/requests} of \rnum{suffix/qwen/n} earlier judgments. For MiDashengLM, $\tau=\rnum{suffix/dasheng/threshold}$ selected \rnum{suffix/dasheng/requests} of \rnum{suffix/dasheng/n}. The development decisions differed from a full read in \rnum{suffix/qwen/pilot}\% and \rnum{suffix/dasheng/pilot}\% of cases. These are in-sample estimates. The cutoffs need no answer key at retrieval.
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{How well does the first half predict a need for more bytes?} Fetch is the percentage of requests continuing past the halfway point. Saved is the percentage of application bytes saved relative to always reading the complete record. The four disagreement rates (\%) compare the indicated policy with a full read. Gain is random minus selective disagreement in pp. Pass requires all three efficiency conditions. Rows retain the cohorts of Table~\ref{tab:halffile}.}
+\label{tab:suffix}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrlrlrrlc@{}}
+\toprule
+&&\multicolumn{2}{c}{Request cost}&\multicolumn{4}{c}{Disagreement with full read}& &\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-8}
+Model & Names & Fetch & Saved & Half & Selective & Random & Oracle & Gain & Pass\\
+\midrule
+\rows{suffix_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{An answer bound without labels.}
+Let $d$ be the fraction of final decisions that differ from a full read. On a sound substitution pair, let $D_+$ and $D_-$ mark such differences on the positive and negative recordings. If neither answer changes, the paired outcome is identical under any assignment of the correct answers. With $E=\Pr(D_+\cup D_-)$,
+\begin{equation}
+  |P_{\mathrm{sel}}-P_{\mathrm{full}}|\le E\le 2d .
+\end{equation}
+The second inequality follows because each judgment occurs equally often as a pair endpoint. Both statements apply to $M$ as well and hold in every paired resample. The change in single accuracy is at most $d$. These are statements about observed questions and choices. A new distribution can change $d$.
+
+\paragraph{What a matched comparison can use.}
+For each quartet, fit and layout, there are 16 requests. Suppose $h$ of them would change under a full read and the policy fetches $k$ suffixes. A uniform subset of size $k$ leaves $h(16-k)/16$ expected disagreements. An oracle with knowledge of the changes leaves $\max(0,h-k)$. Both controls receive the realized $k$ to equalize cost. The deployed rule uses only the current request's $g$. The oracle maximizes agreement with full retrieval. A change in an answer can also turn a correct answer into a mistake.
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Do selective requests preserve the task?} Top, the common $M=P$ (\%) for selective retrieval, changes against \arm{Matched} (pp), new single accuracy (\%) and the original three-condition decision. Joint X checks the task and efficiency criteria together when we resample writer fits too. Bottom, actual changes in paired accuracy relative to half and full reads (pp) and two answer-key-free bounds on the absolute change relative to full retrieval. The interval for $E$ uses the same paired group draws.}
+\label{tab:suffixqa}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrlllcc@{}}
+\toprule
+Model & Names & $P$ & $\Delta M$ & $\Delta P$ & Single & Task & Joint X\\
+\midrule
+\rows{suffixqa_rows}
+\bottomrule
+\end{tabular}}
+\par\medskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllllr@{}}
+\toprule
+Model & Names & vs.\ Half & vs.\ Full & Exposed pairs $E$ & $2d$\\
+\midrule
+\rows{suffixbound_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\paragraph{Conditions and costs.}
+The efficiency test requires the lower 95\% endpoint on bytes saved to reach 30\%, the upper endpoint on $d$ to be at most 2.5\%, and a positive lower endpoint on the reduction in disagreement relative to random selection. We test task performance separately. A joint result requires both models within a cohort. A continuation probability $p$ gives $(1+p)/2$ of the full transfer and $1+p$ reader evaluations per cold request. Qwen pays for both writer and reader in each evaluation. The archive must still hold the full file. Transfer volume excludes transport overhead, physical read-ahead, model memory and the shared scalar $\tau$. Measuring elapsed time requires a specific storage and serving environment.

@@ -1,0 +1,29 @@
+# Reuse when the reader keeps the bytes
+
+The earlier [selective rule](SUFFIX.md) counts a new transfer for every question. A client asking multiple questions about one recording could keep the bytes it has already obtained. This secondary calculation is a stress test of the cost interpretation. We had already seen the controlled per-request measurements at design time. We did not select any new cutoffs or records. This analysis does not change the original decision, success thresholds or experimental population.
+
+## One write, four questions
+
+Ask all four binary questions for one file, once each. Use all 24 orders, with one fixed option layout and one fixed model fit throughout a session. Each reader invocation sees just the current question. We average over both layouts and the same six fits as before. A deterministic read has no variation across fits. The original Matched writer receives only the first question and produces one memory for all four replies, including that first answer. The three feature policies have no initial prompt. The tasks and labels are the synthetic four-event judgment and the balanced four-question human evaluation. We count **all four correct** on one file. This is a different outcome from the main paired measure.
+
+The full reader caches the entire record at the first request and answers each question using that record. The half reader caches only the prefix. The progressive reader starts with the prefix. At the first request whose absolute logit gap is strictly below the original cutoff, it appends the suffix to its cache and re-evaluates that request. It uses the complete record directly on all subsequent requests. This is a replay of fixed half and full answers with an explicit byte cache. Context, logits and model activations never carry over. Neither labels nor future questions affect any decision. The cache is empty before each session.
+
+All costs refer to application bytes seen by one client and evaluations of the fixed binary reader. A full evaluation of Rebind includes two model passes. We do not measure storage reductions, throughput, transport latency or disk operations. A short generation request is outside this four-binary-question example. It requires the full record under the existing [generation rule](REPLY.md), so including one forces the cached byte saving to zero.
+
+## Exact accounting
+
+Let h be the number of requests that would fetch when asked on a prefix. Let b count non-fetching requests whose full answer differs from their prefix answer. The cached reader saves half the record if h is zero and nothing otherwise. It uses four evaluations plus one if h is positive. These costs are invariant to question order.
+
+With a uniform question order, each of the b requests occurs before every triggering request with probability 1/(h+1). The expected fraction of replies differing from full is b/[4(h+1)]. At least one differs with probability b/(h+b) when h+b is positive and zero otherwise. For any order, a progressive reply can disagree with full only where a fresh per-request selective read would disagree. Since the probability that any reply changes bounds the absolute change in all-four accuracy, this also bounds the effect on all-four success without consulting the labels.
+
+If a trigger would be wrong on the full file, or any request is wrong on both versions, all-four success is impossible. With zero triggers, all four prefix answers must be correct. Otherwise, among nontriggers, let u be correct only on the prefix and v be correct only on the full file. All u must occur before the first trigger and all v after it. Of the (u+v+h)! equally likely relative orders, u! h (v+h−1)! work. Other questions can occur anywhere. The [exhaustive test](test_sessions.py) verifies every binary correctness and trigger pattern over 24 orders against a sequential implementation. No monotonicity of accuracy follows from the decrease in disagreement.
+
+Use the same 20,000 group and crossed draws as the [controlled](FOLLOWUP.md) and [human](FIELD.md) studies. Keep whole source quartets and whole duration-matched human exchange pairs together. Average within a session and within each independent group before sampling. Include intervals on changes against full and Matched, including those that contain zero. No new inferential gate is defined here.
+
+## Does keeping the file make answers depend on order?
+
+This question followed inspection of the cached results. With the policy above, at least one reply changes across orders exactly when h>0 and b>0. If a non-triggering question disagrees with full, asking it first uses the prefix and asking it after any trigger uses full. Conversely, when there is no trigger or every non-trigger agrees with full, no order can change a reply. Report the frequency of this condition per file, fit and layout. Separately report the frequency at which the all-correct verdict depends on order.
+
+One implementation choice removes all such order effects. Cache the bytes but always evaluate each request on the prefix first. Follow the original gap rule even if all bytes are local. The returned answer for each question exactly equals its cold selective answer. Every order fetches precisely the same bytes as under the cache that switches to full. It now takes 4+h evaluations instead of 4+1{h>0}. The extra cost is max(h−1,0) calls per session. We call this version fixed in the session table. This comparison is a replay using deterministic calls. A short generation request would use the full record with either implementation.
+
+The interactive demonstration uses the first Qwen session in the repeated-name data with all full replies correct, a trigger and a separate non-trigger disagreement. It illustrates a possible failure and is not used to estimate its frequency.

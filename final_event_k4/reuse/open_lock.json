@@ -1,0 +1,27 @@
+{
+  "comparison": "any",
+  "from_binary": "01c99d56b2a4bf10dce58a685845ab1614f02b9b77c3d6c04d60e9c4e834140e",
+  "inputs": {
+    "OPEN.md": "c567fb94eaf868b84c0afee66e61e6c77d596404ad10b63eae79edd40dee8aa9",
+    "generate.py": "05c4725602d23afdf5ec0b9ea8b4fe71cb3399e819a81461de8e908c3166ef58",
+    "open_data.py": "38d7f7c17611973fd20e88b2a25f9c24a87373061ddf765f3eb1ad2ec2632e24",
+    "open_design.py": "b4f38d1750e7669305ee2995f027b294ef814e1b45f2ead5ffa92c71792858fa",
+    "open_prompts.json": "026811826793693f7bd8f59aeb151912df4f82876bfcc01e6ff5dbad9fda813e",
+    "open_references.json": "c50db9ceab19ee565f75ebf3dc6f0a8f4fc8ee52ab2973dae90f13c83760d58e",
+    "open_report.py": "f9d0eda1e107aed36f2f1d9553a3679ca2aa155a9ef5aeebf7ea7fd5a661058d",
+    "open_score.py": "a09a96668bdb419ea85c60ac92d51a3516c7a0548c9c68b2ea7d559e355ff327",
+    "test_open.py": "250161ad71b94ff9bd4a128078a0ff11636bab0a07f512ace471fb7cd323800d"
+  },
+  "instruction": "\nAnswer with a single English word or number. Output only the answer.",
+  "limit": 8,
+  "primary": "direct",
+  "seeds": [
+    17,
+    23,
+    41,
+    53,
+    67,
+    79
+  ],
+  "tolerance_pp": 5
+}

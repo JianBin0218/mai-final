@@ -1,0 +1,27 @@
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Which human answer counts?} Differences in accuracy, \arm{Adaptive} minus each control in pp, with the lower 95\% endpoint over recording pairs in parentheses. Any accepts all three references. Vote averages the three scores, counting repeated answers. Majority accepts one answer, choosing the majority where available. Any single allows a dissenting answer even against a majority. For the last two rows per model we show the worst admissible fixed answer key separately for each column. The last two controls play no role in the retention decision.}
+\label{tab:oneanswer}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Model & Credit & vs.\ Matched & vs.\ Text & vs.\ Swap & vs.\ Full & vs.\ Frame & vs.\ Opus\\
+\midrule
+\rows{oneanswer_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{Uncertainty about the reference.}
+We checked sensitivity to scoring after seeing the results. Of the 328 prompts, \rnum{ref/unanimous} have one distinct normalized answer and \rnum{ref/ties} have three. For example, three people attributed a rushing noise to wind, water and a fan. MiDashengLM said wind from the recording and fan from the file. Both receive credit under the original rule.
+
+Suppose an evaluator retains a single answer $a_i$ from a nonempty set $A_i$ on prompt $i$. Use the same answer for every method, layout, fit and occurrence of the prompt. Let $d_i(a)$ be the difference in matches, averaging over any initial questions and fits. For all nonnegative weights $w_i$,
+\begin{equation}
+ \min_{a_i\in A_i}\sum_i w_i d_i(a_i)
+ =\sum_i w_i \min_{a\in A_i} d_i(a).
+ \label{eq:singleanswer}
+\end{equation}
+An answer minimizing each term simultaneously minimizes every recording resample and hence its lower percentile. Different contrasts can have different worst keys. For crossed resampling we minimize after reweighting the fits in each draw, which can give a conservative lower bound. Only \arm{Matched} depends on the fit. For that comparison the crossed lower bounds under Majority are \rnum{ref/qwen/cross} and \rnum{ref/dasheng/cross} pp.
+
+Both readers still meet all four conditions under Vote. If majorities must stand, the way ties are broken can affect only \rnum{ref/qwen/variable} and \rnum{ref/dasheng/variable} prompt differences against full audio. Yet their worst lower endpoints are $\rnum{ref/qwen/low}$ and $\rnum{ref/dasheng/low}$ pp. Thus only Qwen meets all four conditions for every tie resolution. Allowing a minority answer can remove the positive lower endpoint against a swapped record on both models. These are sensitivity bounds on submitted answers. They cannot decide whether two expressions are synonymous.

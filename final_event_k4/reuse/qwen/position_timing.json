@@ -1,0 +1,4884 @@
+{
+  "choice": "ec810a160c816ca77e040ca403604280b0336d6e6986e134cf9199890b55467c",
+  "hardware": "NVIDIA RTX A6000",
+  "measurements": [
+    {
+      "group": "00",
+      "index": 0,
+      "layout": 0,
+      "ms": {
+        "full": 91.121427,
+        "optimal_time_16": 61.609801,
+        "optimal_time_4": 60.981947999999996,
+        "uniform_time_128": 67.803247
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "7356825eca158a83172df55e2f85fd013ed8d06e7d79e74d866529c5e06fcc9e",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          19.5,
+          14.125
+        ],
+        "optimal_time_16": [
+          19.5,
+          14.125
+        ],
+        "optimal_time_4": [
+          17.0,
+          16.125
+        ],
+        "uniform_time_128": [
+          19.5,
+          14.1875
+        ]
+      },
+      "wave": "bd7c93a898163d829dea620bbfe0080d9afd1a74612c1e03c5761fecb137a20f"
+    },
+    {
+      "group": "00",
+      "index": 1,
+      "layout": 0,
+      "ms": {
+        "full": 92.982046,
+        "optimal_time_16": 61.441648,
+        "optimal_time_4": 66.670504,
+        "uniform_time_128": 67.741235
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "64896a233903836dffbdcbab8cf6b64042786fd90ae82d5ceec5195739453eee",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          19.25,
+          15.4375
+        ],
+        "optimal_time_16": [
+          18.125,
+          15.9375
+        ],
+        "optimal_time_4": [
+          16.0,
+          17.75
+        ],
+        "uniform_time_128": [
+          18.5,
+          15.8125
+        ]
+      },
+      "wave": "a9aa9040a14838cfb17f7bd94abafe4057e8cbf58d63eb97122f5fa7caf4ccde"
+    },
+    {
+      "group": "00",
+      "index": 2,
+      "layout": 0,
+      "ms": {
+        "full": 92.54548199999999,
+        "optimal_time_16": 61.730334,
+        "optimal_time_4": 59.559802999999995,
+        "uniform_time_128": 66.776524
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "0c75dea3288256237e8d13fe2d4a4bc73a89a26a090836cfe051991b010ba55f",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          11.125,
+          19.375
+        ],
+        "optimal_time_16": [
+          11.75,
+          19.375
+        ],
+        "optimal_time_4": [
+          11.6875,
+          19.25
+        ],
+        "uniform_time_128": [
+          11.1875,
+          19.5
+        ]
+      },
+      "wave": "82c7da9c5bebf0616cccf36a8b9b172ca4e0ae1f5440989c628e2fdd3a366068"
+    },
+    {
+      "group": "00",
+      "index": 3,
+      "layout": 0,
+      "ms": {
+        "full": 91.647262,
+        "optimal_time_16": 61.704919999999994,
+        "optimal_time_4": 58.397538999999995,
+        "uniform_time_128": 66.62915199999999
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "be14b3a968caeb94d546f893f968d3b68fbcb0425b5b841f4536e00956386b97",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          19.875,
+          13.4375
+        ],
+        "optimal_time_16": [
+          19.5,
+          13.75
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.3125
+        ],
+        "uniform_time_128": [
+          19.625,
+          13.5625
+        ]
+      },
+      "wave": "5b201e1fb60d492d936ba4c226900ee6f0973241ec142a0f1e8993cd101de630"
+    },
+    {
+      "group": "01",
+      "index": 4,
+      "layout": 1,
+      "ms": {
+        "full": 91.67378,
+        "optimal_time_16": 62.04569,
+        "optimal_time_4": 58.216505999999995,
+        "uniform_time_128": 66.74525
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "29b94cb0299a8a8fa1d60576006b746219bbd04e23ea5055ebd85812754322f0",
+      "question": "Can you hear thunder?",
+      "scores": {
+        "full": [
+          12.625,
+          18.75
+        ],
+        "optimal_time_16": [
+          12.6875,
+          18.125
+        ],
+        "optimal_time_4": [
+          17.375,
+          12.4375
+        ],
+        "uniform_time_128": [
+          12.4375,
+          18.5
+        ]
+      },
+      "wave": "3fe3aebf8c215cf16e141413bf342d8569c27080c8be3e9e6c78b3dc8a69a84c"
+    },
+    {
+      "group": "01",
+      "index": 5,
+      "layout": 1,
+      "ms": {
+        "full": 91.527315,
+        "optimal_time_16": 74.33864799999999,
+        "optimal_time_4": 59.790336999999994,
+        "uniform_time_128": 67.647454
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "349150bb019642472bc641951d8edbe4f86b628bd16e0bc31a936cc0fc9c8146",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          12.6875,
+          20.0
+        ],
+        "optimal_time_16": [
+          12.875,
+          19.625
+        ],
+        "optimal_time_4": [
+          12.875,
+          19.75
+        ],
+        "uniform_time_128": [
+          12.5625,
+          19.875
+        ]
+      },
+      "wave": "8cb98d88f82380f419378ec37508a85f909897f3f5eb5214b990f3cb5f432401"
+    },
+    {
+      "group": "01",
+      "index": 6,
+      "layout": 1,
+      "ms": {
+        "full": 91.486012,
+        "optimal_time_16": 61.614937999999995,
+        "optimal_time_4": 58.364051999999994,
+        "uniform_time_128": 66.431687
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "04cbda542bd79c7d0b96210238501c34e5c71f3b25808e5d3ec6f69c1a16e693",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          18.25,
+          11.5625
+        ],
+        "optimal_time_16": [
+          17.0,
+          12.3125
+        ],
+        "optimal_time_4": [
+          16.625,
+          12.25
+        ],
+        "uniform_time_128": [
+          18.25,
+          11.6875
+        ]
+      },
+      "wave": "2c8336263400a13745e68a115f3dd98616fb4e676640b68513f3173527224430"
+    },
+    {
+      "group": "01",
+      "index": 7,
+      "layout": 1,
+      "ms": {
+        "full": 91.582438,
+        "optimal_time_16": 61.572362,
+        "optimal_time_4": 59.63245,
+        "uniform_time_128": 67.556428
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "31e4c59d5c6b4ddf6669ef89928f01e2d48303549e1c8ebed901de0cf2bedb9f",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          13.875,
+          19.5
+        ],
+        "optimal_time_16": [
+          14.125,
+          19.25
+        ],
+        "optimal_time_4": [
+          14.4375,
+          19.25
+        ],
+        "uniform_time_128": [
+          14.0,
+          19.5
+        ]
+      },
+      "wave": "72098b2af442dd44fb820b38fd29fe9fab4fee6ae73ad8b6b89a091e5dd250d5"
+    },
+    {
+      "group": "02",
+      "index": 8,
+      "layout": 0,
+      "ms": {
+        "full": 92.874258,
+        "optimal_time_16": 61.762598,
+        "optimal_time_4": 59.34363,
+        "uniform_time_128": 67.042058
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "a721b308907ed4be15b7a9567c455a4773bfaaf850f9fd04e53df56683c5eeac",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          19.0,
+          14.0
+        ],
+        "optimal_time_16": [
+          17.75,
+          16.125
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.5
+        ],
+        "uniform_time_128": [
+          18.625,
+          14.5625
+        ]
+      },
+      "wave": "0e59b14af1e322f5d3535bacd5cb824b7fcd4ee0460747707aac3cb13d8fad5b"
+    },
+    {
+      "group": "02",
+      "index": 9,
+      "layout": 0,
+      "ms": {
+        "full": 91.832404,
+        "optimal_time_16": 61.409338,
+        "optimal_time_4": 59.699054999999994,
+        "uniform_time_128": 66.779933
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "42b4944435e769451caa2ff3d263b57a8b4ca1f0d2f4d0aca254877fd23cd232",
+      "question": "Can you hear a siren?",
+      "scores": {
+        "full": [
+          18.25,
+          13.1875
+        ],
+        "optimal_time_16": [
+          18.25,
+          13.0625
+        ],
+        "optimal_time_4": [
+          11.9375,
+          18.25
+        ],
+        "uniform_time_128": [
+          18.125,
+          13.1875
+        ]
+      },
+      "wave": "40898b856b31549a617dba441a514e86cc030b0e22194fff0fbeda1669dba6e5"
+    },
+    {
+      "group": "02",
+      "index": 10,
+      "layout": 0,
+      "ms": {
+        "full": 92.53449499999999,
+        "optimal_time_16": 64.108062,
+        "optimal_time_4": 59.128755,
+        "uniform_time_128": 68.55794399999999
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "a7cd54538cd0261ad119c81d5e8ef36a618e89f320b7873745524f51bee1e8e8",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          12.625,
+          19.0
+        ],
+        "optimal_time_16": [
+          13.5,
+          18.125
+        ],
+        "optimal_time_4": [
+          16.375,
+          16.125
+        ],
+        "uniform_time_128": [
+          11.9375,
+          19.125
+        ]
+      },
+      "wave": "9720c70c6230c28521798fb87fcd04fb89546b01e4d1c70d03a66104d94d73cc"
+    },
+    {
+      "group": "02",
+      "index": 11,
+      "layout": 0,
+      "ms": {
+        "full": 91.796397,
+        "optimal_time_16": 60.945381999999995,
+        "optimal_time_4": 61.003164999999996,
+        "uniform_time_128": 66.46622599999999
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "937750339d3112425f31a4a1cbf5322cefdc1568da1d408c2f9ad8d26619c4eb",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          17.5,
+          16.75
+        ],
+        "optimal_time_16": [
+          13.375,
+          18.0
+        ],
+        "optimal_time_4": [
+          15.75,
+          17.125
+        ],
+        "uniform_time_128": [
+          14.0625,
+          18.375
+        ]
+      },
+      "wave": "6d89d20628dad8f687b4934061a3290b985f8b5bdabf08e9c45b981639c2f824"
+    },
+    {
+      "group": "03",
+      "index": 12,
+      "layout": 1,
+      "ms": {
+        "full": 91.555616,
+        "optimal_time_16": 63.208397999999995,
+        "optimal_time_4": 60.176711999999995,
+        "uniform_time_128": 66.989858
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "5d2351e5ec10d7ca349ea3e43e59f3e1c6c4427ab329ce134b7ad344673105bd",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          13.75,
+          20.5
+        ],
+        "optimal_time_16": [
+          13.5,
+          19.75
+        ],
+        "optimal_time_4": [
+          14.3125,
+          19.125
+        ],
+        "uniform_time_128": [
+          13.75,
+          20.25
+        ]
+      },
+      "wave": "dbba1663f6473ca888f9a885a443de289272ab5ca6ad1d28d10bc2f87b7ac092"
+    },
+    {
+      "group": "03",
+      "index": 13,
+      "layout": 1,
+      "ms": {
+        "full": 91.704781,
+        "optimal_time_16": 61.150282999999995,
+        "optimal_time_4": 59.782655999999996,
+        "uniform_time_128": 67.277422
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "275b08586403115da9cd1c888a8c5243538e26af60112a6f461ebf840f16a23a",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          13.5,
+          18.75
+        ],
+        "optimal_time_16": [
+          13.3125,
+          18.875
+        ],
+        "optimal_time_4": [
+          13.6875,
+          18.5
+        ],
+        "uniform_time_128": [
+          13.5,
+          18.75
+        ]
+      },
+      "wave": "2942db7c4535d62687a8423a8257ca96d2a884612f15f767677b117f0722e1a8"
+    },
+    {
+      "group": "03",
+      "index": 14,
+      "layout": 1,
+      "ms": {
+        "full": 92.64668499999999,
+        "optimal_time_16": 62.885751,
+        "optimal_time_4": 60.473192,
+        "uniform_time_128": 67.37599399999999
+      },
+      "order": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "optimal_time_16"
+      ],
+      "packet": "a22efc1b3a4259508574527407b9ff56c60926f5ad49551be5a4de290cb8a94c",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          17.625,
+          13.125
+        ],
+        "optimal_time_16": [
+          17.5,
+          12.9375
+        ],
+        "optimal_time_4": [
+          16.75,
+          14.0625
+        ],
+        "uniform_time_128": [
+          17.625,
+          13.125
+        ]
+      },
+      "wave": "67fbb63780fa2059b2a2b6cac9900794f196f7dd47d9ea8f2821c583ef40f534"
+    },
+    {
+      "group": "03",
+      "index": 15,
+      "layout": 1,
+      "ms": {
+        "full": 91.53407,
+        "optimal_time_16": 62.411390999999995,
+        "optimal_time_4": 60.001141999999994,
+        "uniform_time_128": 67.297733
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "36b8867d7aa243b2b3d9da610c8dc6522c2b70133babfab2145e3fe069f8db89",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          13.0,
+          19.125
+        ],
+        "optimal_time_16": [
+          17.5,
+          12.3125
+        ],
+        "optimal_time_4": [
+          14.8125,
+          15.25
+        ],
+        "uniform_time_128": [
+          13.0,
+          19.0
+        ]
+      },
+      "wave": "c6e987e4749b5e7d7e55907422705ce5b8b622a849fbd5e9793d051e326fdbac"
+    },
+    {
+      "group": "04",
+      "index": 16,
+      "layout": 0,
+      "ms": {
+        "full": 91.62795799999999,
+        "optimal_time_16": 60.903462,
+        "optimal_time_4": 59.277597,
+        "uniform_time_128": 67.497933
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "e1359d08e79773e5e0b83a6dc52efbf405819c387c8d16923b07188d1adabc4b",
+      "question": "Can you hear a toilet flushing?",
+      "scores": {
+        "full": [
+          19.25,
+          13.9375
+        ],
+        "optimal_time_16": [
+          19.125,
+          13.875
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.3125
+        ],
+        "uniform_time_128": [
+          19.125,
+          13.9375
+        ]
+      },
+      "wave": "8f2fc7ad2b2ae51095ad6d4cfb1e3bbe9e6910eed28d7ccab7d7d8c94f6ec05c"
+    },
+    {
+      "group": "04",
+      "index": 17,
+      "layout": 0,
+      "ms": {
+        "full": 92.81534099999999,
+        "optimal_time_16": 63.202802999999996,
+        "optimal_time_4": 61.440748,
+        "uniform_time_128": 67.745871
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "4722866eddc12b754a50396b45f50944ce16233d99c377d397ba4959c30d9ef4",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          19.875,
+          15.125
+        ],
+        "optimal_time_16": [
+          19.375,
+          15.25
+        ],
+        "optimal_time_4": [
+          18.0,
+          15.5625
+        ],
+        "uniform_time_128": [
+          19.75,
+          15.125
+        ]
+      },
+      "wave": "b9770e0aff59ac6dde661368d81f95078f98899899b39874393496826b099af0"
+    },
+    {
+      "group": "04",
+      "index": 18,
+      "layout": 0,
+      "ms": {
+        "full": 91.732329,
+        "optimal_time_16": 64.098597,
+        "optimal_time_4": 59.653772,
+        "uniform_time_128": 67.579921
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "7cb1a1f54aac8aa018482877f9e19ef6d599df4fb5ac2ab1df1365c88ce16a4e",
+      "question": "Can you hear church bells?",
+      "scores": {
+        "full": [
+          12.6875,
+          18.875
+        ],
+        "optimal_time_16": [
+          13.0,
+          18.75
+        ],
+        "optimal_time_4": [
+          13.0,
+          18.5
+        ],
+        "uniform_time_128": [
+          12.75,
+          19.0
+        ]
+      },
+      "wave": "54c73d456b34c5024113d845641b608cfc4b05e3f70dcdcf6030812891e33635"
+    },
+    {
+      "group": "04",
+      "index": 19,
+      "layout": 0,
+      "ms": {
+        "full": 92.71560199999999,
+        "optimal_time_16": 62.102705,
+        "optimal_time_4": 59.549906,
+        "uniform_time_128": 67.668995
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "86832c821175530c53eac59751a631dda263f4dee35ebfdc22b601eeef59aec1",
+      "question": "Can you hear crickets?",
+      "scores": {
+        "full": [
+          19.375,
+          12.9375
+        ],
+        "optimal_time_16": [
+          18.875,
+          13.25
+        ],
+        "optimal_time_4": [
+          18.5,
+          13.6875
+        ],
+        "uniform_time_128": [
+          19.375,
+          12.875
+        ]
+      },
+      "wave": "0379841e21f70bf0a5819b174a20e1d92e7f223985319baa3b6b03ca7a3f733c"
+    },
+    {
+      "group": "05",
+      "index": 20,
+      "layout": 1,
+      "ms": {
+        "full": 91.495739,
+        "optimal_time_16": 61.156099999999995,
+        "optimal_time_4": 60.037352999999996,
+        "uniform_time_128": 68.4447
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "dbf310eef93e334dfe2cc9cfc0e2e4d8e5dd7035f53837a93de982df3315ac3d",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          14.3125,
+          18.875
+        ],
+        "optimal_time_16": [
+          14.375,
+          18.75
+        ],
+        "optimal_time_4": [
+          15.0,
+          18.375
+        ],
+        "uniform_time_128": [
+          14.25,
+          18.875
+        ]
+      },
+      "wave": "6dfef3fbce0c29121c8ace142e819237b5edb380e1fcf57c10a2e65c38b1fcd2"
+    },
+    {
+      "group": "05",
+      "index": 21,
+      "layout": 1,
+      "ms": {
+        "full": 91.558579,
+        "optimal_time_16": 61.494181,
+        "optimal_time_4": 59.666467999999995,
+        "uniform_time_128": 67.063734
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "ae59cb88289df2ccd790d73cdb95656f418ac361965be37444fe165692091059",
+      "question": "Can you hear crickets?",
+      "scores": {
+        "full": [
+          12.3125,
+          19.25
+        ],
+        "optimal_time_16": [
+          12.625,
+          19.0
+        ],
+        "optimal_time_4": [
+          13.125,
+          18.625
+        ],
+        "uniform_time_128": [
+          12.3125,
+          19.25
+        ]
+      },
+      "wave": "9fac96525a288b5772331b4a452f419d98663f9bd6af037fdebbafa75b0d2807"
+    },
+    {
+      "group": "05",
+      "index": 22,
+      "layout": 1,
+      "ms": {
+        "full": 92.455107,
+        "optimal_time_16": 61.808972,
+        "optimal_time_4": 58.776129999999995,
+        "uniform_time_128": 67.001933
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "b1eb219e55104301485d979a02acdfbfd37649f7ab08908903d75fe49eda7bae",
+      "question": "Can you hear thunder?",
+      "scores": {
+        "full": [
+          18.25,
+          12.1875
+        ],
+        "optimal_time_16": [
+          17.75,
+          12.375
+        ],
+        "optimal_time_4": [
+          18.0,
+          12.5
+        ],
+        "uniform_time_128": [
+          18.125,
+          12.1875
+        ]
+      },
+      "wave": "9504d585c4f2024f50ff0a7b71dfa031ac57acc2302480828ae1640994ea0ae5"
+    },
+    {
+      "group": "05",
+      "index": 23,
+      "layout": 1,
+      "ms": {
+        "full": 92.109557,
+        "optimal_time_16": 61.063787,
+        "optimal_time_4": 59.704682,
+        "uniform_time_128": 67.648149
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "0981644515ff0e9b4c5e17d64a667834e1927c1dd509deafd5dc3c12a657ada1",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          13.125,
+          19.375
+        ],
+        "optimal_time_16": [
+          13.375,
+          18.875
+        ],
+        "optimal_time_4": [
+          13.5625,
+          18.75
+        ],
+        "uniform_time_128": [
+          13.125,
+          19.375
+        ]
+      },
+      "wave": "60e413b928b8a24812806df098023878603d3d5a5b0de73e87e5ee6ecc5821f1"
+    },
+    {
+      "group": "06",
+      "index": 24,
+      "layout": 0,
+      "ms": {
+        "full": 91.727672,
+        "optimal_time_16": 62.554157999999994,
+        "optimal_time_4": 58.648070999999995,
+        "uniform_time_128": 67.37010699999999
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "e2c8f89f29adb85e8d1e1bbc5cb2df1efcfc4a2946c59556fba0822b65e93bff",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          11.125,
+          18.625
+        ],
+        "optimal_time_16": [
+          16.5,
+          15.75
+        ],
+        "optimal_time_4": [
+          18.375,
+          14.125
+        ],
+        "uniform_time_128": [
+          11.1875,
+          18.75
+        ]
+      },
+      "wave": "fb3f0a855f2b507ef649dc6d3d56c1a303b11b2db51205a03449907e022367be"
+    },
+    {
+      "group": "06",
+      "index": 25,
+      "layout": 0,
+      "ms": {
+        "full": 92.929738,
+        "optimal_time_16": 61.5638,
+        "optimal_time_4": 60.377599999999994,
+        "uniform_time_128": 67.43816799999999
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "ce0e222302ddd542bb0e2e5e9e75eafd61bd5f76bfa3f163b085edb707885296",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          18.5,
+          13.0
+        ],
+        "optimal_time_16": [
+          18.125,
+          13.0625
+        ],
+        "optimal_time_4": [
+          10.875,
+          18.125
+        ],
+        "uniform_time_128": [
+          18.375,
+          13.125
+        ]
+      },
+      "wave": "53da79ce734a70fa8df76d3a20ff539c094466432f299b82b325a63be820a4e6"
+    },
+    {
+      "group": "06",
+      "index": 26,
+      "layout": 0,
+      "ms": {
+        "full": 92.80568799999999,
+        "optimal_time_16": 64.053465,
+        "optimal_time_4": 59.741425,
+        "uniform_time_128": 67.449471
+      },
+      "order": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "optimal_time_16"
+      ],
+      "packet": "27b2941c5a2955ec492731a9e6cfd5d207950b5a6840873bdd9ef7876863bfbb",
+      "question": "Can you hear a toilet flushing?",
+      "scores": {
+        "full": [
+          19.25,
+          14.0625
+        ],
+        "optimal_time_16": [
+          19.125,
+          14.0625
+        ],
+        "optimal_time_4": [
+          18.5,
+          14.75
+        ],
+        "uniform_time_128": [
+          19.25,
+          13.9375
+        ]
+      },
+      "wave": "9782d7a5015c1c785867174cad493cb67dbbf85bf999d19827ae2fe62c052808"
+    },
+    {
+      "group": "06",
+      "index": 27,
+      "layout": 0,
+      "ms": {
+        "full": 91.92221699999999,
+        "optimal_time_16": 61.447798999999996,
+        "optimal_time_4": 59.620666,
+        "uniform_time_128": 67.169448
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "full",
+        "optimal_time_16"
+      ],
+      "packet": "ae7bc5eaecacc6db602b96352e289d571cceb6e5ca54d7b0b715c6da4c0c3e43",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          19.25,
+          13.5
+        ],
+        "optimal_time_16": [
+          18.75,
+          13.8125
+        ],
+        "optimal_time_4": [
+          18.875,
+          13.5625
+        ],
+        "uniform_time_128": [
+          19.125,
+          13.625
+        ]
+      },
+      "wave": "de23b4925cbb2274d3350b953d39794515d221f6533e6d0922f035979faba167"
+    },
+    {
+      "group": "07",
+      "index": 28,
+      "layout": 1,
+      "ms": {
+        "full": 91.969105,
+        "optimal_time_16": 61.216559,
+        "optimal_time_4": 59.40694,
+        "uniform_time_128": 66.836979
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "ad4e1fb5627bddbfdb4e7cb94e37163f974d8200e6c7b43b7d4c7887b4930621",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          15.625,
+          19.625
+        ],
+        "optimal_time_16": [
+          16.25,
+          18.875
+        ],
+        "optimal_time_4": [
+          15.9375,
+          18.875
+        ],
+        "uniform_time_128": [
+          15.8125,
+          19.5
+        ]
+      },
+      "wave": "da899eca8ba59679d08c1447674acbd2f6d27673c5530004d8bc4dae9eee301e"
+    },
+    {
+      "group": "07",
+      "index": 29,
+      "layout": 1,
+      "ms": {
+        "full": 93.00369099999999,
+        "optimal_time_16": 61.739183999999995,
+        "optimal_time_4": 59.432632,
+        "uniform_time_128": 66.992024
+      },
+      "order": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "optimal_time_16"
+      ],
+      "packet": "220aede89112d21101cabe6fbb605f04b0981ca28eb426edb30ce1bab92996f0",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          14.1875,
+          19.875
+        ],
+        "optimal_time_16": [
+          14.625,
+          19.625
+        ],
+        "optimal_time_4": [
+          14.875,
+          19.375
+        ],
+        "uniform_time_128": [
+          14.1875,
+          19.875
+        ]
+      },
+      "wave": "26d21f079dd451ff8596af1a1c5c3315027aad6e008c38a75246c6e2d4469b89"
+    },
+    {
+      "group": "07",
+      "index": 30,
+      "layout": 1,
+      "ms": {
+        "full": 91.960133,
+        "optimal_time_16": 62.486233,
+        "optimal_time_4": 59.587339,
+        "uniform_time_128": 67.039697
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "1df7b153e0a6100f9e466fda0c40f608427364fed41c2f3b210c9158995abe7e",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          19.5,
+          12.25
+        ],
+        "optimal_time_16": [
+          19.125,
+          12.4375
+        ],
+        "optimal_time_4": [
+          13.125,
+          19.75
+        ],
+        "uniform_time_128": [
+          19.375,
+          12.375
+        ]
+      },
+      "wave": "dadcfbaff3f3f84a9862a611dff7f4a37f1ce08cbf11eec89771487e4d5dcef8"
+    },
+    {
+      "group": "07",
+      "index": 31,
+      "layout": 1,
+      "ms": {
+        "full": 91.97756799999999,
+        "optimal_time_16": 61.513486,
+        "optimal_time_4": 59.835269,
+        "uniform_time_128": 67.160043
+      },
+      "order": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "b0f11c68ee1e2b9eeb57210e38fdd3cc3f6f8ed6fde8eeb0bee4f487c35aad0c",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          17.875,
+          13.4375
+        ],
+        "optimal_time_16": [
+          18.5,
+          12.75
+        ],
+        "optimal_time_4": [
+          14.1875,
+          19.375
+        ],
+        "uniform_time_128": [
+          18.0,
+          13.3125
+        ]
+      },
+      "wave": "80ce0356b5139101e42734bc059f635419dc2422e802ab86d22d2a092c8efbef"
+    },
+    {
+      "group": "08",
+      "index": 32,
+      "layout": 0,
+      "ms": {
+        "full": 92.987854,
+        "optimal_time_16": 61.795795,
+        "optimal_time_4": 59.753468999999996,
+        "uniform_time_128": 67.510147
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "b5de015bb9db951c0d5b3b19795a911e28cff4b905465d9aefd0d678a1dfc89f",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          18.5,
+          15.3125
+        ],
+        "optimal_time_16": [
+          18.5,
+          15.4375
+        ],
+        "optimal_time_4": [
+          17.625,
+          16.25
+        ],
+        "uniform_time_128": [
+          17.75,
+          16.375
+        ]
+      },
+      "wave": "c79f13155cf0ddbb84412a9b6ce7de47cd25842c342950295e4c43b0af03c234"
+    },
+    {
+      "group": "08",
+      "index": 33,
+      "layout": 0,
+      "ms": {
+        "full": 92.109118,
+        "optimal_time_16": 61.037144,
+        "optimal_time_4": 58.972428,
+        "uniform_time_128": 66.926846
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "31815aacf84b152fcaddf2df8039085eb12b43e821980eef5b0c97ddbc45e89d",
+      "question": "Can you hear church bells?",
+      "scores": {
+        "full": [
+          19.0,
+          12.8125
+        ],
+        "optimal_time_16": [
+          18.375,
+          13.1875
+        ],
+        "optimal_time_4": [
+          18.25,
+          13.1875
+        ],
+        "uniform_time_128": [
+          18.875,
+          13.0
+        ]
+      },
+      "wave": "9a737c341423dd238ed4e952e051c91babec9e4390ef7e3196673eee6c465ce1"
+    },
+    {
+      "group": "08",
+      "index": 34,
+      "layout": 0,
+      "ms": {
+        "full": 91.90770099999999,
+        "optimal_time_16": 62.989501,
+        "optimal_time_4": 59.542733,
+        "uniform_time_128": 67.40032099999999
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "f10aee3af214410c4d1a82ce17a47cf18e1e5c2d32338b40f113f7e0f8add3cd",
+      "question": "Can you hear a siren?",
+      "scores": {
+        "full": [
+          10.6875,
+          18.75
+        ],
+        "optimal_time_16": [
+          11.1875,
+          18.5
+        ],
+        "optimal_time_4": [
+          15.625,
+          14.6875
+        ],
+        "uniform_time_128": [
+          10.8125,
+          18.875
+        ]
+      },
+      "wave": "eb9c425fb66194272a600ebb77213c2eeaf389879989a0c7e7c4c955eb063aed"
+    },
+    {
+      "group": "08",
+      "index": 35,
+      "layout": 0,
+      "ms": {
+        "full": 91.935673,
+        "optimal_time_16": 61.028042,
+        "optimal_time_4": 59.511891999999996,
+        "uniform_time_128": 67.711829
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "4650a74217308cf4ec1abdbd356b562a3c9eb3ea5582d283568ca05645ad20ef",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          19.125,
+          12.875
+        ],
+        "optimal_time_16": [
+          19.25,
+          12.875
+        ],
+        "optimal_time_4": [
+          18.25,
+          13.6875
+        ],
+        "uniform_time_128": [
+          19.125,
+          12.875
+        ]
+      },
+      "wave": "2ab9d68eaeedf4761a4b85b4c185fbd67e2a852299f830e5a31111ddf56916ce"
+    },
+    {
+      "group": "09",
+      "index": 36,
+      "layout": 1,
+      "ms": {
+        "full": 91.88951,
+        "optimal_time_16": 62.00772,
+        "optimal_time_4": 59.001072,
+        "uniform_time_128": 67.833013
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "d3cbdb2f4fb49e73df8c593304cfad08d1c0ece82ea3d17459fd62800492c1e7",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          14.0625,
+          19.375
+        ],
+        "optimal_time_16": [
+          15.3125,
+          17.875
+        ],
+        "optimal_time_4": [
+          15.4375,
+          17.5
+        ],
+        "uniform_time_128": [
+          13.9375,
+          19.25
+        ]
+      },
+      "wave": "b677aa2a8600eaac072703c3389c37ec6d2b9d9427273fc7c064b39a8bef3332"
+    },
+    {
+      "group": "09",
+      "index": 37,
+      "layout": 1,
+      "ms": {
+        "full": 91.794405,
+        "optimal_time_16": 61.204789,
+        "optimal_time_4": 59.554925999999995,
+        "uniform_time_128": 68.116592
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "ca179f23803fee1a54bacd5aea1b2f110ea856a474ab26c883cf63d482debe0a",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          13.625,
+          19.375
+        ],
+        "optimal_time_16": [
+          13.875,
+          19.375
+        ],
+        "optimal_time_4": [
+          14.3125,
+          19.125
+        ],
+        "uniform_time_128": [
+          13.6875,
+          19.375
+        ]
+      },
+      "wave": "e60fd40f591fccc0138680d157b9f2218a191adf3f8ebe8a45508f5ed9882b3e"
+    },
+    {
+      "group": "09",
+      "index": 38,
+      "layout": 1,
+      "ms": {
+        "full": 92.155484,
+        "optimal_time_16": 61.152423,
+        "optimal_time_4": 59.886461999999995,
+        "uniform_time_128": 66.983254
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "b1a6dca70ea115d24da31f6dc46f1c5aa1e357a33d7a20be8997f7c15740407e",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          18.75,
+          12.375
+        ],
+        "optimal_time_16": [
+          18.375,
+          12.6875
+        ],
+        "optimal_time_4": [
+          17.5,
+          13.25
+        ],
+        "uniform_time_128": [
+          18.75,
+          12.6875
+        ]
+      },
+      "wave": "a6bf2a0a686be87553416a14d20501d98474ffa32166c87f0b6788b428a2a2da"
+    },
+    {
+      "group": "09",
+      "index": 39,
+      "layout": 1,
+      "ms": {
+        "full": 92.410356,
+        "optimal_time_16": 61.795279,
+        "optimal_time_4": 59.828599,
+        "uniform_time_128": 67.200115
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "fc488f32bde1073d974f0239b547827df0926611c35bf1e82e611f926807022a",
+      "question": "Can you hear crickets?",
+      "scores": {
+        "full": [
+          12.125,
+          19.25
+        ],
+        "optimal_time_16": [
+          12.4375,
+          18.75
+        ],
+        "optimal_time_4": [
+          12.5625,
+          18.75
+        ],
+        "uniform_time_128": [
+          12.375,
+          19.0
+        ]
+      },
+      "wave": "e1aefeabd3f28003d68a59af59ea139a94adeb5163e750557292c8b041977286"
+    },
+    {
+      "group": "10",
+      "index": 40,
+      "layout": 0,
+      "ms": {
+        "full": 91.93650099999999,
+        "optimal_time_16": 62.559141999999994,
+        "optimal_time_4": 59.521919,
+        "uniform_time_128": 67.015787
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "f3225b559d566e29bf8c72ca341066e81900bccd1327737b5d7aa669016d77cb",
+      "question": "Can you hear a toilet flushing?",
+      "scores": {
+        "full": [
+          19.25,
+          13.9375
+        ],
+        "optimal_time_16": [
+          19.25,
+          14.125
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.0625
+        ],
+        "uniform_time_128": [
+          19.25,
+          14.0
+        ]
+      },
+      "wave": "dcc0bc4ead3b3eca0770c4846d3a96ef5d8a984a07587da5043c0177543ec16d"
+    },
+    {
+      "group": "10",
+      "index": 41,
+      "layout": 0,
+      "ms": {
+        "full": 93.259726,
+        "optimal_time_16": 61.700607999999995,
+        "optimal_time_4": 59.497142,
+        "uniform_time_128": 67.599788
+      },
+      "order": [
+        "full",
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "cd9e9092294c0683057dd4d7dcce57dd3a5391362ee6f7844ad3bd443082b4db",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          19.75,
+          15.0
+        ],
+        "optimal_time_16": [
+          19.5,
+          15.25
+        ],
+        "optimal_time_4": [
+          18.875,
+          15.4375
+        ],
+        "uniform_time_128": [
+          19.75,
+          14.875
+        ]
+      },
+      "wave": "3cd0e86430de1996f7ce2622e84342a1731bed06ba902564f4e433ece06b81c9"
+    },
+    {
+      "group": "10",
+      "index": 42,
+      "layout": 0,
+      "ms": {
+        "full": 92.1156,
+        "optimal_time_16": 62.376754999999996,
+        "optimal_time_4": 59.816088,
+        "uniform_time_128": 67.18451
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "6ab3f7aad7a78035cd9799e7677a464416e86521ac404ab8b822d050f040fee2",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          10.875,
+          18.75
+        ],
+        "optimal_time_16": [
+          11.625,
+          18.75
+        ],
+        "optimal_time_4": [
+          18.875,
+          14.5625
+        ],
+        "uniform_time_128": [
+          10.9375,
+          19.0
+        ]
+      },
+      "wave": "6005731181dcc4c87022f3340ca3d9e02ff5484abb6b7345e5d1ba92a1748b5f"
+    },
+    {
+      "group": "10",
+      "index": 43,
+      "layout": 0,
+      "ms": {
+        "full": 91.847219,
+        "optimal_time_16": 61.675509,
+        "optimal_time_4": 59.409208,
+        "uniform_time_128": 67.98607299999999
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "ae202aa2caa8de998767b6393bcd301c75969ffa5ba26e680418c1e48fa5b963",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          19.5,
+          14.0625
+        ],
+        "optimal_time_16": [
+          19.375,
+          14.25
+        ],
+        "optimal_time_4": [
+          19.125,
+          14.3125
+        ],
+        "uniform_time_128": [
+          19.375,
+          14.0
+        ]
+      },
+      "wave": "27c722f57cc583ed7534a78fac6220c22070eadefec16c312c60da775fbe6afe"
+    },
+    {
+      "group": "11",
+      "index": 44,
+      "layout": 1,
+      "ms": {
+        "full": 91.710214,
+        "optimal_time_16": 61.358452,
+        "optimal_time_4": 58.335321,
+        "uniform_time_128": 67.329978
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "034e27080cce2b890f92005ef4b7560ce8b334bc57f804207ae42dec07fbba90",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          14.75,
+          19.5
+        ],
+        "optimal_time_16": [
+          15.0,
+          17.875
+        ],
+        "optimal_time_4": [
+          14.125,
+          19.25
+        ],
+        "uniform_time_128": [
+          14.375,
+          19.75
+        ]
+      },
+      "wave": "489b7a22899ef016f986cd8af4d9000fb78c4ee16d79bf2802c6066d0996b1ff"
+    },
+    {
+      "group": "11",
+      "index": 45,
+      "layout": 1,
+      "ms": {
+        "full": 91.845697,
+        "optimal_time_16": 61.145229,
+        "optimal_time_4": 59.403444,
+        "uniform_time_128": 66.92226099999999
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "251104cd2aea70c64a28795d0dd1d7fa7de046b5e6f17f4cf98ac3992de2f85d",
+      "question": "Can you hear church bells?",
+      "scores": {
+        "full": [
+          15.4375,
+          19.25
+        ],
+        "optimal_time_16": [
+          15.5625,
+          17.75
+        ],
+        "optimal_time_4": [
+          15.5,
+          17.125
+        ],
+        "uniform_time_128": [
+          15.25,
+          18.875
+        ]
+      },
+      "wave": "ec7c7b472d8890404ba6b9aabd1b7ce3eefd9e4b5e73f1fe136c92e2b5f140c2"
+    },
+    {
+      "group": "11",
+      "index": 46,
+      "layout": 1,
+      "ms": {
+        "full": 91.94269899999999,
+        "optimal_time_16": 61.521392,
+        "optimal_time_4": 59.474267,
+        "uniform_time_128": 67.749832
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "0d62ee22cc10f2c6116e921ed4abf202b971e16a632e75297e7fbb032289e2d5",
+      "question": "Can you hear a siren?",
+      "scores": {
+        "full": [
+          14.125,
+          19.125
+        ],
+        "optimal_time_16": [
+          14.1875,
+          18.25
+        ],
+        "optimal_time_4": [
+          14.4375,
+          16.0
+        ],
+        "uniform_time_128": [
+          14.0,
+          18.875
+        ]
+      },
+      "wave": "39ff20bb260a9e61b538d345985c1de8b0503f3ddd4aa3deeebeafb7adcfa88c"
+    },
+    {
+      "group": "11",
+      "index": 47,
+      "layout": 1,
+      "ms": {
+        "full": 91.950372,
+        "optimal_time_16": 61.574222999999996,
+        "optimal_time_4": 60.344935,
+        "uniform_time_128": 67.820289
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "c34921a5671672c9d3bfb772c25ce04254d3542e7c9947544a4da87549110c62",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          12.8125,
+          19.125
+        ],
+        "optimal_time_16": [
+          13.0625,
+          18.75
+        ],
+        "optimal_time_4": [
+          15.75,
+          13.8125
+        ],
+        "uniform_time_128": [
+          12.75,
+          19.125
+        ]
+      },
+      "wave": "532fcc3a5820b9f174d5271e6221e91115258003c6b17ca92937b1a0add26100"
+    },
+    {
+      "group": "12",
+      "index": 48,
+      "layout": 0,
+      "ms": {
+        "full": 93.37613999999999,
+        "optimal_time_16": 61.465649,
+        "optimal_time_4": 59.7558,
+        "uniform_time_128": 66.600469
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "c57d187ab5faa53c0cd8c94303e1c8567a640c7c374ac4b7f0a7cf09bb7d1a25",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          19.25,
+          13.8125
+        ],
+        "optimal_time_16": [
+          19.0,
+          14.125
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.375
+        ],
+        "uniform_time_128": [
+          19.25,
+          13.875
+        ]
+      },
+      "wave": "1f3ec5306503b1fa4a2e4b983e2db921991dec15f92f55c852bb7c71746f5cb5"
+    },
+    {
+      "group": "12",
+      "index": 49,
+      "layout": 0,
+      "ms": {
+        "full": 91.82417199999999,
+        "optimal_time_16": 61.689457,
+        "optimal_time_4": 59.381907,
+        "uniform_time_128": 67.287555
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "cbd0ff598467a02ad2ca2a43d28ff601cd33cd363adc8ef5ca0c881d80bee626",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          11.0,
+          18.75
+        ],
+        "optimal_time_16": [
+          12.8125,
+          17.5
+        ],
+        "optimal_time_4": [
+          17.25,
+          14.8125
+        ],
+        "uniform_time_128": [
+          11.125,
+          18.75
+        ]
+      },
+      "wave": "01fbbfe4d9c66b119cfdc79066856451d3596f366106794678a86cff895ddf91"
+    },
+    {
+      "group": "12",
+      "index": 50,
+      "layout": 0,
+      "ms": {
+        "full": 92.063628,
+        "optimal_time_16": 61.682897,
+        "optimal_time_4": 59.918585,
+        "uniform_time_128": 67.134924
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "9c6951caed8dbfd58a456495ef1541a98873d33a41f5175bd22eb33c29ae862b",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          12.125,
+          19.625
+        ],
+        "optimal_time_16": [
+          13.4375,
+          18.5
+        ],
+        "optimal_time_4": [
+          14.625,
+          18.0
+        ],
+        "uniform_time_128": [
+          12.3125,
+          19.5
+        ]
+      },
+      "wave": "9def81e1cec5752cee5b6f6811f4b831e43d69bc5e727de694b32a2e58b65e83"
+    },
+    {
+      "group": "12",
+      "index": 51,
+      "layout": 0,
+      "ms": {
+        "full": 92.19994299999999,
+        "optimal_time_16": 61.768021,
+        "optimal_time_4": 59.529463,
+        "uniform_time_128": 67.694265
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "c9a2eba36e244f696b802a5d0985675ac560650054b61c9ced7635b85abe4f4f",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          20.25,
+          13.125
+        ],
+        "optimal_time_16": [
+          19.375,
+          13.8125
+        ],
+        "optimal_time_4": [
+          19.75,
+          13.5625
+        ],
+        "uniform_time_128": [
+          20.125,
+          13.125
+        ]
+      },
+      "wave": "e7c80910d71decc400b6bbb698a3afaa1663f2e73504cf63cc81bb9a6f58eed1"
+    },
+    {
+      "group": "13",
+      "index": 52,
+      "layout": 1,
+      "ms": {
+        "full": 91.82191499999999,
+        "optimal_time_16": 61.904666999999996,
+        "optimal_time_4": 59.538258,
+        "uniform_time_128": 68.36813699999999
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "13b3e78bb38ec988730f3de669565f343b2ed20cecbdf8621565885d04ffec72",
+      "question": "Can you hear thunder?",
+      "scores": {
+        "full": [
+          13.875,
+          17.375
+        ],
+        "optimal_time_16": [
+          13.125,
+          18.125
+        ],
+        "optimal_time_4": [
+          13.625,
+          17.625
+        ],
+        "uniform_time_128": [
+          15.75,
+          15.0625
+        ]
+      },
+      "wave": "a76c425bf1144b05d9da581b3372b55fa36ff11d0b509e54336eb70ac6729e83"
+    },
+    {
+      "group": "13",
+      "index": 53,
+      "layout": 1,
+      "ms": {
+        "full": 91.989229,
+        "optimal_time_16": 61.973758999999994,
+        "optimal_time_4": 60.389424999999996,
+        "uniform_time_128": 68.247643
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "9406faa4833e1b702387a02f470b72caccbd7a61937b6c900bfda2a1121bb8f2",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          14.0625,
+          19.75
+        ],
+        "optimal_time_16": [
+          14.1875,
+          19.875
+        ],
+        "optimal_time_4": [
+          14.4375,
+          19.75
+        ],
+        "uniform_time_128": [
+          13.9375,
+          19.75
+        ]
+      },
+      "wave": "eeb8c1f87a34b3f80feb6ea0d3a1929b1d14beaa07df06ef4ad98cdc4cf26fd8"
+    },
+    {
+      "group": "13",
+      "index": 54,
+      "layout": 1,
+      "ms": {
+        "full": 91.807171,
+        "optimal_time_16": 63.586641,
+        "optimal_time_4": 59.255216999999995,
+        "uniform_time_128": 67.369924
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "91ded1d4157527cf92cc14a272277e0dd46fc63c2af8928d3bb296026ba272e7",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          18.375,
+          12.0625
+        ],
+        "optimal_time_16": [
+          15.25,
+          18.125
+        ],
+        "optimal_time_4": [
+          15.25,
+          17.625
+        ],
+        "uniform_time_128": [
+          18.375,
+          12.125
+        ]
+      },
+      "wave": "88788dd5a6e9a8548741525f7ed32ded9958f1511474738ae9191c836a065e33"
+    },
+    {
+      "group": "13",
+      "index": 55,
+      "layout": 1,
+      "ms": {
+        "full": 92.280277,
+        "optimal_time_16": 60.949960999999995,
+        "optimal_time_4": 59.73516,
+        "uniform_time_128": 66.43871299999999
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "037cb21417f11df15021051cdcac216ee9c88c3bc98c5d42a24acdef145853fa",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          13.125,
+          19.125
+        ],
+        "optimal_time_16": [
+          17.875,
+          12.75
+        ],
+        "optimal_time_4": [
+          13.5625,
+          18.75
+        ],
+        "uniform_time_128": [
+          13.0,
+          19.125
+        ]
+      },
+      "wave": "487ae67ffdf18ae3527779b99bb46ed47ea81a6e5e183dca397e18e17db1c527"
+    },
+    {
+      "group": "14",
+      "index": 56,
+      "layout": 0,
+      "ms": {
+        "full": 91.36789499999999,
+        "optimal_time_16": 62.951451,
+        "optimal_time_4": 59.797225999999995,
+        "uniform_time_128": 67.739578
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "f87507f2bfdeb99d02bdab092355f1b756a87c245278c34b706ec5b44520766d",
+      "question": "Can you hear a toilet flushing?",
+      "scores": {
+        "full": [
+          19.125,
+          14.0
+        ],
+        "optimal_time_16": [
+          19.125,
+          13.875
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.0625
+        ],
+        "uniform_time_128": [
+          19.0,
+          14.0
+        ]
+      },
+      "wave": "1c3996304f4113b8bb0811d3432b3a34aabb00bc81f106cec7c5bba2339e5a94"
+    },
+    {
+      "group": "14",
+      "index": 57,
+      "layout": 0,
+      "ms": {
+        "full": 93.135893,
+        "optimal_time_16": 62.713629,
+        "optimal_time_4": 60.975857999999995,
+        "uniform_time_128": 66.80563
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "c87e0f3675ac945ba9de375bbcfd1b669217e29e64b4809f1d437ef7d15add25",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          18.625,
+          13.375
+        ],
+        "optimal_time_16": [
+          19.0,
+          13.125
+        ],
+        "optimal_time_4": [
+          17.75,
+          14.0625
+        ],
+        "uniform_time_128": [
+          18.25,
+          13.5625
+        ]
+      },
+      "wave": "cdb01ee5d11908dfc2d4ec5b8e595470dc5bee39ef1d92b865da2a069baeb56d"
+    },
+    {
+      "group": "14",
+      "index": 58,
+      "layout": 0,
+      "ms": {
+        "full": 91.914456,
+        "optimal_time_16": 61.339638,
+        "optimal_time_4": 59.877947999999996,
+        "uniform_time_128": 67.282241
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "7bca72ae6be4825ba6c3545d14e7843e661c34ad8aa78662a72221fcbb64da21",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          10.9375,
+          20.0
+        ],
+        "optimal_time_16": [
+          11.125,
+          20.125
+        ],
+        "optimal_time_4": [
+          12.0,
+          18.375
+        ],
+        "uniform_time_128": [
+          11.0,
+          20.0
+        ]
+      },
+      "wave": "31d55b574da0a22d588e1287edc449c11006dcc3fd0898309fead65d74371499"
+    },
+    {
+      "group": "14",
+      "index": 59,
+      "layout": 0,
+      "ms": {
+        "full": 91.91389199999999,
+        "optimal_time_16": 62.750865999999995,
+        "optimal_time_4": 60.41885,
+        "uniform_time_128": 67.747781
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "30a984a182c8cc8b63e908bcc1d4522acd8e141b6afc482b5e27f7750eb41a54",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          19.5,
+          13.875
+        ],
+        "optimal_time_16": [
+          19.125,
+          14.3125
+        ],
+        "optimal_time_4": [
+          19.125,
+          14.3125
+        ],
+        "uniform_time_128": [
+          19.375,
+          13.875
+        ]
+      },
+      "wave": "7f474ddeedced78d951d894b766ca06d0cdffa2b3e1c264ad18cf4c7ccd4377e"
+    },
+    {
+      "group": "15",
+      "index": 60,
+      "layout": 1,
+      "ms": {
+        "full": 92.87379399999999,
+        "optimal_time_16": 61.661077999999996,
+        "optimal_time_4": 59.527646999999995,
+        "uniform_time_128": 66.94963
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "ced4721b50fb47d121f9c7c54b99f2dbe2cb352c0dad147439d2a7d93c2acb31",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          14.4375,
+          19.125
+        ],
+        "optimal_time_16": [
+          17.0,
+          13.0625
+        ],
+        "optimal_time_4": [
+          15.3125,
+          17.25
+        ],
+        "uniform_time_128": [
+          14.4375,
+          18.875
+        ]
+      },
+      "wave": "465068095d75894d347c7814f7ea1a26fe94185b31551e6d6af41b8dbc864ce3"
+    },
+    {
+      "group": "15",
+      "index": 61,
+      "layout": 1,
+      "ms": {
+        "full": 92.77353099999999,
+        "optimal_time_16": 61.323409,
+        "optimal_time_4": 58.564099,
+        "uniform_time_128": 67.45258199999999
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "a4c4f18072d970e2b4830ac52bf9b92162a0f4180f32f47caae27fae1c476c93",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          13.6875,
+          20.5
+        ],
+        "optimal_time_16": [
+          13.875,
+          20.0
+        ],
+        "optimal_time_4": [
+          14.0625,
+          19.625
+        ],
+        "uniform_time_128": [
+          13.6875,
+          20.375
+        ]
+      },
+      "wave": "d66781dbaa5a58d40aef6c51d654fa0d6f830e78f57faaa1d88d813813c4d293"
+    },
+    {
+      "group": "15",
+      "index": 62,
+      "layout": 1,
+      "ms": {
+        "full": 91.55133,
+        "optimal_time_16": 60.963313,
+        "optimal_time_4": 60.430707,
+        "uniform_time_128": 67.74414
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "caec6e70d19f9f3c0e5b62ba7a2e1ff8ee2e6e9ea17b04a1f416e23515606f52",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          19.125,
+          13.25
+        ],
+        "optimal_time_16": [
+          16.5,
+          17.625
+        ],
+        "optimal_time_4": [
+          16.375,
+          18.125
+        ],
+        "uniform_time_128": [
+          19.125,
+          13.5
+        ]
+      },
+      "wave": "f9aa94dd6872679859b66ddcefd5814ff467b5bf3d7d9078f09f43e372174866"
+    },
+    {
+      "group": "15",
+      "index": 63,
+      "layout": 1,
+      "ms": {
+        "full": 93.058407,
+        "optimal_time_16": 61.049724,
+        "optimal_time_4": 59.812045,
+        "uniform_time_128": 67.948024
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "07b033b201d250f03267fe6a3d06b98b9b5d7b7d40f91b86b86d8133005bf041",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          13.1875,
+          19.25
+        ],
+        "optimal_time_16": [
+          13.625,
+          18.875
+        ],
+        "optimal_time_4": [
+          13.5625,
+          18.875
+        ],
+        "uniform_time_128": [
+          13.125,
+          19.25
+        ]
+      },
+      "wave": "98e05ae9efcdbe49e0bf8a9ceb0b0d735f82a110e328a77e18a8884359e0543d"
+    },
+    {
+      "group": "16",
+      "index": 64,
+      "layout": 0,
+      "ms": {
+        "full": 91.54827,
+        "optimal_time_16": 61.07919,
+        "optimal_time_4": 61.151239999999994,
+        "uniform_time_128": 66.935017
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "92442854b389912fda8705132328b113e2de0cfe4f02aae55805468c4790a41f",
+      "question": "Can you hear crickets?",
+      "scores": {
+        "full": [
+          19.125,
+          13.4375
+        ],
+        "optimal_time_16": [
+          18.75,
+          13.4375
+        ],
+        "optimal_time_4": [
+          18.375,
+          13.75
+        ],
+        "uniform_time_128": [
+          19.0,
+          13.4375
+        ]
+      },
+      "wave": "042d4e55ccd892cca4334f3afa9ca6955a436b4756a744c4f198c8d0a8bf3afe"
+    },
+    {
+      "group": "16",
+      "index": 65,
+      "layout": 0,
+      "ms": {
+        "full": 91.609557,
+        "optimal_time_16": 61.736594999999994,
+        "optimal_time_4": 59.490479,
+        "uniform_time_128": 68.69053
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "40353fcd3e0756cc44f057f9d2c7958b17b2f4fa87074fa52662b8e1b30212d4",
+      "question": "Can you hear a siren?",
+      "scores": {
+        "full": [
+          18.375,
+          13.3125
+        ],
+        "optimal_time_16": [
+          17.125,
+          13.8125
+        ],
+        "optimal_time_4": [
+          16.75,
+          13.5
+        ],
+        "uniform_time_128": [
+          18.375,
+          13.375
+        ]
+      },
+      "wave": "15a725a72a6d508bd6b18503a30f951c47b8281b35030c85b61dfb985b467e39"
+    },
+    {
+      "group": "16",
+      "index": 66,
+      "layout": 0,
+      "ms": {
+        "full": 91.840362,
+        "optimal_time_16": 61.598962,
+        "optimal_time_4": 59.509750999999994,
+        "uniform_time_128": 67.339849
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "dfdde91c33aee38f4fcbf2b5831057a7cba4eaccf9982fa44e93369235bdefc7",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          11.25,
+          20.125
+        ],
+        "optimal_time_16": [
+          13.5625,
+          18.125
+        ],
+        "optimal_time_4": [
+          17.25,
+          16.125
+        ],
+        "uniform_time_128": [
+          11.125,
+          20.25
+        ]
+      },
+      "wave": "e6d0b2f73e8ed9b3436be51cbd7559bea8d2ac490d1a1f1259b735031a558270"
+    },
+    {
+      "group": "16",
+      "index": 67,
+      "layout": 0,
+      "ms": {
+        "full": 91.623043,
+        "optimal_time_16": 61.146952999999996,
+        "optimal_time_4": 66.49745899999999,
+        "uniform_time_128": 67.299609
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "90e8e1bc5bc61fad65db6216af53caf132f821792b718dfefa29fc5bc8a4795e",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          10.9375,
+          18.25
+        ],
+        "optimal_time_16": [
+          17.0,
+          15.0625
+        ],
+        "optimal_time_4": [
+          18.0,
+          14.1875
+        ],
+        "uniform_time_128": [
+          10.9375,
+          18.375
+        ]
+      },
+      "wave": "96f2b5c2d1a98cef0d8073fed225cdd00b2db6ad248a658de42bc205cd8bda6c"
+    },
+    {
+      "group": "17",
+      "index": 68,
+      "layout": 1,
+      "ms": {
+        "full": 92.89751299999999,
+        "optimal_time_16": 61.895874,
+        "optimal_time_4": 59.292637,
+        "uniform_time_128": 67.131421
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "47aaa38fd4dd3b0ffda0d6b34b5aeee84976e07894ec9970ee1a550a3e98a26e",
+      "question": "Can you hear thunder?",
+      "scores": {
+        "full": [
+          12.0,
+          18.625
+        ],
+        "optimal_time_16": [
+          12.0,
+          18.125
+        ],
+        "optimal_time_4": [
+          13.75,
+          17.5
+        ],
+        "uniform_time_128": [
+          11.9375,
+          18.5
+        ]
+      },
+      "wave": "2b72e8d922a68c62b70ac3d2b8ff9413bcab274e64b137c43b8386719a35d4ce"
+    },
+    {
+      "group": "17",
+      "index": 69,
+      "layout": 1,
+      "ms": {
+        "full": 93.03303299999999,
+        "optimal_time_16": 66.361671,
+        "optimal_time_4": 63.044466,
+        "uniform_time_128": 67.02551799999999
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "642b63491073bd5880a75f319dcec01cc9d401a44cc1331821e24cb9442a408b",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          13.625,
+          19.5
+        ],
+        "optimal_time_16": [
+          13.5625,
+          19.25
+        ],
+        "optimal_time_4": [
+          14.25,
+          19.125
+        ],
+        "uniform_time_128": [
+          13.625,
+          19.5
+        ]
+      },
+      "wave": "914366d51a5849b0a2aa8ca5a10c83acac42dbcc45c5a278f3059c65a2d303cc"
+    },
+    {
+      "group": "17",
+      "index": 70,
+      "layout": 1,
+      "ms": {
+        "full": 91.839202,
+        "optimal_time_16": 61.355380999999994,
+        "optimal_time_4": 59.448589,
+        "uniform_time_128": 67.524418
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "0d11f768fd9c41b18ab48b082b2330157550097b00dea7870104d0474de86aa4",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          17.875,
+          11.5625
+        ],
+        "optimal_time_16": [
+          17.5,
+          11.8125
+        ],
+        "optimal_time_4": [
+          16.25,
+          13.0
+        ],
+        "uniform_time_128": [
+          17.875,
+          11.75
+        ]
+      },
+      "wave": "5cea567e934264fb989a292c4ff2d151f10047e25c01fb9853dc8d28061a4244"
+    },
+    {
+      "group": "17",
+      "index": 71,
+      "layout": 1,
+      "ms": {
+        "full": 91.734122,
+        "optimal_time_16": 61.89642,
+        "optimal_time_4": 59.691672999999994,
+        "uniform_time_128": 68.358817
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "f4a8cac4e5c976a3c31ebe92e4f9e6c6d23df5c3085a11a01dfbb2d26d69e418",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          14.1875,
+          18.75
+        ],
+        "optimal_time_16": [
+          14.25,
+          18.75
+        ],
+        "optimal_time_4": [
+          14.75,
+          18.375
+        ],
+        "uniform_time_128": [
+          14.125,
+          18.75
+        ]
+      },
+      "wave": "d6baf4fb03df7d032b8c34c1b40b046b82d23990e2ffc2b8950f083f394e0575"
+    },
+    {
+      "group": "18",
+      "index": 72,
+      "layout": 0,
+      "ms": {
+        "full": 93.803966,
+        "optimal_time_16": 61.828284999999994,
+        "optimal_time_4": 59.848789,
+        "uniform_time_128": 67.254392
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "53e0d542b2c9a08b2e40d0ceeb55cc687f3fde210dafa19019b642ec50a02e54",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          20.0,
+          13.0625
+        ],
+        "optimal_time_16": [
+          19.0,
+          14.0625
+        ],
+        "optimal_time_4": [
+          19.75,
+          13.3125
+        ],
+        "uniform_time_128": [
+          20.0,
+          13.125
+        ]
+      },
+      "wave": "100ac0b90b77e33695690079230c8a1fb53dba6860adb18c7fb40e6eacf206ff"
+    },
+    {
+      "group": "18",
+      "index": 73,
+      "layout": 0,
+      "ms": {
+        "full": 91.764072,
+        "optimal_time_16": 73.61044799999999,
+        "optimal_time_4": 60.042964999999995,
+        "uniform_time_128": 66.805114
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "6a939b3e16f0836c1e45cc73849a4e43196988458f402669f4e706742ac10983",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          18.625,
+          13.25
+        ],
+        "optimal_time_16": [
+          17.875,
+          13.5625
+        ],
+        "optimal_time_4": [
+          13.875,
+          16.375
+        ],
+        "uniform_time_128": [
+          18.5,
+          13.3125
+        ]
+      },
+      "wave": "ff4370871ae8e182c54fab7d7b924655db13b8eaabce821b516a58d4d7447582"
+    },
+    {
+      "group": "18",
+      "index": 74,
+      "layout": 0,
+      "ms": {
+        "full": 93.566841,
+        "optimal_time_16": 69.96137999999999,
+        "optimal_time_4": 60.382227,
+        "uniform_time_128": 67.2194
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "d59ec3205d421261d2c9bb9dcf87354509ae98806bb87fd32780ca3b06e7db1c",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          11.5625,
+          19.875
+        ],
+        "optimal_time_16": [
+          11.9375,
+          19.5
+        ],
+        "optimal_time_4": [
+          15.4375,
+          16.875
+        ],
+        "uniform_time_128": [
+          11.375,
+          19.875
+        ]
+      },
+      "wave": "69cd47512b376d648cb4d70d3df9cd0817bc352199e77a72f3d81de4f101bdfc"
+    },
+    {
+      "group": "18",
+      "index": 75,
+      "layout": 0,
+      "ms": {
+        "full": 91.628923,
+        "optimal_time_16": 62.119609999999994,
+        "optimal_time_4": 60.469465,
+        "uniform_time_128": 66.783272
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "08d2f866d9534729465e7e2f0dab38fadc1713b424a4977088b0823fde105a35",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          18.625,
+          14.3125
+        ],
+        "optimal_time_16": [
+          17.875,
+          15.3125
+        ],
+        "optimal_time_4": [
+          19.0,
+          13.4375
+        ],
+        "uniform_time_128": [
+          18.5,
+          14.5
+        ]
+      },
+      "wave": "aabae78c2440bdbc9a8916e5e8d22e7d6b41bdfee52f77a578c3c314ad72e42e"
+    },
+    {
+      "group": "19",
+      "index": 76,
+      "layout": 1,
+      "ms": {
+        "full": 91.64483,
+        "optimal_time_16": 61.828101999999994,
+        "optimal_time_4": 61.069852999999995,
+        "uniform_time_128": 69.278975
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "b44666726daa9585d12ee6f82b3908e23943b90713913144a191ff98c60def75",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          18.75,
+          13.0
+        ],
+        "optimal_time_16": [
+          13.4375,
+          19.5
+        ],
+        "optimal_time_4": [
+          13.5,
+          19.75
+        ],
+        "uniform_time_128": [
+          18.5,
+          13.125
+        ]
+      },
+      "wave": "d4f3177d7ea652eb3923d198472398e32374e0db14b0f7b8cfadbc76cd355555"
+    },
+    {
+      "group": "19",
+      "index": 77,
+      "layout": 1,
+      "ms": {
+        "full": 91.651485,
+        "optimal_time_16": 62.007208,
+        "optimal_time_4": 59.971909999999994,
+        "uniform_time_128": 67.635452
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "13992c3fba1944fe42bc13dae5628b9474ba4315fcd962d58e4f951466c36529",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          15.375,
+          19.625
+        ],
+        "optimal_time_16": [
+          15.375,
+          19.5
+        ],
+        "optimal_time_4": [
+          15.6875,
+          19.0
+        ],
+        "uniform_time_128": [
+          15.4375,
+          19.375
+        ]
+      },
+      "wave": "45e011f5101549cd49309c6ec825971c9cf3a025644b0047f479e0556adf9101"
+    },
+    {
+      "group": "19",
+      "index": 78,
+      "layout": 1,
+      "ms": {
+        "full": 93.118425,
+        "optimal_time_16": 68.32487499999999,
+        "optimal_time_4": 59.384701,
+        "uniform_time_128": 66.88780799999999
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "eaada3384f34dc98e7e68360f5c0700c310b891f9cd7f56d44c96cbc4f33a022",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          13.875,
+          20.5
+        ],
+        "optimal_time_16": [
+          14.8125,
+          17.875
+        ],
+        "optimal_time_4": [
+          14.5,
+          18.5
+        ],
+        "uniform_time_128": [
+          13.6875,
+          20.125
+        ]
+      },
+      "wave": "5b4f2783e11c5fc32e9deb16334b7bf543120d273f60b25237268fa916b7dc7a"
+    },
+    {
+      "group": "19",
+      "index": 79,
+      "layout": 1,
+      "ms": {
+        "full": 91.661822,
+        "optimal_time_16": 61.750691999999994,
+        "optimal_time_4": 58.687858999999996,
+        "uniform_time_128": 67.189765
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "full",
+        "optimal_time_16"
+      ],
+      "packet": "54724e3752a93cfa2a1f57bb82f5ef636116326f2e45683652f634789c04072a",
+      "question": "Can you hear thunder?",
+      "scores": {
+        "full": [
+          18.0,
+          12.25
+        ],
+        "optimal_time_16": [
+          17.625,
+          12.3125
+        ],
+        "optimal_time_4": [
+          14.125,
+          16.875
+        ],
+        "uniform_time_128": [
+          17.875,
+          12.3125
+        ]
+      },
+      "wave": "3ef8a955b87cefb9b47300ea5336e2b9ecbbfd2821d8922fe01a39dc0421c799"
+    },
+    {
+      "group": "20",
+      "index": 80,
+      "layout": 0,
+      "ms": {
+        "full": 92.007358,
+        "optimal_time_16": 61.517592,
+        "optimal_time_4": 59.40295,
+        "uniform_time_128": 67.379565
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "8c8e6544651f8f52ccf9c273db0394a97cf82462847eb9940376d2e74f88e877",
+      "question": "Can you hear a siren?",
+      "scores": {
+        "full": [
+          11.0625,
+          18.125
+        ],
+        "optimal_time_16": [
+          11.1875,
+          18.25
+        ],
+        "optimal_time_4": [
+          16.75,
+          14.0625
+        ],
+        "uniform_time_128": [
+          11.6875,
+          17.5
+        ]
+      },
+      "wave": "00db8104fff18885270e72dd8ae48533f78bdf71c8bfed84f771efc4a7515ca7"
+    },
+    {
+      "group": "20",
+      "index": 81,
+      "layout": 0,
+      "ms": {
+        "full": 93.325661,
+        "optimal_time_16": 69.400656,
+        "optimal_time_4": 59.424361999999995,
+        "uniform_time_128": 67.280671
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "407e7ad55bb5c6c0ef96401d09eb85d4f64c24e6d60c6feeab5aff23909c80ec",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          19.25,
+          13.875
+        ],
+        "optimal_time_16": [
+          19.25,
+          14.375
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.25
+        ],
+        "uniform_time_128": [
+          19.25,
+          14.0625
+        ]
+      },
+      "wave": "9730c44819f008fd4aefa4481f89e20ef8194fb05ee0b7d6e7541c9a713fb0ec"
+    },
+    {
+      "group": "20",
+      "index": 82,
+      "layout": 0,
+      "ms": {
+        "full": 92.5167,
+        "optimal_time_16": 69.324938,
+        "optimal_time_4": 59.615776999999994,
+        "uniform_time_128": 67.228607
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "91f6f0e0baf1bd0a90e6599ed85dd80349c13dfbea91e838c2d56e5c85c5826b",
+      "question": "Can you hear a toilet flushing?",
+      "scores": {
+        "full": [
+          14.3125,
+          17.75
+        ],
+        "optimal_time_16": [
+          17.875,
+          15.0
+        ],
+        "optimal_time_4": [
+          18.625,
+          14.625
+        ],
+        "uniform_time_128": [
+          15.875,
+          16.625
+        ]
+      },
+      "wave": "84e2f56dc2dc3b9bc7c097f931773e49ee1f3994e114e185d553e45b8c7ce6c2"
+    },
+    {
+      "group": "20",
+      "index": 83,
+      "layout": 0,
+      "ms": {
+        "full": 91.483655,
+        "optimal_time_16": 61.021378999999996,
+        "optimal_time_4": 59.346343,
+        "uniform_time_128": 67.200535
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "d6f5fd2475c1e611afe11f508a43ea1ddb366e1d71ae8502ca0a8b75aafe2505",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          19.625,
+          13.5625
+        ],
+        "optimal_time_16": [
+          16.0,
+          16.75
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.1875
+        ],
+        "uniform_time_128": [
+          19.5,
+          13.625
+        ]
+      },
+      "wave": "4c40db50c890beac8666b2786eb59495f71471d4b7087c64190a2c3a86aff898"
+    },
+    {
+      "group": "21",
+      "index": 84,
+      "layout": 1,
+      "ms": {
+        "full": 93.19211,
+        "optimal_time_16": 60.569159,
+        "optimal_time_4": 59.777431,
+        "uniform_time_128": 67.149417
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "acd0f995b3dce1205788bf5b8a96eeaf87c8ffbb5fd76f193d56da1250eaf78f",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          13.6875,
+          18.75
+        ],
+        "optimal_time_16": [
+          16.75,
+          13.5
+        ],
+        "optimal_time_4": [
+          13.625,
+          18.625
+        ],
+        "uniform_time_128": [
+          13.5625,
+          18.75
+        ]
+      },
+      "wave": "c35f713164ba62a342f4e524e7bb8429daee9992a1b76e0b2088ef299c9d4036"
+    },
+    {
+      "group": "21",
+      "index": 85,
+      "layout": 1,
+      "ms": {
+        "full": 91.72406199999999,
+        "optimal_time_16": 61.253049999999995,
+        "optimal_time_4": 68.207323,
+        "uniform_time_128": 66.889602
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "c8a1d21693a3817164dd748e2b34088c24fbbf381d3bc9bdd28fa0bde34fa81d",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          14.25,
+          19.125
+        ],
+        "optimal_time_16": [
+          14.1875,
+          19.25
+        ],
+        "optimal_time_4": [
+          14.625,
+          19.125
+        ],
+        "uniform_time_128": [
+          14.1875,
+          19.25
+        ]
+      },
+      "wave": "a40fc4e31022c6fc358ac181d6d99b88e2ab5beac9d49c23550b32ba8f21c000"
+    },
+    {
+      "group": "21",
+      "index": 86,
+      "layout": 1,
+      "ms": {
+        "full": 93.09163199999999,
+        "optimal_time_16": 61.177910999999995,
+        "optimal_time_4": 59.137657999999995,
+        "uniform_time_128": 67.129447
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "d769a1a979657e581b12472bf7f47100e0fbc9c811507cd87c6b2131ec488cad",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          15.1875,
+          19.25
+        ],
+        "optimal_time_16": [
+          17.5,
+          14.1875
+        ],
+        "optimal_time_4": [
+          15.875,
+          17.5
+        ],
+        "uniform_time_128": [
+          14.75,
+          19.375
+        ]
+      },
+      "wave": "2d3d6c0246a3c1b98b981dd85bc1b9b6af4ab9420969fc2172390af73246bbf0"
+    },
+    {
+      "group": "21",
+      "index": 87,
+      "layout": 1,
+      "ms": {
+        "full": 91.834594,
+        "optimal_time_16": 69.71340099999999,
+        "optimal_time_4": 58.533885,
+        "uniform_time_128": 66.724293
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "d13446961f9e43837363a96b288cf096fab7ddcc3bcdd319b23064be5bc9b58f",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          13.0625,
+          18.875
+        ],
+        "optimal_time_16": [
+          14.6875,
+          16.25
+        ],
+        "optimal_time_4": [
+          13.5625,
+          18.125
+        ],
+        "uniform_time_128": [
+          13.375,
+          18.5
+        ]
+      },
+      "wave": "d1a037d85920ebbb0f3b90320d52c5e753b764d19f2813b96b1766afd409e8af"
+    },
+    {
+      "group": "22",
+      "index": 88,
+      "layout": 0,
+      "ms": {
+        "full": 91.61539499999999,
+        "optimal_time_16": 69.555761,
+        "optimal_time_4": 59.493413,
+        "uniform_time_128": 67.667819
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "b0bb4506044590562cf8adc9b5ab1b3531b864b4ff9dbb31105db4e0e53ca6f3",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          19.125,
+          12.8125
+        ],
+        "optimal_time_16": [
+          19.125,
+          12.625
+        ],
+        "optimal_time_4": [
+          15.625,
+          16.75
+        ],
+        "uniform_time_128": [
+          19.0,
+          12.75
+        ]
+      },
+      "wave": "bd7291f342f63ab05dbbd5cdabd1ef0d62203be91b36a6fe013ae298af44746b"
+    },
+    {
+      "group": "22",
+      "index": 89,
+      "layout": 0,
+      "ms": {
+        "full": 91.692495,
+        "optimal_time_16": 61.075713,
+        "optimal_time_4": 59.263487,
+        "uniform_time_128": 65.950755
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "26b87d9b50be35e0df65b2f160f79796b431a2cf91bf4c71c5056bf9453b0c59",
+      "question": "Can you hear crickets?",
+      "scores": {
+        "full": [
+          13.25,
+          16.75
+        ],
+        "optimal_time_16": [
+          11.25,
+          18.75
+        ],
+        "optimal_time_4": [
+          18.5,
+          13.8125
+        ],
+        "uniform_time_128": [
+          12.9375,
+          16.875
+        ]
+      },
+      "wave": "174bd51f7f37533025b0a1c3cfefa51428c2d5d4e71fcc261926dc1ca2e55b38"
+    },
+    {
+      "group": "22",
+      "index": 90,
+      "layout": 0,
+      "ms": {
+        "full": 92.455083,
+        "optimal_time_16": 61.207532,
+        "optimal_time_4": 59.399674,
+        "uniform_time_128": 67.36489999999999
+      },
+      "order": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "765df2650d7c15fa7007850978ea431f0238f076d7c693dfeafdf4e6db053d8a",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          11.5625,
+          19.75
+        ],
+        "optimal_time_16": [
+          11.75,
+          19.75
+        ],
+        "optimal_time_4": [
+          16.5,
+          16.25
+        ],
+        "uniform_time_128": [
+          11.5,
+          19.75
+        ]
+      },
+      "wave": "15aac051060df3371399fb29d98424f1f10eb0defedb083d73456e3190fc767e"
+    },
+    {
+      "group": "22",
+      "index": 91,
+      "layout": 0,
+      "ms": {
+        "full": 92.139477,
+        "optimal_time_16": 61.789134,
+        "optimal_time_4": 59.600443,
+        "uniform_time_128": 69.732501
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "fe974a082c04f274b44b424d050c5619bce85c0e2f2b0a4aea2162b737b88496",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          19.25,
+          13.6875
+        ],
+        "optimal_time_16": [
+          18.875,
+          13.625
+        ],
+        "optimal_time_4": [
+          18.875,
+          13.625
+        ],
+        "uniform_time_128": [
+          19.25,
+          13.8125
+        ]
+      },
+      "wave": "1370886d2876c5c99cf0ac47bf862bb905a3a67944bf15f3351d530daaff465c"
+    },
+    {
+      "group": "23",
+      "index": 92,
+      "layout": 1,
+      "ms": {
+        "full": 93.176931,
+        "optimal_time_16": 61.439415,
+        "optimal_time_4": 58.803179,
+        "uniform_time_128": 67.15937
+      },
+      "order": [
+        "optimal_time_16",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ],
+      "packet": "bac4e00e974565dfa3aa2db2354a5213304852d5c6fed2de8e9d1732840ea2e9",
+      "question": "Can you hear thunder?",
+      "scores": {
+        "full": [
+          11.875,
+          18.625
+        ],
+        "optimal_time_16": [
+          12.1875,
+          18.25
+        ],
+        "optimal_time_4": [
+          13.5,
+          17.625
+        ],
+        "uniform_time_128": [
+          12.0625,
+          18.375
+        ]
+      },
+      "wave": "47cceb888cf527374e38d9f7641b0608a2940e16b14bcd052b402c1534d3d4b0"
+    },
+    {
+      "group": "23",
+      "index": 93,
+      "layout": 1,
+      "ms": {
+        "full": 91.96487499999999,
+        "optimal_time_16": 66.965244,
+        "optimal_time_4": 63.604077,
+        "uniform_time_128": 67.635785
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "6a160759364c00c402110bb349df8fb8fe9fd0c9929aad985ff107191a6d0365",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          14.4375,
+          19.25
+        ],
+        "optimal_time_16": [
+          14.8125,
+          18.875
+        ],
+        "optimal_time_4": [
+          15.125,
+          18.25
+        ],
+        "uniform_time_128": [
+          14.4375,
+          19.125
+        ]
+      },
+      "wave": "5fc53d658d381272f82ab4f3bd33b19653d2fc9228e8e027091f47464e3cf6cd"
+    },
+    {
+      "group": "23",
+      "index": 94,
+      "layout": 1,
+      "ms": {
+        "full": 93.26611299999999,
+        "optimal_time_16": 62.120889999999996,
+        "optimal_time_4": 59.990851,
+        "uniform_time_128": 67.308154
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "d831ce659a596329b11a3eac4557b569d0cb65e866f073a3d460ca6c130d9d94",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          17.25,
+          12.9375
+        ],
+        "optimal_time_16": [
+          17.625,
+          13.0
+        ],
+        "optimal_time_4": [
+          15.6875,
+          17.125
+        ],
+        "uniform_time_128": [
+          17.5,
+          12.75
+        ]
+      },
+      "wave": "5f676ab303e9e9a1d0b4aa783d1702c66c55ca4ae0b5e754ab8e313503e9fe9c"
+    },
+    {
+      "group": "23",
+      "index": 95,
+      "layout": 1,
+      "ms": {
+        "full": 92.61058799999999,
+        "optimal_time_16": 61.957268,
+        "optimal_time_4": 59.413601,
+        "uniform_time_128": 67.039981
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "6b6331560affeb05ade94e93b4249d2f3e6400b19a594591293e99f5617c4bac",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          14.375,
+          19.0
+        ],
+        "optimal_time_16": [
+          14.375,
+          18.875
+        ],
+        "optimal_time_4": [
+          14.6875,
+          18.5
+        ],
+        "uniform_time_128": [
+          14.3125,
+          19.0
+        ]
+      },
+      "wave": "5adac59138bd6e763492f23c17bb6033cde78b874a79d0269b57b356521d4af4"
+    },
+    {
+      "group": "24",
+      "index": 96,
+      "layout": 0,
+      "ms": {
+        "full": 92.11376899999999,
+        "optimal_time_16": 61.430979,
+        "optimal_time_4": 59.515287,
+        "uniform_time_128": 68.288837
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "06480fab9f25a3d53e36af4caa64d1e16cc5b8a4e61be94701c0f6dd9b307ee6",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          20.0,
+          13.4375
+        ],
+        "optimal_time_16": [
+          19.5,
+          13.5625
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.625
+        ],
+        "uniform_time_128": [
+          19.875,
+          13.375
+        ]
+      },
+      "wave": "86c01625b5ab39730a0e707e7f44ef792ccb67b2d54517858fbd891d5bef9bb1"
+    },
+    {
+      "group": "24",
+      "index": 97,
+      "layout": 0,
+      "ms": {
+        "full": 92.393761,
+        "optimal_time_16": 61.661345999999995,
+        "optimal_time_4": 68.231552,
+        "uniform_time_128": 67.993684
+      },
+      "order": [
+        "full",
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "20478556e7f06094599ca55e3c012ac67c70bbaf9809df99964ac1cc4a205e8c",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          18.875,
+          13.6875
+        ],
+        "optimal_time_16": [
+          19.25,
+          13.1875
+        ],
+        "optimal_time_4": [
+          17.75,
+          14.375
+        ],
+        "uniform_time_128": [
+          19.0,
+          13.5625
+        ]
+      },
+      "wave": "9411f0309fa55970ceec2763bac229320c2a800dd50a2ae37947343d8fc21b17"
+    },
+    {
+      "group": "24",
+      "index": 98,
+      "layout": 0,
+      "ms": {
+        "full": 93.627214,
+        "optimal_time_16": 61.058709,
+        "optimal_time_4": 59.130741,
+        "uniform_time_128": 67.343313
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "83ed0f9100807c6b45d8e11161faf942fd77ac92b94b9b2cd7eed583ed51fc30",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          12.9375,
+          19.0
+        ],
+        "optimal_time_16": [
+          12.875,
+          18.625
+        ],
+        "optimal_time_4": [
+          19.125,
+          14.4375
+        ],
+        "uniform_time_128": [
+          12.8125,
+          18.875
+        ]
+      },
+      "wave": "ffda8319efdd8b05c73427e2250cf107ce899979824ac09c3c34fe25678a7f2c"
+    },
+    {
+      "group": "24",
+      "index": 99,
+      "layout": 0,
+      "ms": {
+        "full": 92.865911,
+        "optimal_time_16": 67.755287,
+        "optimal_time_4": 67.232652,
+        "uniform_time_128": 68.352856
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "6d4e7599a98abe50a55ba16ff78728f0ceae1c8df8999478defa0cd7c7af6e20",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          20.625,
+          14.375
+        ],
+        "optimal_time_16": [
+          20.5,
+          13.875
+        ],
+        "optimal_time_4": [
+          15.1875,
+          18.375
+        ],
+        "uniform_time_128": [
+          20.625,
+          14.5
+        ]
+      },
+      "wave": "ffb96bed1cc1ec1d4bd522d32be78ba2cc420d2cc49ccbdef2a5d035c24cb036"
+    },
+    {
+      "group": "25",
+      "index": 100,
+      "layout": 1,
+      "ms": {
+        "full": 93.63320399999999,
+        "optimal_time_16": 68.776871,
+        "optimal_time_4": 67.63956,
+        "uniform_time_128": 67.916108
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "bdf42bca51d6cb88f7f7e59d84fe1ff9c707364b8f537b3ba9efa9883b7f804a",
+      "question": "Can you hear a toilet flushing?",
+      "scores": {
+        "full": [
+          15.0,
+          18.75
+        ],
+        "optimal_time_16": [
+          15.75,
+          18.5
+        ],
+        "optimal_time_4": [
+          15.8125,
+          18.625
+        ],
+        "uniform_time_128": [
+          15.0625,
+          18.75
+        ]
+      },
+      "wave": "142bcba83175ff58d02b37be313dedd1df0f6d98caba67941450c7def52a85d2"
+    },
+    {
+      "group": "25",
+      "index": 101,
+      "layout": 1,
+      "ms": {
+        "full": 91.79141,
+        "optimal_time_16": 69.371787,
+        "optimal_time_4": 66.640886,
+        "uniform_time_128": 69.04440199999999
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "93538f1d07798f235c93781d50d0f1941f0cd508cc03bcad3379d52f56b1438f",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          15.4375,
+          19.5
+        ],
+        "optimal_time_16": [
+          15.5,
+          19.5
+        ],
+        "optimal_time_4": [
+          16.375,
+          18.0
+        ],
+        "uniform_time_128": [
+          15.4375,
+          19.5
+        ]
+      },
+      "wave": "23ad0d7e58ffeb4865bf958bc375fdc9befaa0121d5ca1e90024320e610231a5"
+    },
+    {
+      "group": "25",
+      "index": 102,
+      "layout": 1,
+      "ms": {
+        "full": 92.57137399999999,
+        "optimal_time_16": 70.073418,
+        "optimal_time_4": 64.801143,
+        "uniform_time_128": 68.79455999999999
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "93d4c473b8acb350a850e77cf34bc0be66ba8362f858dfdb9d9321094160e3e7",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          18.75,
+          12.375
+        ],
+        "optimal_time_16": [
+          13.625,
+          19.125
+        ],
+        "optimal_time_4": [
+          13.25,
+          19.125
+        ],
+        "uniform_time_128": [
+          18.75,
+          12.5625
+        ]
+      },
+      "wave": "32906e46c536ce3725019206557a3f1ae34e23c51cc347deee2be5fed81863bf"
+    },
+    {
+      "group": "25",
+      "index": 103,
+      "layout": 1,
+      "ms": {
+        "full": 92.522667,
+        "optimal_time_16": 67.94640799999999,
+        "optimal_time_4": 65.55856299999999,
+        "uniform_time_128": 68.01911
+      },
+      "order": [
+        "full",
+        "optimal_time_16",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "0968c978fbc7b27efec741d74a84825866caa0ffc29ae66f199d5969b2aa32c7",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          13.4375,
+          19.875
+        ],
+        "optimal_time_16": [
+          14.5,
+          19.375
+        ],
+        "optimal_time_4": [
+          15.375,
+          18.125
+        ],
+        "uniform_time_128": [
+          13.4375,
+          19.625
+        ]
+      },
+      "wave": "a57128ea8f9014e5aa01efee183f173ecd5609cf391ec97ba538e62cd5ff01ab"
+    },
+    {
+      "group": "26",
+      "index": 104,
+      "layout": 0,
+      "ms": {
+        "full": 92.482238,
+        "optimal_time_16": 69.60837599999999,
+        "optimal_time_4": 66.279921,
+        "uniform_time_128": 68.561599
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4"
+      ],
+      "packet": "ae3817765b4d53775a4ad114c6ddb7a25a54bd890aaaf9e3508c92963b0afa4e",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          19.375,
+          14.125
+        ],
+        "optimal_time_16": [
+          19.375,
+          14.0625
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.6875
+        ],
+        "uniform_time_128": [
+          19.375,
+          14.125
+        ]
+      },
+      "wave": "c3b0a5a3e9f1f6f5dff0ee19a8886bf6c5694c16444aadb86fe1d4465886f0c9"
+    },
+    {
+      "group": "26",
+      "index": 105,
+      "layout": 0,
+      "ms": {
+        "full": 92.600912,
+        "optimal_time_16": 69.198579,
+        "optimal_time_4": 67.973559,
+        "uniform_time_128": 67.645128
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "optimal_time_16",
+        "full"
+      ],
+      "packet": "96f0a6d71304b64dbf0266b6193f71e51938b3dc975548df0cd9771231e23630",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          18.875,
+          13.875
+        ],
+        "optimal_time_16": [
+          18.75,
+          14.0625
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.0625
+        ],
+        "uniform_time_128": [
+          18.75,
+          14.0
+        ]
+      },
+      "wave": "f4fd4974f2190cb88ecd8f3feae86b9b727ed0ecce357780c130929a7ce8aeec"
+    },
+    {
+      "group": "26",
+      "index": 106,
+      "layout": 0,
+      "ms": {
+        "full": 92.292839,
+        "optimal_time_16": 67.559331,
+        "optimal_time_4": 65.70791799999999,
+        "uniform_time_128": 68.066233
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "9cd0cfcf1f7ad6e958054f454174d0cd68baf3eda20e10380ff5038ccc550013",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          11.0625,
+          18.375
+        ],
+        "optimal_time_16": [
+          11.0,
+          18.5
+        ],
+        "optimal_time_4": [
+          18.125,
+          14.25
+        ],
+        "uniform_time_128": [
+          10.9375,
+          18.5
+        ]
+      },
+      "wave": "e0c9cf0d46807371933a3214254d4f39004d95146e7b577391a5f732d2a5c7f8"
+    },
+    {
+      "group": "26",
+      "index": 107,
+      "layout": 0,
+      "ms": {
+        "full": 92.227693,
+        "optimal_time_16": 68.184811,
+        "optimal_time_4": 66.141797,
+        "uniform_time_128": 69.124646
+      },
+      "order": [
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4",
+        "full"
+      ],
+      "packet": "d3ccc8201548e60bf579e7a12574af838ec4c7bc7b3c0c1f901dd30b990d92ed",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          18.875,
+          13.0625
+        ],
+        "optimal_time_16": [
+          13.25,
+          16.375
+        ],
+        "optimal_time_4": [
+          13.625,
+          16.25
+        ],
+        "uniform_time_128": [
+          18.75,
+          13.3125
+        ]
+      },
+      "wave": "aca8af02d62f8760ef4d3f1a54f0a884558bf93b89ebc5766ef9e460c045db73"
+    },
+    {
+      "group": "27",
+      "index": 108,
+      "layout": 1,
+      "ms": {
+        "full": 93.739902,
+        "optimal_time_16": 101.61753399999999,
+        "optimal_time_4": 94.686486,
+        "uniform_time_128": 83.35283299999999
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "bb5b80576667f184f9b129b461895d0ff86fcd4b53a8af04f4170c9d712d8f44",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          14.125,
+          18.875
+        ],
+        "optimal_time_16": [
+          14.1875,
+          18.625
+        ],
+        "optimal_time_4": [
+          15.0,
+          18.125
+        ],
+        "uniform_time_128": [
+          14.0625,
+          18.75
+        ]
+      },
+      "wave": "51acd33afa7ed70ff93f36d11fe8133de3e87f99b0083a29d90c76dfe14ea3b1"
+    },
+    {
+      "group": "27",
+      "index": 109,
+      "layout": 1,
+      "ms": {
+        "full": 92.74477,
+        "optimal_time_16": 101.373785,
+        "optimal_time_4": 96.010835,
+        "uniform_time_128": 93.94846299999999
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "0680284ac1e720639dc86d4a726dea81f7ea17504fb899cd9ab7f54ce28bd306",
+      "question": "Can you hear an engine running?",
+      "scores": {
+        "full": [
+          13.125,
+          19.625
+        ],
+        "optimal_time_16": [
+          12.875,
+          19.5
+        ],
+        "optimal_time_4": [
+          14.5,
+          18.625
+        ],
+        "uniform_time_128": [
+          13.0,
+          19.5
+        ]
+      },
+      "wave": "25b39a4d3c86795948e285ddbe66a38985ed01daa5badb92fe1f43f921ae2d42"
+    },
+    {
+      "group": "27",
+      "index": 110,
+      "layout": 1,
+      "ms": {
+        "full": 93.063575,
+        "optimal_time_16": 98.536408,
+        "optimal_time_4": 99.517206,
+        "uniform_time_128": 73.42967
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "a207447da8d4041aaba86b6ca17173982512aa491cd6a1c05f0be2770d6782db",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          18.0,
+          12.5625
+        ],
+        "optimal_time_16": [
+          17.375,
+          13.0
+        ],
+        "optimal_time_4": [
+          14.8125,
+          18.625
+        ],
+        "uniform_time_128": [
+          18.0,
+          12.875
+        ]
+      },
+      "wave": "14564cf6bee357c1b09ee5fee6fdbf7cda2d99e821d99991d21a103f8ffd7823"
+    },
+    {
+      "group": "27",
+      "index": 111,
+      "layout": 1,
+      "ms": {
+        "full": 93.143332,
+        "optimal_time_16": 68.361851,
+        "optimal_time_4": 66.323484,
+        "uniform_time_128": 67.87174999999999
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "103f2a7cc0da22f3b1e208a97da5a0fb49c907eda7879a379d2ac0ad9b2e7a54",
+      "question": "Can you hear someone laughing?",
+      "scores": {
+        "full": [
+          12.875,
+          19.5
+        ],
+        "optimal_time_16": [
+          14.8125,
+          17.25
+        ],
+        "optimal_time_4": [
+          13.875,
+          18.0
+        ],
+        "uniform_time_128": [
+          12.75,
+          19.375
+        ]
+      },
+      "wave": "c5a092a25f0b20444d8229b15564416acc8c5b802d74f2eebe621a2dc681e930"
+    },
+    {
+      "group": "28",
+      "index": 112,
+      "layout": 0,
+      "ms": {
+        "full": 92.741502,
+        "optimal_time_16": 68.989813,
+        "optimal_time_4": 65.227743,
+        "uniform_time_128": 69.43751499999999
+      },
+      "order": [
+        "full",
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "0ae3d177db7e470b6a488e06bfe740be13be1874f43a1f377dfee3822885ff4e",
+      "question": "Can you hear a crow cawing?",
+      "scores": {
+        "full": [
+          18.875,
+          13.75
+        ],
+        "optimal_time_16": [
+          18.625,
+          14.1875
+        ],
+        "optimal_time_4": [
+          18.5,
+          14.1875
+        ],
+        "uniform_time_128": [
+          18.75,
+          13.75
+        ]
+      },
+      "wave": "b7e0967f0dad6e39a0eb48af61b33fed2ea973c5eb503856fb01d1248edf45aa"
+    },
+    {
+      "group": "28",
+      "index": 113,
+      "layout": 0,
+      "ms": {
+        "full": 92.46685199999999,
+        "optimal_time_16": 71.257509,
+        "optimal_time_4": 65.701008,
+        "uniform_time_128": 68.520032
+      },
+      "order": [
+        "full",
+        "uniform_time_128",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "e888b9b214bc2f2a1aa1930ce2d39a32a93f0e2a65090df51aa33d946fb270cb",
+      "question": "Can you hear a car horn?",
+      "scores": {
+        "full": [
+          18.125,
+          13.5
+        ],
+        "optimal_time_16": [
+          17.75,
+          13.5625
+        ],
+        "optimal_time_4": [
+          14.625,
+          15.75
+        ],
+        "uniform_time_128": [
+          18.125,
+          13.5
+        ]
+      },
+      "wave": "58747424f428be7d046aea843247e487cb70030d7b9b9f4bae88c77e8c8a5621"
+    },
+    {
+      "group": "28",
+      "index": 114,
+      "layout": 0,
+      "ms": {
+        "full": 92.491739,
+        "optimal_time_16": 68.665121,
+        "optimal_time_4": 67.315393,
+        "uniform_time_128": 68.566307
+      },
+      "order": [
+        "full",
+        "optimal_time_4",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "1065cc1e1d93a581eb292282b50277a22e61de8b002c27e022a6ddbeb3ad3f53",
+      "question": "Can you hear a dog barking?",
+      "scores": {
+        "full": [
+          11.9375,
+          18.625
+        ],
+        "optimal_time_16": [
+          13.5625,
+          17.75
+        ],
+        "optimal_time_4": [
+          14.25,
+          17.5
+        ],
+        "uniform_time_128": [
+          17.375,
+          15.8125
+        ]
+      },
+      "wave": "e071053786e5ac59731e8746ac585b28bbdce2949b549112a4140c2fb9220d75"
+    },
+    {
+      "group": "28",
+      "index": 115,
+      "layout": 0,
+      "ms": {
+        "full": 92.37808799999999,
+        "optimal_time_16": 69.1909,
+        "optimal_time_4": 65.001558,
+        "uniform_time_128": 67.32234
+      },
+      "order": [
+        "optimal_time_16",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ],
+      "packet": "1f43db77cbedbcab921b714c48535c826634900f6380d6daadda202dfb669ff5",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          17.75,
+          15.5625
+        ],
+        "optimal_time_16": [
+          14.8125,
+          17.0
+        ],
+        "optimal_time_4": [
+          17.875,
+          14.3125
+        ],
+        "uniform_time_128": [
+          17.5,
+          15.6875
+        ]
+      },
+      "wave": "570a3ee86c18cc144dc7ae13714cdde49376c185dc4cabb85724956b749ca5d9"
+    },
+    {
+      "group": "29",
+      "index": 116,
+      "layout": 1,
+      "ms": {
+        "full": 93.448937,
+        "optimal_time_16": 68.46345099999999,
+        "optimal_time_4": 66.218441,
+        "uniform_time_128": 68.806336
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "c97db7cff4f2ecf797fd76a88dee32f74c95763228d3201ee966ebf187a6caa1",
+      "question": "Can you hear someone breathing?",
+      "scores": {
+        "full": [
+          15.25,
+          19.5
+        ],
+        "optimal_time_16": [
+          15.6875,
+          19.5
+        ],
+        "optimal_time_4": [
+          16.0,
+          18.75
+        ],
+        "uniform_time_128": [
+          15.3125,
+          19.5
+        ]
+      },
+      "wave": "3ac862eec91f6a39eb2e47704732b3b041c043defa6b90c9c63a4c59b3b2ca65"
+    },
+    {
+      "group": "29",
+      "index": 117,
+      "layout": 1,
+      "ms": {
+        "full": 92.24175,
+        "optimal_time_16": 68.89402799999999,
+        "optimal_time_4": 64.981055,
+        "uniform_time_128": 68.27537099999999
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "21097058cbe46449f2aaafdceb081c9a42220c6772ab5b3fec95481531441892",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          16.25,
+          14.0625
+        ],
+        "optimal_time_16": [
+          16.25,
+          14.0
+        ],
+        "optimal_time_4": [
+          13.5,
+          18.0
+        ],
+        "uniform_time_128": [
+          16.0,
+          15.0
+        ]
+      },
+      "wave": "4f0a3bf52d7eda7793c4d93ab9c7953a0376e9e49a3f41fa3a871399e2678cfb"
+    },
+    {
+      "group": "29",
+      "index": 118,
+      "layout": 1,
+      "ms": {
+        "full": 93.419955,
+        "optimal_time_16": 70.57196499999999,
+        "optimal_time_4": 65.652582,
+        "uniform_time_128": 68.671393
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "01bb0de000b019547b4fbc76fbb551474c880b011f5e60993a925b370749ec20",
+      "question": "Can you hear wind blowing?",
+      "scores": {
+        "full": [
+          18.25,
+          12.75
+        ],
+        "optimal_time_16": [
+          15.6875,
+          16.625
+        ],
+        "optimal_time_4": [
+          16.625,
+          14.9375
+        ],
+        "uniform_time_128": [
+          18.125,
+          12.8125
+        ]
+      },
+      "wave": "f99cf87c2907a07004d363ffae6f1cdd4e07ca44aaabc249349d94627644d3f8"
+    },
+    {
+      "group": "29",
+      "index": 119,
+      "layout": 1,
+      "ms": {
+        "full": 93.576335,
+        "optimal_time_16": 61.81736,
+        "optimal_time_4": 60.05782,
+        "uniform_time_128": 67.459011
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_4",
+        "optimal_time_16"
+      ],
+      "packet": "23cfeb45c3f7d65d7abf93dd1573004e7dd030f6c3dae466cbda0d3b7d083551",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          13.625,
+          19.5
+        ],
+        "optimal_time_16": [
+          13.9375,
+          19.375
+        ],
+        "optimal_time_4": [
+          14.625,
+          19.125
+        ],
+        "uniform_time_128": [
+          13.5625,
+          19.5
+        ]
+      },
+      "wave": "d6d44025adb9c62d5250ca9f0ec9c2f7b8479962765ee8b0b8c9cbb82f53623d"
+    },
+    {
+      "group": "30",
+      "index": 120,
+      "layout": 0,
+      "ms": {
+        "full": 93.776057,
+        "optimal_time_16": 61.319081,
+        "optimal_time_4": 59.043932,
+        "uniform_time_128": 67.18898399999999
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "8590232b17ff1bf4a9c059e1cdd377ea43593ee0cc45ea686194272ce64b31b4",
+      "question": "Can you hear a cat meowing?",
+      "scores": {
+        "full": [
+          19.25,
+          14.125
+        ],
+        "optimal_time_16": [
+          19.0,
+          14.5625
+        ],
+        "optimal_time_4": [
+          13.9375,
+          17.625
+        ],
+        "uniform_time_128": [
+          19.125,
+          14.25
+        ]
+      },
+      "wave": "46bf3af6dd13539d6a5642147b41073ad7254ba7409cef40e0b22ca24339f5da"
+    },
+    {
+      "group": "30",
+      "index": 121,
+      "layout": 0,
+      "ms": {
+        "full": 92.002331,
+        "optimal_time_16": 61.290389999999995,
+        "optimal_time_4": 58.749351999999995,
+        "uniform_time_128": 67.265289
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "optimal_time_16",
+        "uniform_time_128"
+      ],
+      "packet": "a34486aa7f118b7ddf7e840c044e945eaefa331edc8e1ee9d154de11a3333977",
+      "question": "Can you hear footsteps?",
+      "scores": {
+        "full": [
+          13.375,
+          17.625
+        ],
+        "optimal_time_16": [
+          14.0625,
+          17.125
+        ],
+        "optimal_time_4": [
+          17.375,
+          14.75
+        ],
+        "uniform_time_128": [
+          13.0,
+          18.0
+        ]
+      },
+      "wave": "6b5ddd7d8a4e18ab0f3ff711050becb7d60590443276022e25c58c047e1b5c5a"
+    },
+    {
+      "group": "30",
+      "index": 122,
+      "layout": 0,
+      "ms": {
+        "full": 92.32179599999999,
+        "optimal_time_16": 61.213927999999996,
+        "optimal_time_4": 59.123954,
+        "uniform_time_128": 68.060374
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "b4ba24319ff6db86676e1d9bb76c3c27e3655ee11757e75431e0c697de928f85",
+      "question": "Can you hear fireworks?",
+      "scores": {
+        "full": [
+          18.125,
+          16.875
+        ],
+        "optimal_time_16": [
+          12.375,
+          19.0
+        ],
+        "optimal_time_4": [
+          19.5,
+          14.25
+        ],
+        "uniform_time_128": [
+          16.875,
+          17.5
+        ]
+      },
+      "wave": "6880d9940a387aa69e80473ac83ab303b6d3ebb4820cae4cdcdc04eeaaf61216"
+    },
+    {
+      "group": "30",
+      "index": 123,
+      "layout": 0,
+      "ms": {
+        "full": 92.16384,
+        "optimal_time_16": 62.186825999999996,
+        "optimal_time_4": 59.480064,
+        "uniform_time_128": 67.684478
+      },
+      "order": [
+        "optimal_time_16",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ],
+      "packet": "d4c403595205f04b1f690f3101324fc739ad37df6588de0969b4d9c2bc725cf6",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          20.5,
+          13.5
+        ],
+        "optimal_time_16": [
+          19.875,
+          13.4375
+        ],
+        "optimal_time_4": [
+          19.625,
+          13.375
+        ],
+        "uniform_time_128": [
+          20.375,
+          13.5
+        ]
+      },
+      "wave": "d3dd2cdb6d22e0f6da571b31b4d37e1794587c245abe38c0cb7e5e9f2f83200d"
+    },
+    {
+      "group": "31",
+      "index": 124,
+      "layout": 1,
+      "ms": {
+        "full": 93.614644,
+        "optimal_time_16": 61.019659999999995,
+        "optimal_time_4": 59.388407,
+        "uniform_time_128": 67.345193
+      },
+      "order": [
+        "optimal_time_4",
+        "optimal_time_16",
+        "uniform_time_128",
+        "full"
+      ],
+      "packet": "97af36d290e09209645429a0d3203927278d2f698536cd4fa2461e21d84c5e2b",
+      "question": "Can you hear someone coughing?",
+      "scores": {
+        "full": [
+          13.8125,
+          19.375
+        ],
+        "optimal_time_16": [
+          13.9375,
+          19.125
+        ],
+        "optimal_time_4": [
+          14.75,
+          19.0
+        ],
+        "uniform_time_128": [
+          13.8125,
+          19.375
+        ]
+      },
+      "wave": "68f4ee5d1a81de72b9cdacb98c23bdb83d55e3843aa31889329fbd8c2b22533f"
+    },
+    {
+      "group": "31",
+      "index": 125,
+      "layout": 1,
+      "ms": {
+        "full": 93.877254,
+        "optimal_time_16": 61.959866,
+        "optimal_time_4": 58.848997,
+        "uniform_time_128": 68.212153
+      },
+      "order": [
+        "uniform_time_128",
+        "full",
+        "optimal_time_16",
+        "optimal_time_4"
+      ],
+      "packet": "24ce16ce9a134c4cfad61a3e6ea0c5909690298ddeb61c01d9f249845ebfbdea",
+      "question": "Can you hear people clapping?",
+      "scores": {
+        "full": [
+          12.75,
+          20.25
+        ],
+        "optimal_time_16": [
+          13.3125,
+          19.75
+        ],
+        "optimal_time_4": [
+          13.125,
+          19.75
+        ],
+        "uniform_time_128": [
+          12.875,
+          20.125
+        ]
+      },
+      "wave": "e5ae10c5aafb215bf345c60400b26b6943ad6fddde33edf5890b7cad30427d8c"
+    },
+    {
+      "group": "31",
+      "index": 126,
+      "layout": 1,
+      "ms": {
+        "full": 92.140517,
+        "optimal_time_16": 60.942313999999996,
+        "optimal_time_4": 58.200692999999994,
+        "uniform_time_128": 67.76829599999999
+      },
+      "order": [
+        "optimal_time_4",
+        "full",
+        "uniform_time_128",
+        "optimal_time_16"
+      ],
+      "packet": "183b6668d4e2260a787716cc33e4c203be9375b5c9f5f693b7fd79bfa81d6631",
+      "question": "Can you hear rain?",
+      "scores": {
+        "full": [
+          18.375,
+          11.3125
+        ],
+        "optimal_time_16": [
+          17.625,
+          11.8125
+        ],
+        "optimal_time_4": [
+          13.9375,
+          17.75
+        ],
+        "uniform_time_128": [
+          18.25,
+          11.625
+        ]
+      },
+      "wave": "fdcc6c6b21508795545e8cdb227070d51f62e13a4f8310f24084e8d93de78069"
+    },
+    {
+      "group": "31",
+      "index": 127,
+      "layout": 1,
+      "ms": {
+        "full": 93.561604,
+        "optimal_time_16": 60.921912,
+        "optimal_time_4": 59.191464999999994,
+        "uniform_time_128": 67.705255
+      },
+      "order": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "optimal_time_16"
+      ],
+      "packet": "5e46785f92e1d64129e41239e7e02b960d12d4bc2fda7c5a1829002203631a1e",
+      "question": "Can you hear someone sneezing?",
+      "scores": {
+        "full": [
+          14.375,
+          19.0
+        ],
+        "optimal_time_16": [
+          14.5625,
+          18.75
+        ],
+        "optimal_time_4": [
+          14.6875,
+          18.5
+        ],
+        "uniform_time_128": [
+          14.3125,
+          19.0
+        ]
+      },
+      "wave": "af667e32f392a5b0dece0d2b95449df8ee074906d3cce7f5f17a387b9393109f"
+    }
+  ],
+  "method": "rebind",
+  "model": "qwen",
+  "names": [
+    "full",
+    "optimal_time_4",
+    "optimal_time_16",
+    "uniform_time_128"
+  ],
+  "peak_mib": 18454,
+  "plan": "e289920bcdb7511a5d3da16989a8770a62e4824a68047b5a04bc3681c5ea54bf",
+  "rng": 2026121461,
+  "seed": 17,
+  "torch": "2.11.0+cu130",
+  "warmup": 4
+}

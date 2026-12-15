@@ -1,0 +1,40 @@
+\section{How the question at write time affects reuse}
+\label{sec:training}
+
+\paragraph{Model.}
+For a recording $x$, let $A(x)$ be the sequence of acoustic features after projection into the language model. We freeze Qwen2-Audio-7B-Instruct~\cite{qwen} and MiDashengLM-7B-1021~\cite{midasheng}. For each model a writer $W$ processes the projected sequence, the stem of a yes/no question $q_i$ without choices, and four learned query vectors. A channelwise scale and bias transform the four final query states into $z_i$. The only learned parameters are the queries, scale and bias, in total $6D$ scalars for hidden width $D$.
+
+The native reader $R$ receives the four vectors in place of the audio and a question $q_j$ with options. Each call chooses the higher next-token logit for A or B, with ties going to A. We run both orders of yes and no separately. No previous utterance or response is added to the read prompt. We call $i=j$ an \emph{original} question. A \emph{new} question in the controlled test asks about the other source slot.
+
+\paragraph{Source quartets.}
+One slot may contain a vacuum cleaner or a crow, the other an airplane or dripping water. We render all four combinations. A recording therefore has one positive and one negative question about each slot. Swapping a source reverses both truths for that slot and leaves the other two fixed. The labels describe the intended components. An unannotated background event could still be audible.
+
+\paragraph{Intervene on training.}
+We use 192 mixtures of ESC-50~\cite{esc} sounds in 48 quartets. Each step uses one recording with four reader prompts. For an assignment $\pi$, each prompt receives the memory written by question $\pi(j)$. We minimize
+\begin{equation}
+ \mathcal{L}_\pi = -\tfrac14 \sum_{j=1}^4
+       \log p_R\bigl(y_j\mid z_{\pi(j)},q_j\bigr),
+\end{equation}
+where $y_j$ is always the correct letter for the \emph{reader} prompt in that step. The three interventions use memories from the other slot.
+\begin{itemize}\setlength\itemsep{0pt}
+\item \arm{Agree} assigns the memory whose writing question has the same true answer as the read question.
+\item \arm{Oppose} assigns the one with the opposite answer.
+\item \arm{Balanced} uses each of the two assignments once on each waveform over two passes. The mapping between question texts is fixed within a pass for each quartet and reversed in the other pass.
+\end{itemize}
+Within each quartet, every cross-slot text pair occurs twice in each option order under each intervention. The same writer inputs and the same correct read targets occur at every step. Thus the experiment changes which labels can be associated through the training pairs without corrupting a target.
+
+Two reference systems are trained on the same recordings. \arm{Matched} uses the same question to write and read, as one might when training for the first request. \arm{Blind} writes once from audio alone and shares the memory across prompts. Six paired initializations per model and five regimes give 60 fits. The readers always see unedited states in this experiment.
+
+\paragraph{Scoring dependence.}
+For one recording and option order, take the two initial questions about one slot. In the first row of the answer grid put the initial question whose correct answer is yes. Put the other one in the second row. The columns are the two questions about the other slot. With $Y_+,Y_-$ denoting the pairs of replies, define
+\begin{align}
+ f &= \Pr[Y_+=\yes\yes,\;Y_-=\no\no],\nonumber\\
+ r &= \Pr[Y_+=\no\no,\;Y_-=\yes\yes], \qquad S=f-r .
+ \label{eq:dependence}
+\end{align}
+We call these grid types F and R. Every other grid contributes zero to $S$ and stays in the denominator. A fixed text preference cancels. To see this, hold the text order and the other source fixed. Swapping the initial source exchanges the two rows in truth order. If the predictions ignore this acoustic change, the two signed contributions cancel exactly. Nonzero $S$ requires sensitivity to the manipulated sound, potentially through incidental cues.
+
+\paragraph{Testing useful memory.}
+A paired trial holds both questions and the option order fixed, changes only the source that determines the read answer and requires both recordings to be answered correctly. For an original question denote this rate by $M$, and for a new question by $P$. In the latter case the initial truth is unchanged across the pair. We also measure both target questions correct on one recording. That is a different outcome.
+
+\input{first_results}

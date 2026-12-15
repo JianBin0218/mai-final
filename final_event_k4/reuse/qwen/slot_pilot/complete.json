@@ -1,0 +1,81 @@
+{
+  "cases": [
+    [
+      "unit4",
+      4,
+      false,
+      "mean",
+      false
+    ],
+    [
+      "mass4",
+      4,
+      false,
+      "mean",
+      true
+    ],
+    [
+      "outer4",
+      4,
+      true,
+      "mean",
+      true
+    ],
+    [
+      "val4",
+      4,
+      false,
+      "values",
+      true
+    ],
+    [
+      "fit4",
+      4,
+      false,
+      "fit",
+      true
+    ],
+    [
+      "edge4",
+      4,
+      true,
+      "fit",
+      true
+    ],
+    [
+      "fit8",
+      8,
+      false,
+      "fit",
+      true
+    ],
+    [
+      "fit16",
+      16,
+      false,
+      "fit",
+      true
+    ]
+  ],
+  "files": {
+    "00.json.gz": "5da07ada20f76c9070db10357b4371de88f574c08ec2cf80e12a28aa23c72f55",
+    "01.json.gz": "c0877ab281bdf1a3ec769acec8d9477bb07e04ce09399ad2cc9385e3ad0b667b",
+    "02.json.gz": "b57f134da0c519d4ac5320bfa92ea795901bc86bf25743d777ab70f57c4e09a0",
+    "03.json.gz": "b0f914936b89d33c6a8420c17d6f6f928f2813bc51ea2cf1d9a0a76f7a5b753b",
+    "04.json.gz": "aa835e82954c2e46da0dcecfd582b42fa9e7d2522a2964403c5aacedc4c6b6cc",
+    "05.json.gz": "72b8a68ae133c2cf99bff7ca01a61888faa664bfd6eb1fe10e926b0f62a3ee83",
+    "06.json.gz": "b9eb831d88e58cb73f71d7a0a382d2a81f3bb416ee127061cd58d967b282a1eb",
+    "07.json.gz": "519dcb6b4a0559ee5a31be2814701ac9ad89ba728f25bba6925236a55cd30e7b",
+    "08.json.gz": "e1e323fa77249b0dae009caf6c6b80a8c8d7f245a8ba027c384469cf6fabb9c1",
+    "09.json.gz": "9460965f0462004f4a0885b822ac2af421567b4726f2b7a162826380cd6b458b",
+    "10.json.gz": "c2a9718b387b905a528dadaf252d0ef46a776f9532af6e90d9d629134eec126a",
+    "11.json.gz": "708b4cc8cb37addfad9b83d8284fdbdffdfa8021de2d0c540585a44a4f9ffa94"
+  },
+  "inputs": {
+    "slot_pilot.py": "f4843b0d5eb28e11332e17bd75299cc46a9d60d342ab3ef7ead66e998042b14b",
+    "slots.py": "6d9db5da424514bda7a4dfe29f3357c68e93f9cd4773ee745f2af88f04678f0c"
+  },
+  "model": "qwen",
+  "seconds": 49.0858344710432,
+  "seed": 17
+}

@@ -1,0 +1,62 @@
+{
+  "focus": {
+    "dasheng": "optimal_time_4",
+    "qwen": "rebind_2"
+  },
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "methods": {
+    "dasheng": {
+      "length": {
+        "optimal_time_16": 16,
+        "optimal_time_4": 4,
+        "optimal_time_8": 8
+      },
+      "storage": {
+        "direct_1": 28672,
+        "direct_2": 14336,
+        "direct_4": 7168,
+        "direct_8": 3584,
+        "rebind_1": 28672,
+        "rebind_2": 14336,
+        "rebind_4": 7168,
+        "rebind_8": 3584
+      }
+    },
+    "qwen": {
+      "length": {
+        "optimal_time_16": 16,
+        "optimal_time_4": 4,
+        "uniform_time_128": 128
+      },
+      "storage": {
+        "direct_1": 32768,
+        "direct_2": 16384,
+        "direct_4": 8192,
+        "direct_8": 4096,
+        "rebind_1": 32768,
+        "rebind_2": 16384,
+        "rebind_4": 8192,
+        "rebind_8": 4096
+      }
+    }
+  },
+  "programs": {
+    "AUDIT.md": "7842f5500f944161ccefd50b896f6b59dd7d718840a505236d67be36e5f210bb",
+    "audit_choice.py": "a7962c0bfa84d5786a0a16f196829c38e83d3242d1e4ae7251255b1e3418ea06",
+    "audit_report.py": "268aa0da7e303e0516c8fcda4c2734d84be4521fad07ebe366a5026840a328b3",
+    "budget_lock.json": "d3e0d4f42bffcc814b9563ee22afe7be2450bb2fcb626ea6e841585f2544321c",
+    "choose_record.py": "50a77d00aaed379a18e1fbbe0a153e61d19e144ccb36cb3385af69d14b8c1f82",
+    "position_design.py": "78141827c45da4ec19b52b63413b7c7b6f5f8c5153d672dfac7bc9b706e26246",
+    "position_lock.json": "ec810a160c816ca77e040ca403604280b0336d6e6986e134cf9199890b55467c",
+    "position_report.py": "3afb897a1527cde92a651927b35812c313f2b3647c180cfac4a4c146d42b89c5",
+    "retention.py": "4c4723ff757597d5294b6d2b1b46669ed4e8d39b55a7453b01f78542ecde3ead",
+    "retention_report.py": "3f32441fd823e77c0c8d0c4f1b6bc0b1f41f3857a81ca84faa3bafc20ead6090",
+    "test_audit_choice.py": "f2d29f3a52a79d359f440f8f2b55706b40c3ae12614cc27cef1edfb30a8c307a"
+  },
+  "random": 20000,
+  "seed": 2026121489,
+  "uncertainty": [
+    0,
+    1
+  ]
+}

@@ -1,4 +1,56 @@
-# Is a Decision in Audio Memory Bound to the Sound It Describes?
+# When to Bind a Question to Audio Memory
+
+**Multimodal AI Final Project · 15 December 2026**
+
+[Course paper · 17 pages](final_event_k4/paper/submission/report.pdf) · [Code and packaging](final_event_k4/paper/submission/README.md) · [Technical report · 56 pages](final_event_k4/paper/reuse/reuse.pdf) · [A0 poster](final_event_k4/paper/reuse/poster.pdf) · [Offline experiments](final_event_k4/paper/reuse/explorer.html) · [中文摘要](final_event_k4/reuse/README.md) · [中文口試稿](final_event_k4/paper/reuse/PRESENTATION.md) · [Handoff](SESSION_HANDOFF_2026-12-12.md)
+
+A writer trained to remember one answer may repeat it when asked about a different sound. We trace this behavior to the assignment of questions to memories during training. Our solution stores compressed acoustic features once, before receiving any question. For each request, a reader can use the recovered features directly or apply the original writer with the current question.
+
+We test a pair of recordings that differ by one sound. The reader must answer the same question correctly on both, with separate calls. On 80 new source groups using familiar event names, the first code fits into the same bytes as four BF16 vectors per file.
+
+| Model | Bytes per file | Both answers correct after changing question | Original pair change (pp) |
+|---|---:|---:|---:|
+| Qwen2-Audio | 32 KiB | 6.78% → 65.74% | +0.59 [−1.35, 2.51] |
+| MiDashengLM | 28 KiB | 5.40% → 69.69% | +7.46 [5.26, 9.62] |
+
+The same-file control isolates the question the writer receives. Holding the bytes, writer, number of calls and read lengths fixed, changing from the initial to the current question gains **58.97 and 57.05 percentage points**. This differs from the comparison to stored vectors above, where MiDashengLM uses a direct read.
+
+The first code loses 11.15 points on Qwen's original questions with names withheld from writer training. A second code uses directions fitted to each recording. Both models meet the original five-point retention margin and improve transfer on two further samples of 128 and 64 source groups. A literal half-file also passes there. Retaining the entire file and fetching the second half only on demand saves about 40% per independent request, or 21–27% across four binary requests with byte caching. The reader still processes 256 or 51 acoustic positions on these mixtures. The main storage result does not establish success under a four-position inference limit.
+
+On a separate set of 80 recordings and 320 human yes/no questions, the two-question success rates rise from 15.0% to 65.3% and 22.9% to 83.1%. The combined task and efficiency test fails because Qwen saves only 28.85% of bytes on average, short of the 30% lower-bound requirement. See the [complete decision](final_event_k4/reuse/field_decision.json).
+
+For [328 short-answer prompts](final_event_k4/paper/reuse/explorer.html#tab=words&m=qwen&lang=en) on 164 recordings, the same storage rule supports generating words and numbers. Matching at least one of three references improves from 10.00% to 37.80% on Qwen and from 24.03% to 48.17% on MiDashengLM. Both [pass](final_event_k4/reuse/reply_decision.json) the five-point retention test against full audio. Neither has a clear accuracy advantage over equal-sized Opus. If only one reference is accepted per question, [tie resolution](final_event_k4/paper/reuse/explorer.html#tab=words&m=dasheng&item=28&ties=low&lang=en) can change the MiDashengLM retention decision. The first 80 recordings also support [two binary answers and a generated response from the same file](final_event_k4/paper/reuse/explorer.html#tab=suffix&m=qwen&pool=2&word=1&lang=en).
+
+### Course paper and code
+
+The [course paper](final_event_k4/paper/submission/report.pdf) is self-contained. It has eight pages of main text, two pages of references and seven pages of selected appendices. [Build instructions and the page guide](final_event_k4/paper/submission/README.md) cover the release and its checks.
+
+From the repository root, the following command reconstructs the course ZIP using the tracked PDF, code and data. It first runs [restore_scores.py](restore_scores.py) to verify and expand the four per-model score archives. Two scores used directly by the paper build are already available. The [release receipt](final_event_k4/paper/submission/release.json) pins the archive hash. Open the top-level `report.pdf` in the extracted package.
+
+```sh
+taskset -c 0-3 python3 -B final_event_k4/paper/submission/bundle.py
+```
+
+### Explore and reproduce the technical study
+
+Start with the [bilingual poster companion](final_event_k4/paper/reuse/tour/start.html) in a browser. Ask about laughter, then change just the first question to a train. Both recordings and all four readers use the same sound substitutions. The [compact offline package](final_event_k4/paper/reuse/tour/README.md) contains the earlier article and technical report, the poster and the evidence browser. Use the separate course paper above for the final manuscript. A [standalone Python check](final_event_k4/paper/reuse/tour/EXACT.md) sums the complete empirical bootstrap distribution from the saved answers. All three primary criteria pass in both models, even when resampling the six fits together with the source groups.
+
+- Try the [same-recording comparison](final_event_k4/paper/reuse/explorer.html#tab=read&m=qwen&g=1&four=1&lang=en), the [four-question cache](final_event_k4/paper/reuse/explorer.html#tab=suffix&m=qwen&pool=0&case=3221&order=1&lang=en) or the [human prompts](final_event_k4/paper/reuse/explorer.html#tab=suffix&m=dasheng&pool=2&lang=en). Open the HTML locally for interaction. Playback requires optional audio.
+- [Technical report sources](final_event_k4/paper/reuse/README.md) · [Provenance and replay](final_event_k4/paper/reuse/REPLAY.md) · [Estimates](final_event_k4/reuse/estimates.csv) · [Data dictionary](final_event_k4/reuse/DATA.md) · [Command line interface](final_event_k4/reuse/INTERFACE.md)
+- The [independent checker](final_event_k4/reuse/one_bit.py) asks whether a pooled score from the earlier writers suffices to verify twelve decisions on the controlled samples. This retrospective implication needs a trusted score for those same trials.
+
+Run these commands from the repository root on Linux with Python 3.10. The CPU replay requires NumPy 2.2.6 and cores 0–3. Rebuilding the PDFs also requires the [document dependencies](final_event_k4/paper/reuse/REPLAY.md).
+
+```sh
+taskset -c 0-3 python3 -B restore_scores.py
+s=final_event_k4/paper/reuse
+taskset -c 0-3 python3 "$s/restore_archive.py"
+bash "$s/build.sh" cpu
+```
+
+The command with `restore_archive.py` reconstructs the underlying `audio-memory-reuse.zip` from the original checkout and verifies its [release hash](final_event_k4/paper/reuse/release.json). To rebuild both documents as well, use `bash "$s/build.sh" replay`. The [separate source replay](final_event_k4/paper/reuse/source-replay.json) rechecks the recordings and cached representations locally. Both replays generated the same archive. To make the 2.34 MB tour with a standard Python installation, run `taskset -c 0-3 python3 "$s/tour/build.py"` and extract `final_event_k4/paper/reuse/tour/audio-memory-tour.zip` to a new folder. Open `START.html` there. The combined release includes the earlier assignment study below.
+
+## Earlier study · Is a Decision in Audio Memory Bound to the Sound It Describes?
 
 **2026 Multimodal AI Final Project · 13 December 2026**
 
@@ -10,9 +62,11 @@ In the primary test, we use 256 new FSD50K sources in 64 disjoint groups. Changi
 
 - [Paper sources and guide](final_event_k4/paper/study/README.md) · [中文講稿與答辯](final_event_k4/paper/study/PRESENTATION.md) · [Study design](final_event_k4/coupling/PROTOCOL.md) · [Estimates and intervals](final_event_k4/coupling/results.csv)
 - [Reproduction instructions](final_event_k4/paper/study/REPLAY.md) cover both CPU replay and optional model replication. To recompute the results and rebuild both PDFs, run `bash final_event_k4/paper/study/build.sh replay` from the checkout root.
-- [Study history](final_event_k4/README.md) includes the earlier [same-recording intervention](final_event_k4/paper/binding/binding.pdf) and [186-question study](final_event_k4/evidence_scope/gain_route/README.md). The sections below describe earlier code and data. Use the study guide above for the current work.
+- [Study history](final_event_k4/README.md) includes the earlier [same-recording intervention](final_event_k4/paper/binding/binding.pdf) and [186-question study](final_event_k4/evidence_scope/gain_route/README.md). The sections below describe earlier code and data. Use the [combined guide](final_event_k4/paper/reuse/REPLAY.md) for the current work.
 
 ## Recreate the course ZIP
+
+This command restores the earlier assignment study. For the current paper use the [course package](#course-paper-and-code) above.
 
 The checkout includes all inputs for the 624-file archive. From a clean checkout on Linux, run this command before rebuilding the PDFs. It uses the Python 3.10 standard library and verifies the ZIP against the [release SHA-256](final_event_k4/paper/study/release.json).
 

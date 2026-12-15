@@ -1,0 +1,22 @@
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{When agreement preserves a mistake.}
+We partition all 328 generated answers by the full-audio model's reference match. The first six entries are counts. Same repeats the normalized answer. Other changes the answer without changing whether it matches a reference. Lost and Fixed switch correctness. The last four columns are percentages. IDs compares the whole generated token sequence to full audio. Text compares normalized outputs. Any and Literal compare to human references with or without normalization beyond case and outer whitespace.}
+\label{tab:sameword}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Full correct}&\multicolumn{3}{c}{Full wrong}&\multicolumn{2}{c}{Agreement}&\multicolumn{2}{c}{Accuracy}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+Model & Record & Same & Other & Lost & Same & Other & Fixed & IDs & Text & Any & Literal\\
+\midrule
+\rows{sameword_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{Retention and corrections.}
+We added this partition after seeing the generation results. Full audio is a useful reference for preserving behavior but can give the wrong answer. For each stored version let $H$ be the number of full-audio successes still accepted and $J$ the number of full-audio errors corrected. The stored version scores $(H+J)/328$. In particular, a change in agreement need not predict a change in accuracy.
+
+Relative to Opus, \arm{Adaptive} preserves $\rnum{account/qwen/contrasts/adaptive-opus/kept/signed}$ pp \rnum{account/qwen/contrasts/adaptive-opus/kept/CI} more of the 328 answers as successes on Qwen and $\rnum{account/dasheng/contrasts/adaptive-opus/kept/signed}$ pp \rnum{account/dasheng/contrasts/adaptive-opus/kept/CI} more on MiDashengLM. But it corrects fewer mistakes (Table~\ref{tab:sameword}). In fact, more than half of the increase in repeating the exact normalized answer in each model comes from repeating a wrong answer. The agreement gains over Opus are $\rnum{reply/qwen/primary/contrasts/adaptive-opus/exact_full/signed}$ pp \rnum{reply/qwen/primary/contrasts/adaptive-opus/exact_full/CI} and $\rnum{reply/dasheng/primary/contrasts/adaptive-opus/exact_full/signed}$ pp \rnum{reply/dasheng/primary/contrasts/adaptive-opus/exact_full/CI}. Neither advantage in human-reference accuracy clears zero. These comparisons count each prompt once and use paired draws of the 82 recording pairs.

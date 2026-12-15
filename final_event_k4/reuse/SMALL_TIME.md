@@ -1,0 +1,9 @@
+# End-to-end time for eighth-size files
+
+This is a cost measurement. No timing can change the algorithm, the chosen format or a success criterion. Use the original 128 earlier development mixtures in the sequential condition. The model policy for every comparison is Rebind on Qwen with writer 17 and Direct on MiDashengLM. Each format stores 4,096 or 3,584 bytes per recording respectively.
+
+Measure complete ingestion from in-memory WAV bytes through preparing Frame, Factor or compact Opus. Both feature approaches include extracting the audio embeddings and making a full four-bit file as an intermediate step. Include CPU rank factorization, rotations, fitting amplitudes and packing for Factor. For compact Opus include downmixing, resampling and library calls. The waveform option does not run an audio neural network at write time.
+
+For one retrieval start with only the corresponding bytes in host memory. Charge transfers, reconstruction and the appropriate full model read, including every writer call. Opus starts by decoding the samples to a floating point buffer and running the acoustic front end. Charge the normal in-memory WAV interface of this implementation and exclude the audit digest. There is no surviving acoustic prefix. The model and projection basis are loaded and prompt embeddings are warm. Randomize both operation orders independently, warm up with four files and synchronize around every operation. Save per-file times, checksums and outputs.
+
+Report medians, 95th percentiles and paired differences for both stages. To project total service for 1, 2, 4, 8 and 16 queries, sum ingestion time and the number of requests times the single observed read time for each recording. Then aggregate. The total for several queries is a projection, not a measured conversation or a claim about batching or concurrent service. Latencies reflect a shared machine and may vary across hardware and software.

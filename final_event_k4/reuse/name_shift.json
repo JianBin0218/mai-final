@@ -1,0 +1,2004 @@
+{
+  "models": {
+    "dasheng": {
+      "cohorts": {
+        "novel": {
+          "counts": {
+            "Can you hear a DJ scratching a record?": {
+              "adaptive": 96,
+              "adaptive_single": 240,
+              "frame": 96,
+              "frame_single": 240,
+              "n": 8,
+              "old": 58,
+              "opus": 168,
+              "opus_single": 276,
+              "prior": 21,
+              "uniform": 108,
+              "uniform_single": 246
+            },
+            "Can you hear a bowed string instrument?": {
+              "adaptive": 288,
+              "adaptive_single": 336,
+              "frame": 252,
+              "frame_single": 318,
+              "n": 8,
+              "old": 222,
+              "opus": 288,
+              "opus_single": 336,
+              "prior": 41,
+              "uniform": 276,
+              "uniform_single": 330
+            },
+            "Can you hear a car?": {
+              "adaptive": 168,
+              "adaptive_single": 276,
+              "frame": 168,
+              "frame_single": 276,
+              "n": 8,
+              "old": 132,
+              "opus": 192,
+              "opus_single": 288,
+              "prior": 37,
+              "uniform": 156,
+              "uniform_single": 270
+            },
+            "Can you hear a chime?": {
+              "adaptive": 324,
+              "adaptive_single": 354,
+              "frame": 288,
+              "frame_single": 336,
+              "n": 8,
+              "old": 236,
+              "opus": 324,
+              "opus_single": 354,
+              "prior": 48,
+              "uniform": 324,
+              "uniform_single": 354
+            },
+            "Can you hear a clinking sound?": {
+              "adaptive": 264,
+              "adaptive_single": 324,
+              "frame": 288,
+              "frame_single": 336,
+              "n": 8,
+              "old": 136,
+              "opus": 252,
+              "opus_single": 318,
+              "prior": 14,
+              "uniform": 264,
+              "uniform_single": 324
+            },
+            "Can you hear a cowbell?": {
+              "adaptive": 192,
+              "adaptive_single": 240,
+              "frame": 204,
+              "frame_single": 246,
+              "n": 6,
+              "old": 138,
+              "opus": 192,
+              "opus_single": 240,
+              "prior": 56,
+              "uniform": 180,
+              "uniform_single": 234
+            },
+            "Can you hear a cupboard opening or closing?": {
+              "adaptive": 132,
+              "adaptive_single": 162,
+              "frame": 168,
+              "frame_single": 180,
+              "n": 4,
+              "old": 114,
+              "opus": 96,
+              "opus_single": 144,
+              "prior": 11,
+              "uniform": 144,
+              "uniform_single": 168
+            },
+            "Can you hear a doorbell?": {
+              "adaptive": 216,
+              "adaptive_single": 228,
+              "frame": 204,
+              "frame_single": 222,
+              "n": 5,
+              "old": 136,
+              "opus": 204,
+              "opus_single": 222,
+              "prior": 29,
+              "uniform": 216,
+              "uniform_single": 228
+            },
+            "Can you hear a drawer opening or closing?": {
+              "adaptive": 300,
+              "adaptive_single": 330,
+              "frame": 324,
+              "frame_single": 354,
+              "n": 8,
+              "old": 256,
+              "opus": 252,
+              "opus_single": 318,
+              "prior": 25,
+              "uniform": 276,
+              "uniform_single": 330
+            },
+            "Can you hear a faucet?": {
+              "adaptive": 144,
+              "adaptive_single": 144,
+              "frame": 144,
+              "frame_single": 144,
+              "n": 3,
+              "old": 144,
+              "opus": 144,
+              "opus_single": 144,
+              "prior": 20,
+              "uniform": 144,
+              "uniform_single": 144
+            },
+            "Can you hear a hammer?": {
+              "adaptive": 204,
+              "adaptive_single": 258,
+              "frame": 240,
+              "frame_single": 276,
+              "n": 7,
+              "old": 144,
+              "opus": 180,
+              "opus_single": 240,
+              "prior": 28,
+              "uniform": 204,
+              "uniform_single": 246
+            },
+            "Can you hear a hissing sound?": {
+              "adaptive": 192,
+              "adaptive_single": 288,
+              "frame": 228,
+              "frame_single": 306,
+              "n": 8,
+              "old": 82,
+              "opus": 216,
+              "opus_single": 300,
+              "prior": 22,
+              "uniform": 240,
+              "uniform_single": 312
+            },
+            "Can you hear a marimba or xylophone?": {
+              "adaptive": 348,
+              "adaptive_single": 378,
+              "frame": 300,
+              "frame_single": 366,
+              "n": 9,
+              "old": 234,
+              "opus": 276,
+              "opus_single": 348,
+              "prior": 71,
+              "uniform": 288,
+              "uniform_single": 354
+            },
+            "Can you hear a microwave oven?": {
+              "adaptive": 96,
+              "adaptive_single": 240,
+              "frame": 108,
+              "frame_single": 246,
+              "n": 8,
+              "old": 34,
+              "opus": 48,
+              "opus_single": 216,
+              "prior": 35,
+              "uniform": 72,
+              "uniform_single": 228
+            },
+            "Can you hear a musical rattle?": {
+              "adaptive": 264,
+              "adaptive_single": 348,
+              "frame": 264,
+              "frame_single": 348,
+              "n": 9,
+              "old": 138,
+              "opus": 276,
+              "opus_single": 342,
+              "prior": 25,
+              "uniform": 264,
+              "uniform_single": 348
+            },
+            "Can you hear a ratchet?": {
+              "adaptive": 216,
+              "adaptive_single": 276,
+              "frame": 192,
+              "frame_single": 264,
+              "n": 7,
+              "old": 148,
+              "opus": 216,
+              "opus_single": 276,
+              "prior": 26,
+              "uniform": 180,
+              "uniform_single": 258
+            },
+            "Can you hear a rattling sound?": {
+              "adaptive": 132,
+              "adaptive_single": 258,
+              "frame": 156,
+              "frame_single": 264,
+              "n": 8,
+              "old": 90,
+              "opus": 132,
+              "opus_single": 240,
+              "prior": 26,
+              "uniform": 168,
+              "uniform_single": 270
+            },
+            "Can you hear a sink being used?": {
+              "adaptive": 300,
+              "adaptive_single": 318,
+              "frame": 300,
+              "frame_single": 318,
+              "n": 7,
+              "old": 260,
+              "opus": 312,
+              "opus_single": 324,
+              "prior": 20,
+              "uniform": 264,
+              "uniform_single": 300
+            },
+            "Can you hear a slam?": {
+              "adaptive": 156,
+              "adaptive_single": 270,
+              "frame": 192,
+              "frame_single": 288,
+              "n": 8,
+              "old": 86,
+              "opus": 120,
+              "opus_single": 252,
+              "prior": 47,
+              "uniform": 144,
+              "uniform_single": 264
+            },
+            "Can you hear a sliding door?": {
+              "adaptive": 192,
+              "adaptive_single": 282,
+              "frame": 252,
+              "frame_single": 306,
+              "n": 8,
+              "old": 184,
+              "opus": 156,
+              "opus_single": 240,
+              "prior": 50,
+              "uniform": 180,
+              "uniform_single": 276
+            },
+            "Can you hear a squeak?": {
+              "adaptive": 108,
+              "adaptive_single": 270,
+              "frame": 84,
+              "frame_single": 258,
+              "n": 9,
+              "old": 4,
+              "opus": 108,
+              "opus_single": 270,
+              "prior": 26,
+              "uniform": 108,
+              "uniform_single": 270
+            },
+            "Can you hear a thud?": {
+              "adaptive": 204,
+              "adaptive_single": 294,
+              "frame": 156,
+              "frame_single": 270,
+              "n": 8,
+              "old": 12,
+              "opus": 168,
+              "opus_single": 276,
+              "prior": 19,
+              "uniform": 180,
+              "uniform_single": 282
+            },
+            "Can you hear a typewriter?": {
+              "adaptive": 216,
+              "adaptive_single": 252,
+              "frame": 216,
+              "frame_single": 252,
+              "n": 6,
+              "old": 178,
+              "opus": 180,
+              "opus_single": 234,
+              "prior": 28,
+              "uniform": 216,
+              "uniform_single": 252
+            },
+            "Can you hear a whooshing sound?": {
+              "adaptive": 264,
+              "adaptive_single": 324,
+              "frame": 264,
+              "frame_single": 324,
+              "n": 8,
+              "old": 82,
+              "opus": 180,
+              "opus_single": 282,
+              "prior": 12,
+              "uniform": 252,
+              "uniform_single": 318
+            },
+            "Can you hear a wind instrument?": {
+              "adaptive": 276,
+              "adaptive_single": 330,
+              "frame": 300,
+              "frame_single": 342,
+              "n": 8,
+              "old": 160,
+              "opus": 276,
+              "opus_single": 330,
+              "prior": 43,
+              "uniform": 252,
+              "uniform_single": 318
+            },
+            "Can you hear adhesive tape?": {
+              "adaptive": 144,
+              "adaptive_single": 216,
+              "frame": 216,
+              "frame_single": 252,
+              "n": 6,
+              "old": 128,
+              "opus": 204,
+              "opus_single": 246,
+              "prior": 37,
+              "uniform": 168,
+              "uniform_single": 228
+            },
+            "Can you hear cheering?": {
+              "adaptive": 108,
+              "adaptive_single": 150,
+              "frame": 108,
+              "frame_single": 150,
+              "n": 4,
+              "old": 108,
+              "opus": 108,
+              "opus_single": 150,
+              "prior": 26,
+              "uniform": 120,
+              "uniform_single": 156
+            },
+            "Can you hear dishes or pots and pans?": {
+              "adaptive": 192,
+              "adaptive_single": 300,
+              "frame": 168,
+              "frame_single": 294,
+              "n": 9,
+              "old": 118,
+              "opus": 132,
+              "opus_single": 282,
+              "prior": 39,
+              "uniform": 216,
+              "uniform_single": 324
+            },
+            "Can you hear keys jangling?": {
+              "adaptive": 288,
+              "adaptive_single": 336,
+              "frame": 300,
+              "frame_single": 342,
+              "n": 8,
+              "old": 248,
+              "opus": 312,
+              "opus_single": 348,
+              "prior": 20,
+              "uniform": 288,
+              "uniform_single": 336
+            },
+            "Can you hear someone passing gas?": {
+              "adaptive": 324,
+              "adaptive_single": 354,
+              "frame": 336,
+              "frame_single": 360,
+              "n": 8,
+              "old": 178,
+              "opus": 336,
+              "opus_single": 360,
+              "prior": 12,
+              "uniform": 300,
+              "uniform_single": 342
+            },
+            "Can you hear someone running?": {
+              "adaptive": 252,
+              "adaptive_single": 282,
+              "frame": 216,
+              "frame_single": 252,
+              "n": 7,
+              "old": 206,
+              "opus": 228,
+              "opus_single": 270,
+              "prior": 12,
+              "uniform": 240,
+              "uniform_single": 276
+            },
+            "Can you hear someone shouting?": {
+              "adaptive": 360,
+              "adaptive_single": 372,
+              "frame": 360,
+              "frame_single": 372,
+              "n": 8,
+              "old": 292,
+              "opus": 372,
+              "opus_single": 378,
+              "prior": 50,
+              "uniform": 372,
+              "uniform_single": 378
+            },
+            "Can you hear someone sighing?": {
+              "adaptive": 216,
+              "adaptive_single": 252,
+              "frame": 240,
+              "frame_single": 264,
+              "n": 6,
+              "old": 128,
+              "opus": 204,
+              "opus_single": 246,
+              "prior": 18,
+              "uniform": 216,
+              "uniform_single": 252
+            },
+            "Can you hear someone writing?": {
+              "adaptive": 228,
+              "adaptive_single": 294,
+              "frame": 240,
+              "frame_single": 288,
+              "n": 8,
+              "old": 176,
+              "opus": 228,
+              "opus_single": 300,
+              "prior": 38,
+              "uniform": 240,
+              "uniform_single": 294
+            },
+            "Can you hear something being crushed?": {
+              "adaptive": 240,
+              "adaptive_single": 312,
+              "frame": 216,
+              "frame_single": 300,
+              "n": 8,
+              "old": 44,
+              "opus": 204,
+              "opus_single": 294,
+              "prior": 18,
+              "uniform": 264,
+              "uniform_single": 324
+            }
+          },
+          "groups": 64,
+          "methods": {
+            "adaptive": {
+              "binding": null,
+              "infimum": null,
+              "tests": {
+                "gain": {
+                  "best": 86.11111111111111,
+                  "macro": 54.82634164777022,
+                  "minimum": 15.885416666666666,
+                  "original": 53.662109375,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a microwave oven?"
+                },
+                "retention": {
+                  "best": 51.041666666666664,
+                  "macro": 20.278722600151173,
+                  "minimum": 0.0,
+                  "original": 21.240234375,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a faucet?"
+                },
+                "single": {
+                  "best": 100.0,
+                  "macro": 81.21130952380952,
+                  "minimum": 62.5,
+                  "original": 80.46875,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a DJ scratching a record?"
+                },
+                "vs_frame": {
+                  "best": 12.5,
+                  "macro": -1.6074263038548753,
+                  "minimum": -25.0,
+                  "original": -1.171875,
+                  "qualifying": 10,
+                  "radius": null,
+                  "worst": "Can you hear adhesive tape?"
+                }
+              }
+            },
+            "opus": {
+              "binding": "retention",
+              "infimum": "10981/16640",
+              "tests": {
+                "gain": {
+                  "best": 86.9047619047619,
+                  "macro": 51.91704459561603,
+                  "minimum": 3.3854166666666665,
+                  "original": 50.732421875,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a microwave oven?"
+                },
+                "retention": {
+                  "best": 41.666666666666664,
+                  "macro": 17.369425547996975,
+                  "minimum": -9.375,
+                  "original": 18.310546875,
+                  "qualifying": 33,
+                  "radius": "10981/16640",
+                  "worst": "Can you hear a cupboard opening or closing?"
+                },
+                "single": {
+                  "best": 100.0,
+                  "macro": 79.56675170068027,
+                  "minimum": 56.25,
+                  "original": 78.80859375,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a microwave oven?"
+                },
+                "vs_frame": {
+                  "best": 18.75,
+                  "macro": -4.51672335600907,
+                  "minimum": -37.5,
+                  "original": -4.1015625,
+                  "qualifying": 12,
+                  "radius": null,
+                  "worst": "Can you hear a cupboard opening or closing?"
+                }
+              }
+            },
+            "uniform": {
+              "binding": null,
+              "infimum": null,
+              "tests": {
+                "gain": {
+                  "best": 86.11111111111111,
+                  "macro": 54.0822940287226,
+                  "minimum": 9.635416666666666,
+                  "original": 52.685546875,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a microwave oven?"
+                },
+                "retention": {
+                  "best": 57.291666666666664,
+                  "macro": 19.534674981103553,
+                  "minimum": -1.0416666666666667,
+                  "original": 20.263671875,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a sliding door?"
+                },
+                "single": {
+                  "best": 100.0,
+                  "macro": 80.8562925170068,
+                  "minimum": 59.375,
+                  "original": 80.029296875,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a microwave oven?"
+                },
+                "vs_frame": {
+                  "best": 12.5,
+                  "macro": -2.3514739229024944,
+                  "minimum": -18.75,
+                  "original": -2.1484375,
+                  "qualifying": 13,
+                  "radius": null,
+                  "worst": "Can you hear a sliding door?"
+                }
+              }
+            }
+          }
+        },
+        "repeat": {
+          "counts": {
+            "Can you hear a camera?": {
+              "adaptive": 1092,
+              "adaptive_single": 1338,
+              "frame": 1044,
+              "frame_single": 1308,
+              "n": 33,
+              "old": 860,
+              "opus": 1044,
+              "opus_single": 1308,
+              "prior": 108,
+              "uniform": 1068,
+              "uniform_single": 1326
+            },
+            "Can you hear a cymbal?": {
+              "adaptive": 672,
+              "adaptive_single": 1032,
+              "frame": 696,
+              "frame_single": 1044,
+              "n": 29,
+              "old": 642,
+              "opus": 672,
+              "opus_single": 1026,
+              "prior": 164,
+              "uniform": 744,
+              "uniform_single": 1062
+            },
+            "Can you hear a drum?": {
+              "adaptive": 1248,
+              "adaptive_single": 1440,
+              "frame": 1272,
+              "frame_single": 1452,
+              "n": 34,
+              "old": 1104,
+              "opus": 1212,
+              "opus_single": 1422,
+              "prior": 163,
+              "uniform": 1272,
+              "uniform_single": 1452
+            },
+            "Can you hear a guitar?": {
+              "adaptive": 1092,
+              "adaptive_single": 1350,
+              "frame": 1092,
+              "frame_single": 1350,
+              "n": 34,
+              "old": 918,
+              "opus": 1080,
+              "opus_single": 1344,
+              "prior": 160,
+              "uniform": 1104,
+              "uniform_single": 1362
+            },
+            "Can you hear a harmonica?": {
+              "adaptive": 72,
+              "adaptive_single": 84,
+              "frame": 72,
+              "frame_single": 84,
+              "n": 2,
+              "old": 50,
+              "opus": 72,
+              "opus_single": 84,
+              "prior": 0,
+              "uniform": 72,
+              "uniform_single": 84
+            },
+            "Can you hear a piano?": {
+              "adaptive": 708,
+              "adaptive_single": 906,
+              "frame": 660,
+              "frame_single": 882,
+              "n": 23,
+              "old": 726,
+              "opus": 696,
+              "opus_single": 900,
+              "prior": 112,
+              "uniform": 708,
+              "uniform_single": 906
+            },
+            "Can you hear a telephone?": {
+              "adaptive": 1032,
+              "adaptive_single": 1290,
+              "frame": 1080,
+              "frame_single": 1326,
+              "n": 33,
+              "old": 830,
+              "opus": 972,
+              "opus_single": 1272,
+              "prior": 92,
+              "uniform": 1104,
+              "uniform_single": 1326
+            },
+            "Can you hear a zipper?": {
+              "adaptive": 1140,
+              "adaptive_single": 1308,
+              "frame": 1140,
+              "frame_single": 1308,
+              "n": 31,
+              "old": 750,
+              "opus": 1200,
+              "opus_single": 1344,
+              "prior": 73,
+              "uniform": 1140,
+              "uniform_single": 1308
+            },
+            "Can you hear an organ playing?": {
+              "adaptive": 84,
+              "adaptive_single": 282,
+              "frame": 108,
+              "frame_single": 294,
+              "n": 10,
+              "old": 158,
+              "opus": 84,
+              "opus_single": 282,
+              "prior": 34,
+              "uniform": 108,
+              "uniform_single": 294
+            },
+            "Can you hear coins dropping?": {
+              "adaptive": 1212,
+              "adaptive_single": 1410,
+              "frame": 1224,
+              "frame_single": 1416,
+              "n": 34,
+              "old": 962,
+              "opus": 1212,
+              "opus_single": 1404,
+              "prior": 143,
+              "uniform": 1200,
+              "uniform_single": 1392
+            },
+            "Can you hear cutlery clinking?": {
+              "adaptive": 732,
+              "adaptive_single": 1158,
+              "frame": 816,
+              "frame_single": 1212,
+              "n": 34,
+              "old": 472,
+              "opus": 792,
+              "opus_single": 1194,
+              "prior": 116,
+              "uniform": 768,
+              "uniform_single": 1182
+            },
+            "Can you hear fingers snapping?": {
+              "adaptive": 312,
+              "adaptive_single": 348,
+              "frame": 312,
+              "frame_single": 348,
+              "n": 8,
+              "old": 210,
+              "opus": 300,
+              "opus_single": 342,
+              "prior": 18,
+              "uniform": 288,
+              "uniform_single": 336
+            },
+            "Can you hear scissors?": {
+              "adaptive": 108,
+              "adaptive_single": 162,
+              "frame": 96,
+              "frame_single": 162,
+              "n": 5,
+              "old": 114,
+              "opus": 132,
+              "opus_single": 174,
+              "prior": 14,
+              "uniform": 96,
+              "uniform_single": 156
+            },
+            "Can you hear someone burping?": {
+              "adaptive": 1176,
+              "adaptive_single": 1380,
+              "frame": 1272,
+              "frame_single": 1428,
+              "n": 33,
+              "old": 706,
+              "opus": 1296,
+              "opus_single": 1440,
+              "prior": 119,
+              "uniform": 1236,
+              "uniform_single": 1410
+            },
+            "Can you hear someone chewing?": {
+              "adaptive": 468,
+              "adaptive_single": 570,
+              "frame": 432,
+              "frame_single": 540,
+              "n": 14,
+              "old": 340,
+              "opus": 444,
+              "opus_single": 546,
+              "prior": 43,
+              "uniform": 456,
+              "uniform_single": 564
+            },
+            "Can you hear someone screaming?": {
+              "adaptive": 1536,
+              "adaptive_single": 1584,
+              "frame": 1572,
+              "frame_single": 1602,
+              "n": 34,
+              "old": 1404,
+              "opus": 1560,
+              "opus_single": 1596,
+              "prior": 89,
+              "uniform": 1560,
+              "uniform_single": 1596
+            },
+            "Can you hear someone singing?": {
+              "adaptive": 312,
+              "adaptive_single": 444,
+              "frame": 324,
+              "frame_single": 450,
+              "n": 12,
+              "old": 242,
+              "opus": 300,
+              "opus_single": 438,
+              "prior": 57,
+              "uniform": 324,
+              "uniform_single": 450
+            },
+            "Can you hear someone speaking?": {
+              "adaptive": 1404,
+              "adaptive_single": 1518,
+              "frame": 1404,
+              "frame_single": 1518,
+              "n": 34,
+              "old": 828,
+              "opus": 1380,
+              "opus_single": 1506,
+              "prior": 111,
+              "uniform": 1188,
+              "uniform_single": 1410
+            },
+            "Can you hear something crinkling?": {
+              "adaptive": 72,
+              "adaptive_single": 372,
+              "frame": 96,
+              "frame_single": 384,
+              "n": 14,
+              "old": 14,
+              "opus": 48,
+              "opus_single": 360,
+              "prior": 44,
+              "uniform": 72,
+              "uniform_single": 372
+            },
+            "Can you hear something tearing?": {
+              "adaptive": 552,
+              "adaptive_single": 924,
+              "frame": 576,
+              "frame_single": 936,
+              "n": 27,
+              "old": 258,
+              "opus": 528,
+              "opus_single": 912,
+              "prior": 60,
+              "uniform": 516,
+              "uniform_single": 906
+            },
+            "Can you hear splashing?": {
+              "adaptive": 1308,
+              "adaptive_single": 1470,
+              "frame": 1308,
+              "frame_single": 1470,
+              "n": 34,
+              "old": 970,
+              "opus": 1284,
+              "opus_single": 1458,
+              "prior": 77,
+              "uniform": 1296,
+              "uniform_single": 1464
+            }
+          },
+          "groups": 128,
+          "methods": {
+            "adaptive": {
+              "binding": "retention",
+              "infimum": "81209/152384",
+              "tests": {
+                "gain": {
+                  "best": 88.66421568627452,
+                  "macro": 55.77765959297764,
+                  "minimum": 4.166666666666667,
+                  "original": 59.14306640625,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                },
+                "retention": {
+                  "best": 35.294117647058826,
+                  "macro": 13.938694661206178,
+                  "minimum": -15.416666666666666,
+                  "original": 15.3564453125,
+                  "qualifying": 20,
+                  "radius": "81209/152384",
+                  "worst": "Can you hear an organ playing?"
+                },
+                "single": {
+                  "best": 97.05882352941177,
+                  "macro": 80.88217907969924,
+                  "minimum": 55.357142857142854,
+                  "original": 82.8857421875,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                },
+                "vs_frame": {
+                  "best": 5.357142857142857,
+                  "macro": -0.7212005873126993,
+                  "minimum": -6.0606060606060606,
+                  "original": -1.07421875,
+                  "qualifying": 4,
+                  "radius": null,
+                  "worst": "Can you hear someone burping?"
+                }
+              }
+            },
+            "opus": {
+              "binding": "retention",
+              "infimum": "140923/274048",
+              "tests": {
+                "gain": {
+                  "best": 90.13480392156863,
+                  "macro": 55.718828205104465,
+                  "minimum": 0.5952380952380952,
+                  "original": 59.04541015625,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                },
+                "retention": {
+                  "best": 37.24747474747475,
+                  "macro": 13.879863273333005,
+                  "minimum": -15.416666666666666,
+                  "original": 15.2587890625,
+                  "qualifying": 20,
+                  "radius": "140923/274048",
+                  "worst": "Can you hear an organ playing?"
+                },
+                "single": {
+                  "best": 97.79411764705883,
+                  "macro": 80.78444266751345,
+                  "minimum": 53.57142857142857,
+                  "original": 82.8125,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                },
+                "vs_frame": {
+                  "best": 15.0,
+                  "macro": -0.7800319751858722,
+                  "minimum": -7.142857142857143,
+                  "original": -1.171875,
+                  "qualifying": 5,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                }
+              }
+            },
+            "uniform": {
+              "binding": "retention",
+              "infimum": "307073/455680",
+              "tests": {
+                "gain": {
+                  "best": 90.13480392156863,
+                  "macro": 55.51275042485201,
+                  "minimum": 4.166666666666667,
+                  "original": 59.09423828125,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                },
+                "retention": {
+                  "best": 33.45959595959596,
+                  "macro": 13.673785493080551,
+                  "minimum": -10.416666666666666,
+                  "original": 15.3076171875,
+                  "qualifying": 19,
+                  "radius": "307073/455680",
+                  "worst": "Can you hear an organ playing?"
+                },
+                "single": {
+                  "best": 97.79411764705883,
+                  "macro": 80.7291990440765,
+                  "minimum": 55.357142857142854,
+                  "original": 82.8369140625,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something crinkling?"
+                },
+                "vs_frame": {
+                  "best": 4.3478260869565215,
+                  "macro": -0.9861097554383265,
+                  "minimum": -13.235294117647058,
+                  "original": -1.123046875,
+                  "qualifying": 6,
+                  "radius": null,
+                  "worst": "Can you hear someone speaking?"
+                }
+              }
+            }
+          }
+        }
+      },
+      "report": "7171f48de3af42bab556415ca0e06e24cb925bdf4785ac1531cd3f5795af80ec"
+    },
+    "qwen": {
+      "cohorts": {
+        "novel": {
+          "counts": {
+            "Can you hear a DJ scratching a record?": {
+              "adaptive": 204,
+              "adaptive_single": 287,
+              "frame": 168,
+              "frame_single": 275,
+              "n": 8,
+              "old": 214,
+              "opus": 242,
+              "opus_single": 307,
+              "prior": 23,
+              "uniform": 202,
+              "uniform_single": 286
+            },
+            "Can you hear a bowed string instrument?": {
+              "adaptive": 30,
+              "adaptive_single": 205,
+              "frame": 42,
+              "frame_single": 212,
+              "n": 8,
+              "old": 30,
+              "opus": 40,
+              "opus_single": 212,
+              "prior": 43,
+              "uniform": 32,
+              "uniform_single": 208
+            },
+            "Can you hear a car?": {
+              "adaptive": 134,
+              "adaptive_single": 259,
+              "frame": 158,
+              "frame_single": 263,
+              "n": 8,
+              "old": 138,
+              "opus": 168,
+              "opus_single": 276,
+              "prior": 36,
+              "uniform": 128,
+              "uniform_single": 256
+            },
+            "Can you hear a chime?": {
+              "adaptive": 134,
+              "adaptive_single": 259,
+              "frame": 176,
+              "frame_single": 280,
+              "n": 8,
+              "old": 130,
+              "opus": 144,
+              "opus_single": 259,
+              "prior": 31,
+              "uniform": 136,
+              "uniform_single": 259
+            },
+            "Can you hear a clinking sound?": {
+              "adaptive": 24,
+              "adaptive_single": 204,
+              "frame": 18,
+              "frame_single": 201,
+              "n": 8,
+              "old": 24,
+              "opus": 26,
+              "opus_single": 204,
+              "prior": 17,
+              "uniform": 28,
+              "uniform_single": 206
+            },
+            "Can you hear a cowbell?": {
+              "adaptive": 60,
+              "adaptive_single": 174,
+              "frame": 92,
+              "frame_single": 190,
+              "n": 6,
+              "old": 62,
+              "opus": 62,
+              "opus_single": 172,
+              "prior": 48,
+              "uniform": 58,
+              "uniform_single": 173
+            },
+            "Can you hear a cupboard opening or closing?": {
+              "adaptive": 98,
+              "adaptive_single": 145,
+              "frame": 80,
+              "frame_single": 136,
+              "n": 4,
+              "old": 104,
+              "opus": 92,
+              "opus_single": 142,
+              "prior": 34,
+              "uniform": 92,
+              "uniform_single": 142
+            },
+            "Can you hear a doorbell?": {
+              "adaptive": 156,
+              "adaptive_single": 198,
+              "frame": 94,
+              "frame_single": 167,
+              "n": 5,
+              "old": 158,
+              "opus": 150,
+              "opus_single": 195,
+              "prior": 32,
+              "uniform": 150,
+              "uniform_single": 195
+            },
+            "Can you hear a drawer opening or closing?": {
+              "adaptive": 188,
+              "adaptive_single": 280,
+              "frame": 156,
+              "frame_single": 257,
+              "n": 8,
+              "old": 198,
+              "opus": 204,
+              "opus_single": 292,
+              "prior": 30,
+              "uniform": 208,
+              "uniform_single": 288
+            },
+            "Can you hear a faucet?": {
+              "adaptive": 92,
+              "adaptive_single": 118,
+              "frame": 54,
+              "frame_single": 99,
+              "n": 3,
+              "old": 90,
+              "opus": 94,
+              "opus_single": 119,
+              "prior": 15,
+              "uniform": 96,
+              "uniform_single": 120
+            },
+            "Can you hear a hammer?": {
+              "adaptive": 106,
+              "adaptive_single": 207,
+              "frame": 110,
+              "frame_single": 203,
+              "n": 7,
+              "old": 118,
+              "opus": 128,
+              "opus_single": 212,
+              "prior": 8,
+              "uniform": 110,
+              "uniform_single": 210
+            },
+            "Can you hear a hissing sound?": {
+              "adaptive": 46,
+              "adaptive_single": 215,
+              "frame": 30,
+              "frame_single": 207,
+              "n": 8,
+              "old": 42,
+              "opus": 40,
+              "opus_single": 212,
+              "prior": 17,
+              "uniform": 40,
+              "uniform_single": 212
+            },
+            "Can you hear a marimba or xylophone?": {
+              "adaptive": 146,
+              "adaptive_single": 286,
+              "frame": 130,
+              "frame_single": 271,
+              "n": 9,
+              "old": 146,
+              "opus": 152,
+              "opus_single": 288,
+              "prior": 49,
+              "uniform": 146,
+              "uniform_single": 287
+            },
+            "Can you hear a microwave oven?": {
+              "adaptive": 166,
+              "adaptive_single": 275,
+              "frame": 100,
+              "frame_single": 242,
+              "n": 8,
+              "old": 178,
+              "opus": 176,
+              "opus_single": 272,
+              "prior": 47,
+              "uniform": 200,
+              "uniform_single": 292
+            },
+            "Can you hear a musical rattle?": {
+              "adaptive": 106,
+              "adaptive_single": 264,
+              "frame": 98,
+              "frame_single": 261,
+              "n": 9,
+              "old": 98,
+              "opus": 88,
+              "opus_single": 253,
+              "prior": 42,
+              "uniform": 96,
+              "uniform_single": 259
+            },
+            "Can you hear a ratchet?": {
+              "adaptive": 76,
+              "adaptive_single": 199,
+              "frame": 34,
+              "frame_single": 170,
+              "n": 7,
+              "old": 64,
+              "opus": 96,
+              "opus_single": 207,
+              "prior": 33,
+              "uniform": 80,
+              "uniform_single": 202
+            },
+            "Can you hear a rattling sound?": {
+              "adaptive": 20,
+              "adaptive_single": 202,
+              "frame": 10,
+              "frame_single": 197,
+              "n": 8,
+              "old": 18,
+              "opus": 8,
+              "opus_single": 194,
+              "prior": 9,
+              "uniform": 12,
+              "uniform_single": 197
+            },
+            "Can you hear a sink being used?": {
+              "adaptive": 24,
+              "adaptive_single": 180,
+              "frame": 12,
+              "frame_single": 174,
+              "n": 7,
+              "old": 24,
+              "opus": 46,
+              "opus_single": 191,
+              "prior": 9,
+              "uniform": 28,
+              "uniform_single": 182
+            },
+            "Can you hear a slam?": {
+              "adaptive": 34,
+              "adaptive_single": 209,
+              "frame": 20,
+              "frame_single": 202,
+              "n": 8,
+              "old": 28,
+              "opus": 28,
+              "opus_single": 206,
+              "prior": 49,
+              "uniform": 32,
+              "uniform_single": 208
+            },
+            "Can you hear a sliding door?": {
+              "adaptive": 60,
+              "adaptive_single": 219,
+              "frame": 66,
+              "frame_single": 223,
+              "n": 8,
+              "old": 58,
+              "opus": 68,
+              "opus_single": 222,
+              "prior": 24,
+              "uniform": 62,
+              "uniform_single": 219
+            },
+            "Can you hear a squeak?": {
+              "adaptive": 108,
+              "adaptive_single": 270,
+              "frame": 84,
+              "frame_single": 258,
+              "n": 9,
+              "old": 108,
+              "opus": 102,
+              "opus_single": 267,
+              "prior": 28,
+              "uniform": 112,
+              "uniform_single": 272
+            },
+            "Can you hear a thud?": {
+              "adaptive": 52,
+              "adaptive_single": 214,
+              "frame": 80,
+              "frame_single": 229,
+              "n": 8,
+              "old": 50,
+              "opus": 44,
+              "opus_single": 212,
+              "prior": 23,
+              "uniform": 50,
+              "uniform_single": 213
+            },
+            "Can you hear a typewriter?": {
+              "adaptive": 102,
+              "adaptive_single": 195,
+              "frame": 142,
+              "frame_single": 215,
+              "n": 6,
+              "old": 106,
+              "opus": 114,
+              "opus_single": 201,
+              "prior": 18,
+              "uniform": 102,
+              "uniform_single": 195
+            },
+            "Can you hear a whooshing sound?": {
+              "adaptive": 82,
+              "adaptive_single": 233,
+              "frame": 68,
+              "frame_single": 226,
+              "n": 8,
+              "old": 80,
+              "opus": 84,
+              "opus_single": 234,
+              "prior": 17,
+              "uniform": 88,
+              "uniform_single": 234
+            },
+            "Can you hear a wind instrument?": {
+              "adaptive": 232,
+              "adaptive_single": 307,
+              "frame": 220,
+              "frame_single": 291,
+              "n": 8,
+              "old": 230,
+              "opus": 236,
+              "opus_single": 303,
+              "prior": 22,
+              "uniform": 232,
+              "uniform_single": 306
+            },
+            "Can you hear adhesive tape?": {
+              "adaptive": 72,
+              "adaptive_single": 177,
+              "frame": 78,
+              "frame_single": 183,
+              "n": 6,
+              "old": 62,
+              "opus": 54,
+              "opus_single": 171,
+              "prior": 10,
+              "uniform": 86,
+              "uniform_single": 184
+            },
+            "Can you hear cheering?": {
+              "adaptive": 148,
+              "adaptive_single": 170,
+              "frame": 116,
+              "frame_single": 154,
+              "n": 4,
+              "old": 142,
+              "opus": 142,
+              "opus_single": 167,
+              "prior": 16,
+              "uniform": 150,
+              "uniform_single": 171
+            },
+            "Can you hear dishes or pots and pans?": {
+              "adaptive": 134,
+              "adaptive_single": 282,
+              "frame": 102,
+              "frame_single": 266,
+              "n": 9,
+              "old": 126,
+              "opus": 140,
+              "opus_single": 281,
+              "prior": 41,
+              "uniform": 132,
+              "uniform_single": 278
+            },
+            "Can you hear keys jangling?": {
+              "adaptive": 156,
+              "adaptive_single": 267,
+              "frame": 96,
+              "frame_single": 236,
+              "n": 8,
+              "old": 146,
+              "opus": 124,
+              "opus_single": 249,
+              "prior": 23,
+              "uniform": 144,
+              "uniform_single": 256
+            },
+            "Can you hear someone passing gas?": {
+              "adaptive": 268,
+              "adaptive_single": 326,
+              "frame": 252,
+              "frame_single": 318,
+              "n": 8,
+              "old": 276,
+              "opus": 302,
+              "opus_single": 343,
+              "prior": 16,
+              "uniform": 274,
+              "uniform_single": 329
+            },
+            "Can you hear someone running?": {
+              "adaptive": 166,
+              "adaptive_single": 249,
+              "frame": 152,
+              "frame_single": 244,
+              "n": 7,
+              "old": 176,
+              "opus": 154,
+              "opus_single": 245,
+              "prior": 43,
+              "uniform": 184,
+              "uniform_single": 260
+            },
+            "Can you hear someone shouting?": {
+              "adaptive": 364,
+              "adaptive_single": 374,
+              "frame": 288,
+              "frame_single": 335,
+              "n": 8,
+              "old": 368,
+              "opus": 372,
+              "opus_single": 378,
+              "prior": 17,
+              "uniform": 368,
+              "uniform_single": 376
+            },
+            "Can you hear someone sighing?": {
+              "adaptive": 158,
+              "adaptive_single": 223,
+              "frame": 156,
+              "frame_single": 222,
+              "n": 6,
+              "old": 152,
+              "opus": 166,
+              "opus_single": 227,
+              "prior": 15,
+              "uniform": 160,
+              "uniform_single": 224
+            },
+            "Can you hear someone writing?": {
+              "adaptive": 234,
+              "adaptive_single": 300,
+              "frame": 174,
+              "frame_single": 270,
+              "n": 8,
+              "old": 228,
+              "opus": 234,
+              "opus_single": 301,
+              "prior": 28,
+              "uniform": 216,
+              "uniform_single": 291
+            },
+            "Can you hear something being crushed?": {
+              "adaptive": 4,
+              "adaptive_single": 194,
+              "frame": 8,
+              "frame_single": 196,
+              "n": 8,
+              "old": 4,
+              "opus": 6,
+              "opus_single": 195,
+              "prior": 11,
+              "uniform": 4,
+              "uniform_single": 194
+            }
+          },
+          "groups": 64,
+          "methods": {
+            "adaptive": {
+              "binding": "gain",
+              "infimum": "3721/6200",
+              "tests": {
+                "gain": {
+                  "best": 90.36458333333333,
+                  "macro": 27.989677815570673,
+                  "minimum": -3.90625,
+                  "original": 26.529947916666668,
+                  "qualifying": 32,
+                  "radius": "3721/6200",
+                  "worst": "Can you hear a slam?"
+                },
+                "retention": {
+                  "best": 3.5714285714285716,
+                  "macro": 0.07634164777021919,
+                  "minimum": -3.5714285714285716,
+                  "original": 0.06510416666666667,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a hammer?"
+                },
+                "single": {
+                  "best": 97.39583333333333,
+                  "macro": 67.3336404006047,
+                  "minimum": 50.520833333333336,
+                  "original": 66.455078125,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear something being crushed?"
+                },
+                "vs_frame": {
+                  "best": 26.38888888888889,
+                  "macro": 4.802484882842026,
+                  "minimum": -13.88888888888889,
+                  "original": 4.231770833333333,
+                  "qualifying": 25,
+                  "radius": null,
+                  "worst": "Can you hear a typewriter?"
+                }
+              }
+            },
+            "opus": {
+              "binding": "gain",
+              "infimum": "209/372",
+              "tests": {
+                "gain": {
+                  "best": 92.44791666666667,
+                  "macro": 29.03006897203326,
+                  "minimum": -5.46875,
+                  "original": 27.685546875,
+                  "qualifying": 31,
+                  "radius": "209/372",
+                  "worst": "Can you hear a slam?"
+                },
+                "retention": {
+                  "best": 9.523809523809524,
+                  "macro": 1.1167328042328042,
+                  "minimum": -6.5476190476190474,
+                  "original": 1.220703125,
+                  "qualifying": 32,
+                  "radius": "4431/7040",
+                  "worst": "Can you hear someone running?"
+                },
+                "single": {
+                  "best": 98.4375,
+                  "macro": 67.64491213151928,
+                  "minimum": 50.520833333333336,
+                  "original": 66.80501302083333,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear a rattling sound?"
+                },
+                "vs_frame": {
+                  "best": 27.77777777777778,
+                  "macro": 5.842876039304611,
+                  "minimum": -10.416666666666666,
+                  "original": 5.387369791666667,
+                  "qualifying": 26,
+                  "radius": null,
+                  "worst": "Can you hear a cowbell?"
+                }
+              }
+            },
+            "uniform": {
+              "binding": "gain",
+              "infimum": "643/1100",
+              "tests": {
+                "gain": {
+                  "best": 91.40625,
+                  "macro": 28.457742819349964,
+                  "minimum": -4.427083333333333,
+                  "original": 26.969401041666668,
+                  "qualifying": 32,
+                  "radius": "643/1100",
+                  "worst": "Can you hear a slam?"
+                },
+                "retention": {
+                  "best": 8.333333333333334,
+                  "macro": 0.5444066515495087,
+                  "minimum": -6.25,
+                  "original": 0.5045572916666666,
+                  "qualifying": 34,
+                  "radius": "2447/3520",
+                  "worst": "Can you hear a cupboard opening or closing?"
+                },
+                "single": {
+                  "best": 97.91666666666667,
+                  "macro": 67.50661375661376,
+                  "minimum": 50.520833333333336,
+                  "original": 66.6015625,
+                  "qualifying": 35,
+                  "radius": null,
+                  "worst": "Can you hear something being crushed?"
+                },
+                "vs_frame": {
+                  "best": 29.166666666666668,
+                  "macro": 5.270549886621315,
+                  "minimum": -13.88888888888889,
+                  "original": 4.671223958333333,
+                  "qualifying": 25,
+                  "radius": null,
+                  "worst": "Can you hear a typewriter?"
+                }
+              }
+            }
+          }
+        },
+        "repeat": {
+          "counts": {
+            "Can you hear a camera?": {
+              "adaptive": 776,
+              "adaptive_single": 1177,
+              "frame": 392,
+              "frame_single": 974,
+              "n": 33,
+              "old": 784,
+              "opus": 814,
+              "opus_single": 1194,
+              "prior": 212,
+              "uniform": 734,
+              "uniform_single": 1150
+            },
+            "Can you hear a cymbal?": {
+              "adaptive": 532,
+              "adaptive_single": 920,
+              "frame": 448,
+              "frame_single": 891,
+              "n": 29,
+              "old": 506,
+              "opus": 520,
+              "opus_single": 914,
+              "prior": 140,
+              "uniform": 534,
+              "uniform_single": 928
+            },
+            "Can you hear a drum?": {
+              "adaptive": 808,
+              "adaptive_single": 1207,
+              "frame": 588,
+              "frame_single": 1104,
+              "n": 34,
+              "old": 882,
+              "opus": 790,
+              "opus_single": 1195,
+              "prior": 135,
+              "uniform": 830,
+              "uniform_single": 1219
+            },
+            "Can you hear a guitar?": {
+              "adaptive": 816,
+              "adaptive_single": 1224,
+              "frame": 332,
+              "frame_single": 982,
+              "n": 34,
+              "old": 842,
+              "opus": 716,
+              "opus_single": 1173,
+              "prior": 182,
+              "uniform": 772,
+              "uniform_single": 1199
+            },
+            "Can you hear a harmonica?": {
+              "adaptive": 90,
+              "adaptive_single": 93,
+              "frame": 70,
+              "frame_single": 83,
+              "n": 2,
+              "old": 90,
+              "opus": 88,
+              "opus_single": 92,
+              "prior": 6,
+              "uniform": 86,
+              "uniform_single": 91
+            },
+            "Can you hear a piano?": {
+              "adaptive": 554,
+              "adaptive_single": 826,
+              "frame": 318,
+              "frame_single": 708,
+              "n": 23,
+              "old": 556,
+              "opus": 542,
+              "opus_single": 822,
+              "prior": 115,
+              "uniform": 536,
+              "uniform_single": 816
+            },
+            "Can you hear a telephone?": {
+              "adaptive": 778,
+              "adaptive_single": 1181,
+              "frame": 580,
+              "frame_single": 1082,
+              "n": 33,
+              "old": 800,
+              "opus": 880,
+              "opus_single": 1229,
+              "prior": 125,
+              "uniform": 736,
+              "uniform_single": 1152
+            },
+            "Can you hear a zipper?": {
+              "adaptive": 870,
+              "adaptive_single": 1169,
+              "frame": 624,
+              "frame_single": 1029,
+              "n": 31,
+              "old": 898,
+              "opus": 872,
+              "opus_single": 1173,
+              "prior": 75,
+              "uniform": 864,
+              "uniform_single": 1168
+            },
+            "Can you hear an organ playing?": {
+              "adaptive": 188,
+              "adaptive_single": 320,
+              "frame": 148,
+              "frame_single": 297,
+              "n": 10,
+              "old": 184,
+              "opus": 194,
+              "opus_single": 328,
+              "prior": 48,
+              "uniform": 184,
+              "uniform_single": 314
+            },
+            "Can you hear coins dropping?": {
+              "adaptive": 944,
+              "adaptive_single": 1276,
+              "frame": 630,
+              "frame_single": 1101,
+              "n": 34,
+              "old": 928,
+              "opus": 900,
+              "opus_single": 1249,
+              "prior": 200,
+              "uniform": 928,
+              "uniform_single": 1264
+            },
+            "Can you hear cutlery clinking?": {
+              "adaptive": 578,
+              "adaptive_single": 1089,
+              "frame": 538,
+              "frame_single": 1079,
+              "n": 34,
+              "old": 568,
+              "opus": 606,
+              "opus_single": 1099,
+              "prior": 129,
+              "uniform": 554,
+              "uniform_single": 1077
+            },
+            "Can you hear fingers snapping?": {
+              "adaptive": 116,
+              "adaptive_single": 248,
+              "frame": 144,
+              "frame_single": 264,
+              "n": 8,
+              "old": 120,
+              "opus": 104,
+              "opus_single": 236,
+              "prior": 20,
+              "uniform": 118,
+              "uniform_single": 249
+            },
+            "Can you hear scissors?": {
+              "adaptive": 144,
+              "adaptive_single": 189,
+              "frame": 160,
+              "frame_single": 200,
+              "n": 5,
+              "old": 136,
+              "opus": 140,
+              "opus_single": 186,
+              "prior": 15,
+              "uniform": 134,
+              "uniform_single": 187
+            },
+            "Can you hear someone burping?": {
+              "adaptive": 1354,
+              "adaptive_single": 1469,
+              "frame": 1010,
+              "frame_single": 1297,
+              "n": 33,
+              "old": 1348,
+              "opus": 1332,
+              "opus_single": 1458,
+              "prior": 51,
+              "uniform": 1346,
+              "uniform_single": 1465
+            },
+            "Can you hear someone chewing?": {
+              "adaptive": 422,
+              "adaptive_single": 546,
+              "frame": 416,
+              "frame_single": 544,
+              "n": 14,
+              "old": 434,
+              "opus": 444,
+              "opus_single": 558,
+              "prior": 38,
+              "uniform": 430,
+              "uniform_single": 551
+            },
+            "Can you hear someone screaming?": {
+              "adaptive": 1480,
+              "adaptive_single": 1556,
+              "frame": 1512,
+              "frame_single": 1572,
+              "n": 34,
+              "old": 1460,
+              "opus": 1502,
+              "opus_single": 1567,
+              "prior": 60,
+              "uniform": 1480,
+              "uniform_single": 1556
+            },
+            "Can you hear someone singing?": {
+              "adaptive": 162,
+              "adaptive_single": 369,
+              "frame": 56,
+              "frame_single": 316,
+              "n": 12,
+              "old": 144,
+              "opus": 164,
+              "opus_single": 370,
+              "prior": 46,
+              "uniform": 146,
+              "uniform_single": 361
+            },
+            "Can you hear someone speaking?": {
+              "adaptive": 192,
+              "adaptive_single": 902,
+              "frame": 168,
+              "frame_single": 900,
+              "n": 34,
+              "old": 228,
+              "opus": 226,
+              "opus_single": 925,
+              "prior": 57,
+              "uniform": 204,
+              "uniform_single": 911
+            },
+            "Can you hear something crinkling?": {
+              "adaptive": 86,
+              "adaptive_single": 379,
+              "frame": 66,
+              "frame_single": 369,
+              "n": 14,
+              "old": 84,
+              "opus": 80,
+              "opus_single": 376,
+              "prior": 37,
+              "uniform": 88,
+              "uniform_single": 380
+            },
+            "Can you hear something tearing?": {
+              "adaptive": 136,
+              "adaptive_single": 713,
+              "frame": 100,
+              "frame_single": 698,
+              "n": 27,
+              "old": 140,
+              "opus": 148,
+              "opus_single": 722,
+              "prior": 121,
+              "uniform": 136,
+              "uniform_single": 712
+            },
+            "Can you hear splashing?": {
+              "adaptive": 924,
+              "adaptive_single": 1278,
+              "frame": 762,
+              "frame_single": 1197,
+              "n": 34,
+              "old": 914,
+              "opus": 920,
+              "opus_single": 1276,
+              "prior": 106,
+              "uniform": 916,
+              "uniform_single": 1274
+            }
+          },
+          "groups": 128,
+          "methods": {
+            "adaptive": {
+              "binding": null,
+              "infimum": null,
+              "tests": {
+                "gain": {
+                  "best": 87.5,
+                  "macro": 40.961043513647496,
+                  "minimum": 1.1574074074074074,
+                  "original": 40.8203125,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something tearing?"
+                },
+                "retention": {
+                  "best": 3.3333333333333335,
+                  "macro": -0.10280539387202284,
+                  "minimum": -4.534313725490196,
+                  "original": -0.390625,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear a drum?"
+                },
+                "single": {
+                  "best": 96.875,
+                  "macro": 73.68914367537414,
+                  "minimum": 55.01543209876543,
+                  "original": 73.77522786458333,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something tearing?"
+                },
+                "vs_frame": {
+                  "best": 29.65686274509804,
+                  "macro": 10.329799560344053,
+                  "minimum": -7.291666666666667,
+                  "original": 11.751302083333334,
+                  "qualifying": 18,
+                  "radius": null,
+                  "worst": "Can you hear fingers snapping?"
+                }
+              }
+            },
+            "opus": {
+              "binding": "retention",
+              "infimum": "80713/168960",
+              "tests": {
+                "gain": {
+                  "best": 88.3578431372549,
+                  "macro": 40.89625631315074,
+                  "minimum": 2.0833333333333335,
+                  "original": 40.950520833333336,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something tearing?"
+                },
+                "retention": {
+                  "best": 5.05050505050505,
+                  "macro": -0.16759259436878113,
+                  "minimum": -7.720588235294118,
+                  "original": -0.2604166666666667,
+                  "qualifying": 19,
+                  "radius": "80713/168960",
+                  "worst": "Can you hear a guitar?"
+                },
+                "single": {
+                  "best": 96.0171568627451,
+                  "macro": 73.61298746534113,
+                  "minimum": 55.70987654320987,
+                  "original": 73.81998697916667,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something tearing?"
+                },
+                "vs_frame": {
+                  "best": 26.641414141414142,
+                  "macro": 10.265012359847296,
+                  "minimum": -10.416666666666666,
+                  "original": 11.881510416666666,
+                  "qualifying": 18,
+                  "radius": null,
+                  "worst": "Can you hear fingers snapping?"
+                }
+              }
+            },
+            "uniform": {
+              "binding": null,
+              "infimum": null,
+              "tests": {
+                "gain": {
+                  "best": 87.00980392156863,
+                  "macro": 39.952114909939645,
+                  "minimum": 1.1574074074074074,
+                  "original": 40.030924479166664,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something tearing?"
+                },
+                "retention": {
+                  "best": 2.0114942528735633,
+                  "macro": -1.1117339975798752,
+                  "minimum": -4.28921568627451,
+                  "original": -1.1800130208333333,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear a guitar?"
+                },
+                "single": {
+                  "best": 95.34313725490196,
+                  "macro": 73.18312490869273,
+                  "minimum": 54.93827160493827,
+                  "original": 73.33984375,
+                  "qualifying": 21,
+                  "radius": null,
+                  "worst": "Can you hear something tearing?"
+                },
+                "vs_frame": {
+                  "best": 26.96078431372549,
+                  "macro": 9.3208709566362,
+                  "minimum": -10.833333333333334,
+                  "original": 10.9619140625,
+                  "qualifying": 18,
+                  "radius": null,
+                  "worst": "Can you hear scissors?"
+                }
+              }
+            }
+          }
+        }
+      },
+      "report": "225634d9b37d05881b41bcc98d14da193a13ebc7e8d5e791c71fd3be7c404b2f"
+    }
+  },
+  "program": "73e07895b25b7fc983029f2519cb23ebc0060204ff5319b876f02466188230ab",
+  "unit": 48
+}

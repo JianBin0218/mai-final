@@ -1,0 +1,88 @@
+{
+  "eligibility": "20*worst <= total",
+  "fixed": [
+    "optimal_time_4",
+    "optimal_time_16"
+  ],
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "models": {
+    "dasheng": {
+      "candidates": [
+        "uniform_4",
+        "uniform_time_4",
+        "optimal_4",
+        "optimal_time_4",
+        "uniform_8",
+        "uniform_time_8",
+        "optimal_8",
+        "optimal_time_8",
+        "uniform_16",
+        "uniform_time_16",
+        "optimal_16",
+        "optimal_time_16",
+        "uniform_32",
+        "uniform_time_32",
+        "optimal_32",
+        "optimal_time_32",
+        "uniform_38",
+        "uniform_time_38",
+        "optimal_38",
+        "optimal_time_38",
+        "full"
+      ],
+      "length": 51,
+      "policy": "direct"
+    },
+    "qwen": {
+      "candidates": [
+        "uniform_4",
+        "uniform_time_4",
+        "optimal_4",
+        "optimal_time_4",
+        "uniform_8",
+        "uniform_time_8",
+        "optimal_8",
+        "optimal_time_8",
+        "uniform_16",
+        "uniform_time_16",
+        "optimal_16",
+        "optimal_time_16",
+        "uniform_32",
+        "uniform_time_32",
+        "optimal_32",
+        "optimal_time_32",
+        "uniform_64",
+        "uniform_time_64",
+        "optimal_64",
+        "optimal_time_64",
+        "uniform_128",
+        "uniform_time_128",
+        "optimal_128",
+        "optimal_time_128",
+        "uniform_192",
+        "uniform_time_192",
+        "optimal_192",
+        "optimal_time_192",
+        "full"
+      ],
+      "length": 256,
+      "policy": "rebind"
+    }
+  },
+  "programs": {
+    "POSITIONS.md": "20b76523f358d4b24e50d234d2aa8681ce9a6a748446259497a2458e265c93cb",
+    "acoustic.py": "c15a016433f1b5b7effb58ac1582abe68f070cfffb3385e26bfe7a5f6fce2d0f",
+    "memory.py": "e9076aac0242747c6a65b4a0a960efd4c37719644eaa4605f56ba78dc3f00b83",
+    "position_decoder.py": "9d73c56c6ee89ca743ea8395d221cef0a66e5ed09f44ccdd118b546a7dfa6840",
+    "position_design.py": "78141827c45da4ec19b52b63413b7c7b6f5f8c5153d672dfac7bc9b706e26246",
+    "position_report.py": "3afb897a1527cde92a651927b35812c313f2b3647c180cfac4a4c146d42b89c5",
+    "position_score.py": "933c3e03512e1f79ab730abfed85defb6f47965bbf2a6b164a335f2015d51a91",
+    "position_time.py": "632ea0ce665e5df7f756f4b08f4b980950204c9182a31f5b339c1230d439b14a",
+    "positions.py": "7c354fe6df09b8d805c3cc3d9ae69878a210019531f9627c6b0f95bb9265c898",
+    "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1",
+    "retention.py": "4c4723ff757597d5294b6d2b1b46669ed4e8d39b55a7453b01f78542ecde3ead",
+    "retention_report.py": "3f32441fd823e77c0c8d0c4f1b6bc0b1f41f3857a81ca84faa3bafc20ead6090",
+    "test_position_decoder.py": "7a6bc3653344816651f0798fbac2a431fcb20fd926a185f89d44376b4fd3dcd2",
+    "test_positions.py": "4783adfeac34236c5ab4eb9708e2ad7eb4db3c0641cba0adcaaf3a10031798af"
+  }
+}
