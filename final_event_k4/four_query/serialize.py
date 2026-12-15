@@ -6,7 +6,7 @@ from selection import MODELS, SEEDS, identify, validate
 from cohorts import SPLITS
 from write_fixed import write
 
-STATIC = ("fixed","repeat","prior")
+STATIC = ("fixed","repeat","prior","alternate")
 
 
 def run(m, arms, splits, seeds=SEEDS):

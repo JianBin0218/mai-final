@@ -51,7 +51,7 @@ def transform(logits):
     return observed
 
 
-def columns(observed):
+def columns(observed,recipe=None):
     new = observed["fixed"]
     old = observed["matched"]
     out = {k:v for k,v in new.items()}
@@ -60,6 +60,14 @@ def columns(observed):
             for field in ("M","P","single","both","yes"):
                 out[f"{key}_{field}"] = row[field]
             out[f"vs_{key}"] = new["P"]-row["P"]
+    if recipe is not None:
+        assert recipe in ("wider","varied")
+        alternate = observed["alternate"]["P"]
+        regular,cropped = (new["P"],alternate) if recipe=="wider" else (alternate,new["P"])
+        out["wider"] = regular
+        out["varied"] = cropped
+        out["coverage"] = regular-observed["repeat"]["P"]
+        out["duration"] = cropped-regular
     out["delta_P"] = new["P"]-old["P"]
     out["delta_M"] = new["M"]-old["M"]
     if "current" in observed:
@@ -107,9 +115,9 @@ def decision(table):
     return bool(table["delta_P"][1]>0 and table["delta_M"][1]>=-5 and table["single"][1]>50)
 
 
-def analyze(logits,strict=None):
+def analyze(logits,strict=None,recipe=None):
     observed = transform(logits)
-    data = columns(observed)
+    data = columns(observed,recipe)
     full = summarize(data)
     result = dict(all=full,without_pilot=summarize(data,seeds=slice(1,None)))
     if strict is not None:
@@ -118,3 +126,31 @@ def analyze(logits,strict=None):
         if strict.sum()>1:
             result["strict"] = summarize(data,chosen=np.flatnonzero(strict))
     return result
+
+
+def macro(values,parents):
+    """Give one vote to each target class. Omit each class's entire quartets as a further check."""
+    from measures import pred, BITS, W, OTHER
+    names = np.array([[r["target"] for r in group] for group in parents])
+    assert names.shape==(len(values["fixed"]),4)
+    labels = sorted(set(names.flatten().tolist()))
+    def paired(v):
+        ok = pred(v)==BITS[None,None,:,:,None]
+        total = np.empty_like(ok)
+        for name in range(4):
+            total[:,:,:,name] = ok[:,:,:,name] & ok[:,:,np.arange(4)^(2 if name<2 else 1),name]
+        return total.mean(axis=(1,2,4))
+    h = values["matched"]
+    match = paired(h[:,:,:,W,W])
+    early = np.mean([paired(h[:,:,:,OTHER[:,j],W]) for j in (0,1)],axis=0)
+    fixed = paired(values["fixed"])
+    rates = metrics(h)
+    assert np.allclose(fixed.mean(1),metrics(values["fixed"])["P"].mean(1),atol=1.e-14,rtol=0.)
+    assert np.allclose(match.mean(1),rates["M"].mean(1)) and np.allclose(early.mean(1),rates["P"].mean(1))
+    output = {}
+    for k,row in dict(P=fixed,matched_M=match,matched_P=early,delta_M=fixed-match,delta_P=fixed-early).items():
+        by_label = {key:float(row[names==key].mean()*100.) for key in labels}
+        leave = [float(row[~np.any(names==key,axis=1)].mean()*100.) for key in labels]
+        output[k] = dict(average=float(np.mean(list(by_label.values()))),by_label=by_label,
+                         drop_one_range=[min(leave),max(leave)])
+    return output

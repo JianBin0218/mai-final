@@ -6,7 +6,7 @@ from paired import HERE, BUILD, read, sha, summary
 from sources import freeze
 from pairing import MODELS, SEEDS
 
-ARMS = ("fixed", "current", "repeat", "prior")
+ARMS = ("fixed", "current", "repeat", "prior", "alternate")
 PILOTS = ("wider", "varied")
 EPOCHS = (1, 2, 4, 6)
 
@@ -46,12 +46,21 @@ def choice(m):
     return read(BUILD/m/"choice.json")
 
 
+def corpus(m,arm):
+    if arm=="repeat":
+        return "repeat"
+    selected = choice(m)["training"]
+    if arm=="alternate":
+        return next(k for k in PILOTS if k!=selected)
+    return selected
+
+
 def identify(m, seed, arm):
     item = choice(m)
     assert seed in SEEDS and arm in ARMS
-    name = item["training"]
+    name = corpus(m,arm) if arm=="alternate" else item["training"]
     if seed != SEEDS[0] or arm in ("repeat","prior"):
-        name += f"_{seed}" if arm in ("fixed","current") else f"_{arm}_{seed}"
+        name += f"_{arm}_{seed}" if arm in ("repeat","prior") else f"_{seed}"
     return name, item["epoch"], "current" if arm=="current" else "blind"
 
 
@@ -60,7 +69,7 @@ def validate(m, seed, arm):
     p,config,row = verified(m,name,ep,key)
     assert config["seed"]==seed and config.get("stop_epoch",ep)==ep
     assert config["extra"]==(arm!="repeat")
-    assert config.get("varied",False)==(choice(m)["training"]=="varied" and arm!="repeat")
+    assert config.get("varied",False)==(corpus(m,arm)=="varied")
     assert config.get("prior_only",False)==(arm=="prior")
     return p,row
 

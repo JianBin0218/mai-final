@@ -6,7 +6,7 @@ import numpy as np
 import torch
 from worker import check_guard, load_model
 from four import BUILD, setup, sample
-from selection import ARMS, SEEDS, choice, identify, validate, select
+from selection import ARMS, SEEDS, choice, corpus, identify, validate, select
 from screen import fit
 from extra_packets import add_training
 from sources import read, sha
@@ -46,12 +46,17 @@ def main(m,arms):
     bank,vocab,text = setup(x,m)
     dev = sample(m,"dev",bank)
     full,repeat = train_inputs(m,bank,varied)
+    variants = {choice(m)["training"]:full,"repeat":repeat}
+    if any(job[0]=="alternate" for job in pending):
+        alternate,_ = train_inputs(m,bank,not varied)
+        variants[corpus(m,"alternate")] = alternate
     for arm,seed,name,ep,tag in pending:
+        source = corpus(m,arm)
         args = Namespace(model=m,name=name,seed=seed,epochs=6,stop_epoch=ep,batch=24,eval_batch=16,
                          lr=.0004,bias_lr=.004,locality=4.,dense=False,
-                         extra=arm!="repeat",varied=varied and arm!="repeat",prior_only=arm=="prior",
+                         extra=arm!="repeat",varied=source=="varied",prior_only=arm=="prior",
                          comparison=arm)
-        fit(args,x,bank,vocab,text,repeat if arm=="repeat" else full,dev,tag=="blind")
+        fit(args,x,bank,vocab,text,variants[source],dev,tag=="blind")
         p,info = validate(m,seed,arm)
         print("finished",m,name,arm,seed,ep,p,info["checkpoint"],flush=True)
         gc.collect()

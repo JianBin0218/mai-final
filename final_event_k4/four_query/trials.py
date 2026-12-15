@@ -116,6 +116,6 @@ if __name__=="__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("model")
     p.add_argument("splits",nargs="+",choices=SPLITS)
-    p.add_argument("--arms",nargs="+",choices=ARMS,default=["fixed","repeat","prior"])
+    p.add_argument("--arms",nargs="+",choices=ARMS,default=["fixed","repeat","prior","alternate"])
     args = p.parse_args()
     run(load_model(args.model),args.model,args.arms,args.splits)
