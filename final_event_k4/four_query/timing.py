@@ -17,7 +17,7 @@ from sources import read, save, sha
 from read_fixed import one as static_answer
 from fixed import encode
 from write_fixed import writer
-from acoustic import state
+from acoustic import state as load_transform
 from selection import identify
 
 RNG = 2026121518
@@ -50,7 +50,7 @@ def run(x, model, name, epoch, bank, text):
     path = folder/"dev-fixed.bin"
     assert sha(path)==meta["outputs"]["fixed"]["sha"]
     frozen = np.fromfile(path,dtype=np.uint8).reshape(records.shape)
-    shared = state(model,"cpu")
+    shared = load_transform(model,"cpu")
     params,ckpt = writer(model,name,epoch,shared)
     assert ckpt==meta["checkpoint"]
     write_times = []

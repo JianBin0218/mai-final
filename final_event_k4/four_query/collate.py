@@ -6,7 +6,7 @@ import shutil
 import numpy as np
 from cohorts import (K, HERE, BUILD, SPLITS, quartets, questions, digest, read, sha, score_path,
                      get_scores, write_scores)
-from anchors import load
+from anchors import load, dev_diagonal
 from selection import (ARMS, MODELS, SEEDS, EPOCHS, PILOTS, identify, validate, choice, select)
 from sources import save
 from write_fixed import records
@@ -83,6 +83,8 @@ def collect(m,split):
     n = len(groups)
     packet_id = digest(raw)
     values = load(m,split,raw)
+    if split=="dev":
+        values["development_diagonal"] = dev_diagonal(m)
     jobs = []
     for arm in ARMS:
         outputs = []

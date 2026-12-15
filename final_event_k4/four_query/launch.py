@@ -22,6 +22,7 @@ def run(model, script, args):
     torch_dir = LIB.resolve() / "build/cuda13"
     modern = (torch_dir / "torch").is_dir()
     pool = int(os.environ.get("REUSE_POOL_MIB", "29800"))
+    (K / "tmp").mkdir(exist_ok=True)
     with (K / "tmp/panel-gpu.lock").open("a") as guard:
         fcntl.flock(guard, fcntl.LOCK_EX)
         card = dispatch.choose(modern, pool + 3400)

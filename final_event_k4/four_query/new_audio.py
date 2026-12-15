@@ -30,14 +30,18 @@ def groups():
 
 def history():
     prior = set(read(A/"field_history.json")["pcm"])
-    for name in ("field.json", "reply_inputs.json"):
+    for name in ("crowd.json", "field.json", "reply_inputs.json"):
         prior.update(r["pcm"] for r in read(A/name)["recordings"])
     paths = get_paths()
     items = read(HERE/"training_sources.json")
     chosen = {r["name"] for g in items["groups"] for r in g["sources"]}
     assert len(chosen)==items["distinct"]
+    declared = read(HERE/"training_pcm.json")
+    assert set(declared)==chosen
     for name in sorted(chosen):
-        prior.add(fingerprint(paths[name]))
+        pcm = fingerprint(paths[name])
+        assert declared[name]==pcm
+        prior.add(pcm)
     return prior
 
 

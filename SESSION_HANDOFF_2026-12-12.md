@@ -1,10 +1,18 @@
-# 音訊記憶 final project 交接｜2026-12-15
+# 音訊記憶 final project 交接｜2026-12-16
 
-## 目前要看的版本
+## 目前研究
+
+請沿用 cml30 的既有 worktree `/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final`。分支為 `study/question-conditioned-four`。登入位置的交接檔連到這裡。保留未提交檔案、實驗快取與其他 session 的 `final_event_k4/coupling/LEARNING.md`。
+
+[17 頁課程版](final_event_k4/paper/submission/report.pdf)已合併至 [main](https://github.com/JianBin0218/mai-final/commit/c19222851a58ea2c29b5817a9cb6d7f83f7b2633)，另保留分支 `release/audio-memory-course-v1`。後續研究限定在同一個問題。保留四個向量的儲存量，能否把每次提問也壓至四個實體聲學位置、單次模型呼叫。見[先定的判準](final_event_k4/four_query/PLAN.md)、[方法與重現](final_event_k4/four_query/README.md)。開發集只選配方。正式驗證須以新錄音和實際儲存的 BF16 檔案計分。
+
+沿用共用帳號同時最多一張實體 GPU、CPU 0–3 和單執行緒數值運算。可直接等待現有程序，無需安排喚醒事件或另開監控。重試前先確認原作業是否仍在執行。這項更新取代下列舊紀錄中的喚醒規範。
+
+## 已合併的課程版
 
 **When to Bind a Question to Audio Memory** 把錯誤診斷、可達表現的上界和具體修復放在同一個問題上。使用者在第一版合併後希望把時間用在找到解法。這版已在固定每段儲存量的條件下，驗證可供後續提問的記憶。最簡短的說法是先存聲學特徵，在有當前問題時才做判斷。
 
-使用 cml30 既有 worktree `/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final`，分支 `study/query-transfer-paper`。登入位置 `/tmp2/b12902071/m_final/SESSION_HANDOFF_2026-12-12.md` 連到這裡。第一版訓練實驗已合併於 `926e9c9a`。本次延伸另存在本機分支，包含方法、實驗規格、分數與報告。不要以舊的 main 或另一個 worktree 的內容覆蓋。另一個教學 session 的 `final_event_k4/coupling/LEARNING.md` 和本研究分開保留。
+使用 cml30 既有 worktree `/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final`，分支 `study/query-transfer-paper`。登入位置 `/tmp2/b12902071/m_final/SESSION_HANDOFF_2026-12-12.md` 連到這裡。第一版訓練實驗已合併於 `926e9c9a`。這份紀錄說明合併前的本機分支、方法、實驗規格、分數與報告。不要以舊的 main 或另一個 worktree 的內容覆蓋。另一個教學 session 的 `final_event_k4/coupling/LEARNING.md` 和本研究分開保留。
 
 ### 直接開啟
 
@@ -33,7 +41,7 @@
 - 正式稿以 `bash final_event_k4/paper/submission/build.sh strict` 編譯並檢查。封存所附程式在另一個空目錄能重建位元相同的正式 PDF。獨立研究副本移除 240 份輸出後，CPU 重播 152 步全部成功，13,710 個內容檔案的雜湊都相符。這輪沒有新 GPU 推論。Qwen 兩批新聲源中救回的原題分別為 1,857／2,046 和 528／577。原本兩種方法都答對、換碼後失去的次數為 65 和 37。舊分數排序顛倒或相同但救回的次數為 164 和 35，兩欄都由封存欄位自動產生。
 - 在 worktree 根目錄從乾淨 checkout 執行 `taskset -c 0-3 python3 final_event_k4/paper/reuse/restore_archive.py` 還原完整 `audio-memory-reuse.zip`。執行 `taskset -c 0-3 python3 final_event_k4/paper/reuse/tour/build.py` 另建約 2.3 MB 的 `tour/audio-memory-tour.zip`。解壓小包後開 `START.html`。完整包與展示包都不含原始錄音或基礎模型。
 - `bash final_event_k4/paper/reuse/build.sh cpu` 從分數重播，`replay` 另排版，`source` 再接回本機快取。參閱[重現指引](final_event_k4/paper/reuse/REPLAY.md)及[獨立小包](final_event_k4/paper/reuse/tour/README.md)。
-- GPU 工作均結束。延伸研究共 136 個模型程序，含 6 個非零退出，最高並行為 1。[事件](final_event_k4/reuse/run_events.jsonl)與[審核](final_event_k4/reuse/execution.json)保留所有啟動、恢復和結束紀錄。最後一個 GPU 程序於台灣時間 12/15 05:37 結束。若重做請由 [new_run.py](final_event_k4/reuse/new_run.py) 建新輸入目錄。沿用共享帳號單張實體 GPU、CPU 0–3、單執行緒數值運算、程序結束事件喚醒、觀察逾時先確認原作業的規範。
+- GPU 工作均結束。延伸研究共 136 個模型程序，含 6 個非零退出，最高並行為 1。[事件](final_event_k4/reuse/run_events.jsonl)與[審核](final_event_k4/reuse/execution.json)保留所有啟動、恢復和結束紀錄。最後一個 GPU 程序於台灣時間 12/15 05:37 結束。若重做請由 [new_run.py](final_event_k4/reuse/new_run.py) 建新輸入目錄。沿用開頭的單卡與 CPU 配置。
 
 [無音訊獨立重現](final_event_k4/paper/reuse/release.json)使用 Python 3.10.12 與 NumPy 2.2.6，重建 240 個檔案。兩版論文和海報各頁畫面都與封存版一致。完整 ZIP 共 13,711 個檔案，SHA-256 為 `95afce5749887a34442f7157b5f662daa8bdfb5de5d9985c88b053807f59f163`。獨立的 Git 匯出副本在沒有原音訊與基礎模型的環境也重建同一雜湊。完整包內含小型寫入器權重、投影矩陣、雙語導覽和完整分布核對程式。
 
@@ -71,7 +79,7 @@
 
 本輪 60 份訓練、每模型 640 段受控波形、128 段自然錄音及 CPU 重算都完成。七次模型程序逐一執行，包含一次收到 SIGTERM 的 Qwen 訓練。核對保留的 17 份完整結果後，只重跑中途那一份，再繼續原佇列。單卡鎖、實體 GPU、PID、退出碼與時間詳見[執行紀錄](final_event_k4/coupling/RUN_LOG.md)及[機器可讀紀錄](final_event_k4/coupling/execution.json)。最後一個 GPU 程序於台灣時間 12/13 14:38:51 正常退出。本次沒有待接手的研究作業或排程。
 
-在 worktree 根目錄執行 `bash final_event_k4/paper/study/build.sh replay` 即可從分數重建主稿、海報和互動頁。只重算數字可用 `cpu`，重查本機音訊與完整向量用 `source`。重做 GPU 研究時請用 [prepare_run.py](final_event_k4/coupling/prepare_run.py) 另建輸入目錄，保留已完成的研究。沿用共享帳號最多一張實體 GPU、CPU 0–3、單執行緒數值函式庫、程序完成事件喚醒與觀察逾時先確認原程序的規範。程式與資料放在 /tmp2 或 /tmp3。
+在 worktree 根目錄執行 `bash final_event_k4/paper/study/build.sh replay` 即可從分數重建主稿、海報和互動頁。只重算數字可用 `cpu`，重查本機音訊與完整向量用 `source`。重做 GPU 研究時請用 [prepare_run.py](final_event_k4/coupling/prepare_run.py) 另建輸入目錄，保留已完成的研究。沿用開頭的單卡與 CPU 配置。程式與資料放在 /tmp2 或 /tmp3。
 
 本機正式封存包為 `final_event_k4/paper/study/audio-memory-study.zip`。從 GitHub 下載的原始版本可在重建 PDF 前使用 `python3 final_event_k4/paper/study/restore_archive.py` 產生並驗證同一份封存包。ZIP 的 SHA-256 為 `a1fb3a55f50615d1b7583d4aaddd328ecb3684d84f8dd7287a7a4135c1fcc11f`。從空目錄重新解壓，僅使用 Python 3.10、NumPy 2.2.6 及排版工具，驗證 39 個重建檔案逐位元相同，主稿與海報所有頁面逐頁轉圖相同。另一次同輸入打包的 ZIP 也逐位元相同。另在獨立解壓副本接回本機音訊與完整記憶，執行 [完整資料重播](final_event_k4/paper/study/source-replay.json)，43 個重建檔案和兩份 PDF 都與封存版本相符。包內含分數與寫入權重，原音訊、基礎模型和完整向量快取另外保存。主實驗和範圍已收斂，沒有待補的預定試驗。
 
@@ -108,7 +116,7 @@
 
 ## 工作站與長作業
 
-遵循 cml30 登入公告及使用者的單卡要求。程式與資料放在 /tmp2 或 /tmp3。沿用既有 CPU 配置 `taskset -c 0-3 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1` 與 worktree 的 `.venv/bin/python`。GPU 可與他人共用。共用帳號同時最多使用一張實體 GPU，同卡顯存足夠才併跑。本次綁定研究依序使用實體 GPU 0，兩模型皆已退出。後續依當時帳號佔用與顯存選卡。參考[單卡鎖與程序回收](final_event_k4/evidence_scope/reuse_reader/launch.py)及[完成事件依賴](final_event_k4/evidence_scope/after_job.py)。長作業記錄實體卡、PID、退出碼，依完成事件喚醒；觀察逾時時先確認原程序，避免重複啟動。
+遵循 cml30 登入公告及使用者的單卡要求。程式與資料放在 /tmp2 或 /tmp3。沿用既有 CPU 配置 `taskset -c 0-3 env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1` 與 worktree 的 `.venv/bin/python`。GPU 可與他人共用。共用帳號同時最多使用一張實體 GPU，同卡顯存足夠才併跑。本次綁定研究依序使用實體 GPU 0，兩模型皆已退出。後續依當時帳號佔用與顯存選卡。參考[單卡鎖與程序回收](final_event_k4/evidence_scope/reuse_reader/launch.py)。執行方式的最新說明見本檔開頭。
 
 </details>
 

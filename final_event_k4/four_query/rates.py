@@ -154,3 +154,29 @@ def macro(values,parents):
         output[k] = dict(average=float(np.mean(list(by_label.values()))),by_label=by_label,
                          drop_one_range=[min(leave),max(leave)])
     return output
+
+
+def orientation_loss(before,after):
+    """Worst loss under either consistent pairing of the two names with each slot's two sounds."""
+    target = BITS[None,None,:,:,None]
+    def options(v):
+        ok = pred(v)==target
+        scores = []
+        for k in (0,2):
+            a,b = (0,1) if k==0 else (0,2)
+            c,d = (2,3) if k==0 else (1,3)
+            orig = ok[:,:,(a,b),k:k+2]
+            twin = ok[:,:,(c,d),k:k+2]
+            axes = (1,2,3,4)
+            scores.append(np.stack([(orig&twin).sum(axes),((~orig)&(~twin)).sum(axes)],axis=1))
+        return np.stack(scores,axis=1)
+    assert before.shape[1:]==(6,4,4,2,2)
+    after = np.broadcast_to(after,before.shape)
+    loss = options(before)-options(after)
+    top = int(loss.max(-1).sum())
+    total = pred(before).size//2
+    actual = int(loss[:,:,0].sum())
+    assert top>=actual
+    observed = metrics(before)["M"].mean()-metrics(after)["M"].mean()
+    assert abs(observed-actual/total)<1.e-14
+    return dict(total=total,worst=top,actual=actual,U=100*top/total,loss=100*actual/total)

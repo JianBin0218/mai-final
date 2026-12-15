@@ -7,7 +7,7 @@ import numpy as np
 from cohorts import HERE, SPLITS, get_scores, read, sha
 from selection import MODELS, ARMS, SEEDS, EPOCHS, PILOTS
 from integrity import OUT, T, WIDTH, direct_count, verify_sources, validate_trials, check_logits
-from rates import analyze, metrics, macro, B, GROUP_SEED, FIT_SEED
+from rates import analyze, metrics, macro, orientation_loss, B, GROUP_SEED, FIT_SEED
 
 
 def summary_rows(v):
@@ -141,6 +141,19 @@ def run(split_list=SPLITS):
             values,meta = get_scores(OUT/f"{m}-{split}.npz")
             validate_trials(m,split,values,meta,design)
             result = analyze(values,meta.get("strict"),design["selection"]["training"])
+            w = np.arange(4)
+            diagonal = values["matched"][:,:,:,w,w]
+            base = values.get("development_diagonal",diagonal)
+            bounds = {k:orientation_loss(base,values[k]) for k in ("fixed","current","old4","short") if k in values}
+            bounds["current"] = orientation_loss(base,values["intervention"][:,:,:,:,0])
+            if split=="dev":
+                earlier = read(HERE.parent/"reuse/position_lock.json")[m]
+                for key,arm in [("old4","optimal_time_4"),("short",earlier["winner"])]:
+                    ref = earlier["table"][arm]
+                    assert bounds[key]["worst"]==ref["counts"]["worst"] and bounds[key]["U"]==ref["U"]
+                bounds["diagonal_changes"] = flips(base,diagonal)
+                bounds["fixed_original"] = orientation_loss(diagonal,values["fixed"])
+            result["bounds"] = bounds
             if split=="fresh":
                 groups = read(OUT/"mixtures.json")["groups"]
                 candidates = read(OUT/"parents.json")["groups"]

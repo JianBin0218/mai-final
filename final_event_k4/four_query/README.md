@@ -55,3 +55,70 @@ The command refuses to overwrite a file. It prints the scores of A and B. Option
 The original 192 mixtures come from 48 ESC-50 templates. The larger training sets add 1,152 mixtures from 841 other historical ESC-50 parents. [The manifest](training_sources.json) gives the Git blob of each source. No new combination of target classes is introduced. Repeating the original 192 seven times provides identical label sequences, updates and schedules. A second control keeps the temporal bonus fixed and trains only gains and offsets. Comparing a trained selector with a different cue measures cue use within one set of weights.
 
 The 32 FSD50K development quartets are previously analyzed recordings. The new proposal has 80 quartets with 320 different parents and uploaders, 26 familiar names and untrained cross-half combinations. Known parent IDs from earlier work remain excluded. An uploader from an unrelated historical project can appear in this proposal. Twelve whole quartets also meet the earlier, broader uploader ban. The previous 80 familiar and 64 withheld-name groups are retrospective. The task has two non-overlapping five-second slots. Results on human questions elsewhere in the project pertain to the earlier, longer reads.
+
+## What is compared
+
+Choose the expansion and the stopping epoch once for the fixed writer using seed 17 on development. Compare the same recipe with the current stem modulating the selector, the same selector cued with either previous stem from the other time slot, the same initialization with a constant cue, and a refitted gain and offset with no learned attention. Two further controls at that exact epoch separate training exposure from variety. Comparing full-length additional recordings with seven repeats of the originals measures the effect of additional training sources. Comparing crops with those same full-length recordings measures the effect of duration. The original Matched writer is the retention reference. Its training budget differs from the new writer's.
+
+Each score is an arithmetic mean of the six individual fits. A deterministic comparator contributes one answer per layout. The closed-vocabulary centroid rules know the two halves, match the maximum cosine to a training prototype, and do not invoke a language model. Their one answer is copied across layouts for bookkeeping. All native readers decide A or B separately for each order, with ties awarded to A. The two bootstrap summaries use the same 20,000 resamples of whole source quartets. The second summary also samples six fit indices with replacement and keeps that selection fixed across all quartets and conditions in a draw.
+
+**Earlier length selection.** The earlier study [bounded the loss over all possible orientations of the two names in each slot](../reuse/retention.py). We compute that quantity as a diagnostic after selection, keeping its original diagonal decisions. The first experiment and the later rerun used for selecting a length disagree on 26 of 6,144 Qwen development choices and 192 of 6,144 MiDashengLM choices. The training target uses the first archive. Both versions of the loss bound are retained. On each new quartet every method uses the same reference. This check cannot change which training recipe goes to confirmation.
+
+## Replay
+
+Use Python 3.10 with NumPy 2.2.6 from the repository root. The CPU unit test exercises the assignment extremes, all four possible slot orientations on random quartets, both orders including ties, and independent implementations of the paired and crossed bootstrap. The full replay checks the source manifests, all per-fit choices and every reported interval in the four-vector study.
+
+```sh
+q=final_event_k4/four_query
+export CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+taskset -c 0-3 python3 -B "$q/test_cpu.py"
+taskset -c 0-3 python3 -B "$q/replay.py"
+```
+
+See [the exact selection and tests](PLAN.md). The local directory `build/` holds temporary files including waveforms, feature packets, unreleased checkpoints, logs and raw four-vector records. It can be omitted when replaying saved results.
+
+<details>
+<summary>Retrain and collect new scores in a separate working copy</summary>
+
+A GPU run requires the original [pinned model revisions](../coupling/fit_design.json), local model environments and the [earlier feature caches](../paper/reuse/REPLAY.md). In particular, keep the 192 training and 128 development tensors in `final_event_k4/cache/reuse/features/{model}/{train,dev}`, plus the historical familiar and unseen four-bit records in `final_event_k4/cache/reuse/records/{model}`. Point `EXTRA_ESC_DIR` at the ESC-50 audio directory. The [source list](training_sources.json) fixes the Git blob and class of each additional source. The [decoded audio digests](training_pcm.json) add 671 distinct fingerprints to the 5,309 preexisting entries. The [parent list](evidence/parents.json) fixes each FSD50K source before downloading the new audio. The public score replay above needs none of these waveforms or model installations.
+
+Run the following from the repository root in a working copy with an empty `four_query/build`. The last stage writes a new copy of the evidence. Keep the published results separately. The launcher holds one lock across the model process, checks the account's other GPU jobs and exposes a single physical card. The code below uses Bash.
+
+```bash
+set -euo pipefail
+q=final_event_k4/four_query
+export CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+research_python() { taskset -c 0-3 .venv/bin/python -B "$@"; }
+reader_job() { research_python "$q/launch.py" "$@"; }
+
+research_python "$q/expand.py" --render --varied
+reader_job pack qwen,dasheng
+reader_job screen qwen,dasheng frame
+schedule=(--extra --epochs 6 --lr 0.0004 --bias-lr 0.004 --batch 24)
+reader_job screen qwen,dasheng wider "${schedule[@]}"
+reader_job screen qwen,dasheng varied "${schedule[@]}" --varied --check-cues
+research_python "$q/selection.py" qwen dasheng
+for m in qwen dasheng; do
+    reader_job replicate "$m" fixed
+    research_python "$q/serialize.py" "$m" dev --arms fixed
+    reader_job timing "$m"
+    reader_job trials "$m" dev --arms fixed
+done
+research_python "$q/screen_result.py"
+research_python -c 'import json; assert json.load(open("final_event_k4/four_query/build/screen.json"))["advance"]'
+
+research_python "$q/new_audio.py" --download --render
+for m in qwen dasheng; do
+    reader_job fresh_encode "$m"
+    reader_job replicate "$m" current repeat prior alternate
+    research_python "$q/serialize.py" "$m" dev fresh familiar unseen
+    reader_job trials "$m" dev fresh familiar unseen
+    reader_job trials "$m" dev fresh familiar unseen --arms current
+    research_python "$q/collate.py" "$m"
+done
+research_python "$q/replay.py" --out "$q/results.json"
+```
+
+A newly trained model or different device can change BF16 scores and some A/B decisions. The stored tables always use the decisions after folding the writer, serializing the vectors and reloading them. The separate single-question audit sends one sequence per call. The paired metric gives credit only if both sides of the sound change are correct in the same option order. It never takes the more favorable order.
+
+</details>

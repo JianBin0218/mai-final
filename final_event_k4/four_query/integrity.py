@@ -14,6 +14,7 @@ D = K/"coupling"
 OUT = HERE/"evidence"
 PARENTS = "463ebf608e296e9143596a92b76ecf979f181b90c650736fc4c60ae0032006ac"
 TRAINING = "5cff1f060583d7443b41c3b8ff4d5f8e1b8cfa327b6d5e397ed387f433289aa1"
+FINGERPRINTS = "2e4b3f14293dbee27c2548a6c2cffe327dcc401770ff33d9aa777cf418da6e7c"
 WIDTH = {"qwen":4096,"dasheng":3584}
 T = {"qwen":256,"dasheng":51}
 
@@ -34,6 +35,9 @@ def screen_sources(path):
     ids = {r["parent"] for r in extra}
     assert all(isinstance(i,str) for i in ids)
     assert len(ids)==841 and len(extra)==1152
+    assert sha(HERE/"training_pcm.json")==FINGERPRINTS
+    pcm = read(HERE/"training_pcm.json")
+    assert set(pcm)=={r["name"] for r in extra} and len(set(pcm.values()))==841
     first = read(K/"groups.json")
     prohibited = {str(r["src_file"]) for groups in first.values() for r in rows(groups)}
     old = read(A/"exclusions.json")
@@ -81,6 +85,8 @@ def verify_sources():
     known = set(read(A/"field_history.json")["pcm"])
     for name in ("crowd","field","reply_inputs"):
         known.update(v["pcm"] for v in read(A/(name+".json"))["recordings"])
+    known.update(read(HERE/"training_pcm.json").values())
+    assert len(known)==metadata["prior"]==5980
     samples,labels,durations = set(),Counter(),[]
     for g in groups:
         parents = proposal[g["index"]]

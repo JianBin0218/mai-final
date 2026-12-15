@@ -18,6 +18,16 @@ def item(root,key):
     return json.loads(gzip.decompress(path.read_bytes()))
 
 
+def dev_diagonal(m):
+    # A separate historical rerun underlies the original position selector.
+    rows = []
+    for i in range(32):
+        v = item(A/m/"development",f"{i:02}")
+        assert tuple(v["seeds"])==SEEDS and v["group"]==i
+        rows.append(np.array([c["full"] for c in v["clips"]],np.float32).swapaxes(0,1)[:,:,W,W])
+    return np.stack(rows)
+
+
 def historical(m,split,raw):
     assert split in ("dev","familiar","unseen")
     rows = []
