@@ -1,0 +1,48 @@
+\apppage{Human prompts, file exchanges and scoring sensitivity}{people}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Do the answers depend on the right audio?} Changes in pp on the independent binary questions and the held-out short prompts, with 95\% intervals resampling file exchanges and fits. Binary uses selective retrieval and short answers use full \arm{Adaptive}. Raw is the native reader on uncompressed audio. A five-point margin against Raw is required only for short answers.}
+\label{tab:controls}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcccc@{}}
+\toprule
+Task & Model & vs.\ Matched & vs.\ Text & vs.\ Swap & vs.\ Raw\\
+\midrule
+\rows{controls_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Where short answers change.} Partition of 328 predictions by whether raw audio gave a correct response. Same repeats the normalized output, Other changes it without changing correctness. Lost and Fixed switch correctness. The last four entries are percentages. IDs and Text compare token sequences and normalized outputs to Raw. Any and Literal compare to human answers.}
+\label{tab:status}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Raw correct}&\multicolumn{3}{c}{Raw wrong}&\multicolumn{2}{c}{Agreement}&\multicolumn{2}{c}{Accuracy}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(l){11-12}
+Model & File & Same & Other & Lost & Same & Other & Fixed & IDs & Text & Any & Literal\\
+\midrule
+\rows{sameword_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Recording inventories.}
+The first Clotho-AQA comparison uses the official test split. Of 473 recordings, 248 have two positive and two negative majority answers among four binary questions. Selecting one file per uploader leaves 198. Earlier work in this project had already used 131 of them. We reanalyze the 198 after seeing the original \arm{Frame} result.
+
+The independent evaluation draws on the official training split solely for testing. Among 1,174 filenames, 644 meet the binary balance criterion. We remove 313 earlier names, one incomplete identifier, 11 blocked source IDs, 238 earlier uploader matches and one further duplicate uploader. This leaves 80 recordings, each 15.20--29.93 seconds long. None matches a prior decoded signal in the fingerprint audit. The models may have seen related material in pretraining.
+
+\paragraph{Binary scoring.}
+Choose an initial prompt and then one distinct positive and one distinct negative follow-up. Each file yields eight triples. For $P$ use one write to answer both follow-ups in separate calls. For $M$ give each follow-up its own original write. Score both option orders. The \arm{Matched} comparison includes all six fitted writers. To exchange files, sort by duration and pair neighbors. Leave each prompt and target in place. Selective retrieval on a wrong file uses that file's own logit gap. Resample 40 intact exchanges for the new test.
+
+\paragraph{Short answers.}
+Each of the 80 files also has two previously unscored prompts. Dropping binary balance allows 84 further files from new uploaders. We therefore have 82 exchange pairs and 328 questions. No question in this set contributed to the binary test. For \arm{Matched} we average over the four initial binary stems. Other files require no initial question.
+
+Append \emph{Answer with a single English word or number. Output only the answer.} Decode greedily for at most eight tokens. Normalize Unicode with NFKC, fold case, replace punctuation by boundaries, collapse whitespace and map English numbers zero through twenty to digits. Match the full string. An empty response fails. Literal ignores only case and surrounding whitespace. Tables~\ref{tab:controls} and~\ref{tab:status} distinguish matching people from agreeing with a model.
+
+\paragraph{Which reference counts?}
+Only \rnum{ref/unanimous} of 328 prompts have a single distinct normalized reference. On \rnum{ref/ties}, all three differ. For one rushing noise, annotators suggested wind, water and a fan. MiDashengLM produced wind from raw audio and fan from the stored features. Both count under the main rule.
+
+As a sensitivity check, keep majority answers and resolve every three-way tie in the way least favorable to the change against raw audio. A fixed per-item choice minimizing that difference also minimizes every resample because its weights are nonnegative. The lower endpoints become $\rnum{ref/qwen/low}$ and $\rnum{ref/dasheng/low}$ pp. MiDashengLM would miss the margin. Giving fractional credit by vote instead preserves both decisions.
+\end{twoparts}

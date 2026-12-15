@@ -1,3 +1,49 @@
+# 音訊記憶 final project 交接｜2026-12-15
+
+## 目前要看的版本
+
+**When to Bind a Question to Audio Memory** 把錯誤診斷、可達表現的上界和具體修復放在同一個問題上。使用者在第一版合併後希望把時間用在找到解法。這版已在固定每段儲存量的條件下，驗證可供後續提問的記憶。最簡短的說法是先存聲學特徵，在有當前問題時才做判斷。
+
+使用 cml30 既有 worktree `/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final`，分支 `study/query-transfer-paper`。登入位置 `/tmp2/b12902071/m_final/SESSION_HANDOFF_2026-12-12.md` 連到這裡。第一版訓練實驗已合併於 `926e9c9a`。本次延伸另存在本機分支，包含方法、實驗規格、分數與報告。不要以舊的 main 或另一個 worktree 的內容覆蓋。另一個教學 session 的 `final_event_k4/coupling/LEARNING.md` 和本研究分開保留。
+
+### 直接開啟
+
+- **正式稿用 [17 頁獨立 PDF](final_event_k4/paper/submission/report.pdf)**。CVPR 主文 8 頁、文獻 2 頁、精選附錄 7 頁。第 1 頁用封存的笑聲、打字和引擎案例，第 6 頁分開說明同檔案換問題及與原系統比較，第 7 頁追查跨名稱失敗與修復，第 8 頁報告真人問題和位置限制。附錄共 10 張表。所有附錄引用都留在同一份 PDF。
+- **報告與程式交付包**在 `final_event_k4/paper/submission/audio-memory-final.zip`。最上層的 `report.pdf` 是正式稿，`code/` 保留研究封存內容與正式稿原始碼。[重建與分頁指南](final_event_k4/paper/submission/README.md) · [封存雜湊與逐頁核對](final_event_k4/paper/submission/release.json)。ZIP 不進 Git，可從乾淨 checkout 以 `taskset -c 0-3 python3 -B final_event_k4/paper/submission/bundle.py` 還原。
+- [中英雙語的三分鐘導覽](final_event_k4/paper/reuse/tour/start.html)讓觀眾先切換第一題再切換現在的問題。[完整互動頁](final_event_k4/paper/reuse/explorer.html)可查個別答案、失敗、計分和區間。下載後用瀏覽器開啟。
+- [56 頁技術報告](final_event_k4/paper/reuse/reuse.pdf)保留完整碼率、快取、單一總分核對和附加對照。[舊版 10 頁文章](final_event_k4/paper/reuse/article.pdf)會到同一目錄尋找 `reuse.pdf`。展示包仍放這兩份研究版本。正式稿和 [A0 直式海報](final_event_k4/paper/reuse/poster.pdf)沿用 `Multimodal AI Final Project`。課程原檔列 12/23 海報截止，12/24 現場展示，12/30 報告與程式截止，目前尚未代為繳交。
+- [中文摘要](final_event_k4/reuse/README.md) · [口試稿與反例](final_event_k4/paper/reuse/PRESENTATION.md) · [研究貢獻與前例](final_event_k4/reuse/POSITIONING.md) · [實用指令](final_event_k4/reuse/INTERFACE.md) · [數字總表](final_event_k4/reuse/estimates.csv) · [欄位說明](final_event_k4/reuse/DATA.md) · [完整執行歷程](final_event_k4/reuse/RUN_LOG.md)
+- 本機可試聽 `final_event_k4/paper/reuse/build/listening.html`，含六段實驗混音和三個案例。此檔保留在本機，公開封存包只含[產生程式](final_event_k4/paper/reuse/listen.py)、音量輪廓和作答紀錄。需要保留既有音訊、權重和向量快取。
+
+### 報告主張與界線
+
+1. **訓練操控和上界。** 共訓練 60 份寫入器。三種受控條件只改正確讀取題配到哪份記憶，就能把錯誤方向翻轉。單靠 Balanced，原題成對率在兩模型都大跌。從同答行為可得換題成對率上界。問題無關的寫入配合只讀當前問題，在完整對稱的測試上有 $P=M$。因此關鍵是保住原題。[前作](final_event_k4/coupling/primary.json) · [推導](final_event_k4/reuse/BOUNDS.md)
+2. **同容量的解法。** 80 組新 FSD50K 聲源和熟悉名稱的主測試中，換一個聲音，兩段都答對才算成功。每段檔案含標頭 32 或 28 KiB。Qwen2-Audio 使用 Rebind，6.78% → 65.74%。MiDashengLM 使用 Direct，5.40% → 69.69%。原題變化為 +0.59、+7.46 點。另在同一個檔案、寫入器和呼叫次數下，只換成當前問題，增益 +58.97、+57.05 點。[主測試](final_event_k4/reuse/decisions.json) · [獨立核算](final_event_k4/reuse/primary_receipt.json)
+3. **第一次失敗與修正。** 遇到寫入器沒見過的名稱，Frame 讓 Qwen 原題退 11.15 點。Adaptive 改為逐段估計方向，需把方向也算入預算。在另外 128 組沿用保留名稱和 64 組全新名稱上，兩模型的完整檔與固定半檔都通過。Qwen 在後者兩段全對仍只有 34.05%。[新聲源](final_event_k4/reuse/followup_checks.json) · [部分讀取](final_event_k4/reuse/prefix_checks.json)
+4. **真人問題。** 80 段獨立錄音、320 道是非題上，按需讀取把兩題全對率從 15.03% 增至 65.31%，22.90% 增至 83.13%。答題判定通過。Qwen 傳輸只省 28.85%，預定聯合判定失敗。另在 164 段的 328 道短答題上，兩模型分別答對 124 與 158 題，原音為 128 與 161 題。正式評分接受三份答案中任一份，兩模型通過五點保留要求。後續的敏感度分析發現，改採多數且允許三人分歧時只接受一個答案，MiDashengLM 存在未過的判法。沒有充分證據說短答比同容量 Opus 準。[是非題](final_event_k4/reuse/field_decision.json) · [短答](final_event_k4/reuse/reply_decision.json) · [選擇答案的影響](final_event_k4/reuse/REFERENCE_KEYS.md)
+5. **適用條件。** 主測試每次展開 256 或 51 個位置。事先選出的 128 和 8 也過，兩模型限制為四個聲學位置都沒守住原題。另兩個模型家族沒有穩定通過第一版方法。不能外推長對話、通用新名稱、隱私或所有硬體加速。[位置](final_event_k4/reuse/position_checks.json) · [家族](final_event_k4/reuse/BINDING_EFFECTS.md)
+6. **舊路由已結束。** [186 題 CPU 按錄音分折](final_event_k4/evidence_scope/gain_route/README.md)每模型重聽 149 題，相對原路由是 +1、+3、−4 題。沒有擴大路由錄音。現在的按需讀取會先看半檔分數，與當初的聽前預測使用不同資訊。
+
+### 主測試的獨立覆算
+
+[展示包的核對程式](final_event_k4/paper/reuse/tour/exact.py)只需 Python 標準函式庫和 `explorer.html`。它以整數運算算出這 80 組聲源的完整經驗重抽分布。加上 `--crossed` 會把六份寫入器的全部 46,656 種有序抽法一起計入。兩個模型的換題增益區間下限為 +53.74 和 +59.35 點，原題變化下限為 −2.02 和 +0.89 點。兩模型的三項主判定皆維持通過。這是事後檢查模擬誤差，文章仍採預定的 20,000 次重抽。[完整分布與公式](final_event_k4/paper/reuse/tour/EXACT.md) · [結果](final_event_k4/paper/reuse/tour/exact.json) · [從原始統計陣列另做卷積核對](final_event_k4/paper/reuse/tour/check_distribution.py)
+
+### 重現及操作
+
+- 正式稿以 `bash final_event_k4/paper/submission/build.sh strict` 編譯並檢查。封存所附程式在另一個空目錄能重建位元相同的正式 PDF。獨立研究副本移除 240 份輸出後，CPU 重播 152 步全部成功，13,710 個內容檔案的雜湊都相符。這輪沒有新 GPU 推論。Qwen 兩批新聲源中救回的原題分別為 1,857／2,046 和 528／577。原本兩種方法都答對、換碼後失去的次數為 65 和 37。舊分數排序顛倒或相同但救回的次數為 164 和 35，兩欄都由封存欄位自動產生。
+- 在 worktree 根目錄從乾淨 checkout 執行 `taskset -c 0-3 python3 final_event_k4/paper/reuse/restore_archive.py` 還原完整 `audio-memory-reuse.zip`。執行 `taskset -c 0-3 python3 final_event_k4/paper/reuse/tour/build.py` 另建約 2.3 MB 的 `tour/audio-memory-tour.zip`。解壓小包後開 `START.html`。完整包與展示包都不含原始錄音或基礎模型。
+- `bash final_event_k4/paper/reuse/build.sh cpu` 從分數重播，`replay` 另排版，`source` 再接回本機快取。參閱[重現指引](final_event_k4/paper/reuse/REPLAY.md)及[獨立小包](final_event_k4/paper/reuse/tour/README.md)。
+- GPU 工作均結束。延伸研究共 136 個模型程序，含 6 個非零退出，最高並行為 1。[事件](final_event_k4/reuse/run_events.jsonl)與[審核](final_event_k4/reuse/execution.json)保留所有啟動、恢復和結束紀錄。最後一個 GPU 程序於台灣時間 12/15 05:37 結束。若重做請由 [new_run.py](final_event_k4/reuse/new_run.py) 建新輸入目錄。沿用共享帳號單張實體 GPU、CPU 0–3、單執行緒數值運算、程序結束事件喚醒、觀察逾時先確認原作業的規範。
+
+[無音訊獨立重現](final_event_k4/paper/reuse/release.json)使用 Python 3.10.12 與 NumPy 2.2.6，重建 240 個檔案。兩版論文和海報各頁畫面都與封存版一致。完整 ZIP 共 13,711 個檔案，SHA-256 為 `95afce5749887a34442f7157b5f662daa8bdfb5de5d9985c88b053807f59f163`。獨立的 Git 匯出副本在沒有原音訊與基礎模型的環境也重建同一雜湊。完整包內含小型寫入器權重、投影矩陣、雙語導覽和完整分布核對程式。
+
+[接回原音訊與快取的獨立核對](final_event_k4/paper/reuse/source-replay.json)從刪除既有輸出的解壓副本重建 249 個檔案，與無音訊版產出相同的 ZIP。兩版論文及海報逐頁相同，試聽頁的雜湊也吻合。整合導覽後重新排版，只有完整版第 11 頁的附錄索引文字與畫面變動。乾淨副本只保留 `cache` 中隨程式封存的公開標註表。停用網路後，152 個 CPU 步驟全部成功。逐一核對 13,710 個內容檔，雜湊全部吻合。這些測試重算已封存的輸出，沒有重新執行 GPU 推論。
+
+[展示包清單](final_event_k4/paper/reuse/tour/tour.json)的 ZIP 雜湊為 `d357c7279db52cb3077d478cf88981c8574eff53a7e1668acc19361d08e3c7d1`。乾淨 checkout 重建兩個封存包均逐位元相同。只用解壓的完整包也可重建相同的展示包。另建 1,372 份必要輸入的獨立目錄，58 項推論前檢查皆通過，未夾帶本次測試模型的作答結果。展示包從 250,880 組原始選項分數核對答案。單獨解壓後用標準 Python 計算交叉重抽，結果與 `exact.json` 完全相同。兩種語言在 1220、390 和 340 像素寬的瀏覽器均通過顯示和互動測試。
+
+<details>
+<summary>2026-12-13 已合併的第一版與更早的交接，保留當時的研究判定</summary>
+
 # 音訊記憶 final project 交接｜2026-12-13 更新
 
 ## 正式主線與現況
@@ -97,5 +143,7 @@ K=4 記憶可保留可編輯的第一題答案。控制式對話裡，把指涉�
 3. 交付每模型的折外配對表：同配額分層隨機、現行路由、收益預測路由、事後上限。第一張表用歷史配額 153/186 作可比性檢查；另列規劃中的 80% 主預算，以及 25%、50%、全重聽曲線。明訂整數配額與同分處理。列完整答對數、重聽次數、錄音層級不確定區間與路由成本，保留路由使答案變差的案例。離線固定配額排名和逐題上線門檻分開報。
 4. 依折外收益與兩分支得分不同的頻率，估正式樣本量並凍結方法。正式驗證改用未參與本專案調整的新錄音與原始人類追問；核對 [來源與 PCM 排除紀錄](final_event_k4/evidence_scope/human_multitopic/holdout.json)。三模型各跑同題純文字與音訊分支，固定回答器與讀取配額，再對照既有路由、每話題快取、分層隨機、全重聽與純文字。額外做跨 reader 留一驗證、事前抽樣的替換錄音對照與盲聽評分。真人盲聽仍待安排；既有第二份評分是模型評分。
 5. 成敗看新錄音的等預算優勢、跨 reader 轉移與實際成本。若只能在已見的 186 題取得優勢，就記錄限制。低成本聲學預覽是後續候選，先用 CPU 結果決定是否值得投入。
+
+</details>
 
 </details>

@@ -1,0 +1,89 @@
+{
+  "catalog": {
+    "axes": 140,
+    "baseline_bytes": 114688,
+    "break_even": 81,
+    "change_bytes": 1921648,
+    "codecs": {
+      "frame": 4
+    },
+    "model": "dasheng",
+    "record_bytes": 3584,
+    "records": 4,
+    "rows_sha256": "cf53e91878f338d09cdf6b647269e322aa6bf8d0a6db57424dc17ad51b71a196",
+    "sha256": "ff7fd87f04632ffd1efdde9c46cbfd564c452970e399f1f156d2bc9f6d8259eb",
+    "shared_bytes": 2022000,
+    "total_bytes": 2036336,
+    "width": 3584
+  },
+  "group": 0,
+  "index": 2,
+  "profile": "frame_8",
+  "query": {
+    "acoustic_inputs": 51,
+    "answers": [
+      {
+        "answer": "no",
+        "letter": "B",
+        "question": "Can you hear an engine running?",
+        "raw_AB_logits": [
+          22.25,
+          29.5
+        ],
+        "yes_margin": -7.25
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear footsteps?",
+        "raw_AB_logits": [
+          29.625,
+          23.875
+        ],
+        "yes_margin": 5.75
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear a cat meowing?",
+        "raw_AB_logits": [
+          28.875,
+          22.125
+        ],
+        "yes_margin": 6.75
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear someone breathing?",
+        "raw_AB_logits": [
+          27.125,
+          26.875
+        ],
+        "yes_margin": 0.25
+      }
+    ],
+    "axes": 140,
+    "bytes": 3584,
+    "codec": "frame",
+    "collection_bytes": 2036336,
+    "divisor": 8,
+    "format": "binary",
+    "index": 2,
+    "method": "direct",
+    "model": "dasheng",
+    "positions": "full",
+    "row_sha256": "7594268b809e67c6363ec1aa7989ef42488086eb6d89731bf368077f19854ad7",
+    "seed": null,
+    "yes_logit_offset": 0.0,
+    "yes_option": "A"
+  },
+  "source": "82c7da9c5bebf0616cccf36a8b9b172ca4e0ae1f5440989c628e2fdd3a366068",
+  "study": "earlier FSD development",
+  "truth": [
+    0,
+    1,
+    1,
+    0
+  ]
+}

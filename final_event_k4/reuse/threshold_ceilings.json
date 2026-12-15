@@ -1,0 +1,198 @@
+{
+  "dasheng": {
+    "archive": "6954e2004f3149d5feccb851a2d64cf3b5c2583d8bcce63ba27efe5dfa34c5e4",
+    "groups": 12,
+    "reference": 76.042,
+    "results": {
+      "direct": {
+        "by_pair": {
+          "accuracy": 96.875,
+          "choices": null,
+          "cuts": 192,
+          "success": 186,
+          "total": 192
+        },
+        "by_stem": {
+          "accuracy": 89.0625,
+          "choices": null,
+          "cuts": 38,
+          "success": 171,
+          "total": 192
+        },
+        "by_stem_and_group": {
+          "accuracy": 93.22916666666667,
+          "choices": null,
+          "cuts": 96,
+          "success": 179,
+          "total": 192
+        },
+        "global_layout": {
+          "accuracy": 69.79166666666667,
+          "choices": [
+            {
+              "count": 66,
+              "evidence": 94,
+              "key": "0",
+              "layout": 0,
+              "threshold": -2.375
+            },
+            {
+              "count": 68,
+              "evidence": 92,
+              "key": "0",
+              "layout": 1,
+              "threshold": -0.375
+            }
+          ],
+          "cuts": 2,
+          "success": 134,
+          "total": 192
+        }
+      },
+      "rebind": {
+        "by_pair": {
+          "accuracy": 95.3125,
+          "choices": null,
+          "cuts": 192,
+          "success": 183,
+          "total": 192
+        },
+        "by_stem": {
+          "accuracy": 89.58333333333333,
+          "choices": null,
+          "cuts": 38,
+          "success": 172,
+          "total": 192
+        },
+        "by_stem_and_group": {
+          "accuracy": 94.27083333333333,
+          "choices": null,
+          "cuts": 96,
+          "success": 181,
+          "total": 192
+        },
+        "global_layout": {
+          "accuracy": 68.75,
+          "choices": [
+            {
+              "count": 66,
+              "evidence": 92,
+              "key": "0",
+              "layout": 0,
+              "threshold": -3.5
+            },
+            {
+              "count": 66,
+              "evidence": 91,
+              "key": "0",
+              "layout": 1,
+              "threshold": -3.5
+            }
+          ],
+          "cuts": 2,
+          "success": 132,
+          "total": 192
+        }
+      }
+    },
+    "stems": 19
+  },
+  "qwen": {
+    "archive": "40b49ca3059a122269167c71efb2bb1ad8d91d16cabadccaa667d367f57d1405",
+    "groups": 12,
+    "reference": 71.354,
+    "results": {
+      "direct": {
+        "by_pair": {
+          "accuracy": 90.625,
+          "choices": null,
+          "cuts": 192,
+          "success": 174,
+          "total": 192
+        },
+        "by_stem": {
+          "accuracy": 74.47916666666667,
+          "choices": null,
+          "cuts": 38,
+          "success": 143,
+          "total": 192
+        },
+        "by_stem_and_group": {
+          "accuracy": 83.85416666666667,
+          "choices": null,
+          "cuts": 96,
+          "success": 161,
+          "total": 192
+        },
+        "global_layout": {
+          "accuracy": 56.770833333333336,
+          "choices": [
+            {
+              "count": 58,
+              "evidence": 90,
+              "key": "0",
+              "layout": 0,
+              "threshold": 0.625
+            },
+            {
+              "count": 51,
+              "evidence": 84,
+              "key": "0",
+              "layout": 1,
+              "threshold": 2.4375
+            }
+          ],
+          "cuts": 2,
+          "success": 109,
+          "total": 192
+        }
+      },
+      "rebind": {
+        "by_pair": {
+          "accuracy": 93.22916666666667,
+          "choices": null,
+          "cuts": 192,
+          "success": 179,
+          "total": 192
+        },
+        "by_stem": {
+          "accuracy": 78.125,
+          "choices": null,
+          "cuts": 38,
+          "success": 150,
+          "total": 192
+        },
+        "by_stem_and_group": {
+          "accuracy": 86.97916666666667,
+          "choices": null,
+          "cuts": 96,
+          "success": 167,
+          "total": 192
+        },
+        "global_layout": {
+          "accuracy": 57.8125,
+          "choices": [
+            {
+              "count": 56,
+              "evidence": 90,
+              "key": "0",
+              "layout": 0,
+              "threshold": -5.4375
+            },
+            {
+              "count": 55,
+              "evidence": 89,
+              "key": "0",
+              "layout": 1,
+              "threshold": -4.125
+            }
+          ],
+          "cuts": 2,
+          "success": 111,
+          "total": 192
+        }
+      }
+    },
+    "stems": 19
+  }
+}

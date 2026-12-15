@@ -1,0 +1,46 @@
+{
+  "dasheng": {
+    "digest": "201a766f4708dbf9ef08551589efb339204124704e307ceda46e547af836be5e",
+    "n": 128,
+    "summary": {
+      "adaptive": {
+        "mean_cos": 0.9419633229263127,
+        "rank": 32.484375,
+        "relative": 0.0949617520518094,
+        "unused_bits": 1843.265625
+      },
+      "frame": {
+        "mean_cos": 0.9502767510712147,
+        "relative": 0.0954421965311541
+      },
+      "uniform": {
+        "mean_cos": 0.9020388023927808,
+        "rank": 20.0,
+        "relative": 0.1618129587371716,
+        "unused_bits": 10748.0
+      }
+    }
+  },
+  "qwen": {
+    "digest": "6d8992f5081f37cac059412fbb32e539501dcfc536d5248a22277d412aad978e",
+    "n": 128,
+    "summary": {
+      "adaptive": {
+        "mean_cos": 0.9683655546978116,
+        "rank": 60.3828125,
+        "relative": 0.0542814288754741,
+        "unused_bits": 160.8125
+      },
+      "frame": {
+        "mean_cos": 0.9068803871050477,
+        "relative": 0.15815335090736635
+      },
+      "uniform": {
+        "mean_cos": 0.9417697777971625,
+        "rank": 56.0,
+        "relative": 0.10554378141734962,
+        "unused_bits": 2704.0
+      }
+    }
+  }
+}

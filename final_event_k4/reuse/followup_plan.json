@@ -1,0 +1,84 @@
+{
+  "activation": "70599eb8f56c97c83010937db2f62058fd48bb4a188a4f5d394dc07d4f555ab0",
+  "bootstrap": {
+    "groups": 2026121437,
+    "n": 20000,
+    "seeds": 2026121438
+  },
+  "conditions": {
+    "novel": 64,
+    "repeat": 128
+  },
+  "files": {
+    "ACTIVATION.md": "9d09f88699faabad9d7d56d4de522ca882d5bdd92a92d71c4b58ae6ef34bfcd4",
+    "ADAPTIVE.md": "164121df9eba1421c369e59f1d3f1ce2568a82a72b650f0ee3675ac424276b1b",
+    "FOLLOWUP.md": "9b5985da9552b832e64fa9a90734581c5b3eb9480b581907687ca0295b471b80",
+    "PAIR_RECOVERY.md": "c17851419b3d4a0f1b878c3038845632c0d7e7f7d0475c835e9d9324b0409b08",
+    "RESERVE.md": "d8e23b822354ac7f452ed7b8755ca3eb0a8ef3c33a03eca0c645e21860c1668c",
+    "adaptive.py": "eef76f3a7437c8bb076753983ffe4ab803fdc8d4e3bb77d7e71b0a32331244a1",
+    "adaptive_pilot.py": "80d5cc112731f4f6fc6d5c3483539db1efe22a2fe2cbf5c5d43c616e27eeac2b",
+    "adaptive_report.py": "9bccc8fc585e08146a25b573fefda52574c48e845a2956912b7ea25fa216c2ba",
+    "background_check.py": "80180f5dedf2da2596af870202fa19b5792dcec74937d2948f67aa26cafbe108",
+    "controls_report.py": "7b1bf731226ee2cf7c088fd6da28fdd5eb367d07bb8f933088346919bbfc49af",
+    "followup_design.py": "9b9ae79bd4e14391610b533a78af0f74120e6505f000c6ea68e2712ef1eda2ab",
+    "followup_report.py": "edccdb7f6901ca17e183917affaba800f00efe825a13fe16cfb1098c9896a0c3",
+    "followup_run.py": "4912624de7f08e03d1d7c6d576168bef8a7907373759eb7db46505c5d2b74de8",
+    "followup_time.py": "a19b97eb88b4d95411524195ca205e4106056e9f9bc3c3d6b739ce29239c07fc",
+    "integrity.py": "753747d1f02aa5c485b86d470d8d1435379a9f61450c26419652f6e802490283",
+    "latency.py": "f58366264f3c41c46c577a364b1f3e692ae1416ecca94438c0466f5473867caa",
+    "latency_report.py": "cc76db2fa301dfe9710487022b20d31a257ae40e21f7369af987dbf2d0522baf",
+    "packet_opus.py": "46fbc12300a97e1b4bf78e1be48ca28a4fc00b5213fb4ad7895fda8370570561",
+    "pair_recovery.py": "fedaf002a5e3254f7e97f73558e5c7fb87f97f08b02832e1eecabef0c830a87f",
+    "reserve.json": "aded10234732dbc8d6a0c2573478788f1ee72a2fb61ceb16010f18afb9eb9694",
+    "reserve_audio.py": "f409550022d9efd079a167db8e81d2fb7973885ab6981df929a212439586cc3f",
+    "reserve_streams.json": "68060632fcd91cbdaa1f723c774c40c0a41246b74c075bf928b97f72fb0054c5",
+    "reserve_streams.py": "e452b9d370ded00ae545f3b1d6fe6101d3dcb7a16fd312c3be15d8a5b6d4ecd2",
+    "reserve_waves.json": "9bc51e6b838b86167993fc41f5aa797aa7a77928f7653e8b4be73c5426f22c5f",
+    "test_adaptive.py": "3010bd06ebd80d38a173a8631247ca822fcad7b2a1902149712ffca1d2cd23b4",
+    "test_followup.py": "f4e1deffb9f7f4e90ece4a3d18b8462849a02dab1cc6ecc1fb3318e23409d50e",
+    "test_pair_recovery.py": "d5e7617042e9443a9de9136fb54fe21c618b7f0556fd499d6174dd9483018816"
+  },
+  "models": {
+    "dasheng": {
+      "features": [
+        "frame",
+        "uniform",
+        "adaptive"
+      ],
+      "frames": 51,
+      "initial": false,
+      "method": "adaptive",
+      "reader": "direct",
+      "size": 28672
+    },
+    "qwen": {
+      "features": [
+        "frame",
+        "uniform",
+        "adaptive"
+      ],
+      "frames": 256,
+      "initial": true,
+      "method": "adaptive",
+      "reader": "rebind",
+      "size": 32768
+    }
+  },
+  "pilot": "47e7445e0e32728472a7d1c2dae2170dc1d37a3d0d9c890a329c1975c25fb688",
+  "primary": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "stages": [
+    "write",
+    "read",
+    "opus"
+  ],
+  "streams": "68060632fcd91cbdaa1f723c774c40c0a41246b74c075bf928b97f72fb0054c5",
+  "time_seed": 2026121439,
+  "writers": [
+    17,
+    23,
+    41,
+    53,
+    67,
+    79
+  ]
+}

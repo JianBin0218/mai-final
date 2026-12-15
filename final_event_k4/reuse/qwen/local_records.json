@@ -1,0 +1,58 @@
+{
+  "arms": [
+    "balanced",
+    "bf_direct",
+    "bf_rebind",
+    "blind",
+    "direct",
+    "full",
+    "legacy_acoustic",
+    "matched",
+    "original",
+    "pool4",
+    "q4_early",
+    "q8_direct",
+    "q8_rebind",
+    "rebind",
+    "rewrite",
+    "split"
+  ],
+  "estimates_checked": 100800,
+  "examples": 1296,
+  "format_key": "frames,rank,missing_tail_coefficients,unused_codes",
+  "formats": {
+    "bf": {
+      "125,131,0,8": 2,
+      "175,93,0,108": 3,
+      "225,72,0,183": 3,
+      "250,65,0,133": 136,
+      "256,64,1,0": 1152
+    },
+    "q4": {
+      "125,524,0,32": 2,
+      "175,374,0,82": 3,
+      "225,291,0,57": 3,
+      "250,262,0,32": 136,
+      "256,256,4,0": 1152
+    },
+    "q8": {
+      "125,262,0,16": 2,
+      "175,187,0,41": 3,
+      "225,145,0,141": 3,
+      "250,131,0,16": 136,
+      "256,128,2,0": 1152
+    }
+  },
+  "groups": {
+    "familiar_overlap": 80,
+    "familiar_seq": 80,
+    "home_raw": 48,
+    "unseen_overlap": 64,
+    "unseen_seq": 64
+  },
+  "includes_rates": false,
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "record_bytes": 32768,
+  "report": "506665959a891d6b7de15425ead5884fdd52a40dca61a370eaf230b4af0a3f36",
+  "unique_features": 1296
+}

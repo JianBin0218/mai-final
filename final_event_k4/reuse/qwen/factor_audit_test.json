@@ -1,0 +1,74 @@
+{
+  "errors": "average per-file error fraction on projected, partially standardized and standardized coefficients",
+  "parts": {
+    "familiar": {
+      "factor_2": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.06827423592320948,
+          0.09717690389992814,
+          0.11913009467191375
+        ]
+      },
+      "factor_4": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.10031146622404145,
+          0.16153354906284484,
+          0.20693878810042868
+        ]
+      },
+      "factor_8": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.19035371193954517,
+          0.29354014956879665,
+          0.35418903817949954
+        ]
+      },
+      "frame_8": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.26516883027999677,
+          0.6253974056921712,
+          0.8637504475576859
+        ]
+      },
+      "pool_8": {
+        "files": 320,
+        "mean_relative_mse": [
+          0.5437473750501585,
+          0.6431423370854193,
+          0.750323302677822
+        ]
+      }
+    },
+    "unseen": {
+      "factor_4": {
+        "files": 256,
+        "mean_relative_mse": [
+          0.10411363479690254,
+          0.16075227631455952,
+          0.1990388066185214
+        ]
+      },
+      "factor_8": {
+        "files": 256,
+        "mean_relative_mse": [
+          0.19350445369635402,
+          0.28873311642884447,
+          0.34024254725648245
+        ]
+      },
+      "frame_8": {
+        "files": 256,
+        "mean_relative_mse": [
+          0.28811146957837785,
+          0.6526820635729412,
+          0.8779269154729861
+        ]
+      }
+    }
+  },
+  "plan": "8bf81caae8683a7d0209eca0293c3dcdfb88d4821bbf3be48aea753c671380b7"
+}

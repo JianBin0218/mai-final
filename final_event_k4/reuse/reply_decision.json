@@ -1,0 +1,18 @@
+{
+  "models": {
+    "dasheng": "3bceb7ae093d6fe0992d0c37a989c9f691880e78b508037153dbea4d1fed3d61",
+    "qwen": "ad0af36a1299f3a01126333ca4a84548d2eb352e76f794763668c158dabd6cf0"
+  },
+  "plan": "976a31b875dfc6cd3d8706f9d6e80e734ae7d520625fe33a82c49f591bc4c8d4",
+  "primary": "adaptive",
+  "tests": {
+    "adaptive": {
+      "crossed": true,
+      "groups": true
+    },
+    "frame": {
+      "crossed": false,
+      "groups": false
+    }
+  }
+}

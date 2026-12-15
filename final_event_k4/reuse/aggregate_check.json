@@ -1,0 +1,453 @@
+{
+  "actual": 45.86317274305556,
+  "answer": true,
+  "lower_after_any_one_flip": 45.602756076388886,
+  "numerator": 67628,
+  "one_flip_possible": true,
+  "proof": {
+    "cells": {
+      "dasheng/novel": {
+        "implied": 37.459309895833336,
+        "maximum": 10160,
+        "needed": 37,
+        "pooled_needed": 45.32411024305556,
+        "total": 24576
+      },
+      "dasheng/repeat": {
+        "implied": 49.23095703125,
+        "maximum": 25152,
+        "needed": 44,
+        "pooled_needed": 43.657009548611114,
+        "total": 49152
+      },
+      "qwen/novel": {
+        "implied": 30.3955078125,
+        "maximum": 8424,
+        "needed": 30,
+        "pooled_needed": 45.334743923611114,
+        "total": 24576
+      },
+      "qwen/repeat": {
+        "implied": 47.220865885416664,
+        "maximum": 24164,
+        "needed": 46,
+        "pooled_needed": 44.99370659722222,
+        "total": 49152
+      }
+    },
+    "denominator": 147456,
+    "feasible": true,
+    "needed_units": 66946,
+    "pooled_upper": 46.047634548611114,
+    "pooled_upper_units": 67900,
+    "proof": {
+      "dasheng/novel": {
+        "policy": {
+          "adaptive": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 24.153645833333332,
+                "old": 1.2978108723958333,
+                "single": 52.453511555989586
+              },
+              "old_floor": 37,
+              "status": "pass",
+              "upper": {
+                "new": 48.087565104166664,
+                "old": 14.330952962239584,
+                "single": 77.685546875
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 24.242960611979168,
+                "old": 5.745442708333333,
+                "single": 52.453511555989586
+              },
+              "old_floor": 37,
+              "status": "pass",
+              "upper": {
+                "new": 48.103841145833336,
+                "old": 18.9453125,
+                "single": 77.685546875
+              }
+            }
+          },
+          "half": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 23.828023274739582,
+                "old": 1.2125651041666667,
+                "single": 53.01513671875
+              },
+              "old_floor": 37,
+              "status": "pass",
+              "upper": {
+                "new": 46.695963541666664,
+                "old": 13.041178385416666,
+                "single": 77.001953125
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 23.88885498046875,
+                "old": 5.6640625,
+                "single": 53.01513671875
+              },
+              "old_floor": 37,
+              "status": "pass",
+              "upper": {
+                "new": 46.720377604166664,
+                "old": 17.789713541666668,
+                "single": 77.001953125
+              }
+            }
+          },
+          "selective": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 23.905436197916668,
+                "old": 0.9969075520833334,
+                "single": 52.282613118489586
+              },
+              "old_floor": 37,
+              "status": "pass",
+              "upper": {
+                "new": 47.989908854166664,
+                "old": 14.412434895833334,
+                "single": 77.63671875
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 23.986612955729168,
+                "old": 5.277506510416667,
+                "single": 52.282613118489586
+              },
+              "old_floor": 37,
+              "status": "pass",
+              "upper": {
+                "new": 48.014322916666664,
+                "old": 19.04296875,
+                "single": 77.63671875
+              }
+            }
+          }
+        },
+        "sha": "a7436845a151cb010c052be2c32cdaeeb96ad790b7a7dd343959f50c0c26b33e"
+      },
+      "dasheng/repeat": {
+        "policy": {
+          "adaptive": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 26.399739583333332,
+                "old": -1.3570658365885417,
+                "single": 51.420084635416664
+              },
+              "old_floor": 44,
+              "status": "pass",
+              "upper": {
+                "new": 55.533854166666664,
+                "old": 7.967071533203125,
+                "single": 81.1767578125
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 26.641794840494793,
+                "old": 3.8228352864583335,
+                "single": 51.420084635416664
+              },
+              "old_floor": 44,
+              "status": "pass",
+              "upper": {
+                "new": 55.594889322916664,
+                "old": 15.152994791666666,
+                "single": 81.1767578125
+              }
+            }
+          },
+          "half": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 25.679473876953125,
+                "old": -2.530975341796875,
+                "single": 51.287689208984375
+              },
+              "old_floor": 44,
+              "status": "pass",
+              "upper": {
+                "new": 54.016011555989586,
+                "old": 7.185872395833333,
+                "single": 80.3955078125
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 25.821940104166668,
+                "old": 2.8889973958333335,
+                "single": 51.287689208984375
+              },
+              "old_floor": 44,
+              "status": "pass",
+              "upper": {
+                "new": 54.15435791015625,
+                "old": 14.070638020833334,
+                "single": 80.3955078125
+              }
+            }
+          },
+          "selective": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 26.265411376953125,
+                "old": -1.5462239583333333,
+                "single": 51.350860595703125
+              },
+              "old_floor": 44,
+              "status": "pass",
+              "upper": {
+                "new": 55.375162760416664,
+                "old": 7.934468587239583,
+                "single": 81.103515625
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 26.50146484375,
+                "old": 3.6702473958333335,
+                "single": 51.350860595703125
+              },
+              "old_floor": 44,
+              "status": "pass",
+              "upper": {
+                "new": 55.468648274739586,
+                "old": 15.0634765625,
+                "single": 81.103515625
+              }
+            }
+          }
+        },
+        "sha": "a0336a2c7554442835786794beab0d922b2e1f5a07f70a97309bc878ffbe045b"
+      },
+      "qwen/novel": {
+        "policy": {
+          "adaptive": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 8.671061197916666,
+                "old": -1.7659505208333333,
+                "single": 50.826009114583336
+              },
+              "old_floor": 30,
+              "status": "pass",
+              "upper": {
+                "new": 20.393880208333332,
+                "old": 0.7080078125,
+                "single": 63.053385416666664
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 10.298665364583334,
+                "old": -1.3671875,
+                "single": 51.6845703125
+              },
+              "old_floor": 30,
+              "status": "pass",
+              "upper": {
+                "new": 22.5830078125,
+                "old": 0.7080078125,
+                "single": 64.51009114583333
+              }
+            }
+          },
+          "half": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 8.744303385416666,
+                "old": -3.47900390625,
+                "single": 50.4150390625
+              },
+              "old_floor": 30,
+              "status": "pass",
+              "upper": {
+                "new": 20.9063720703125,
+                "old": 1.6276041666666667,
+                "single": 63.232421875
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 10.074869791666666,
+                "old": -2.6082356770833335,
+                "single": 51.171773274739586
+              },
+              "old_floor": 30,
+              "status": "pass",
+              "upper": {
+                "new": 23.014322916666668,
+                "old": 1.5543619791666667,
+                "single": 64.5831298828125
+              }
+            }
+          },
+          "selective": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 8.544921875,
+                "old": -2.0833333333333335,
+                "single": 50.777079264322914
+              },
+              "old_floor": 30,
+              "status": "pass",
+              "upper": {
+                "new": 20.21484375,
+                "old": 0.6510416666666666,
+                "single": 62.972005208333336
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 10.1806640625,
+                "old": -1.58294677734375,
+                "single": 51.652018229166664
+              },
+              "old_floor": 30,
+              "status": "pass",
+              "upper": {
+                "new": 22.403971354166668,
+                "old": 0.5900065104166666,
+                "single": 64.41243489583333
+              }
+            }
+          }
+        },
+        "sha": "66597e83eaecbb2f15b63479072c62f696c34c9fdd2e8719ee2566ce2d6b1e3a"
+      },
+      "qwen/repeat": {
+        "policy": {
+          "adaptive": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 17.024688720703125,
+                "old": -2.2054036458333335,
+                "single": 51.190185546875
+              },
+              "old_floor": 42,
+              "status": "pass",
+              "upper": {
+                "new": 37.08892822265625,
+                "old": 0.7649739583333334,
+                "single": 72.03776041666667
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 17.860819498697918,
+                "old": -1.8147786458333333,
+                "single": 51.786295572916664
+              },
+              "old_floor": 42,
+              "status": "pass",
+              "upper": {
+                "new": 37.752278645833336,
+                "old": 0.76904296875,
+                "single": 72.42024739583333
+              }
+            }
+          },
+          "half": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 24.275665283203125,
+                "old": -4.98046875,
+                "single": 59.954833984375
+              },
+              "old_floor": 46,
+              "status": "pass",
+              "upper": {
+                "new": 35.09521484375,
+                "old": -1.151580810546875,
+                "single": 71.02864583333333
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 16.280110677083332,
+                "old": -4.752604166666667,
+                "single": 51.228841145833336
+              },
+              "old_floor": 42,
+              "status": "pass",
+              "upper": {
+                "new": 35.860188802083336,
+                "old": 0.16682942708333334,
+                "single": 71.48030598958333
+              }
+            }
+          },
+          "selective": {
+            "crossed": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 16.68701171875,
+                "old": -2.8076171875,
+                "single": 51.13316853841146
+              },
+              "old_floor": 42,
+              "status": "pass",
+              "upper": {
+                "new": 36.657511393229164,
+                "old": 0.6103006998697916,
+                "single": 71.81396484375
+              }
+            },
+            "groups": {
+              "forced_slots": 0,
+              "lower": {
+                "new": 17.525177001953125,
+                "old": -2.3600260416666665,
+                "single": 51.710968017578125
+              },
+              "old_floor": 42,
+              "status": "pass",
+              "upper": {
+                "new": 37.276204427083336,
+                "old": 0.59814453125,
+                "single": 72.18831380208333
+              }
+            }
+          }
+        },
+        "sha": "4b134e124d09dba79d403cf6a64141f92c5965348d107298fff4c506eddecdd6"
+      }
+    },
+    "status": "conditional",
+    "sufficient_percent": 45.4,
+    "sufficient_tenths": 454
+  }
+}

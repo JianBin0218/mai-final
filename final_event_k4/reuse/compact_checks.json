@@ -1,0 +1,151 @@
+{
+  "joint": {
+    "crossed": {
+      "advantage": false,
+      "retention_and_gain": false
+    },
+    "groups": {
+      "advantage": false,
+      "retention_and_gain": false
+    }
+  },
+  "models": {
+    "dasheng": {
+      "crossed": {
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 60.80712890624999,
+            "new_single": 82.96875,
+            "original_pair": 2.278645833333333
+          },
+          "passed": true,
+          "rule": "code8_direct"
+        },
+        "over_packet": true,
+        "packet": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 17.662760416666664,
+            "new_single": 60.8203125,
+            "original_pair": -43.28125
+          },
+          "passed": false,
+          "rule": "opus8_direct"
+        }
+      },
+      "groups": {
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": true
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 61.0546875,
+            "new_single": 82.96875,
+            "original_pair": 6.6015625
+          },
+          "passed": true,
+          "rule": "code8_direct"
+        },
+        "over_packet": true,
+        "packet": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 17.94921875,
+            "new_single": 60.8203125,
+            "original_pair": -39.765950520833336
+          },
+          "passed": false,
+          "rule": "opus8_direct"
+        }
+      }
+    },
+    "qwen": {
+      "crossed": {
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 16.516927083333332,
+            "new_single": 60.1953125,
+            "original_pair": -43.3857421875
+          },
+          "passed": false,
+          "rule": "code8_rebind"
+        },
+        "over_packet": false,
+        "packet": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "crossed",
+          "lower": {
+            "new_pair": 13.118489583333334,
+            "new_single": 58.49609375,
+            "original_pair": -46.26302083333333
+          },
+          "passed": false,
+          "rule": "opus8_rebind"
+        }
+      },
+      "groups": {
+        "code": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 17.272135416666668,
+            "new_single": 60.64453125,
+            "original_pair": -40.859375
+          },
+          "passed": false,
+          "rule": "code8_rebind"
+        },
+        "over_packet": false,
+        "packet": {
+          "criteria": {
+            "new_pair": true,
+            "new_single": true,
+            "original_pair": false
+          },
+          "interval": "groups",
+          "lower": {
+            "new_pair": 13.854166666666666,
+            "new_single": 58.899739583333336,
+            "original_pair": -45.768229166666664
+          },
+          "passed": false,
+          "rule": "opus8_rebind"
+        }
+      }
+    }
+  },
+  "stamp": "f8211c330d03cce92c549d990b9e17ba67d5d87b1eeaf84a67727aa4063264c6"
+}

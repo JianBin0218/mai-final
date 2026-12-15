@@ -1,0 +1,13 @@
+\subsection{Frame quantization}\label{app:frame}
+Let $A(x)\in\mathbb R^{T\times D}$. We learn a shared mean, principal axes, and the root mean square of each centered coefficient from 32 midpoint samples per training mixture (6,144 frames). No questions or labels enter this transform. Keep all $T$ frames and the first
+\begin{equation}
+ k=\min\left(1056,\,\lfloor 16D/T \rfloor\right)
+\end{equation}
+axes. For each standardized coefficient $a$, store the signed integer
+\begin{equation}
+ b=\operatorname{sgn}(a)
+ \min\bigl(7,\operatorname{round}(3.4\sqrt{|a|})\bigr).
+\end{equation}
+We offset $b$ by seven, pack two codes per byte and use the last two bytes for $T$. Up to four trailing coefficients overwritten by the length decode to zero. After applying $\hat a=\operatorname{sgn}(b)(|b|/3.4)^2$, restoring scale and inverting the projection, we obtain $\hat A$.
+
+Each recording occupies exactly $8D$ bytes, equal to four BF16 vectors at the model width. This is 32~KiB for Qwen and 28~KiB for MiDashengLM. The shared transform costs an additional 16.5 and 14.5~MiB, respectively. A reader runs in a fresh process with the audio loader disabled. It needs no first question, cached answer, list of possible events or indicator of whether a question was asked before.

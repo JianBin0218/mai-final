@@ -1,0 +1,303 @@
+{
+  "ask": {
+    "acoustic_inputs": 51,
+    "answers": [
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear an engine running?",
+        "raw_AB_logits": [
+          28.0,
+          24.125
+        ],
+        "yes_margin": 3.875
+      },
+      {
+        "answer": "no",
+        "letter": "B",
+        "question": "Can you hear footsteps?",
+        "raw_AB_logits": [
+          24.125,
+          29.0
+        ],
+        "yes_margin": -4.875
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear a cat meowing?",
+        "raw_AB_logits": [
+          28.75,
+          22.625
+        ],
+        "yes_margin": 6.125
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear someone breathing?",
+        "raw_AB_logits": [
+          26.125,
+          25.375
+        ],
+        "yes_margin": 0.75
+      }
+    ],
+    "bytes": 28672,
+    "codec": "frame",
+    "divisor": 1,
+    "format": "binary",
+    "method": "direct",
+    "model": "dasheng",
+    "positions": "full",
+    "seed": null,
+    "sha256": "01937066d8ac0c166ba26bb578f2c28dbbd5423c65d031de49f5ae85859f6a39",
+    "yes_logit_offset": 0.0,
+    "yes_option": "A"
+  },
+  "ask_factor": {
+    "acoustic_inputs": 51,
+    "answers": [
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear an engine running?",
+        "raw_AB_logits": [
+          27.75,
+          24.125
+        ],
+        "yes_margin": 3.625
+      },
+      {
+        "answer": "no",
+        "letter": "B",
+        "question": "Can you hear footsteps?",
+        "raw_AB_logits": [
+          24.25,
+          28.125
+        ],
+        "yes_margin": -3.875
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear a cat meowing?",
+        "raw_AB_logits": [
+          28.625,
+          23.0
+        ],
+        "yes_margin": 5.625
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear someone breathing?",
+        "raw_AB_logits": [
+          25.0,
+          24.875
+        ],
+        "yes_margin": 0.125
+      }
+    ],
+    "bytes": 3584,
+    "codec": "factor",
+    "divisor": 8,
+    "format": "binary",
+    "method": "direct",
+    "model": "dasheng",
+    "positions": "full",
+    "seed": null,
+    "sha256": "db6509ae61c060dbf4ac615a23992d45453fa7130137214a5f045af3224f1b07",
+    "yes_logit_offset": 0.0,
+    "yes_option": "A"
+  },
+  "ask_smaller": {
+    "acoustic_inputs": 51,
+    "answers": [
+      {
+        "answer": "yes",
+        "letter": "B",
+        "question": "Can you hear an engine running?",
+        "raw_AB_logits": [
+          22.5,
+          26.25
+        ],
+        "yes_margin": 3.75
+      },
+      {
+        "answer": "no",
+        "letter": "A",
+        "question": "Can you hear footsteps?",
+        "raw_AB_logits": [
+          28.0,
+          23.25
+        ],
+        "yes_margin": -4.75
+      },
+      {
+        "answer": "yes",
+        "letter": "B",
+        "question": "Can you hear a cat meowing?",
+        "raw_AB_logits": [
+          20.875,
+          26.75
+        ],
+        "yes_margin": 5.875
+      },
+      {
+        "answer": "yes",
+        "letter": "B",
+        "question": "Can you hear someone breathing?",
+        "raw_AB_logits": [
+          24.25,
+          25.125
+        ],
+        "yes_margin": 0.875
+      }
+    ],
+    "bytes": 3584,
+    "codec": "frame",
+    "divisor": 8,
+    "format": "binary",
+    "method": "direct",
+    "model": "dasheng",
+    "positions": "full",
+    "seed": null,
+    "sha256": "167ce142a8ca2730be9fe437cba4c1a96e297a6b7ed2028634ab0947b072714d",
+    "yes_logit_offset": 0.0,
+    "yes_option": "B"
+  },
+  "ask_word": {
+    "acoustic_inputs": 51,
+    "answers": [
+      {
+        "answer": "Cat",
+        "ended": true,
+        "question": "Which animal can you hear?",
+        "tokens": [
+          26801,
+          151645
+        ]
+      }
+    ],
+    "bytes": 28672,
+    "codec": "frame",
+    "divisor": 1,
+    "format": "word",
+    "method": "direct",
+    "model": "dasheng",
+    "positions": "full",
+    "seed": null,
+    "sha256": "01937066d8ac0c166ba26bb578f2c28dbbd5423c65d031de49f5ae85859f6a39"
+  },
+  "factor": {
+    "axes": 1056,
+    "bytes": 3584,
+    "codec": "factor",
+    "divisor": 8,
+    "frames": 51,
+    "model": "dasheng",
+    "padding_bytes": 243,
+    "rank": 8,
+    "sha256": "db6509ae61c060dbf4ac615a23992d45453fa7130137214a5f045af3224f1b07"
+  },
+  "file": "final_event_k4/cache/coupling/mixtures/FSD-00-02-seq.wav",
+  "inspect": {
+    "bytes": 28672,
+    "codec": "frame",
+    "divisor": 1,
+    "frames": 51,
+    "model": "dasheng",
+    "omitted": 0,
+    "rank": 1056,
+    "sha256": "01937066d8ac0c166ba26bb578f2c28dbbd5423c65d031de49f5ae85859f6a39",
+    "unused": 3484
+  },
+  "short": {
+    "acoustic_inputs": 4,
+    "answers": [
+      {
+        "answer": "no",
+        "letter": "B",
+        "question": "Can you hear an engine running?",
+        "raw_AB_logits": [
+          23.0,
+          28.875
+        ],
+        "yes_margin": -5.875
+      },
+      {
+        "answer": "no",
+        "letter": "B",
+        "question": "Can you hear footsteps?",
+        "raw_AB_logits": [
+          24.125,
+          28.25
+        ],
+        "yes_margin": -4.125
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear a cat meowing?",
+        "raw_AB_logits": [
+          28.75,
+          23.375
+        ],
+        "yes_margin": 5.375
+      },
+      {
+        "answer": "yes",
+        "letter": "A",
+        "question": "Can you hear someone breathing?",
+        "raw_AB_logits": [
+          25.25,
+          25.25
+        ],
+        "yes_margin": 0.0
+      }
+    ],
+    "bytes": 28672,
+    "codec": "frame",
+    "divisor": 1,
+    "format": "binary",
+    "method": "direct",
+    "model": "dasheng",
+    "positions": "optimal_time_4",
+    "seed": null,
+    "sha256": "01937066d8ac0c166ba26bb578f2c28dbbd5423c65d031de49f5ae85859f6a39",
+    "yes_logit_offset": 0.0,
+    "yes_option": "A"
+  },
+  "smaller": {
+    "bytes": 3584,
+    "codec": "frame",
+    "divisor": 8,
+    "frames": 51,
+    "model": "dasheng",
+    "omitted": 0,
+    "rank": 140,
+    "sha256": "167ce142a8ca2730be9fe437cba4c1a96e297a6b7ed2028634ab0947b072714d",
+    "unused": 24
+  },
+  "smaller_is_recommendation": true,
+  "study": "earlier FSD development",
+  "truth": [
+    1,
+    0,
+    1,
+    0
+  ],
+  "wave": "bd7c93a898163d829dea620bbfe0080d9afd1a74612c1e03c5761fecb137a20f",
+  "write": {
+    "bytes": 28672,
+    "codec": "frame",
+    "divisor": 1,
+    "frames": 51,
+    "model": "dasheng",
+    "omitted": 0,
+    "rank": 1056,
+    "sha256": "01937066d8ac0c166ba26bb578f2c28dbbd5423c65d031de49f5ae85859f6a39",
+    "unused": 3484
+  }
+}

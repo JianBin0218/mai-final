@@ -1,0 +1,48 @@
+{
+  "boot": {
+    "groups": 2026121410,
+    "n": 20000,
+    "seeds": 2026121411
+  },
+  "code": {
+    "PROGRESSIVE.md": "048d3cf50a057f19df73be5d8ff37251ce30ffba8f15e3e86763143875eca6f7",
+    "adaptive.py": "eef76f3a7437c8bb076753983ffe4ab803fdc8d4e3bb77d7e71b0a32331244a1",
+    "adaptive_report.py": "9bccc8fc585e08146a25b573fefda52574c48e845a2956912b7ea25fa216c2ba",
+    "plane_pilot.py": "2119fd6510330b2f0a9f760c76ac3a4ddd4a312168e26f654062920d96f63bde",
+    "plane_read.py": "9217f2d1b96fb1170848e8ed5142f60c2680d8fb274c9a46a4c045a8cce69be7",
+    "progress_dev.py": "4e3f50505bb176e1662ad3e4cff11c5c43242c429ef4adb5336f4eee81be7d2f",
+    "progressive.py": "a71ad07473b4040890908ccd2b612701c995d2de14e4344824c7d8eab807eefe",
+    "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1",
+    "test_plane_pilot.py": "f06821e8cbfe1a38f36a619d31abff9847a616a81f0f56506567f651a75ed500",
+    "test_progressive.py": "941046992ab4b130327ccd616eafbfa17f2a02a5e32957d7c727bc5a6bb3182c"
+  },
+  "cpu": "bb8ab1f565548c642faa6ecb2529e034bdda3d0533085fdda58b9e8bfc1930e5",
+  "methods": [
+    "planes8",
+    "whole8",
+    "planes4",
+    "whole4",
+    "planes2",
+    "whole2",
+    "adaptive"
+  ],
+  "models": {
+    "dasheng": {
+      "rule": "direct",
+      "width": 3584
+    },
+    "qwen": {
+      "rule": "rebind",
+      "width": 4096
+    }
+  },
+  "primary": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "seeds": [
+    17,
+    23,
+    41,
+    53,
+    67,
+    79
+  ]
+}

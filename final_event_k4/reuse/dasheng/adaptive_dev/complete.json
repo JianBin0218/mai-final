@@ -1,0 +1,40 @@
+{
+  "files": {
+    "unseen-00.json.gz": "3ff351e8fd7ba1c89a752e33cf55faec9ebe2c8460fc0271b377fb8c85be627e",
+    "unseen-01.json.gz": "cf55acbb161a37eb49d149cae1907b3f0122a79653c41537ce817b6c747ca2cb",
+    "unseen-02.json.gz": "33815bad77f8a5002b5fec27ccea793b41f8cc2ca112bc90576d57c5d38576dc",
+    "unseen-03.json.gz": "50b509dcca327f572049ea4fd5826004a6f89b83cd18a22764164acca27c50f9",
+    "unseen-04.json.gz": "0303eb957b3343e5f4d2eeed41106235cc71dedcfccec810e07ad920b0c26111",
+    "unseen-05.json.gz": "8347d2bf464c96676b6e1e301f219dfe56b3998e966f6347bb54b3fb47e8ceb3",
+    "unseen-06.json.gz": "3b9dd5fd44a119b53fe21a8beda944eb3117ff0236821a29735430bdce40fe2a",
+    "unseen-07.json.gz": "8e42ce4896859c6b3e78fe1d6a4406bf7f51772151baab01665cbec1ef5d47cf",
+    "unseen-08.json.gz": "8ebf43cf49bf94d90228a6007f1d151980d18f1b0f9a41c725f1d2868b0f9a89",
+    "unseen-09.json.gz": "d7df31337c960ae7743fed39b357e235e5af389601e52b612fa0bbd87cc849fc",
+    "unseen-10.json.gz": "9b7b0624d5b8f63ef8c56df1f8f3659caf4893ac02d5f43d67ef8f210eb84e43",
+    "unseen-11.json.gz": "2723840e7ede1fbce0dae8013a8a0b14e5bc847a90ff19b2f8e2c1a260df4df4",
+    "unseen-12.json.gz": "4b1601ace6f865a6270a24f9ed10e4758639f9abe42b02e19d9c37e9a3f13bb4",
+    "unseen-13.json.gz": "19cc59c3d8dd369727ebbbb85fa86062e773e0d4c75d829b9cdf5385f08b0881",
+    "unseen-14.json.gz": "311c1290ef99bde9e3e98d009e935db5c78252e35d8b8243e15c1d2557015a49",
+    "unseen-15.json.gz": "13f0a9e4b80ebd9a2a8719d627a812dc0b71e3a2122d26a8f1edf5fb64ca9acf"
+  },
+  "hardware": {
+    "id": "GPU-2af6bb9c-de1f-820f-2ffa-b0888104a600",
+    "name": "NVIDIA RTX PRO 5000 Blackwell",
+    "torch": "2.11.0+cu130"
+  },
+  "job": {
+    "code": {
+      "ADAPTIVE.md": "164121df9eba1421c369e59f1d3f1ce2568a82a72b650f0ee3675ac424276b1b",
+      "adaptive.py": "eef76f3a7437c8bb076753983ffe4ab803fdc8d4e3bb77d7e71b0a32331244a1",
+      "adaptive_pilot.py": "80d5cc112731f4f6fc6d5c3483539db1efe22a2fe2cbf5c5d43c616e27eeac2b",
+      "adaptive_report.py": "9bccc8fc585e08146a25b573fefda52574c48e845a2956912b7ea25fa216c2ba",
+      "packet_opus.py": "46fbc12300a97e1b4bf78e1be48ca28a4fc00b5213fb4ad7895fda8370570561",
+      "test_adaptive.py": "3010bd06ebd80d38a173a8631247ca822fcad7b2a1902149712ffca1d2cd23b4"
+    },
+    "groups": 16,
+    "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+    "method": "direct",
+    "model": "dasheng"
+  },
+  "seconds": 140.37526215193793
+}

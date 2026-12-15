@@ -1,0 +1,52 @@
+{
+  "files": {
+    "00.json.gz": "9ae5856965340499d15eada6eb7eba1934cb69fccd6aac2e54aa214e074523bf",
+    "01.json.gz": "3e8ad0724ff7a05bb1598065cd20c84de3f2a3462fe70390d22bd868ccb98334",
+    "02.json.gz": "8fc2c3cdf46b76ad5e3e070a4d8bb62c4689af72495df95e9b262a2bb1390b63",
+    "03.json.gz": "d3d2630175f49799326a99cf927bbb5e9922fd300c7afb153d0860b2f5a413f7",
+    "04.json.gz": "8505acf6eae0a0065e4a0e6643fc72942d17ec0084026fa68cb12be93ee0e390",
+    "05.json.gz": "711c90379429219e6863036c253b93f81615e27920b267faf46e342e83aba645",
+    "06.json.gz": "101e4991b7c9da27381a416af667d4d46c12c9b229329b3ff78cf007cff3cdd2",
+    "07.json.gz": "7de2ab777f934a0d128774086beb304e0ff298b89ab745f86d8166ba284fe51b",
+    "08.json.gz": "c9052213c1fed8ca11ecd0cb477e869869d7d874e77a26ef4e5f2de193a444e9",
+    "09.json.gz": "137a4be9fb5cc328d7a9a8f104eb722651a3c5aaf2ede4b240e8e9ef2f746d40",
+    "10.json.gz": "eb85568443e794f027effe445ba8a5fb7f417293213ec156f833e8f38bee1c41",
+    "11.json.gz": "f971716d17d8f03c10ee6413ed90c637e2ebea3b4d9590a85254a8a75ee86f90"
+  },
+  "job": {
+    "batch": 1,
+    "features": "686b37c31d212aca39b5551b601d62ca0a1af3c70eea0cd32f3655e890cd2fa7",
+    "model": "dasheng",
+    "n": 12,
+    "programs": {
+      "CAPTION.md": "de20555d4c2669a97abe4b3704e963a790e64da4e120fc7056a9c5c1faf05d5a",
+      "caption_fit.py": "c2e90562269e28493e9df7f8c79485021c49b9f9cc5f8b43f921df634f0e6ea7",
+      "caption_pilot.py": "b6154f9efbdac93e2e88bbc5b2e5d28eb614c4a0588d603a7a19c056b8d7b44f",
+      "generate.py": "05c4725602d23afdf5ec0b9ea8b4fe71cb3399e819a81461de8e908c3166ef58",
+      "open_design.py": "b4f38d1750e7669305ee2995f027b294ef814e1b45f2ead5ffa92c71792858fa",
+      "position_decoder.py": "9d73c56c6ee89ca743ea8395d221cef0a66e5ed09f44ccdd118b546a7dfa6840",
+      "positions.py": "7c354fe6df09b8d805c3cc3d9ae69878a210019531f9627c6b0f95bb9265c898",
+      "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1"
+    },
+    "seed": 17,
+    "settings": {
+      "keep": [
+        0,
+        8,
+        20,
+        40
+      ],
+      "lr": 0.03,
+      "probes": [
+        "What is making the sound near the beginning of this recording?",
+        "What sound is heard at the end of this clip?",
+        "Which sound best describes the entire audio recording?"
+      ],
+      "start": "caption",
+      "steps": 40,
+      "temperature": 1.6
+    }
+  },
+  "peak_mib": 17949,
+  "seconds": 239.0726242060773
+}

@@ -1,0 +1,124 @@
+{
+  "hashes": {
+    "adaptive": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+    "planes2": "0e850867f1121a0572687b7225f5ab7fa0eb64fba6e556a812becdab93cea94e"
+  },
+  "reply": {
+    "answers": [
+      {
+        "answer": "no",
+        "bytes_read": 28672,
+        "evaluations": 2,
+        "first": {
+          "answer": "no",
+          "gap": 0.375,
+          "scores": [
+            24.25,
+            24.625
+          ]
+        },
+        "question": "Can you hear a drum?",
+        "request_suffix": true,
+        "result": {
+          "answer": "no",
+          "gap": 2.125,
+          "scores": [
+            23.75,
+            25.875
+          ]
+        },
+        "sha256_read": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "yes",
+        "bytes_read": 28672,
+        "evaluations": 2,
+        "first": {
+          "answer": "yes",
+          "gap": 0.75,
+          "scores": [
+            25.5,
+            24.75
+          ]
+        },
+        "question": "Can you hear fingers snapping?",
+        "request_suffix": true,
+        "result": {
+          "answer": "yes",
+          "gap": 1.5,
+          "scores": [
+            26.25,
+            24.75
+          ]
+        },
+        "sha256_read": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "no",
+        "bytes_read": 28672,
+        "evaluations": 2,
+        "first": {
+          "answer": "yes",
+          "gap": 0.25,
+          "scores": [
+            24.5,
+            24.25
+          ]
+        },
+        "question": "Can you hear a harmonica?",
+        "request_suffix": true,
+        "result": {
+          "answer": "no",
+          "gap": 1.125,
+          "scores": [
+            23.875,
+            25.0
+          ]
+        },
+        "sha256_read": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "no",
+        "bytes_read": 14336,
+        "evaluations": 1,
+        "first": {
+          "answer": "no",
+          "gap": 3.375,
+          "scores": [
+            23.625,
+            27.0
+          ]
+        },
+        "question": "Can you hear someone screaming?",
+        "request_suffix": false,
+        "result": {
+          "answer": "no",
+          "gap": 3.375,
+          "scores": [
+            23.625,
+            27.0
+          ]
+        },
+        "sha256_read": "0e850867f1121a0572687b7225f5ab7fa0eb64fba6e556a812becdab93cea94e",
+        "threshold": 1.375
+      }
+    ],
+    "bytes": 28672,
+    "codec": "progressive",
+    "method": "direct",
+    "model": "dasheng",
+    "seed": null,
+    "yes_option": "A"
+  },
+  "source": "16b9eb77d37c6eb0150e160d7437a74024c724a05d7e36aaaf2385691c8f2bfc",
+  "study": "earlier mixed-confidence development example",
+  "truth": [
+    0,
+    1,
+    1,
+    0
+  ]
+}

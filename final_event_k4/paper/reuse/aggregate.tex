@@ -1,0 +1,89 @@
+\section{When an aggregate score is sufficient}
+\label{app:aggregate}
+
+\paragraph{A retrospective question.}
+The old system may have a published score on a benchmark whose key is unavailable to another team. Given the predictions on that same sample, can that team verify whether a new method passes? We developed this calculation after seeing the additional feature results. We kept the readers, operating points, cohorts, metrics and draws unchanged. No outcome of this analysis enters a method choice. It covers the sound substitutions, which give a two-way assignment per slot. It does not apply to arbitrary user queries.
+
+\paragraph{What is visible.}
+For each target slot, form a table for both possible assignments of source to question. Each column contains counts for the old and new systems and every writer fit. The three outcomes are old pairs, new pairs and new single answers. Reversing a slot's two assignments leaves the released table unchanged after sorting the columns jointly across methods. We give the checker these unordered counts, the bootstrap seeds and optionally a lower bound $v$ in percent on \arm{Matched}'s original paired rate on the identical sample. There is no per-slot answer key. The full evaluation can still check every conclusion. We simulate this information restriction. The counts and the score can themselves be informative about hidden labels.
+
+\paragraph{Constraint.}
+Scale the per-slot counts to 32 units per fit. Deterministic answers repeat over the six fits. With $G$ source groups, the total is $N=2G\cdot 192$. Denote \arm{Matched}'s count for original questions on slot $s$ under assignment $h$ by $m_s(h)$. Choose in each slot a starting assignment maximizing that count. Switching slots costs $c_s=|m_s(1)-m_s(0)|$ per switch. The disclosed score gives the integer constraint
+\begin{equation}
+ \sum_s c_s x_s\le B
+ =\sum_s\max_h m_s(h)-\lceil Nv/100\rceil ,
+ \quad x_s\in\{0,1\}.
+\end{equation}
+It applies to the actual sample. It is the same for every draw. An orientation is forced precisely when $c_s>B$. If $c_s\le B$, switching just that slot is feasible. This says nothing about switching all such slots together.
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Checking the three task endpoints with a rounded-down old score.} One model and cohort at a time. $v$ is the disclosed whole percentage. Entries are conservative lower bounds on the 2.5th percentiles of new gain, original change (pp) and new single accuracy (\%). Fail requires an \emph{upper} bound violating a condition. Open means unresolved. Min.\ is the first whole percentage sufficient for the stated conclusion under the relaxation. Full and Half refer to the Adaptive file.}
+\label{tab:certified}
+\setlength{\tabcolsep}{3.3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrlrrrrrrrrrr@{}}
+\toprule
+&&&&\multicolumn{5}{c}{Quartet resampling}&\multicolumn{5}{c}{Crossed resampling}\\
+\cmidrule(lr){5-9}\cmidrule(lr){10-14}
+Model & Names & $v$ & Read & $\Delta P$ & $\Delta M$ & Single & Result & Min. & $\Delta P$ & $\Delta M$ & Single & Result & Min.\\
+\midrule
+\rows{certified_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{One optimization per draw.}
+For each statistic and replicate, let $z$ be its starting numerator and $a_s$ the decrease if assignment $s$ switches. Both include that draw's group and fit multiplicities. A lower bound is
+\begin{equation}
+ \left\lceil z-\max_{\substack{0\le x_s\le1\\\sum_s c_s x_s\le B}}\sum_s a_s x_s\right\rceil .
+ \label{eq:frac}
+\end{equation}
+Indeed, every feasible key gives a feasible fractional solution. Integer numerators justify rounding up. We first reduce $B$ to the nearest lower multiple of the common divisor of the positive costs. Take all free beneficial switches, then positive benefits in descending order of $a_s/c_s$ until exhausting capacity or running out. Moving any available cost from a lower to a higher ratio increases benefit. This proves optimality for the relaxation. Negating the statistic gives the other endpoint bound. Sorting each draw costs $O(G\log G)$. Cumulative sums give answers for all whole-percentage disclosures.
+
+\paragraph{A guarantee about the decision.}
+Take the 2.5th percentile of the lower bounds over the original 20,000 draws, and likewise for upper bounds. Percentiles are coordinatewise monotone, including the linear interpolation used here. The two numbers enclose the lower endpoint that would be obtained with \emph{any} compatible answer key. We can certify a pass when all lower bounds meet the criteria, a failure when any upper bound violates one and otherwise abstain. The extremizing assignment can vary with the draw and outcome in this relaxation. The bounds may therefore be conservative. They concern the computed interval test and offer no distribution-free coverage guarantee for future recordings.
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{How little of the score suffices for selective retrieval?} Actual is $100\Mzero$ with the entire key. Ask is a lower percentage determined from the unordered tables alone. The remaining columns bound the lower endpoints if the owner confirms that question. In all four cases either orientation remains individually feasible for every slot at this weaker disclosure. No single slot is forced.}
+\label{tab:coarse}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+&&&&\multicolumn{3}{c}{Quartets}&\multicolumn{3}{c}{Crossed}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Model & Names & Actual & Ask & $\Delta P$ & $\Delta M$ & Single & $\Delta P$ & $\Delta M$ & Single\\
+\midrule
+\rows{coarse_rows}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{An ambiguity we can verify.}
+For Qwen on further names, \arm{Matched} scored \rnum{aggregate/qwen/novel/score}\%. The 33\% disclosure cannot settle the Frame decision. At the smallest attainable count above that floor, we used two integer knapsacks to maximize and minimize the point change on old pairs. The resulting hypothetical keys each yield \rnum{aggregate/equal}\% on original \arm{Matched} pairs. Replaying the actual group draws gives original-change lower endpoints of $\rnum{aggregate/old0}$ and $\rnum{aggregate/old1}$ pp. One key passes all three checks, the other fails. This establishes genuine ambiguity under group resampling. We make no such claim about the crossed abstention. The two hypothetical keys are distinct from the benchmark key. They can be verified from the same released counts.
+
+\paragraph{Combining disclosures without combining decisions.}
+Let $M_i$ be the old original accuracy in model--cohort cell $i$, $H_i$ its largest possible value from the unordered counts, and $v_i$ the largest sufficient floor across the three reads and both resampling schemes. Index $i$ runs over four cells. Weight each by $w_i$ proportional to its number of quartets, normalized across both models. Write $M_*=\sum_i w_i M_i$ and $H_*=\sum_i w_i H_i$. Then
+\begin{equation}
+ M_*\ge H_*-\min_i w_i(H_i-v_i)
+ \quad\Rightarrow\quad
+ M_i\ge v_i\ \text{for all }i .
+ \label{eq:pool}
+\end{equation}
+Indeed, every term in $H_*-M_*=\sum_i w_i(H_i-M_i)$ is nonnegative. Each is therefore at most the total. The maxima may even correspond to incompatible answer keys across models. The implication still holds.
+
+The largest floors needed for Qwen are \rnum{pooled/qwen/repeat}\% on repeated names and \rnum{pooled/qwen/novel}\% on further names. For MiDashengLM they are \rnum{pooled/dasheng/repeat}\% and \rnum{pooled/dasheng/novel}\%. Rounding the left-hand requirement up to the next tenth gives \rnum{pooled/ask}\%. The standalone archive computes this number with only the four unordered count tables. A trusted owner's affirmative reply suffices for the three task conditions on every full, half and selective read. Each cell still has its own test. No new scores are pooled.
+
+In the complete evaluation $M_*=\rnum{pooled/actual}\%$. Changing the orientation of \emph{any} single slot in both models would decrease this by at most $100/384$ pp. Thus every slot can still be reversed individually under the pooled disclosure. A negative reply to the threshold question need not imply failure. We checked the optimizer against exact rational solutions and the endpoint bounds against all 64 possible keys on a small example.
+
+\paragraph{Why some information about the key is necessary.}
+\label{app:volume}
+Reversing every orientation leaves the unordered tables unchanged. In any bootstrap draw the new single accuracies under the two keys sum to one. If the lower endpoint for the true key exceeds half, the upper endpoint for the complement is below half. Thus the very same observations with no score disclosure admit opposite decisions for every passing policy here. One affirmative threshold reply is sufficient in this example, given the tables and design.
+
+\paragraph{How much is left unspecified?}
+In a separate audit we align slots of the two models, sum their old counts for each orientation and define $c_s$ as the absolute difference between the two sums. Let $H$ be the maximum attainable joint count and $b$ the required one. Each subset of switches from the joint maximizer gives one assignment. Consequently, the number of assignments meeting the disclosure is
+\begin{equation}
+ \sum_{j=0}^{H-b} [z^j]\prod_s(1+z^{c_s}).
+\end{equation}
+We compute the coefficients by integer addition. A tie doubles the current coefficients. The shared maximum is \rnum{pooled/maximum}. The affirmative answer leaves \rnum{pooled/keys} assignments, or about $2^{\rnum{pooled/volume}}$ of the $2^{384}$ possibilities. Even fixing the exact old count leaves \rnum{pooled/exact} assignments. The yes/no message can rule out almost all assignments. Its length does not measure privacy. This count concerns the formal assignments in the test, without any side information about sound identity.

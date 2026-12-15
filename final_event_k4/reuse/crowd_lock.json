@@ -1,0 +1,53 @@
+{
+  "primary": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "scripts": {
+    "CROWD.md": "684ea3c9ac8bc8ff341ff822f49c65729f1061ee1ae8bf27e6e84e22fb3df960",
+    "crowd.json": "245f4336f3043e9f8a912340f23527ec911b9bdeb478664f1631a947e634c41f",
+    "crowd_data.py": "3f4aec73b7ef20fa90070ff1075fead3c2eebe5659d2dced5cfd182de57ce1ac",
+    "crowd_design.py": "20068ee5669f92bd6128a9aa86a9d2c3cb3fc41f7340d80cb48a12c57ccf8e03",
+    "crowd_report.py": "1a38ff7ef44a5e44fb0ee57949130afa3aae2c96bfec43f927a577d2c3ed571c",
+    "crowd_score.py": "87746b82e44089ceaeb070ffbe41922ceb863001aca4bc70b747ce4e42519eb6",
+    "test_crowd.py": "6e8f91e6576c0752ccf9408f5ae51ba07fd0314c93cbda446192ca00751595c1"
+  },
+  "summary": {
+    "all": {
+      "authors": 345,
+      "binary_questions": 1892,
+      "n": 473,
+      "prior": 257,
+      "range_seconds": [
+        15.034489795918367,
+        29.975555555555555
+      ],
+      "unanimous": 61,
+      "unknown_id": 3,
+      "yes": 1068
+    },
+    "balanced": {
+      "authors": 198,
+      "binary_questions": 992,
+      "n": 248,
+      "prior": 165,
+      "range_seconds": [
+        15.181111111111111,
+        29.934285714285714
+      ],
+      "unanimous": 48,
+      "unknown_id": 2,
+      "yes": 496
+    },
+    "unique": {
+      "authors": 198,
+      "binary_questions": 792,
+      "n": 198,
+      "prior": 131,
+      "range_seconds": [
+        15.181111111111111,
+        29.934285714285714
+      ],
+      "unanimous": 39,
+      "unknown_id": 1,
+      "yes": 396
+    }
+  }
+}

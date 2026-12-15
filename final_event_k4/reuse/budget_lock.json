@@ -1,0 +1,287 @@
+{
+  "dasheng": {
+    "choices": {
+      "changed": null,
+      "d": "direct_8",
+      "labels": "direct_8",
+      "worst": "direct_8"
+    },
+    "n": 32,
+    "old": 67.83854166666667,
+    "table": {
+      "direct_1": {
+        "U": 1.9856770833333333,
+        "changed": 10.139973958333334,
+        "counts": {
+          "actual": -376,
+          "changed": 623,
+          "d": 124,
+          "different": 597,
+          "total": 3072,
+          "worst": 61
+        },
+        "d": 4.036458333333333,
+        "loss": -12.239583333333334,
+        "paired": 80.078125
+      },
+      "direct_2": {
+        "U": 2.63671875,
+        "changed": 10.465494791666666,
+        "counts": {
+          "actual": -364,
+          "changed": 643,
+          "d": 140,
+          "different": 614,
+          "total": 3072,
+          "worst": 81
+        },
+        "d": 4.557291666666667,
+        "loss": -11.848958333333334,
+        "paired": 79.6875
+      },
+      "direct_4": {
+        "U": 2.3111979166666665,
+        "changed": 11.376953125,
+        "counts": {
+          "actual": -406,
+          "changed": 699,
+          "d": 143,
+          "different": 669,
+          "total": 3072,
+          "worst": 71
+        },
+        "d": 4.654947916666667,
+        "loss": -13.216145833333334,
+        "paired": 81.0546875
+      },
+      "direct_8": {
+        "U": 2.24609375,
+        "changed": 11.604817708333334,
+        "counts": {
+          "actual": -406,
+          "changed": 713,
+          "d": 148,
+          "different": 678,
+          "total": 3072,
+          "worst": 69
+        },
+        "d": 4.817708333333333,
+        "loss": -13.216145833333334,
+        "paired": 81.0546875
+      },
+      "rebind_1": {
+        "U": 3.2552083333333335,
+        "changed": 5.859375,
+        "counts": {
+          "actual": -27,
+          "changed": 360,
+          "d": 168,
+          "different": 349,
+          "total": 3072,
+          "worst": 100
+        },
+        "d": 5.46875,
+        "loss": -0.87890625,
+        "paired": 68.71744791666667
+      },
+      "rebind_2": {
+        "U": 3.7760416666666665,
+        "changed": 6.770833333333333,
+        "counts": {
+          "actual": 10,
+          "changed": 416,
+          "d": 212,
+          "different": 397,
+          "total": 3072,
+          "worst": 116
+        },
+        "d": 6.901041666666667,
+        "loss": 0.3255208333333333,
+        "paired": 67.51302083333333
+      },
+      "rebind_4": {
+        "U": 2.9947916666666665,
+        "changed": 7.845052083333333,
+        "counts": {
+          "actual": -119,
+          "changed": 482,
+          "d": 183,
+          "different": 470,
+          "total": 3072,
+          "worst": 92
+        },
+        "d": 5.95703125,
+        "loss": -3.8736979166666665,
+        "paired": 71.71223958333333
+      },
+      "rebind_8": {
+        "U": 4.00390625,
+        "changed": 9.293619791666666,
+        "counts": {
+          "actual": -41,
+          "changed": 571,
+          "d": 253,
+          "different": 543,
+          "total": 3072,
+          "worst": 123
+        },
+        "d": 8.235677083333334,
+        "loss": -1.3346354166666667,
+        "paired": 69.17317708333333
+      }
+    }
+  },
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "pins": {
+    "RETENTION.md": "3ed4a4445203a4eb55460ba3f69c3d72249bd6f9370d0c63bcf39321858699aa",
+    "budget_dev.py": "4fb3ae89e582049e81b757af4a8121147b64e853ee4987d2aa2d845cc50755fe",
+    "controls.py": "3d080c44d05de4fa9224375c2c6904dd5522b67a37f206db2e0a6371d9d90c8d",
+    "controls_report.py": "7b1bf731226ee2cf7c088fd6da28fdd5eb367d07bb8f933088346919bbfc49af",
+    "rates.py": "72edd742fc97f0bab776d726c9ae75c2ea36ffb6820e5e038f3b04e8bbcfcd13",
+    "retention.py": "4c4723ff757597d5294b6d2b1b46669ed4e8d39b55a7453b01f78542ecde3ead",
+    "retention_report.py": "3f32441fd823e77c0c8d0c4f1b6bc0b1f41f3857a81ca84faa3bafc20ead6090",
+    "test_retention.py": "a98f16177e519d43c98a870fea014fbfa50c86b7a434d288b1864f262020031f"
+  },
+  "qwen": {
+    "choices": {
+      "changed": null,
+      "d": null,
+      "labels": "rebind_2",
+      "worst": "rebind_1"
+    },
+    "n": 32,
+    "old": 71.80989583333333,
+    "table": {
+      "direct_1": {
+        "U": 27.376302083333332,
+        "changed": 27.213541666666668,
+        "counts": {
+          "actual": 766,
+          "changed": 1672,
+          "d": 1046,
+          "different": 1507,
+          "total": 3072,
+          "worst": 841
+        },
+        "d": 34.049479166666664,
+        "loss": 24.934895833333332,
+        "paired": 46.875
+      },
+      "direct_2": {
+        "U": 26.790364583333332,
+        "changed": 26.139322916666668,
+        "counts": {
+          "actual": 772,
+          "changed": 1606,
+          "d": 1041,
+          "different": 1479,
+          "total": 3072,
+          "worst": 823
+        },
+        "d": 33.88671875,
+        "loss": 25.130208333333332,
+        "paired": 46.6796875
+      },
+      "direct_4": {
+        "U": 27.408854166666668,
+        "changed": 25.944010416666668,
+        "counts": {
+          "actual": 760,
+          "changed": 1594,
+          "d": 1048,
+          "different": 1482,
+          "total": 3072,
+          "worst": 842
+        },
+        "d": 34.114583333333336,
+        "loss": 24.739583333333332,
+        "paired": 47.0703125
+      },
+      "direct_8": {
+        "U": 41.569010416666664,
+        "changed": 33.333333333333336,
+        "counts": {
+          "actual": 1252,
+          "changed": 2048,
+          "d": 1453,
+          "different": 1867,
+          "total": 3072,
+          "worst": 1277
+        },
+        "d": 47.298177083333336,
+        "loss": 40.755208333333336,
+        "paired": 31.0546875
+      },
+      "rebind_1": {
+        "U": 3.9388020833333335,
+        "changed": 7.51953125,
+        "counts": {
+          "actual": -66,
+          "changed": 462,
+          "d": 182,
+          "different": 455,
+          "total": 3072,
+          "worst": 121
+        },
+        "d": 5.924479166666667,
+        "loss": -2.1484375,
+        "paired": 73.95833333333333
+      },
+      "rebind_2": {
+        "U": 6.022135416666667,
+        "changed": 10.546875,
+        "counts": {
+          "actual": -10,
+          "changed": 648,
+          "d": 298,
+          "different": 639,
+          "total": 3072,
+          "worst": 185
+        },
+        "d": 9.700520833333334,
+        "loss": -0.3255208333333333,
+        "paired": 72.13541666666667
+      },
+      "rebind_4": {
+        "U": 13.053385416666666,
+        "changed": 14.632161458333334,
+        "counts": {
+          "actual": 249,
+          "changed": 899,
+          "d": 536,
+          "different": 870,
+          "total": 3072,
+          "worst": 401
+        },
+        "d": 17.447916666666668,
+        "loss": 8.10546875,
+        "paired": 63.704427083333336
+      },
+      "rebind_8": {
+        "U": 35.709635416666664,
+        "changed": 27.067057291666668,
+        "counts": {
+          "actual": 1069,
+          "changed": 1663,
+          "d": 1237,
+          "different": 1555,
+          "total": 3072,
+          "worst": 1097
+        },
+        "d": 40.266927083333336,
+        "loss": 34.798177083333336,
+        "paired": 37.01171875
+      }
+    }
+  },
+  "records": {
+    "dasheng": {
+      "budget_dev": "7f1df11fe52ae4bc441e11d5b537c0c3a9d84fe17df56a16e54b9e956938a023",
+      "development": "2d540b0c8e9c3760b10b898cbcfc0124694295f5ab602680cd0330bbbd85b8d6"
+    },
+    "qwen": {
+      "budget_dev": "1c2fc581d090e5cb768718b9ed4b1a76776ea7870742af2bbf88337eb3381d06",
+      "development": "5d97f3f99147139d6937a440133da57840a3840726beef595457f15685631527"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+\subsection{Keeping the bytes between requests}
+\label{app:session}
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{One file and four binary questions in all 24 orders.}
+Saved is the percentage of bytes avoided relative to fetching the file once. Evals counts reader evaluations per session. Drift is the percentage of answers that differ from a full read. Any counts sessions with at least one such difference. The next four columns require \emph{all four} replies correct (\%). The final two show Cached minus the respective alternative in pp with grouped intervals. The same layout and fit are used throughout each session.}
+\label{tab:sessions}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lllrrrrrrrll@{}}
+\toprule
+Model & Sample & Saved & Evals & Drift & Any & Matched & Half & Full & Cached & vs.\ Full & vs.\ Matched\\
+\midrule
+\rows{sessions_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+A user revisiting a recording can keep the bytes. We added this accounting check after seeing the per-request results on the controlled cohorts. We replay the same four binary questions in every order. \arm{Matched} writes once for the first question. The cached progressive reader fetches half the file on the first request. When a gap first falls below the fixed threshold, it fetches the rest, recomputes that answer and uses the full file for every later question. No answers, conversation or hidden state carry over. Each comparison now charges the full reader just one transfer.
+
+Suppose $h$ questions would request the suffix on a fresh read. A session saves half a file if $h=0$ and nothing otherwise. It requires $4+\mathbf{1}\{h>0\}$ reader evaluations. Among the other questions let $b$ count decisions that differ from full. Each occurs before the first trigger with probability $1/(h+1)$. Expected disagreement per question is $b/[4(h+1)]$. The probability of any disagreement is $b/(h+b)$, taken as zero when both counts vanish. These statements are independent of the answer key and the latter probability bounds the absolute change in all-four success. We verified the order averages by enumerating all $2^{12}$ patterns of trigger, half correctness and full correctness over the four requests.
+
+Both readers retain savings on the controlled cohorts (Table~\ref{tab:sessions}). Accuracy need not match a full read. On repeated names the Qwen change in all-four success is $\rnum{session/qwen/repeat/vs_full/signed}$ pp \rnum{session/qwen/repeat/vs_full/CI}. The savings apply to these binary requests. Adding even one short generation request under Appendix~\ref{app:responses} would require the entire record.
+
+\begin{table}[tp]
+\midtab
+\caption{\textbf{When byte reuse introduces order dependence.} Order counts file, fit and layout combinations where at least one reply can change with order (\%). All applies the same test to the all-correct event. Fixed is the all-four rate when every question starts on half. Extra gives the additional evaluations per four questions and Change the paired difference to switching permanently to full.}
+\label{tab:cacheorder}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrl@{}}
+\toprule
+Model & Sample & Order & All & Fixed & Extra & Change (pp) \\
+\midrule
+\rows{cacheorder_rows}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{A subtlety in serving repeated requests.}
+We noticed an order effect when reviewing this replay. If $h>0$ and $b>0$, a non-triggering question can receive different answers before and after another question causes a fetch. Asking it first and last witnesses this dependence. If either count vanishes, all replies are invariant to order. The order effect arises from the client, even though no earlier text reaches the model. The client can avoid any effect by caching the bytes while still evaluating the prefix first for every request. Applying the original rule, even when the suffix is local, charges identical bytes and uses $4+h$ evaluations. Each reply is exactly the corresponding cold selective reply (Table~\ref{tab:cacheorder}).
+
+The difference between independent requests and sessions is largest on Qwen's human questions. It saves \rnum{session/qwen/human/cold_saved/two}\% per independent request but only \rnum{session/qwen/human/saved/two}\% across four with caching. On this sample, all-four success rises from \rnum{session/qwen/human/matched/two}\% for \arm{Matched} to \rnum{session/qwen/human/fixed/two}\% for the fixed prefix rule. The corresponding change on MiDashengLM is from \rnum{session/dasheng/human/matched/two}\% to \rnum{session/dasheng/human/fixed/two}\%. Table~\ref{tab:cacheorder} compares that rule to switching to full.

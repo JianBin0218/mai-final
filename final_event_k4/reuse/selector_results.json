@@ -1,0 +1,574 @@
+{
+  "code": "50a77d00aaed379a18e1fbbe0a153e61d19e144ccb36cb3385af69d14b8c1f82",
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "models": {
+    "dasheng": {
+      "length": {
+        "inputs": "9382b584e6ac410accc280118db1b5acb5fe090cc9ef89ee9ea88160b2f458d3",
+        "limit_pp": 5,
+        "methods": {
+          "full": {
+            "best": -416,
+            "cost": 51,
+            "eligible": true,
+            "high_pp": 1.9856770833333333,
+            "low_pp": -13.541666666666666,
+            "worst": 61
+          },
+          "optimal_16": {
+            "best": -291,
+            "cost": 16,
+            "eligible": true,
+            "high_pp": 4.947916666666667,
+            "low_pp": -9.47265625,
+            "worst": 152
+          },
+          "optimal_32": {
+            "best": -339,
+            "cost": 32,
+            "eligible": true,
+            "high_pp": 2.7994791666666665,
+            "low_pp": -11.03515625,
+            "worst": 86
+          },
+          "optimal_38": {
+            "best": -395,
+            "cost": 38,
+            "eligible": true,
+            "high_pp": 2.4739583333333335,
+            "low_pp": -12.858072916666666,
+            "worst": 76
+          },
+          "optimal_4": {
+            "best": -145,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 18.359375,
+            "low_pp": -4.720052083333333,
+            "worst": 564
+          },
+          "optimal_8": {
+            "best": -185,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 10.286458333333334,
+            "low_pp": -6.022135416666667,
+            "worst": 316
+          },
+          "optimal_time_16": {
+            "best": -378,
+            "cost": 16,
+            "eligible": true,
+            "high_pp": 2.1158854166666665,
+            "low_pp": -12.3046875,
+            "worst": 65
+          },
+          "optimal_time_32": {
+            "best": -397,
+            "cost": 32,
+            "eligible": true,
+            "high_pp": 1.5625,
+            "low_pp": -12.923177083333334,
+            "worst": 48
+          },
+          "optimal_time_38": {
+            "best": -422,
+            "cost": 38,
+            "eligible": true,
+            "high_pp": 1.9856770833333333,
+            "low_pp": -13.736979166666666,
+            "worst": 61
+          },
+          "optimal_time_4": {
+            "best": -306,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 9.928385416666666,
+            "low_pp": -9.9609375,
+            "worst": 305
+          },
+          "optimal_time_8": {
+            "best": -366,
+            "cost": 8,
+            "eligible": true,
+            "high_pp": 4.654947916666667,
+            "low_pp": -11.9140625,
+            "worst": 143
+          },
+          "uniform_16": {
+            "best": -288,
+            "cost": 16,
+            "eligible": false,
+            "high_pp": 5.436197916666667,
+            "low_pp": -9.375,
+            "worst": 167
+          },
+          "uniform_32": {
+            "best": -395,
+            "cost": 32,
+            "eligible": true,
+            "high_pp": 3.2552083333333335,
+            "low_pp": -12.858072916666666,
+            "worst": 100
+          },
+          "uniform_38": {
+            "best": -397,
+            "cost": 38,
+            "eligible": true,
+            "high_pp": 2.34375,
+            "low_pp": -12.923177083333334,
+            "worst": 72
+          },
+          "uniform_4": {
+            "best": -91,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 22.265625,
+            "low_pp": -2.9622395833333335,
+            "worst": 684
+          },
+          "uniform_8": {
+            "best": -162,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 12.858072916666666,
+            "low_pp": -5.2734375,
+            "worst": 395
+          },
+          "uniform_time_16": {
+            "best": -368,
+            "cost": 16,
+            "eligible": true,
+            "high_pp": 2.9622395833333335,
+            "low_pp": -11.979166666666666,
+            "worst": 91
+          },
+          "uniform_time_32": {
+            "best": -377,
+            "cost": 32,
+            "eligible": true,
+            "high_pp": 2.8645833333333335,
+            "low_pp": -12.272135416666666,
+            "worst": 88
+          },
+          "uniform_time_38": {
+            "best": -413,
+            "cost": 38,
+            "eligible": true,
+            "high_pp": 1.8880208333333333,
+            "low_pp": -13.444010416666666,
+            "worst": 58
+          },
+          "uniform_time_4": {
+            "best": -235,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 13.28125,
+            "low_pp": -7.649739583333333,
+            "worst": 408
+          },
+          "uniform_time_8": {
+            "best": -344,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 5.696614583333333,
+            "low_pp": -11.197916666666666,
+            "worst": 175
+          }
+        },
+        "pairs": 3072,
+        "selected": "optimal_time_8",
+        "slots": 64
+      },
+      "storage": {
+        "inputs": "31c9b95b6c4d151ee779b6342eac6ac1b558a926f79a349b2a14796e47c4e7c1",
+        "limit_pp": 5,
+        "methods": {
+          "direct_1": {
+            "best": -416,
+            "cost": 28672,
+            "eligible": true,
+            "high_pp": 1.9856770833333333,
+            "low_pp": -13.541666666666666,
+            "worst": 61
+          },
+          "direct_2": {
+            "best": -418,
+            "cost": 14336,
+            "eligible": true,
+            "high_pp": 2.63671875,
+            "low_pp": -13.606770833333334,
+            "worst": 81
+          },
+          "direct_4": {
+            "best": -456,
+            "cost": 7168,
+            "eligible": true,
+            "high_pp": 2.3111979166666665,
+            "low_pp": -14.84375,
+            "worst": 71
+          },
+          "direct_8": {
+            "best": -454,
+            "cost": 3584,
+            "eligible": true,
+            "high_pp": 2.24609375,
+            "low_pp": -14.778645833333334,
+            "worst": 69
+          },
+          "rebind_1": {
+            "best": -108,
+            "cost": 28672,
+            "eligible": true,
+            "high_pp": 3.2552083333333335,
+            "low_pp": -3.515625,
+            "worst": 100
+          },
+          "rebind_2": {
+            "best": -88,
+            "cost": 14336,
+            "eligible": true,
+            "high_pp": 3.7760416666666665,
+            "low_pp": -2.8645833333333335,
+            "worst": 116
+          },
+          "rebind_4": {
+            "best": -192,
+            "cost": 7168,
+            "eligible": true,
+            "high_pp": 2.9947916666666665,
+            "low_pp": -6.25,
+            "worst": 92
+          },
+          "rebind_8": {
+            "best": -146,
+            "cost": 3584,
+            "eligible": true,
+            "high_pp": 4.00390625,
+            "low_pp": -4.752604166666667,
+            "worst": 123
+          }
+        },
+        "pairs": 3072,
+        "selected": "direct_8",
+        "slots": 64
+      }
+    },
+    "qwen": {
+      "length": {
+        "inputs": "3e394e55852d862dc151e5f787d33e12bfeb9ee5aeedc25ecc6ba636a2ba8bfe",
+        "limit_pp": 5,
+        "methods": {
+          "full": {
+            "best": -207,
+            "cost": 256,
+            "eligible": true,
+            "high_pp": 3.9388020833333335,
+            "low_pp": -6.73828125,
+            "worst": 121
+          },
+          "optimal_128": {
+            "best": -192,
+            "cost": 128,
+            "eligible": false,
+            "high_pp": 7.161458333333333,
+            "low_pp": -6.25,
+            "worst": 220
+          },
+          "optimal_16": {
+            "best": -25,
+            "cost": 16,
+            "eligible": false,
+            "high_pp": 51.204427083333336,
+            "low_pp": -0.8138020833333334,
+            "worst": 1573
+          },
+          "optimal_192": {
+            "best": -206,
+            "cost": 192,
+            "eligible": false,
+            "high_pp": 5.403645833333333,
+            "low_pp": -6.705729166666667,
+            "worst": 166
+          },
+          "optimal_32": {
+            "best": -43,
+            "cost": 32,
+            "eligible": false,
+            "high_pp": 35.123697916666664,
+            "low_pp": -1.3997395833333333,
+            "worst": 1079
+          },
+          "optimal_4": {
+            "best": -26,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 69.85677083333333,
+            "low_pp": -0.8463541666666666,
+            "worst": 2146
+          },
+          "optimal_64": {
+            "best": -76,
+            "cost": 64,
+            "eligible": false,
+            "high_pp": 19.954427083333332,
+            "low_pp": -2.4739583333333335,
+            "worst": 613
+          },
+          "optimal_8": {
+            "best": -34,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 59.798177083333336,
+            "low_pp": -1.1067708333333333,
+            "worst": 1837
+          },
+          "optimal_time_128": {
+            "best": -224,
+            "cost": 128,
+            "eligible": true,
+            "high_pp": 3.90625,
+            "low_pp": -7.291666666666667,
+            "worst": 120
+          },
+          "optimal_time_16": {
+            "best": -180,
+            "cost": 16,
+            "eligible": false,
+            "high_pp": 27.506510416666668,
+            "low_pp": -5.859375,
+            "worst": 845
+          },
+          "optimal_time_192": {
+            "best": -206,
+            "cost": 192,
+            "eligible": true,
+            "high_pp": 3.5481770833333335,
+            "low_pp": -6.705729166666667,
+            "worst": 109
+          },
+          "optimal_time_32": {
+            "best": -145,
+            "cost": 32,
+            "eligible": false,
+            "high_pp": 18.001302083333332,
+            "low_pp": -4.720052083333333,
+            "worst": 553
+          },
+          "optimal_time_4": {
+            "best": -134,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 52.5390625,
+            "low_pp": -4.361979166666667,
+            "worst": 1614
+          },
+          "optimal_time_64": {
+            "best": -150,
+            "cost": 64,
+            "eligible": false,
+            "high_pp": 8.49609375,
+            "low_pp": -4.8828125,
+            "worst": 261
+          },
+          "optimal_time_8": {
+            "best": -152,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 34.049479166666664,
+            "low_pp": -4.947916666666667,
+            "worst": 1046
+          },
+          "uniform_128": {
+            "best": -162,
+            "cost": 128,
+            "eligible": false,
+            "high_pp": 7.161458333333333,
+            "low_pp": -5.2734375,
+            "worst": 220
+          },
+          "uniform_16": {
+            "best": -12,
+            "cost": 16,
+            "eligible": false,
+            "high_pp": 59.9609375,
+            "low_pp": -0.390625,
+            "worst": 1842
+          },
+          "uniform_192": {
+            "best": -194,
+            "cost": 192,
+            "eligible": true,
+            "high_pp": 4.329427083333333,
+            "low_pp": -6.315104166666667,
+            "worst": 133
+          },
+          "uniform_32": {
+            "best": -34,
+            "cost": 32,
+            "eligible": false,
+            "high_pp": 40.91796875,
+            "low_pp": -1.1067708333333333,
+            "worst": 1257
+          },
+          "uniform_4": {
+            "best": 4,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 71.61458333333333,
+            "low_pp": 0.13020833333333334,
+            "worst": 2200
+          },
+          "uniform_64": {
+            "best": -74,
+            "cost": 64,
+            "eligible": false,
+            "high_pp": 19.596354166666668,
+            "low_pp": -2.4088541666666665,
+            "worst": 602
+          },
+          "uniform_8": {
+            "best": -7,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 68.97786458333333,
+            "low_pp": -0.22786458333333334,
+            "worst": 2119
+          },
+          "uniform_time_128": {
+            "best": -205,
+            "cost": 128,
+            "eligible": true,
+            "high_pp": 4.557291666666667,
+            "low_pp": -6.673177083333333,
+            "worst": 140
+          },
+          "uniform_time_16": {
+            "best": -121,
+            "cost": 16,
+            "eligible": false,
+            "high_pp": 31.380208333333332,
+            "low_pp": -3.9388020833333335,
+            "worst": 964
+          },
+          "uniform_time_192": {
+            "best": -204,
+            "cost": 192,
+            "eligible": true,
+            "high_pp": 3.6783854166666665,
+            "low_pp": -6.640625,
+            "worst": 113
+          },
+          "uniform_time_32": {
+            "best": -162,
+            "cost": 32,
+            "eligible": false,
+            "high_pp": 21.2890625,
+            "low_pp": -5.2734375,
+            "worst": 654
+          },
+          "uniform_time_4": {
+            "best": -75,
+            "cost": 4,
+            "eligible": false,
+            "high_pp": 62.565104166666664,
+            "low_pp": -2.44140625,
+            "worst": 1922
+          },
+          "uniform_time_64": {
+            "best": -167,
+            "cost": 64,
+            "eligible": false,
+            "high_pp": 9.602864583333334,
+            "low_pp": -5.436197916666667,
+            "worst": 295
+          },
+          "uniform_time_8": {
+            "best": -100,
+            "cost": 8,
+            "eligible": false,
+            "high_pp": 47.135416666666664,
+            "low_pp": -3.2552083333333335,
+            "worst": 1448
+          }
+        },
+        "pairs": 3072,
+        "selected": "uniform_time_128",
+        "slots": 64
+      },
+      "storage": {
+        "inputs": "58e12adf5689c73c7e0db468f455e53b462bf6bd3e070ce2cbb3a4f84e57ad4a",
+        "limit_pp": 5,
+        "methods": {
+          "direct_1": {
+            "best": -91,
+            "cost": 32768,
+            "eligible": false,
+            "high_pp": 27.376302083333332,
+            "low_pp": -2.9622395833333335,
+            "worst": 841
+          },
+          "direct_2": {
+            "best": -97,
+            "cost": 16384,
+            "eligible": false,
+            "high_pp": 26.790364583333332,
+            "low_pp": -3.1575520833333335,
+            "worst": 823
+          },
+          "direct_4": {
+            "best": -116,
+            "cost": 8192,
+            "eligible": false,
+            "high_pp": 27.408854166666668,
+            "low_pp": -3.7760416666666665,
+            "worst": 842
+          },
+          "direct_8": {
+            "best": -101,
+            "cost": 4096,
+            "eligible": false,
+            "high_pp": 41.569010416666664,
+            "low_pp": -3.2877604166666665,
+            "worst": 1277
+          },
+          "rebind_1": {
+            "best": -207,
+            "cost": 32768,
+            "eligible": true,
+            "high_pp": 3.9388020833333335,
+            "low_pp": -6.73828125,
+            "worst": 121
+          },
+          "rebind_2": {
+            "best": -219,
+            "cost": 16384,
+            "eligible": false,
+            "high_pp": 6.022135416666667,
+            "low_pp": -7.12890625,
+            "worst": 185
+          },
+          "rebind_4": {
+            "best": -172,
+            "cost": 8192,
+            "eligible": false,
+            "high_pp": 13.053385416666666,
+            "low_pp": -5.598958333333333,
+            "worst": 401
+          },
+          "rebind_8": {
+            "best": -88,
+            "cost": 4096,
+            "eligible": false,
+            "high_pp": 35.709635416666664,
+            "low_pp": -2.8645833333333335,
+            "worst": 1097
+          }
+        },
+        "pairs": 3072,
+        "selected": "rebind_1",
+        "slots": 64
+      }
+    }
+  }
+}

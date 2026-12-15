@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{What if we just store the audio?} Both representations occupy the indicated number of bytes per recording. Each three-column block gives paired accuracy on new questions (\%) for the four-bit frames and for Opus packets, followed by the paired difference in points. Each comparison uses the same read rule for both representations. The small waveform header includes the original duration and decoder alignment. The full-size Ogg comparison uses a different implementation.}
+\label{tab:packet}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr rrl rrl@{}}
+\toprule
+&&\multicolumn{3}{c}{Rebind} &\multicolumn{3}{c}{Direct}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & KiB & Code & Opus & Code $-$ Opus & Code & Opus & Code $-$ Opus\\
+\midrule
+\rows{packet_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,131 @@
+{
+  "hashes": {
+    "adaptive": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+    "planes2": "0e850867f1121a0572687b7225f5ab7fa0eb64fba6e556a812becdab93cea94e"
+  },
+  "reply": {
+    "answers": [
+      {
+        "answer": "no",
+        "bytes_cached": 28672,
+        "bytes_read": 28672,
+        "bytes_used": 28672,
+        "evaluations": 2,
+        "first": {
+          "answer": "no",
+          "gap": 0.625,
+          "scores": [
+            24.125,
+            24.75
+          ]
+        },
+        "format": "binary",
+        "method": "direct",
+        "question": "Can you hear a drum?",
+        "result": {
+          "answer": "no",
+          "gap": 2.125,
+          "scores": [
+            23.75,
+            25.875
+          ]
+        },
+        "sha256_used": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "yes",
+        "bytes_cached": 28672,
+        "bytes_read": 0,
+        "bytes_used": 28672,
+        "evaluations": 1,
+        "first": null,
+        "format": "binary",
+        "method": "direct",
+        "question": "Can you hear fingers snapping?",
+        "result": {
+          "answer": "yes",
+          "gap": 1.5,
+          "scores": [
+            26.25,
+            24.75
+          ]
+        },
+        "sha256_used": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "no",
+        "bytes_cached": 28672,
+        "bytes_read": 0,
+        "bytes_used": 28672,
+        "evaluations": 1,
+        "first": null,
+        "format": "binary",
+        "method": "direct",
+        "question": "Can you hear a harmonica?",
+        "result": {
+          "answer": "no",
+          "gap": 1.25,
+          "scores": [
+            23.875,
+            25.125
+          ]
+        },
+        "sha256_used": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "no",
+        "bytes_cached": 28672,
+        "bytes_read": 0,
+        "bytes_used": 28672,
+        "evaluations": 1,
+        "first": null,
+        "format": "binary",
+        "method": "direct",
+        "question": "Can you hear someone screaming?",
+        "result": {
+          "answer": "no",
+          "gap": 3.125,
+          "scores": [
+            23.75,
+            26.875
+          ]
+        },
+        "sha256_used": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "threshold": 1.375
+      },
+      {
+        "answer": "Reversing beeps",
+        "bytes_cached": 28672,
+        "bytes_read": 0,
+        "bytes_used": 28672,
+        "ended": true,
+        "evaluations": 1,
+        "format": "word",
+        "method": "direct",
+        "question": "What is one sound you can hear?",
+        "sha256_used": "481f3f97c64dcc549bd91e7c0d6fe7a6dbcc9db10ff5fe6a75a1092ee0f19818",
+        "tokens": [
+          693,
+          3004,
+          287,
+          387,
+          7124,
+          151645
+        ]
+      }
+    ],
+    "binary_bytes": 28672,
+    "bytes": 28672,
+    "bytes_read": 28672,
+    "cache": "switch",
+    "codec": "progressive",
+    "evaluations": 6,
+    "model": "dasheng",
+    "seed": null,
+    "yes_option": "A"
+  },
+  "source": "16b9eb77d37c6eb0150e160d7437a74024c724a05d7e36aaaf2385691c8f2bfc"
+}

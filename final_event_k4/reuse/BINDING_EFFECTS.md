@@ -1,0 +1,15 @@
+# How a positive effect of moving the question can coexist with a worse system
+
+This is an additional analysis after seeing all four readers. We reuse only the saved sequential trials of the [first code](PROTOCOL.md) and the [other two decoders](PORTABILITY.md). No reader is selected here. Each comparison uses the same writer at both times, including on MiDashengLM. The prespecified policy for that model remains Direct.
+
+A paired success requires correct answers on both sides of a substitution. Let a and b use the original uncompressed input to the writer, with respectively the first or the current question. Let c and d use the four-bit Frame reconstruction, again with the first or the current question. The writer always emits its ordinary four vectors to the reader. The retrieval comparisons c and d require exactly the same stored file and number of calls. The uncompressed version b is a reference that would require the original features.
+
+Under complete crossing and equal weighting, the current-question rate equals the corresponding diagonal rate. We check this identity on the same recordings and writer fits for both input types. There are two ways to account for the difference between the four-bit solution and the original writer.
+
+- d−a = (b−a) + (d−b). The first term is how much the original writer could gain by seeing the right question on native features. The second is the change due to compression on that diagonal.
+- d−a = (c−a) + (d−c). The first term measures the effect of compressing before asking the initial question. The second changes the timing on **identical compressed bytes**.
+- The interaction equals (d−c)−(b−a) = (d−b)−(c−a). It is a paired change in the timing effect under the two representations. Positive and negative values are both meaningful. No additivity of the model's logits or reader decisions is presumed.
+
+The original collision ceiling C gives b−C as a lower bound on b−a. When b−C is less than five points, a five-point retention guarantee alone need not certify an improvement via this ceiling. That does not imply the method fails. No generalization claim can be made from four hand-selected readers.
+
+The [independent recount](binding_effects.py) starts from the two full binary response grids per file. It finds the four edges of the quartet by comparing truth patterns. It counts original and redirected successes and reconstructs the row ceiling without using the original scoring functions. Each fit and group contributes integer units on a scale of 64. Its group and crossed endpoints use 20,000 integer multiplicity draws and linear quantile interpolation. It checks the original and additional readers' three criteria, both diagonal identities, both timing contrasts against the archived per-arm results, and the absolute scores before writing the [report](binding_effects.json). All post hoc contrasts are descriptive. Their intervals are for the paired differences directly. No interval is obtained by subtracting two interval endpoints.

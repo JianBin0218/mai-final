@@ -1,0 +1,69 @@
+\section{Resolving an uncertain choice}
+\label{app:disclosure}
+
+\paragraph{One bit can resolve many trials.}
+A worst-case upper bound above five points need not indicate a harmful change. We simulate asking which file in a target slot contains the event named by the first question. Each response fixes the orientation for all 48 trials in the slot. The question is whether the \emph{empirical} loss on original pairs exceeds five points. This is a decision about a finite collection of known complementary substitutions, separate from inference over new recordings. Active testing can reduce annotation for estimating performance~\cite{activetest}, and model disagreements can focus a sequential regression test~\cite{discern}. Here the coupling of labels within a slot gives a deterministic threshold problem related to Boolean function evaluation~\cite{threshold}.
+
+\paragraph{Exact stopping.}
+In counts, let $d_s(h)=m_{bs}(h)-m_{as}(h)$ and $(l_s,u_s)$ be its minimum and maximum. For a disclosed orientation use its true loss at both endpoints. Keep $[l_s,u_s]$ on all remaining slots. With $N$ paired trials and $t=\lfloor N/20\rfloor$, accept if the summed upper endpoint is at most $t$ and reject if the summed lower endpoint exceeds $t$. Otherwise query another slot. The extremizing assignments remain attainable after any sequence of disclosures. This reasoning also permits a specified number $e$ of errors among disclosed bits. Subtract the $e$ largest possible downward corrections to get the lower limit and add the $e$ largest possible upward corrections to get the upper limit. In each direction we may realize these changes together. If all influential slots are exhausted and uncertainty remains, abstain.
+
+\paragraph{Order.}
+Use disclosed losses where available. Else guess each orientation from the larger \arm{Matched} score, predicting the midpoint loss on ties. If the predicted total loss is at most $N/20$, query the slot giving the greatest predicted reduction of the upper limit. Otherwise seek the largest predicted increase of the lower limit. Break ties by interval width, then input order. Update after each disclosure. These hints affect only order. The final verdict is valid even when every hint is wrong, provided the disclosed bits respect the error allowance.
+
+\paragraph{How few bits could suffice?}
+For an acceptable change, each truthful disclosure reduces the upper limit by $u_s-d_s(h_s)$. Even an informed auditor must disclose enough assignments to bring that limit down to $t$. For an unacceptable change use $d_s(h_s)-l_s$ and exceed $t$. The largest such contributions give the least possible number of disclosures. With $e$ potential errors we must discount the largest $e$ contributions among the queried slots. For any fixed number of queries, taking the largest contributions still maximizes the remaining sum by comparing each ordered rank. If the old model strictly favors the true orientation in every influential slot, the guided order attains this optimum. In contrast, choosing the widest interval first minimizes remaining interval width for any given number of exact disclosures.
+
+\begin{table*}[t]
+\centering
+\caption{\textbf{Checking one more halving of cost.} Two examples chosen from development. Each first row uses 64 old slots, each second row uses 160 new slots. Half reduces storage, four reduces the number of acoustic positions. $U$ and actual loss $L$ are in points. Pass means $100L\le 5$ on that set. The last five columns count simulated disclosures with guided, widest-first, mean of 20,000 random orders, a minimum using the key, and guided with allowance for one wrong reply. Every order skips zero-width slots. A dash denotes abstention.}
+\label{tab:disclosures}
+\small\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrrrrr@{}}
+\toprule
+Model & Change & Slots & $100U$ & $100L$ & Result & Guided & Widest & Random & Minimum & One error \\
+\midrule
+\rows{disclosures_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{Simulation.}
+We use existing annotations, with truthful replies even in the error-tolerant audit. Each model has 11 separate changes, the eight frame candidates and three tested lengths. Each starts with the full key hidden. We chose the two illustrations in Table~\ref{tab:disclosures} after seeing the old results and fixed them before reading any new outcomes. On the 64 earlier slots they reduce the Qwen storage budget from 32 to 16~KiB or the MiDashengLM read from eight to four positions. Only two and nine disclosures are needed, respectively. On the 160 additional slots the completely hidden interval is inconclusive in \rnum{qwen/audit/test/ambiguous} Qwen and \rnum{dasheng/audit/test/ambiguous} MiDashengLM cases. Guided verification attains the minimum on \rnum{qwen/audit/test/optimal} and \rnum{dasheng/audit/test/optimal} of those cases. No test disclosure enters model selection. The procedure needs no extra model calls, but it assumes that predictions on all original pairs are already available.
+
+\subsection{Certifying the original bootstrap decisions}
+\label{app:verdict}
+
+Can we stop before seeing the whole key when a claim depends on \emph{lower confidence endpoints} for several quantities? We check the original group bootstrap, with its fixed draws and six fixed fits. This procedure requires model outputs for the entire sample. It only economizes on labels needed to verify a result.
+
+On sound swaps we again ask for one orientation. It applies to new questions too, giving 96 new pairs in addition to the 48 original ones. On human questions the known structure is weaker. The auditor knows which 198 files were selected using their labels and that each has two majority yes and two majority no answers. Each file admits $\binom42=6$ assignments. We recompute the eight triples under each assignment. A disclosure gives the four answers for one file. No assumption about a question being the negation of another is required. Predictions on exchanged records are fixed throughout.
+
+\paragraph{An exact interval for each lower endpoint.}
+Let $v_{sj}(h)$ be the contribution to criterion $j$ under assignment $h$ on unit $s$, averaging repetitions first. Each difference uses the same $h$ for both systems. With $w_{bs}$ the weight of unit $s$ in group draw $b$, write the reported lower endpoint as
+\begin{equation}
+ q_j(h)=Q_{.025}\left(\left\{\sum_s w_{bs}v_{sj}(h_s)\right\}_b\right).
+\end{equation}
+Let $H_s$ be the compatible alternatives, a singleton after disclosure. Then
+\begin{equation}
+ \min_{h\in\prod_s H_s} q_j(h)=
+ Q_{.025}\left(\left\{\sum_s w_{bs}\min_{a\in H_s}v_{sj}(a)\right\}_b\right).
+\end{equation}
+The same minimizing assignment works for \emph{every} bootstrap draw by nonnegativity of the weights. The percentile is monotone. Maximizing gives the other sharp endpoint. Two units in one group always have the same weight. For a crossed bootstrap that varies fit weights, a minimizing assignment could depend on the draw.
+
+We certify a pass when every minimum meets its criterion. This is necessary and sufficient for all completions to pass. We certify a failure when any maximum misses its criterion. This suffices but can be conservative because different criteria may require incompatible assignments. Withhold a verdict in all other cases. The computation uses integer counts, including linear interpolation between ranks 500 and 501 of the 20,000 draws.
+
+\begin{table*}[tp]
+\midtab
+\caption{\textbf{Disclosures to reproduce the interval decisions.} The full-size rule on sound swaps has three criteria per model. Human questions add comparisons with text and with exchanged records. Each row starts afresh. The joint test shares each answer across models. Units are orientations and complete file keys, respectively. Random gives the median count across 128 orders.}
+\label{tab:verdict}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Test & Models & Available & Decision & Guided & Widest & Random\\
+\midrule
+\rows{verdict_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\paragraph{Ordering and interpretation.}
+We forecast the decision using assignments favored by original \arm{Matched} pairs, pooling these hints for a joint test and averaging tied choices. For a predicted pass, rank units greedily by the forecast reduction in unmet lower-endpoint requirements. For a predicted failure, focus on the criterion with the largest predicted shortfall and seek to lower its upper limit. The ordering approximates shifts in a percentile by shifts in the mean. Only the exact calculation may stop the audit. We also sort by summed width and test random orders, skipping rows with no variation on any unresolved criterion. Table~\ref{tab:verdict} checks each stop against the fully labeled result. This recovers the verdict of a specified resampling procedure. It gives no new population guarantee or estimate of the cost of constructing a balanced subset.

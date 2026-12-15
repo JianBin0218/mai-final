@@ -1,0 +1,124 @@
+{
+  "hashes": {
+    "adaptive": "e9fe1a93897eb2fee3a01dcbcdcc26610a66bd37d630961e6855d4315de43ed3",
+    "planes2": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847"
+  },
+  "reply": {
+    "answers": [
+      {
+        "answer": "yes",
+        "bytes_read": 32768,
+        "evaluations": 2,
+        "first": {
+          "answer": "no",
+          "gap": 0.25,
+          "scores": [
+            16.375,
+            16.625
+          ]
+        },
+        "question": "Can you hear a tambourine?",
+        "request_suffix": true,
+        "result": {
+          "answer": "yes",
+          "gap": 2.125,
+          "scores": [
+            17.875,
+            15.75
+          ]
+        },
+        "sha256_read": "e9fe1a93897eb2fee3a01dcbcdcc26610a66bd37d630961e6855d4315de43ed3",
+        "threshold": 3.125
+      },
+      {
+        "answer": "yes",
+        "bytes_read": 16384,
+        "evaluations": 1,
+        "first": {
+          "answer": "yes",
+          "gap": 6.1875,
+          "scores": [
+            19.75,
+            13.5625
+          ]
+        },
+        "question": "Can you hear scissors?",
+        "request_suffix": false,
+        "result": {
+          "answer": "yes",
+          "gap": 6.1875,
+          "scores": [
+            19.75,
+            13.5625
+          ]
+        },
+        "sha256_read": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847",
+        "threshold": 3.125
+      },
+      {
+        "answer": "no",
+        "bytes_read": 16384,
+        "evaluations": 1,
+        "first": {
+          "answer": "no",
+          "gap": 6.75,
+          "scores": [
+            11.5,
+            18.25
+          ]
+        },
+        "question": "Can you hear a piano?",
+        "request_suffix": false,
+        "result": {
+          "answer": "no",
+          "gap": 6.75,
+          "scores": [
+            11.5,
+            18.25
+          ]
+        },
+        "sha256_read": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847",
+        "threshold": 3.125
+      },
+      {
+        "answer": "yes",
+        "bytes_read": 16384,
+        "evaluations": 1,
+        "first": {
+          "answer": "yes",
+          "gap": 6.1875,
+          "scores": [
+            19.125,
+            12.9375
+          ]
+        },
+        "question": "Can you hear a zipper?",
+        "request_suffix": false,
+        "result": {
+          "answer": "yes",
+          "gap": 6.1875,
+          "scores": [
+            19.125,
+            12.9375
+          ]
+        },
+        "sha256_read": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847",
+        "threshold": 3.125
+      }
+    ],
+    "bytes": 32768,
+    "codec": "progressive",
+    "method": "rebind",
+    "model": "qwen",
+    "seed": 17,
+    "yes_option": "A"
+  },
+  "source": "3365ba6f6a757873b26aee5acf40b6ff35822c7287025cfef27e5ca8fb5b6fdf",
+  "study": "earlier mixed-confidence development example",
+  "truth": [
+    1,
+    0,
+    0,
+    1
+  ]
+}

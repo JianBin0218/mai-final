@@ -1,0 +1,27 @@
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Two paths from the original writer to the four-bit Rebind reader.}
+All changes are in pp. The native timing effect $T_r$ equals the old diagonal minus the old new-question rate. $T_c$ changes the question on identical coded bytes. $K_i$ and $K_q$ change the input representation with the initial or current prompt held fixed. $T_r+K_q=K_i+T_c$ gives the net gain before rounding. Intervals are paired over quartets. X also resamples fits. All four models use Rebind in this comparison.}
+\label{tab:paths}
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrlllr@{}}
+\toprule
+Model & Names & $\Mzero-\Czero$ & $T_r$ & $K_q$ & $K_i$ & $T_c$ & $T_c$ (X) & $T_c-T_r$ & Net\\
+\midrule
+\rows{paths_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\paragraph{A useful timing effect can coexist with a worse system.}
+Table~\ref{tab:families} reports the original transfer test. MERaLiON passes on familiar names by group, but fails when writer fits are also resampled. With withheld names its original paired rate drops by more than five points. Voxtral fails on both samples. These readers use different writers and weaker original decision rules. Neither exhibits the large positive $\Mzero-\Czero$ of the two primary models. Our sufficient condition in Sec.~\ref{sec:limits} cannot certify a gain for them even under zero original loss.
+
+We added the accounting in Table~\ref{tab:paths} after seeing these outcomes. Call the paired scores for native features with the initial and current question $a,b$, and those with reconstructed features $c,d$. Then
+\begin{align}
+d-a&=\underbrace{(b-a)}_{T_r}+\underbrace{(d-b)}_{K_q}\\
+   &=\underbrace{(c-a)}_{K_i}+\underbrace{(d-c)}_{T_c}.\nonumber
+\end{align}
+The native timing effect measures how much reuse could gain with the original acoustic evidence. The timing effect on coded bytes measures how much of that opportunity remains. Their difference $T_c-T_r$ equals $K_q-K_i$. We estimate it on each paired draw and independently reproduce both published diagonal rates and all acceptance decisions from the raw logits.
+
+On Voxtral's familiar names, using the current question on the same bytes gains $\rnum{effects/voxtral/familiar/timing_code/signed}$ pp. Its crossed interval includes zero. Coding while retaining the initial question changes paired accuracy by $\rnum{effects/voxtral/familiar/coding_first/signed}$ pp. The combination loses ground. With Qwen's withheld names, coding has little effect when asking the initial question but substantially reduces what the current question recovers. The interaction is $\rnum{effects/qwen/unseen/interaction/signed}$ pp \rnum{effects/qwen/unseen/interaction/CI}. These are paired accounting identities on the observed samples, with no pooling across decoders.

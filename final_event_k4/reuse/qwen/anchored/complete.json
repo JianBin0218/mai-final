@@ -1,0 +1,818 @@
+{
+  "files": {
+    "00.json.gz": "2d9f2f5665b01518caf73235018ec73f4540d962b512de45d9fa32bf621bb402",
+    "01.json.gz": "c9be01fd5396b97cf771174c6adf9f5dc4097225b7d7259a0a795479c70854f1",
+    "02.json.gz": "6b954be9e0c278fee00debdc7c68fa3c895ca7e790c5f825102bd26c4bf687d5",
+    "03.json.gz": "38b0679c83003d39d2df003a3c1f1a26e133687f5f21a34c0ab4fb1b514eb037",
+    "04.json.gz": "239d9c28517c0bb9cda115e892c5a1e5c15674f65065f8c276a6776a7f4ac182",
+    "05.json.gz": "ab1310a532c0e5d5b12d18ff40c4b4a9f5091f958a368031cca7f9525ababcaa",
+    "06.json.gz": "6679d42b3805345f17ad05e3a4b7b924e86a4e1cda930251ef5e040a2f19f068",
+    "07.json.gz": "17070f6ef5b602ff929eb085bcfed2579a83f5b6b6d751291ac49d213a2a93a4",
+    "08.json.gz": "fc23b92ee1a91780db6b82c9cee04a5e121e6ec64f3b1ff3c2519a1846c35f60",
+    "09.json.gz": "9f072ae6e1d8a2225d8fbca251d12e599aa16da4ee51792f1895ee1befdb34ea",
+    "10.json.gz": "c6eea0df3df2f2b2c91440451a760faacb4ea8fd47da449d0bc24277ed2cb7da",
+    "11.json.gz": "a187ad55fdeea93cef87f35c711f189550b3f1758a84b84260af52e2eb71965e",
+    "12.json.gz": "a807d61f72755ff16303c5bdfbd436ef588589366821566685b820aa742597f8",
+    "13.json.gz": "55d10526a4c07ddb869b61a053f88448ab4e97d933a35484d4bcc06a62bcac35",
+    "14.json.gz": "31827c672b55bf2a3602f8bda267f20439981a45be5454eff3785bdfa9a903dd",
+    "15.json.gz": "5dabadae627360a54023bd4a295e8e5e719b517efc3fed0820a8f710fb3a4ff2",
+    "16.json.gz": "c0538353a5f5a60e2e62084a1b258781fd86bbaa2d5c09c545479bdad50c0134",
+    "17.json.gz": "38e55c4d8c2075c7ac26a9288491c29d4dbee21e778db52cefbafe9b048533ff",
+    "18.json.gz": "73443cca49ff46db6b080317287c67ff4dab9d1e5f8e4764d37fa74f8e4ab77f",
+    "19.json.gz": "829e6ec05ff3202bea6fa296abb0281305ac827d1860c46b8d20e413bb567d87"
+  },
+  "gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "job": {
+    "code": {
+      "ANCHORS.md": "da99fd27673c795012f14e2cad1ef168c70ae6f906b3492b41c552b98b859df3",
+      "anchor_fit.py": "bdec70655bc8401aae8c17addeb0da9b4350eb3b941c5ff928375cb375ce66b8",
+      "anchors.py": "707d6cf68975e012ecc4b18b043c46f485a43b58febfd8071f6709821e31f1d2",
+      "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1",
+      "test_anchors.py": "ce2f0a571be817d93cda4a423d5ca2c5a9b2c257594bc82a3545ff04617eff98",
+      "thresholds.py": "08842b4b4660f2d0360db4751b050a1f1377eb692326a7aec1f5e50fccedf48f",
+      "trace_memory.py": "57d40c8a1eba0cd1b5ba7a0e4e3157f5f6a20eedb593e460eafb68052d4aa381"
+    },
+    "model": "qwen",
+    "primary": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+    "roster": {
+      "bank": [
+        "Can you hear a baby crying?",
+        "Can you hear a can being opened?",
+        "Can you hear a car horn?",
+        "Can you hear a cat meowing?",
+        "Can you hear a chainsaw?",
+        "Can you hear a clock ticking?",
+        "Can you hear a computer mouse clicking?",
+        "Can you hear a cow mooing?",
+        "Can you hear a crackling fire?",
+        "Can you hear a crow cawing?",
+        "Can you hear a dog barking?",
+        "Can you hear a frog croaking?",
+        "Can you hear a hand saw?",
+        "Can you hear a helicopter?",
+        "Can you hear a hen clucking?",
+        "Can you hear a pig oinking?",
+        "Can you hear a rooster crowing?",
+        "Can you hear a sheep bleating?",
+        "Can you hear a siren?",
+        "Can you hear a toilet flushing?",
+        "Can you hear a train?",
+        "Can you hear a vacuum cleaner?",
+        "Can you hear a washing machine?",
+        "Can you hear an airplane?",
+        "Can you hear an alarm clock?",
+        "Can you hear an engine running?",
+        "Can you hear birds chirping?",
+        "Can you hear church bells?",
+        "Can you hear crickets?",
+        "Can you hear fireworks?",
+        "Can you hear footsteps?",
+        "Can you hear glass breaking?",
+        "Can you hear insects buzzing?",
+        "Can you hear knocking on a door?",
+        "Can you hear people clapping?",
+        "Can you hear rain?",
+        "Can you hear sea waves?",
+        "Can you hear someone breathing?",
+        "Can you hear someone brushing their teeth?",
+        "Can you hear someone coughing?",
+        "Can you hear someone drinking?",
+        "Can you hear someone laughing?",
+        "Can you hear someone sneezing?",
+        "Can you hear someone snoring?",
+        "Can you hear thunder?",
+        "Can you hear typing on a keyboard?",
+        "Can you hear water being poured?",
+        "Can you hear water dripping?",
+        "Can you hear wind blowing?"
+      ],
+      "probes": [
+        "Can you hear someone brushing their teeth?",
+        "Can you hear a can being opened?",
+        "Can you hear a chainsaw?",
+        "Can you hear an alarm clock?",
+        "Can you hear a cow mooing?",
+        "Can you hear a crackling fire?",
+        "Can you hear a baby crying?",
+        "Can you hear someone drinking?",
+        "Can you hear a hand saw?",
+        "Can you hear a hen clucking?",
+        "Can you hear insects buzzing?",
+        "Can you hear a computer mouse clicking?",
+        "Can you hear a pig oinking?",
+        "Can you hear water being poured?",
+        "Can you hear a rooster crowing?",
+        "Can you hear a sheep bleating?",
+        "Can you hear someone snoring?",
+        "Can you hear a vacuum cleaner?",
+        "Can you hear a washing machine?"
+      ],
+      "roster": [
+        {
+          "index": 44,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-11-02.wav"
+        },
+        {
+          "index": 124,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-31-02.wav"
+        },
+        {
+          "index": 133,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-33-03.wav"
+        },
+        {
+          "index": 173,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-43-03.wav"
+        },
+        {
+          "index": 48,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-12-02.wav"
+        },
+        {
+          "index": 139,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-34-13.wav"
+        },
+        {
+          "index": 81,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-20-03.wav"
+        },
+        {
+          "index": 168,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-42-02.wav"
+        },
+        {
+          "index": 13,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-03-03.wav"
+        },
+        {
+          "index": 64,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-16-02.wav"
+        },
+        {
+          "index": 9,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-02-03.wav"
+        },
+        {
+          "index": 69,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-17-03.wav"
+        },
+        {
+          "index": 119,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-29-13.wav"
+        },
+        {
+          "index": 34,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-08-12.wav"
+        },
+        {
+          "index": 37,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-09-03.wav"
+        },
+        {
+          "index": 129,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-32-03.wav"
+        },
+        {
+          "index": 20,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-05-02.wav"
+        },
+        {
+          "index": 109,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-27-03.wav"
+        },
+        {
+          "index": 26,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-06-12.wav"
+        },
+        {
+          "index": 93,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-23-03.wav"
+        },
+        {
+          "index": 152,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-38-02.wav"
+        },
+        {
+          "index": 141,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-35-03.wav"
+        },
+        {
+          "index": 176,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-44-02.wav"
+        },
+        {
+          "index": 102,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-25-12.wav"
+        },
+        {
+          "index": 72,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-18-02.wav"
+        },
+        {
+          "index": 183,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-45-13.wav"
+        },
+        {
+          "index": 161,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-40-03.wav"
+        },
+        {
+          "index": 144,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-36-02.wav"
+        },
+        {
+          "index": 78,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-19-12.wav"
+        },
+        {
+          "index": 149,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-37-03.wav"
+        },
+        {
+          "index": 1,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-00-03.wav"
+        },
+        {
+          "index": 54,
+          "key": "reference",
+          "path": "final_event_k4/clips/train-13-12.wav"
+        },
+        {
+          "index": 0,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-00-02-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear footsteps?",
+            "Can you hear a cat meowing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 1,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-00-03-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear footsteps?",
+            "Can you hear a cat meowing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 2,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-00-12-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear footsteps?",
+            "Can you hear a cat meowing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 3,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-00-13-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear footsteps?",
+            "Can you hear a cat meowing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 4,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-01-02-seq.wav",
+          "stems": [
+            "Can you hear rain?",
+            "Can you hear someone coughing?",
+            "Can you hear thunder?",
+            "Can you hear people clapping?"
+          ]
+        },
+        {
+          "index": 5,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-01-03-seq.wav",
+          "stems": [
+            "Can you hear rain?",
+            "Can you hear someone coughing?",
+            "Can you hear thunder?",
+            "Can you hear people clapping?"
+          ]
+        },
+        {
+          "index": 6,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-01-12-seq.wav",
+          "stems": [
+            "Can you hear rain?",
+            "Can you hear someone coughing?",
+            "Can you hear thunder?",
+            "Can you hear people clapping?"
+          ]
+        },
+        {
+          "index": 7,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-01-13-seq.wav",
+          "stems": [
+            "Can you hear rain?",
+            "Can you hear someone coughing?",
+            "Can you hear thunder?",
+            "Can you hear people clapping?"
+          ]
+        },
+        {
+          "index": 8,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-02-02-seq.wav",
+          "stems": [
+            "Can you hear someone laughing?",
+            "Can you hear a dog barking?",
+            "Can you hear someone sneezing?",
+            "Can you hear a siren?"
+          ]
+        },
+        {
+          "index": 9,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-02-03-seq.wav",
+          "stems": [
+            "Can you hear someone laughing?",
+            "Can you hear a dog barking?",
+            "Can you hear someone sneezing?",
+            "Can you hear a siren?"
+          ]
+        },
+        {
+          "index": 10,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-02-12-seq.wav",
+          "stems": [
+            "Can you hear someone laughing?",
+            "Can you hear a dog barking?",
+            "Can you hear someone sneezing?",
+            "Can you hear a siren?"
+          ]
+        },
+        {
+          "index": 11,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-02-13-seq.wav",
+          "stems": [
+            "Can you hear someone laughing?",
+            "Can you hear a dog barking?",
+            "Can you hear someone sneezing?",
+            "Can you hear a siren?"
+          ]
+        },
+        {
+          "index": 12,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-03-02-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear a crow cawing?"
+          ]
+        },
+        {
+          "index": 13,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-03-03-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear a crow cawing?"
+          ]
+        },
+        {
+          "index": 14,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-03-12-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear a crow cawing?"
+          ]
+        },
+        {
+          "index": 15,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-03-13-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear a crow cawing?"
+          ]
+        },
+        {
+          "index": 16,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-04-02-seq.wav",
+          "stems": [
+            "Can you hear church bells?",
+            "Can you hear crickets?",
+            "Can you hear a toilet flushing?",
+            "Can you hear a dog barking?"
+          ]
+        },
+        {
+          "index": 17,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-04-03-seq.wav",
+          "stems": [
+            "Can you hear church bells?",
+            "Can you hear crickets?",
+            "Can you hear a toilet flushing?",
+            "Can you hear a dog barking?"
+          ]
+        },
+        {
+          "index": 18,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-04-12-seq.wav",
+          "stems": [
+            "Can you hear church bells?",
+            "Can you hear crickets?",
+            "Can you hear a toilet flushing?",
+            "Can you hear a dog barking?"
+          ]
+        },
+        {
+          "index": 19,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-04-13-seq.wav",
+          "stems": [
+            "Can you hear church bells?",
+            "Can you hear crickets?",
+            "Can you hear a toilet flushing?",
+            "Can you hear a dog barking?"
+          ]
+        },
+        {
+          "index": 20,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-05-02-seq.wav",
+          "stems": [
+            "Can you hear thunder?",
+            "Can you hear a crow cawing?",
+            "Can you hear someone sneezing?",
+            "Can you hear crickets?"
+          ]
+        },
+        {
+          "index": 21,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-05-03-seq.wav",
+          "stems": [
+            "Can you hear thunder?",
+            "Can you hear a crow cawing?",
+            "Can you hear someone sneezing?",
+            "Can you hear crickets?"
+          ]
+        },
+        {
+          "index": 22,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-05-12-seq.wav",
+          "stems": [
+            "Can you hear thunder?",
+            "Can you hear a crow cawing?",
+            "Can you hear someone sneezing?",
+            "Can you hear crickets?"
+          ]
+        },
+        {
+          "index": 23,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-05-13-seq.wav",
+          "stems": [
+            "Can you hear thunder?",
+            "Can you hear a crow cawing?",
+            "Can you hear someone sneezing?",
+            "Can you hear crickets?"
+          ]
+        },
+        {
+          "index": 24,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-06-02-seq.wav",
+          "stems": [
+            "Can you hear a toilet flushing?",
+            "Can you hear an engine running?",
+            "Can you hear rain?",
+            "Can you hear a car horn?"
+          ]
+        },
+        {
+          "index": 25,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-06-03-seq.wav",
+          "stems": [
+            "Can you hear a toilet flushing?",
+            "Can you hear an engine running?",
+            "Can you hear rain?",
+            "Can you hear a car horn?"
+          ]
+        },
+        {
+          "index": 26,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-06-12-seq.wav",
+          "stems": [
+            "Can you hear a toilet flushing?",
+            "Can you hear an engine running?",
+            "Can you hear rain?",
+            "Can you hear a car horn?"
+          ]
+        },
+        {
+          "index": 27,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-06-13-seq.wav",
+          "stems": [
+            "Can you hear a toilet flushing?",
+            "Can you hear an engine running?",
+            "Can you hear rain?",
+            "Can you hear a car horn?"
+          ]
+        },
+        {
+          "index": 28,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-07-02-seq.wav",
+          "stems": [
+            "Can you hear people clapping?",
+            "Can you hear fireworks?",
+            "Can you hear someone breathing?",
+            "Can you hear a cat meowing?"
+          ]
+        },
+        {
+          "index": 29,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-07-03-seq.wav",
+          "stems": [
+            "Can you hear people clapping?",
+            "Can you hear fireworks?",
+            "Can you hear someone breathing?",
+            "Can you hear a cat meowing?"
+          ]
+        },
+        {
+          "index": 30,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-07-12-seq.wav",
+          "stems": [
+            "Can you hear people clapping?",
+            "Can you hear fireworks?",
+            "Can you hear someone breathing?",
+            "Can you hear a cat meowing?"
+          ]
+        },
+        {
+          "index": 31,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-07-13-seq.wav",
+          "stems": [
+            "Can you hear people clapping?",
+            "Can you hear fireworks?",
+            "Can you hear someone breathing?",
+            "Can you hear a cat meowing?"
+          ]
+        },
+        {
+          "index": 32,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-08-02-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear someone laughing?",
+            "Can you hear someone coughing?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 33,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-08-03-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear someone laughing?",
+            "Can you hear someone coughing?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 34,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-08-12-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear someone laughing?",
+            "Can you hear someone coughing?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 35,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-08-13-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear someone laughing?",
+            "Can you hear someone coughing?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 36,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-09-02-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear crickets?",
+            "Can you hear footsteps?",
+            "Can you hear wind blowing?"
+          ]
+        },
+        {
+          "index": 37,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-09-03-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear crickets?",
+            "Can you hear footsteps?",
+            "Can you hear wind blowing?"
+          ]
+        },
+        {
+          "index": 38,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-09-12-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear crickets?",
+            "Can you hear footsteps?",
+            "Can you hear wind blowing?"
+          ]
+        },
+        {
+          "index": 39,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-09-13-seq.wav",
+          "stems": [
+            "Can you hear an engine running?",
+            "Can you hear crickets?",
+            "Can you hear footsteps?",
+            "Can you hear wind blowing?"
+          ]
+        },
+        {
+          "index": 40,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-10-02-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear someone coughing?",
+            "Can you hear a toilet flushing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 41,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-10-03-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear someone coughing?",
+            "Can you hear a toilet flushing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 42,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-10-12-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear someone coughing?",
+            "Can you hear a toilet flushing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 43,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-10-13-seq.wav",
+          "stems": [
+            "Can you hear wind blowing?",
+            "Can you hear someone coughing?",
+            "Can you hear a toilet flushing?",
+            "Can you hear someone breathing?"
+          ]
+        },
+        {
+          "index": 44,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-11-02-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 45,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-11-03-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 46,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-11-12-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear church bells?"
+          ]
+        },
+        {
+          "index": 47,
+          "key": "sample",
+          "path": "final_event_k4/cache/coupling/mixtures/FSD-11-13-seq.wav",
+          "stems": [
+            "Can you hear a siren?",
+            "Can you hear a car horn?",
+            "Can you hear fireworks?",
+            "Can you hear church bells?"
+          ]
+        }
+      ],
+      "seed": 2026121407,
+      "settings": {
+        "keep": [
+          0,
+          8,
+          20,
+          40
+        ],
+        "lr": 0.065,
+        "start": "pool",
+        "steps": 40
+      }
+    },
+    "seed": 17
+  },
+  "peak_mib": 18454,
+  "seconds": 281.3998626039829,
+  "stamp": "d6887eef79a81e5f4bbc37a07e5be3b57413d4d9fa64a037bb419630777183b3"
+}

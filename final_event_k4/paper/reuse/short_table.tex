@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{\textbf{Limiting the acoustic sequence at read time.}
+Using the full-size record, we always test 4 and 16 inputs with optimal segmentation and duration correction. Bold denotes the development choice if one qualified. Length counts the inputs in the writer for Qwen and in the reader for MiDashengLM. Qwen then uses four vectors in the reader. $U$ is the development bound on original loss in points. Changes compare to \arm{Matched}. We report the synchronized median for one request on the earlier recordings.}
+\label{tab:short}
+\small\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrlrrllrc@{}}
+\toprule
+Model & Length & Reconstruction & $U$ & New pair & Original change & New change & ms & Pass \\
+\midrule
+\rows{short_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}

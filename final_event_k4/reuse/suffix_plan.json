@@ -1,0 +1,44 @@
+{
+  "bootstrap": {
+    "groups": 2026121437,
+    "n": 20000,
+    "seeds": 2026121438
+  },
+  "code": {
+    "SUFFIX.md": "aeae22ef1a90753568d3ca7138ded0b6804fd38fec2149c7ec99c9385dc0ee31",
+    "adaptive_report.py": "9bccc8fc585e08146a25b573fefda52574c48e845a2956912b7ea25fa216c2ba",
+    "analyze.py": "0e24fdfb06d598a25dd36b2ae74deeffd8f391bb963a2b1a0e17ad7bdc65b3b0",
+    "controls_report.py": "7b1bf731226ee2cf7c088fd6da28fdd5eb367d07bb8f933088346919bbfc49af",
+    "metrics.py": "2c621fb5ba420cf33875cede61ec7c190700bb42498aa2f8550849a78a924cdb",
+    "prefix_results.py": "1fa6fbe6c439d19be2bdf002314494357ef56b945f81b919cd16fec1b1abb43d",
+    "progressive.py": "a71ad07473b4040890908ccd2b612701c995d2de14e4344824c7d8eab807eefe",
+    "suffix.py": "1c9d34ca4818d63a93fcce02c96d95b267ce6b92246fba712ec82f29b44c866a",
+    "suffix_report.py": "9f9fb8bda21e8b0f5bd920a05826acec76826851afbb83bd66b52d18dab0d6e2",
+    "test_suffix.py": "1f0e4f3a0179c529540babc64f595c70808fb784084f3c6622ed4b08c38a31df"
+  },
+  "lengths": {
+    "dasheng": 28672,
+    "qwen": 32768
+  },
+  "limits": {
+    "drift": 2.5,
+    "over_random": 0.0,
+    "saved": 30.0
+  },
+  "models": {
+    "dasheng": {
+      "n": 512,
+      "requests": 101,
+      "source": "ebf03d5734ff82620dacf4a1400c5119efbf11dd1683683f4534d3cd2a3d273d",
+      "threshold": 1.375
+    },
+    "qwen": {
+      "n": 3072,
+      "requests": 602,
+      "source": "919524bf457f369ba0f4955a3b11c4c1a27a8546270b8adc938277d28955d563",
+      "threshold": 3.125
+    }
+  },
+  "prefix": "8ec5a6346bb8a45d9cb9fa3c63d8ae2c3b4b99096e36513f8b4996a9fe62a868",
+  "quantile": 0.2
+}

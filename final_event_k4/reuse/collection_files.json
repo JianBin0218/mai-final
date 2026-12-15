@@ -1,0 +1,99 @@
+{
+  "input": {
+    "dasheng": "dd9dd52ae5db93da01355032c9a1cc8b06aa71a4d768b0b20afdf45a939c4367",
+    "qwen": "b3f9463cfaaeeae68d7ef91cea6765cdcc69e7afc29e177a85086ee4a3a43955"
+  },
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "models": {
+    "dasheng": {
+      "frame_1": {
+        "axes": 1056,
+        "baseline_bytes": 9175040,
+        "break_even": null,
+        "change_bytes": 15157440,
+        "codecs": {
+          "frame": 320
+        },
+        "file": "dasheng-frame_1.amset",
+        "record_bytes": 28672,
+        "records": 320,
+        "rows_sha256": "432b26566d17a7b37ca2bab709f44f95977a2644210c090e739957f01cf9be47",
+        "sha256": "b08d558b21bedbe952472eff5941df35f12e6f8e081f3e5412817551da638501",
+        "shared_bytes": 15157440,
+        "total_bytes": 24332480,
+        "width": 3584
+      },
+      "frame_8": {
+        "axes": 140,
+        "baseline_bytes": 9175040,
+        "break_even": 81,
+        "change_bytes": -6006160,
+        "codecs": {
+          "frame": 320
+        },
+        "file": "dasheng-frame_8.amset",
+        "record_bytes": 3584,
+        "records": 320,
+        "rows_sha256": "7aea6ba0f288bb62b2bdb911f52b04ca15cbe3558dc1774bbcb5f4831bac5efa",
+        "sha256": "90e706da492cfb2ffcddd966974ddfc9fda391d28555dfa464a0de398330a5c5",
+        "shared_bytes": 2022000,
+        "total_bytes": 3168880,
+        "width": 3584
+      }
+    },
+    "qwen": {
+      "factor_4": {
+        "axes": 256,
+        "baseline_bytes": 10485760,
+        "break_even": 172,
+        "change_bytes": -3652544,
+        "codecs": {
+          "factor": 320
+        },
+        "file": "qwen-factor_4.amset",
+        "record_bytes": 8192,
+        "records": 320,
+        "rows_sha256": "ee5aed8671392b7ad7ebd0df6cdf4974453a5e3055947fa79ec4919cbc0f3745",
+        "sha256": "551df93292c94bdc0fefa9b20aa628c826a3ec039bd259f51cc79cdc2262adb3",
+        "shared_bytes": 4211776,
+        "total_bytes": 6833216,
+        "width": 4096
+      },
+      "factor_8": {
+        "axes": 256,
+        "baseline_bytes": 10485760,
+        "break_even": 147,
+        "change_bytes": -4963264,
+        "codecs": {
+          "factor": 320
+        },
+        "file": "qwen-factor_8.amset",
+        "record_bytes": 4096,
+        "records": 320,
+        "rows_sha256": "dae8dfd259b4e9668675b70a205ff445ee7aa1d449e18abd8d141c51ff0fbc1b",
+        "sha256": "96d4f7320b3a64b504de667af9dc42eab5ef51b0889d509c345021b94b43b549",
+        "shared_bytes": 4211776,
+        "total_bytes": 5522496,
+        "width": 4096
+      },
+      "frame_1": {
+        "axes": 256,
+        "baseline_bytes": 10485760,
+        "break_even": null,
+        "change_bytes": 4211776,
+        "codecs": {
+          "frame": 320
+        },
+        "file": "qwen-frame_1.amset",
+        "record_bytes": 32768,
+        "records": 320,
+        "rows_sha256": "36e56a544ecadd7e0f9c029c78d7770dc104e3d381d4e9f7a3f6fc0e3ee45896",
+        "sha256": "20e0c7b2e5a3bda4ed473bb494f88ac82d549131bda0838937a6449fae3e5c8a",
+        "shared_bytes": 4211776,
+        "total_bytes": 14697536,
+        "width": 4096
+      }
+    }
+  },
+  "selection": "1af98c911addadba5b7ee3c2eeb7483f028111492842685682428a9ab6d0e51c"
+}

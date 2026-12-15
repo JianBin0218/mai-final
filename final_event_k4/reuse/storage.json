@@ -1,0 +1,155 @@
+{
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "models": {
+    "dasheng": {
+      "baseline_bytes": 28672,
+      "profiles": {
+        "1": {
+          "bytes": 28672,
+          "frames": 51,
+          "omitted": 0,
+          "profiles": {
+            "fixed_length": {
+              "break_even": null,
+              "shared_bytes": 15158122
+            },
+            "full": {
+              "break_even": null,
+              "shared_bytes": 15158122
+            }
+          },
+          "rank": 1056,
+          "unused": 3484
+        },
+        "2": {
+          "bytes": 14336,
+          "frames": 51,
+          "omitted": 0,
+          "profiles": {
+            "fixed_length": {
+              "break_even": 564,
+              "shared_bytes": 8074162
+            },
+            "full": {
+              "break_even": 1058,
+              "shared_bytes": 15158122
+            }
+          },
+          "rank": 562,
+          "unused": 6
+        },
+        "4": {
+          "bytes": 7168,
+          "frames": 51,
+          "omitted": 0,
+          "profiles": {
+            "fixed_length": {
+              "break_even": 189,
+              "shared_bytes": 4044622
+            },
+            "full": {
+              "break_even": 705,
+              "shared_bytes": 15158122
+            }
+          },
+          "rank": 281,
+          "unused": 1
+        },
+        "8": {
+          "bytes": 3584,
+          "frames": 51,
+          "omitted": 0,
+          "profiles": {
+            "fixed_length": {
+              "break_even": 81,
+              "shared_bytes": 2022682
+            },
+            "full": {
+              "break_even": 605,
+              "shared_bytes": 15158122
+            }
+          },
+          "rank": 140,
+          "unused": 24
+        }
+      },
+      "seconds": 10.25,
+      "sha256": "a4962ab38973ebfb5363065bf5b4155d0a0607d4bca2e68ac694645c5f5349a5"
+    },
+    "qwen": {
+      "baseline_bytes": 32768,
+      "profiles": {
+        "1": {
+          "bytes": 32768,
+          "frames": 256,
+          "omitted": 4,
+          "profiles": {
+            "fixed_length": {
+              "break_even": null,
+              "shared_bytes": 4212458
+            },
+            "full": {
+              "break_even": null,
+              "shared_bytes": 17322858
+            }
+          },
+          "rank": 256,
+          "unused": 0
+        },
+        "2": {
+          "bytes": 16384,
+          "frames": 256,
+          "omitted": 4,
+          "profiles": {
+            "fixed_length": {
+              "break_even": 130,
+              "shared_bytes": 2114794
+            },
+            "full": {
+              "break_even": 1058,
+              "shared_bytes": 17322858
+            }
+          },
+          "rank": 128,
+          "unused": 0
+        },
+        "4": {
+          "bytes": 8192,
+          "frames": 256,
+          "omitted": 4,
+          "profiles": {
+            "fixed_length": {
+              "break_even": 44,
+              "shared_bytes": 1065962
+            },
+            "full": {
+              "break_even": 705,
+              "shared_bytes": 17322858
+            }
+          },
+          "rank": 64,
+          "unused": 0
+        },
+        "8": {
+          "bytes": 4096,
+          "frames": 256,
+          "omitted": 4,
+          "profiles": {
+            "fixed_length": {
+              "break_even": 19,
+              "shared_bytes": 541546
+            },
+            "full": {
+              "break_even": 605,
+              "shared_bytes": 17322858
+            }
+          },
+          "rank": 32,
+          "unused": 0
+        }
+      },
+      "seconds": 10.25,
+      "sha256": "f6412d0c5f5b6b22c3d70854ae00f76e8675447147cdcd6bf6ebf7d4bd948c40"
+    }
+  }
+}

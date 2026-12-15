@@ -1,0 +1,37 @@
+\subsection{Do the extra bytes correct more mistakes?}
+\label{app:benefit}
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Can we choose the right requests to improve accuracy?} Paired success (\%) on repeated names (128 groups), further names (64) and the separate human questions (80 recordings). Random, Selective and Best all receive exactly the same number of continuations within each stratum. Best knows the key and optimizes paired success. Gain gives the paired change against Random in pp with 95\% intervals. X resamples writer fits as well. Fix and harm are percentages of all individual requests that selective retrieval corrects or spoils relative to Half. Yes requires positive lower endpoints for both gains.}
+\label{tab:benefit}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrllrrc@{}}
+\toprule
+Model & Sample & Half & Full & Random & Selective & Best & Gain & Gain X & Fix & Harm & Yes\\
+\midrule
+\rows{benefit_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+A more accurate imitation of the full read may simply repeat its mistakes. We added a separate accuracy comparison after examining the feature results on the 192 quartets and before examining the human transfer outcomes. This calculation leaves all policies and prior decisions unchanged. It addresses a choice after reading half of a file. We cannot use the gap before receiving any acoustic data.
+
+\paragraph{Expected accuracy at the same cost.}
+Consider one stratum of $n=16$ or $4$ requests from Appendices~\ref{app:suffix} and~\ref{app:field}. Let $H_i$ and $F_i$ indicate correctness on request $i$ after a half or full read respectively. Select exactly $k$ requests uniformly without replacement. For distinct requests $i,j$, their probability of joint success is
+\begin{equation}
+\frac{\begin{aligned}
+ (n-k)(n-k-1)H_i H_j + k(k-1)F_i F_j\\
+ {}+ k(n-k)(H_i F_j+ F_i H_j)
+\end{aligned}}{n(n-1)}.
+\end{equation}
+The four terms enumerate how many endpoints get an extra read and which ones. We average over pairs before taking differences and resampling. This also works when human questions belong to more than one pair.
+
+\paragraph{Best possible replacement.}
+The 16 requests in a quartet form eight disjoint edges. Spending zero, one or two extra reads on edge $(i,j)$ allows at most $H_i H_j$, $\max(H_i F_j,F_i H_j)$ or $F_i F_j$ successes. A dynamic program maximizes the sum over edges at exact total cost $k$. Each human file has only four questions, so we enumerate every subset of size $k$. We verified all formulas against exhaustive enumeration on 12 artificial 16-request strata and every balanced four-request configuration.
+
+\paragraph{When good predictions of change help.}
+Each changed binary answer either corrects or creates an error. The increase in single accuracy is their difference. The reduction in disagreement is their sum. In Table~\ref{tab:benefit}, both models gain on repeated names. On new names, Qwen corrects \rnum{benefit/qwen/novel/fixed/two}\% of requests but spoils \rnum{benefit/qwen/novel/harmed/two}\%. Neither model shows a reliable paired gain over random there.
+
+On the 80 separate recordings the paired gains over random are $\rnum{benefit/qwen/human/pair_change_random/signed}$ pp \rnum{benefit/qwen/human/pair_change_random/CI} and $\rnum{benefit/dasheng/human/pair_change_random/signed}$ pp \rnum{benefit/dasheng/human/pair_change_random/CI}. Both readers reproduce more full decisions, but neither gain in correctness excludes zero.

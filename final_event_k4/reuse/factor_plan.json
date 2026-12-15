@@ -1,0 +1,52 @@
+{
+  "budget": "d3e0d4f42bffcc814b9563ee22afe7be2450bb2fcb626ea6e841585f2544321c",
+  "choices": [
+    "frame_8",
+    "factor_8",
+    "frame_4",
+    "factor_4",
+    "frame_2",
+    "factor_2",
+    "frame_1"
+  ],
+  "compact": "f8211c330d03cce92c549d990b9e17ba67d5d87b1eeaf84a67727aa4063264c6",
+  "extra": [
+    "factor_8",
+    "factor_4",
+    "factor_2",
+    "pool_8"
+  ],
+  "files": {
+    "FACTOR.md": "8d0963ff324d6176e8163e5758a3a51a65baef4d71e12b64969e8b57d9a770a4",
+    "acoustic.py": "c15a016433f1b5b7effb58ac1582abe68f070cfffb3385e26bfe7a5f6fce2d0f",
+    "choose_record.py": "50a77d00aaed379a18e1fbbe0a153e61d19e144ccb36cb3385af69d14b8c1f82",
+    "compact_report.py": "06fdeca2c02d826c5bab7f3070fccb68bd2b564fa823b129feddbaafe826fc2e",
+    "controls_report.py": "7b1bf731226ee2cf7c088fd6da28fdd5eb367d07bb8f933088346919bbfc49af",
+    "factor.py": "34467e4de6a18ff40d98b3e67054f81ad806a44e26f191966c58aaae006ab8ab",
+    "factor_design.py": "0c1f6437c3f939da55c541a3e68981a128817cd2a38cbc83040f8cbb7f721ccf",
+    "factor_report.py": "3085c170980707ab9febd3387855c348ab4353a5aa65886f2f3cf38fc9f08d30",
+    "factor_score.py": "9da54cba9d909ce9c06c66f2d089ab0f43fea41114390c16ce4c09b09d5f6421",
+    "integrity.py": "753747d1f02aa5c485b86d470d8d1435379a9f61450c26419652f6e802490283",
+    "memory.py": "e9076aac0242747c6a65b4a0a960efd4c37719644eaa4605f56ba78dc3f00b83",
+    "metrics.py": "2c621fb5ba420cf33875cede61ec7c190700bb42498aa2f8550849a78a924cdb",
+    "rates.py": "72edd742fc97f0bab776d726c9ae75c2ea36ffb6820e5e038f3b04e8bbcfcd13",
+    "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1",
+    "retention.py": "4c4723ff757597d5294b6d2b1b46669ed4e8d39b55a7453b01f78542ecde3ead",
+    "retention_report.py": "3f32441fd823e77c0c8d0c4f1b6bc0b1f41f3857a81ca84faa3bafc20ead6090",
+    "selector_evidence.py": "9544171a58359765fe950069a6b633dd28627e0e5c67452f230cd719bceef943",
+    "test_factor.py": "6483aeab7b2eea1b3af936e4becf0743676a1572519650faad1eeab63fd9a9af"
+  },
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "models": {
+    "dasheng": {
+      "previous": "direct_8",
+      "rule": "direct",
+      "small": "frame_8"
+    },
+    "qwen": {
+      "previous": "rebind_1",
+      "rule": "rebind",
+      "small": "factor_8"
+    }
+  }
+}

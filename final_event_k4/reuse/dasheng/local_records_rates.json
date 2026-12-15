@@ -1,0 +1,67 @@
+{
+  "arms": [
+    "balanced",
+    "bf_direct",
+    "bf_rebind",
+    "blind",
+    "direct",
+    "full",
+    "legacy_acoustic",
+    "matched",
+    "original",
+    "pool4",
+    "q4_early",
+    "q8_direct",
+    "q8_rebind",
+    "rebind",
+    "rewrite",
+    "split"
+  ],
+  "estimates_checked": 100800,
+  "examples": 1296,
+  "format_key": "frames,rank,missing_tail_coefficients,unused_codes",
+  "formats": {
+    "bf": {
+      "25,573,0,10": 2,
+      "35,409,0,20": 3,
+      "45,318,0,25": 3,
+      "50,286,0,35": 136,
+      "51,281,0,4": 1152
+    },
+    "div2": {
+      "51,562,0,6": 320
+    },
+    "div4": {
+      "51,281,0,1": 320
+    },
+    "div8": {
+      "51,140,0,24": 320
+    },
+    "q4": {
+      "25,1056,0,30940": 2,
+      "35,1056,0,20380": 3,
+      "45,1056,0,9820": 3,
+      "50,1056,0,4540": 136,
+      "51,1056,0,3484": 1152
+    },
+    "q8": {
+      "25,1056,0,2270": 2,
+      "35,819,0,5": 3,
+      "45,637,0,5": 3,
+      "50,573,0,20": 136,
+      "51,562,0,8": 1152
+    }
+  },
+  "groups": {
+    "familiar_overlap": 80,
+    "familiar_seq": 80,
+    "home_raw": 48,
+    "unseen_overlap": 64,
+    "unseen_seq": 64
+  },
+  "includes_rates": true,
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "record_bytes": 28672,
+  "report": "ea90c4e6d69dbaac8faa34daa48d0f94bc0d38e95410a69fb58b586162b56e81",
+  "unique_features": 1296
+}

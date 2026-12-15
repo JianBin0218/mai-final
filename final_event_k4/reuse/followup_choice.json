@@ -1,0 +1,29 @@
+{
+  "dasheng": {
+    "codec": "adaptive",
+    "log": "222727140bbded04c1e66912a924f4f6c75c43130a3ffb643c367645bd5fcf67",
+    "rate": {
+      "adaptive": 66.40625,
+      "frame": 65.625,
+      "full": 64.84375,
+      "matched": 50.455729166666664,
+      "opus": 59.375,
+      "rewrite": 50.455729166666664,
+      "uniform": 65.625
+    },
+    "reader": "direct"
+  },
+  "qwen": {
+    "codec": "adaptive",
+    "log": "7cb558a3224916cbd91be2b17b09cace6e867223fb1b8ffb3d05fb6cd7a8469c",
+    "rate": {
+      "adaptive": 48.958333333333336,
+      "frame": 38.997395833333336,
+      "matched": 50.455729166666664,
+      "opus": 50.716145833333336,
+      "rewrite": 50.455729166666664,
+      "uniform": 50.1953125
+    },
+    "reader": "rebind"
+  }
+}

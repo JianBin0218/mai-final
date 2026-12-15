@@ -1,0 +1,50 @@
+{
+  "files": {
+    "00.json.gz": "306d7d4306b4ef27e0b79d894a485d3fe62663c9d78a686d43ecf74cd72c5662",
+    "01.json.gz": "d457d3b2c2b587fcb38fb1a9588e19fe5bc85208f9105fcdb88586e01f246134",
+    "02.json.gz": "d03b2a3c5bc39847aab30a88b7fe3b4760779213a25d3bbb5e94f8a0442080fc",
+    "03.json.gz": "0e3ff2ac99e909bd6c7f6c3d7debdce473951665049590d3a713e7142ea6cb47",
+    "04.json.gz": "fbadc4bfde262ac2793f879c60365b329af40f605c908821111a27fb5936aca9",
+    "05.json.gz": "b040fe11da77516345eea5b40e060aecbaa8095f9839829645406cdc95d478fc",
+    "06.json.gz": "b21afd78eaf709a8b9d9aac9e2a417cb133ad7ac963762ec376b6ab82e9468fe",
+    "07.json.gz": "f1840ead60c9924c9b86bcae55f98bd4e99fc49fc975d770d2ed46d559818b80",
+    "08.json.gz": "c38a1d4df73a322fb960153374f216c1a87aaa795e8f448bdf2f052d74406059",
+    "09.json.gz": "f688917862966de11fc0724aeaf9e88ea8b372ebea7070879be384ad94371533",
+    "10.json.gz": "c1106fa4ff800ade30b52836224412055889b6bbc09d4b62b7b30b3936260d82",
+    "11.json.gz": "83fa3295a651299cc0899ff7ff6b7dd07b573ad8e9304382f8eec8e193cd38b5"
+  },
+  "job": {
+    "batch": 1,
+    "features": "647dea18f3c3906609f537cd9105eb4515ff2041a228e090bcb5345361f33065",
+    "model": "qwen",
+    "n": 12,
+    "programs": {
+      "WINDOWS.md": "d3bb051725a8c606604909c12593971f4d0fb72ee6dd1993de6cae19b62063f1",
+      "generate.py": "05c4725602d23afdf5ec0b9ea8b4fe71cb3399e819a81461de8e908c3166ef58",
+      "open_design.py": "b4f38d1750e7669305ee2995f027b294ef814e1b45f2ead5ffa92c71792858fa",
+      "reader.py": "05e59d851e383cc767580f760c38df4795ed967c535411762cdcf5ebd4f70fc1",
+      "test_window_fit.py": "ec79ec6ac98aac69240fbb2e12f79d98d6147ad5879caef91a138683389f8e26",
+      "trace_memory.py": "57d40c8a1eba0cd1b5ba7a0e4e3157f5f6a20eedb593e460eafb68052d4aa381",
+      "window_fit.py": "0ccc528b232be80c7bd0aaf49042794901e37822632c34273e3152542394bdc1",
+      "window_pilot.py": "49e20e199dbd4aee6a048043a5f66b9e40430cff0c49991f5c233c055bcfecda"
+    },
+    "seed": 17,
+    "settings": {
+      "decay": 0.12,
+      "keep": [
+        0,
+        8,
+        36,
+        72
+      ],
+      "lr": 0.065,
+      "mode": "generated",
+      "prompt": "Which sound stands out most in this recording?",
+      "start": "window_generated",
+      "steps": 72,
+      "warm": 8
+    }
+  },
+  "peak_mib": 18454,
+  "seconds": 447.3938286991324
+}

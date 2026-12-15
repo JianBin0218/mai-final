@@ -1,0 +1,174 @@
+{
+  "all_improved": 48,
+  "gate": {
+    "final": 114,
+    "method": "offset",
+    "model": "qwen",
+    "out_of": 192,
+    "passed": false,
+    "target": 137,
+    "warm": 110
+  },
+  "manifest": "f943017076ba6760bdfb905b8d1db806e3a294988e8c3842053975b457446fbe",
+  "median_seconds": 20.23686003894545,
+  "ref_hits": 137,
+  "results": {
+    "0": {
+      "direct": {
+        "offset": {
+          "both_correct": 52.604,
+          "hits": 95,
+          "match": 73.958,
+          "match_pair": 49.479,
+          "rank": 83.333,
+          "yes": 49.479
+        },
+        "offsets": [
+          1.21875,
+          2.53125
+        ],
+        "raw": {
+          "both_correct": 18.75,
+          "hits": 38,
+          "match": 59.115,
+          "match_pair": 19.792,
+          "rank": 83.333,
+          "yes": 88.802
+        }
+      },
+      "loss": 0.075452154892749,
+      "parts": [
+        0.0567280143344154,
+        0.015799590619280934,
+        0.0029245499390526675
+      ],
+      "rebind": {
+        "offset": {
+          "both_correct": 58.854,
+          "hits": 110,
+          "match": 78.385,
+          "match_pair": 57.292,
+          "rank": 82.812,
+          "yes": 50.26
+        },
+        "offsets": [
+          -4.71875,
+          -4.6875
+        ],
+        "raw": {
+          "both_correct": 45.312,
+          "hits": 84,
+          "match": 71.354,
+          "match_pair": 43.75,
+          "rank": 82.812,
+          "yes": 27.604
+        }
+      }
+    },
+    "24": {
+      "direct": {
+        "offset": {
+          "both_correct": 59.896,
+          "hits": 110,
+          "match": 77.604,
+          "match_pair": 57.292,
+          "rank": 90.625,
+          "yes": 49.479
+        },
+        "offsets": [
+          1.5,
+          2.75
+        ],
+        "raw": {
+          "both_correct": 21.354,
+          "hits": 42,
+          "match": 60.156,
+          "match_pair": 21.875,
+          "rank": 90.625,
+          "yes": 87.24
+        }
+      },
+      "loss": 0.04932644140399134,
+      "parts": [
+        0.03836689004674554,
+        0.010574734090672186,
+        0.0003848172665736153
+      ],
+      "rebind": {
+        "offset": {
+          "both_correct": 59.375,
+          "hits": 114,
+          "match": 79.167,
+          "match_pair": 59.375,
+          "rank": 91.667,
+          "yes": 50.521
+        },
+        "offsets": [
+          -4.625,
+          -4.5
+        ],
+        "raw": {
+          "both_correct": 60.417,
+          "hits": 117,
+          "match": 79.688,
+          "match_pair": 60.938,
+          "rank": 91.667,
+          "yes": 35.938
+        }
+      }
+    },
+    "48": {
+      "direct": {
+        "offset": {
+          "both_correct": 60.938,
+          "hits": 109,
+          "match": 77.865,
+          "match_pair": 56.771,
+          "rank": 90.625,
+          "yes": 49.219
+        },
+        "offsets": [
+          1.5,
+          2.78125
+        ],
+        "raw": {
+          "both_correct": 23.438,
+          "hits": 46,
+          "match": 61.198,
+          "match_pair": 23.958,
+          "rank": 90.625,
+          "yes": 86.198
+        }
+      },
+      "loss": 0.04434766514289853,
+      "parts": [
+        0.03465059710045656,
+        0.009524554955229783,
+        0.0001725130872121857
+      ],
+      "rebind": {
+        "offset": {
+          "both_correct": 59.896,
+          "hits": 114,
+          "match": 79.167,
+          "match_pair": 59.375,
+          "rank": 91.667,
+          "yes": 50.0
+        },
+        "offsets": [
+          -4.75,
+          -4.5
+        ],
+        "raw": {
+          "both_correct": 58.333,
+          "hits": 112,
+          "match": 78.385,
+          "match_pair": 58.333,
+          "rank": 91.667,
+          "yes": 34.635
+        }
+      }
+    }
+  },
+  "total": 192
+}

@@ -1,0 +1,24 @@
+\begin{table*}[tp]
+\centering
+\caption{\textbf{Short-answer controls.} Top, four reference conditions and a fresh write for the open prompt on 396 questions. Same measures agreement with the normalized full-audio output. Literal match ignores case and surrounding whitespace. Votes is the mean percent of the three annotators matched. Y/N counts yes or no responses. End counts native termination within eight tokens. The final column reapplies the four comparisons with crossed seed resampling. Bottom, coverage, with uploader clusters. All accuracy columns except Mode use any-reference match. Mode requires matching the majority answer with Direct. The last column compares Direct and Matched on any-reference match.}
+\label{tab:wordmore}
+\small\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrrrrrrc@{}}
+\toprule
+Model & Read & Matched & Text & Swap & Full & Rewrite & Literal & Votes & Same & Y/N & End & Crossed\\
+\midrule
+\rows{wordfull_rows}
+\bottomrule
+\end{tabular}}
+
+\smallskip
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrrrrrrrrl@{}}
+\toprule
+Model & Items & Files & Questions & Users & Matched & Text & Full & Rewrite & Rebind & Direct & Mode & Difference\\
+\midrule
+\rows{wordgroups_rows}
+\bottomrule
+\end{tabular}}
+\end{table*}

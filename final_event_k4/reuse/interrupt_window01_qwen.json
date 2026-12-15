@@ -1,0 +1,29 @@
+{
+  "completed": {
+    "final_event_k4/reuse/qwen/trace/window_generated/00.json.gz": "306d7d4306b4ef27e0b79d894a485d3fe62663c9d78a686d43ecf74cd72c5662",
+    "final_event_k4/reuse/qwen/trace/window_generated/01.json.gz": "d457d3b2c2b587fcb38fb1a9588e19fe5bc85208f9105fcdb88586e01f246134",
+    "final_event_k4/reuse/qwen/trace/window_generated/02.json.gz": "d03b2a3c5bc39847aab30a88b7fe3b4760779213a25d3bbb5e94f8a0442080fc"
+  },
+  "event": {
+    "action": "exit",
+    "args": [
+      "generated"
+    ],
+    "device": "NVIDIA RTX PRO 5000 Blackwell",
+    "free_mib": 48398,
+    "gpu": "4",
+    "min_free_mib": 25000,
+    "model": "qwen",
+    "name": "window01",
+    "pid": 66409,
+    "pool_mib": 21500,
+    "rc": -15,
+    "runtime": "cu130",
+    "script": "49e20e199dbd4aee6a048043a5f66b9e40430cff0c49991f5c233c055bcfecda",
+    "task": "window_pilot",
+    "utc": "2026-12-14T09:50:32.021771+00:00",
+    "uuid": "GPU-2af6bb9c-de1f-820f-2ffa-b0888104a600"
+  },
+  "lock": "780b34ab17686d865904f8d85cc27c6e7a93391053d2ab527120f6b40539082e",
+  "utc": "2026-12-14T09:51:18.199979+00:00"
+}

@@ -1,0 +1,87 @@
+\section{When a decision fails despite the right ordering}
+\label{app:reference}
+
+\paragraph{A second route to repairing the held-name loss.}
+Can the same Qwen files serve new names without rewriting even one recording? Consider a fixed question, writer fit and option order. Write $m^+$ and $m^-$ for the yes-minus-no logit on the two recordings, positive and negative respectively. An offset $c$ gives two correct answers exactly when
+\begin{align*}
+ m^-<c\le m^+ &\quad\text{if A is yes},\\
+ m^-\le c<m^+ &\quad\text{if B is yes}.
+\end{align*}
+Thus $m^+>m^-$ is necessary. The largest number of overlapping nonempty intervals is the best possible number of correct pairs for a common offset. Sweep the distinct endpoints in increasing order. At each point, add all starts and subtract all ends. The resulting count applies to the interval up to the next endpoint, including its right endpoint if A is yes and its left endpoint otherwise. The maximum occurs in the sweep. This gives an exact upper bound on the observed sample even for an offset fitted with all labels.
+
+\begin{table}[tp]
+\midtab
+\caption{\textbf{Ordering and threshold ceilings.} Qwen on the original 64 groups with withheld names. $M$ uses the native decision. Shared allows an oracle cutoff for each layout and fit. Per question also lets the cutoff vary with the stem. Order counts $m^+>m^-$. Miss and false alarm (FA) are the rates on positive and negative files at the native decision. All entries are percentages.}
+\label{tab:ordering}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Method & $M$ & Shared & Per question & Order & Miss & FA\\
+\midrule
+\rows{ordering_rows}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Table~\ref{tab:ordering} places the failure on a scale. Of \rnum{diagnostic/total} repeated pair decisions, Frame loses \rnum{diagnostic/lost} that were both correct with full features. It gains \rnum{diagnostic/gained} in the opposite direction. In \rnum{diagnostic/lost_and_still_ordered} of the losses, the positive file \emph{still scores higher}. The common oracle attains only \rnum{diagnostic/global}\%. Allowing question-specific offsets raises this ceiling to \rnum{diagnostic/question}\%. Since even the same question can have different score distributions across files, the latter ceiling still falls short of the \rnum{diagnostic/ordered}\% ordering rate.
+
+\paragraph{Using the first test as development.}
+The above diagnostics used the test labels. We also tried leaving out a quartet and taking the median score for each question on other quartets with that question. This achieved \rnum{diagnostic/mixed}\%, but each such set is balanced and includes other positive examples. We swept every fifth percentile from 5 to 95 on the known negatives only. The 75th percentile gave \rnum{diagnostic/q75}\% for Frame. These results motivated the following separate test. No labels or additional files from either new test cohort enter its thresholds.
+
+\paragraph{Reference rule.}
+Choose one background recording from each of the first 31 earlier FSD50K development groups at random, using the same set for all applications. Store each with the candidate codec. When question $q$ arrives, compute the score $s_i(q)$ on each background. Each writer and layout has its own scores. For a target score $m$, answer yes when
+\begin{equation}
+ p=\frac{1+\sum_{i=1}^{31}\mathbf 1\{s_i(q)\ge m\}}{32}
+ \le \tfrac14 .
+ \label{eq:rank}
+\end{equation}
+Equivalently, $m$ must exceed the 24th smallest score strictly. Equality gives no. Only the cutoff need be retained with the question and configuration if the question is used repeatedly. Each file in the bank is 32\,KiB. The 992\,KiB bank and 31 extra reads per distinct question are real costs.
+
+Cohort normalization has long been used for speaker verification~\cite{cohort}. Equation~\eqref{eq:rank} is an upper-tail conformal rank~\cite{outlier}. Under exchangeability of all 32 scores for a fixed question on negative examples, at most eight of the 32 possible target indices pass, even with ties. Our backgrounds are neither known negatives nor assured to match the new recording distribution. We make no deployment guarantee about false alarms. A threshold that works on familiar negatives can still miss a weak positive.
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Reference scores on earlier material only.} Frame uses the original full-size four-bit record. Each row changes only the score cutoff. The first block uses the full Qwen transfer test. The smaller development screen also includes the new codec and a waveform control, with independently recomputed scores. Miss, false alarm (FA) and original paired rates are percentages. Changes are in pp. The choice for further evaluation uses only the Frame row in the first block.}
+\label{tab:backdev}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrl@{}}
+\toprule
+&&\multicolumn{3}{c}{Native decision}&\multicolumn{3}{c}{With reference}&\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Groups & Method & $M$ & Miss & FA & $M$ & Miss & FA & $\Delta M$\\
+\midrule
+\rows{backdev_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\paragraph{Decision before new inference.}
+We required a higher mean $M$ than native Frame and a loss of at most five points against native \arm{Matched} on the earlier 64 groups. For a reference-adjusted \arm{Matched} control, we use full-feature \arm{Rebind} on the backgrounds to estimate a cutoff for the current question and apply it to the original memory read. This stronger control can benefit from the same information. Table~\ref{tab:backdev} explains the decision. The background rule lowers the miss rate from \rnum{background/all64/summary/frame/miss}\% to \rnum{background/all64/summary/frame_rank/miss}\%, but false alarms rise from \rnum{background/all64/summary/frame/false_alarm}\% to \rnum{background/all64/summary/frame_rank/false_alarm}\%. The paired change is $\rnum{background/all64/contrasts/frame_rank-frame/match_pair/signed}$ pp \rnum{background/all64/contrasts/frame_rank-frame/match_pair/CI}. The resulting \rnum{background/all64/summary/frame_rank/match_pair}\% falls short of the criterion. We stopped this intervention before scoring the additional cohorts.
+
+
+\paragraph{Cost of a first answer.}
+For one target let $h$ count strictly smaller reference scores. We can stop as soon as we observe 24 smaller scores (yes) or eight others (no). Before then either conclusion is possible given just the comparisons observed. For $h\ge24$ the expected number of references read in random order is $24\cdot32/(h+1)$. The $h+1$ gaps around the smaller scores each contain $(31-h)/(h+1)$ other scores in expectation. The first 24 gaps plus those 24 scores give the stated mean. When $h<24$, exchange the two outcomes to obtain $8\cdot32/(32-h)$. Both cases can require 31 reads in the worst case over targets and orders. The target still costs one read. Computing a reusable cutoff for later queries about the same sound can justify reading all 31 up front.
+
+\paragraph{Using fewer recordings.}
+For a uniformly chosen subset of $b$ background files, let $k=3(b+1)/4$ be integral. The probability of accepting a target under the same rank rule is
+\[
+ B_b(h)=\sum_{j=k}^{\min(b,h)}
+ \frac{\binom{h}{j}\binom{31-h}{b-j}}{\binom{31}{b}}.
+\]
+Use the same subset for both recordings of a pair. If $m^+>m^-$, every cutoff accepting the negative also accepts the positive. Otherwise no cutoff achieves paired success. Hence expected paired success is $[B_b(h^+)-B_b(h^-)]_+$ for positive and negative counts $h^+,h^-$. Averaging gives the exact expectation across all subsets even if one subset serves all questions. This is a sensitivity calculation for a fixed bank. Smaller banks have no role in choosing the reported method. Even with early stopping, the 31-file rule needs \rnum{cost/earlier/mean_order} extra reads on average. None of the four bank sizes reaches the retention threshold in expectation (Table~\ref{tab:subsets}).
+
+\begin{table*}[tp]
+\centering\small
+\caption{\textbf{Cost of the reference rule on Qwen Frame.} Left, paired accuracy (\%) averaged over every subset of each size. Right, additional reads for one target using all 31 with exact early stopping, averaged over random orders or measured in the stored order. Savings are expected reductions in reference reads (\%). Time can depend on batching.}
+\label{tab:subsets}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Reference count}&\multicolumn{3}{c}{Stopping with identical decisions}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-8}
+Cohort & 3 & 7 & 15 & 31 & Random & Stored & Savings\\
+\midrule
+\rows{subsets_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}

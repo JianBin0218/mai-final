@@ -1,0 +1,29 @@
+\subsection{Choosing a code without the answer key}
+\label{sec:selector}
+
+On a controlled sound swap we may know that a question changes truth without knowing on which file it is true. Can we use such pairs to reduce storage while protecting the original task? A crude check counts all changes from the original answers. A sharper one makes use of the shared structure.
+
+\paragraph{Information available.}
+For each slot $s$ of a quartet, there are two source choices and two questions. Exactly one question is positive for each source and the truth changes with the source. The only possible truth tables are therefore the identity matrix and its column reversal. Denote this unknown orientation by $h_s$. It is shared by both values of the other source, both answer orders and all training seeds. We give the selector the groupings and hard decisions on the original questions. We withhold event names, prompt texts, labels, logits and all replies to new questions.
+
+\paragraph{Worst-case loss.}
+Let $M_s(b,h)$ be paired original accuracy for the old system $b$ on slot $s$ under orientation $h$, averaging all the repetitions above and both target questions. Define for a candidate $a$
+\begin{equation}
+ U(a)=\frac{1}{|\mathcal S|}\sum_{s\in\mathcal S}
+ \max_{h\in\{0,1\}}\left[M_s(b,h)-M_s(a,h)\right].
+ \label{eq:risk}
+\end{equation}
+This requires two comparisons per slot. It upper-bounds the actual loss $L(a)$ because the true orientation is among the two. It is sharp given only this information, since the maximizing orientation can be chosen independently for each slot. Taking the maximum \emph{after} averaging matters. A candidate can lose a pair only if the old answers differ and at least one changes. The frequency $d$ of such changes bounds $U$ from above. Changes on repeated trials can favor opposite orientations, so $U$ can be strictly smaller than $d$. Appendix~\ref{app:bounds} gives an example.
+
+\paragraph{Use.}
+For a memory independent of the initial question, Eq.~\eqref{eq:sufficient} yields the sample guarantee
+\begin{equation}
+ P_a-\Pzero \ge \Mzero-U(a)-\Czero .
+ \label{eq:margins}
+\end{equation}
+This last step needs the old original score. The loss bound itself does not. We try each read at one, one half, one quarter and one eighth of $8D$ bytes on the 32 earlier development groups. We keep candidates with $100U\le 5$, choose the smallest and break size ties in favor of \arm{Direct}. If none qualifies we abstain. The certificate concerns the sample used to compute it. Whether the choice transfers must be tested separately.
+
+We developed this secondary rule after examining the earlier pilot. The models and pilot had access to labels. Only the selection calculation hides the orientation. We lock the choices before opening any fresh scores and keep the original full-size test unchanged.
+
+\paragraph{If the choice is inconclusive.}
+We can reveal a small number of assignments and replace the corresponding maxima by the observed losses. The old model can suggest which slots to check first, even though its guesses carry no weight in the guarantee. Appendix~\ref{app:disclosure} derives a stopping rule and compares its cost to the least possible number of disclosures on these data.

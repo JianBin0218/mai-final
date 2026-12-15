@@ -1,0 +1,149 @@
+{
+  "hashes": {
+    "adaptive": "e9fe1a93897eb2fee3a01dcbcdcc26610a66bd37d630961e6855d4315de43ed3",
+    "planes2": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847"
+  },
+  "reply": {
+    "answers": [
+      {
+        "answer": "yes",
+        "bytes_cached": 32768,
+        "bytes_read": 32768,
+        "bytes_used": 32768,
+        "evaluations": 2,
+        "first": {
+          "answer": "no",
+          "gap": 0.125,
+          "scores": [
+            16.5,
+            16.625
+          ]
+        },
+        "format": "binary",
+        "method": "rebind",
+        "question": "Can you hear a tambourine?",
+        "result": {
+          "answer": "yes",
+          "gap": 1.9375,
+          "scores": [
+            17.75,
+            15.8125
+          ]
+        },
+        "sha256_used": "e9fe1a93897eb2fee3a01dcbcdcc26610a66bd37d630961e6855d4315de43ed3",
+        "threshold": 3.125
+      },
+      {
+        "answer": "yes",
+        "bytes_cached": 32768,
+        "bytes_read": 0,
+        "bytes_used": 16384,
+        "evaluations": 1,
+        "first": {
+          "answer": "yes",
+          "gap": 6.25,
+          "scores": [
+            19.75,
+            13.5
+          ]
+        },
+        "format": "binary",
+        "method": "rebind",
+        "question": "Can you hear scissors?",
+        "result": {
+          "answer": "yes",
+          "gap": 6.25,
+          "scores": [
+            19.75,
+            13.5
+          ]
+        },
+        "sha256_used": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847",
+        "threshold": 3.125
+      },
+      {
+        "answer": "no",
+        "bytes_cached": 32768,
+        "bytes_read": 0,
+        "bytes_used": 16384,
+        "evaluations": 1,
+        "first": {
+          "answer": "no",
+          "gap": 6.6875,
+          "scores": [
+            11.5625,
+            18.25
+          ]
+        },
+        "format": "binary",
+        "method": "rebind",
+        "question": "Can you hear a piano?",
+        "result": {
+          "answer": "no",
+          "gap": 6.6875,
+          "scores": [
+            11.5625,
+            18.25
+          ]
+        },
+        "sha256_used": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847",
+        "threshold": 3.125
+      },
+      {
+        "answer": "yes",
+        "bytes_cached": 32768,
+        "bytes_read": 0,
+        "bytes_used": 16384,
+        "evaluations": 1,
+        "first": {
+          "answer": "yes",
+          "gap": 6.25,
+          "scores": [
+            19.125,
+            12.875
+          ]
+        },
+        "format": "binary",
+        "method": "rebind",
+        "question": "Can you hear a zipper?",
+        "result": {
+          "answer": "yes",
+          "gap": 6.25,
+          "scores": [
+            19.125,
+            12.875
+          ]
+        },
+        "sha256_used": "90b6da5cc82904b7f43df8b15192d082cf2f369142f420fc3e8a785d8958e847",
+        "threshold": 3.125
+      },
+      {
+        "answer": "Bicycle",
+        "bytes_cached": 32768,
+        "bytes_read": 0,
+        "bytes_used": 32768,
+        "ended": true,
+        "evaluations": 1,
+        "format": "word",
+        "method": "direct",
+        "question": "What is one sound you can hear?",
+        "sha256_used": "e9fe1a93897eb2fee3a01dcbcdcc26610a66bd37d630961e6855d4315de43ed3",
+        "tokens": [
+          33,
+          26165,
+          151645
+        ]
+      }
+    ],
+    "binary_bytes": 32768,
+    "bytes": 32768,
+    "bytes_read": 32768,
+    "cache": "fixed",
+    "codec": "progressive",
+    "evaluations": 6,
+    "model": "qwen",
+    "seed": 17,
+    "yes_option": "A"
+  },
+  "source": "3365ba6f6a757873b26aee5acf40b6ff35822c7287025cfef27e5ca8fb5b6fdf"
+}

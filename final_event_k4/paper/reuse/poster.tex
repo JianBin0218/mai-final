@@ -1,0 +1,148 @@
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xfp}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[unicode]{hyperref}
+\setmainfont{Lato}
+\setsansfont{Lato}
+\newfontfamily\heavy{Lato Black}
+\newfontfamily\medium{Lato Semibold}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\input{identity}
+\input{first_numbers}
+\input{numbers}
+\newcommand{\rnum}[1]{\ifcsname stat/#1\endcsname\csname stat/#1\endcsname\else\PackageError{poster}{Missing number #1}{}\fi}
+\input{poster_copy}
+\hypersetup{pdftitle={When to Bind a Question to Audio Memory},pdfauthor={\projectauthor}}
+\definecolor{navy}{HTML}{112F44}
+\definecolor{ink}{HTML}{172F40}
+\definecolor{teal}{HTML}{006C64}
+\definecolor{orange}{HTML}{AF431C}
+\definecolor{graytext}{HTML}{465D6C}
+\definecolor{mint}{HTML}{95E3CC}
+\definecolor{pale}{HTML}{E4F3EE}
+\definecolor{clay}{HTML}{F9E8DB}
+\definecolor{paper}{HTML}{F5F7F4}
+\definecolor{gridcolor}{HTML}{CCDBDC}
+\newcommand{\psize}[1]{\fontsize{#1pt}{\fpeval{1.20*#1}pt}\selectfont}
+\newcommand{\leftat}[5]{\node[anchor=west,text=#3,font=\psize{#4}] at (#1,#2) {#5};}
+\newcommand{\centerat}[5]{\node[text=#3,font=\psize{#4}] at (#1,#2) {#5};}
+\newcommand{\rightat}[5]{\node[anchor=east,text=#3,font=\psize{#4}] at (#1,#2) {#5};}
+\newcommand{\bodyat}[6]{\node[anchor=north west,text=#4,text width=#3mm,font=\psize{#5},align=left] at (#1,#2) {#6};}
+\newcommand{\headat}[4]{\leftat{#1}{#2}{teal}{28}{\heavy #3}\leftat{#1+22}{#2}{navy}{42}{\heavy #4}}
+\newcommand{\fitat}[4]{\node[anchor=north west] at (#1,#2){\resizebox{#3mm}{!}{\begin{tikzpicture}[x=1pt,y=1pt,every node/.style={inner sep=0pt,outer sep=0pt}]\input{#4}\end{tikzpicture}}};}
+\newcommand{\tile}[5]{\fill[#3,rounded corners=2.1mm] (#1-#5/2,#2-12) rectangle (#1+#5/2,#2+12);
+\centerat{#1}{#2}{white}{26}{\heavy #4}}
+\newcommand{\joinat}[3]{\draw[graytext,line width=2.7pt,-{Latex[length=4mm,width=3.7mm]}] (#1,#3)--(#2,#3);}
+\begin{document}
+\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,every node/.style={inner sep=0pt,outer sep=0pt},line cap=round]
+\begin{scope}[shift={(current page.north west)}]
+\fill[white] (0,0) rectangle (841,1189);
+\fill[navy] (0,0) rectangle (841,125);
+\fill[mint] (34,22) rectangle (50,25);
+\leftat{59}{23}{mint}{28}{\heavy \projectauthor}
+\rightat{807}{23}{mint}{27}{\medium AUDIO MEMORY \enspace / \enspace 2026}
+\leftat{32}{64}{white}{97}{\heavy When to Bind a Question to Audio Memory}
+\leftat{35}{102}{mint}{39}{\medium \posterclaim}
+\begin{scope}[shift={(0,-26)}]
+\headat{34}{177}{01}{Which sound changed?}
+\headat{436}{177}{02}{How does training steer the next answer?}
+\draw[gridcolor,line width=1.8pt] (419,170)--(419,409);
+\bodyat{34}{199}{365}{ink}{31}{An initial question asks about laughter. Later we ask about a keyboard. Replace only the typing with a running engine.}
+\begin{scope}[shift={(78,272)}]
+\input{waveform_rows}
+\end{scope}
+\leftat{35}{272}{graytext}{27}{\heavy File 1}
+\leftat{35}{312}{graytext}{27}{\heavy File 2}
+\centerat{153}{248}{navy}{25}{\medium Same laughter}
+\centerat{310}{248}{teal}{25}{\medium Typing}
+\centerat{310}{331}{orange}{25}{\medium Engine}
+\draw[gridcolor,line width=1.8pt] (34,344)--(398,344);
+\leftat{34}{362}{navy}{31}{\heavy Can you hear typing on a keyboard?}
+\bodyat{34}{380}{366}{ink}{30}{The reader must say \textbf{yes} for File 1 and \textbf{no} for File 2. A repeated answer fails this pair.}
+\bodyat{436}{199}{368}{ink}{31}{Fix the labels. Assign each training question a memory whose initial answer agrees, disagrees or does each equally often.}
+\fitat{436}{250}{365}{poster_reversal_rows}
+\bodyat{436}{330}{370}{ink}{29}{The bars show how often all four replies follow the initial truth minus how often all four invert it. Both patterns get half the answers right.}
+\bodyat{436}{377}{370}{graytext}{25}{Difference in points. 64 source groups. Five training conditions $\times$ six fits $\times$ two frozen models, three conditions shown.}
+\end{scope}
+\begin{scope}[shift={(0,-37)}]
+\fill[paper] (0,433) rectangle (841,624);
+\headat{34}{459}{03}{Store the sound before a question arrives}
+\rightat{804}{459}{teal}{28}{\heavy 32 KiB Qwen \enspace / \enspace 28 KiB MiDashengLM}
+\fill[pale,rounded corners=4mm] (320,480) rectangle (441,628);
+\centerat{209}{494}{graytext}{25}{\heavy INGEST ONCE}
+\centerat{380}{494}{teal}{25}{\heavy STORED}
+\centerat{618}{494}{graytext}{25}{\heavy EACH REQUEST}
+\foreach \y/\name/\tone in {526/Matched/orange,565/Rebind/teal,604/Direct/teal}{
+ \leftat{34}{\y}{\tone}{34}{\heavy \name}
+ \tile{138}{\y}{navy}{Audio}{54}
+ \joinat{166}{181}{\y}
+ \joinat{303}{330}{\y}
+
+ \tile{720}{\y}{navy}{Read now}{85}
+ \joinat{764}{783}{\y}
+ \centerat{798}{\y}{navy}{25}{\heavy Y/N}}
+\tile{242}{526}{orange}{Writer + first question}{120}
+\foreach \j in {0,1,2,3}{\fill[orange,rounded corners=1mm] ({334+24*\j},515) rectangle ++(20,22);}
+\joinat{430}{674}{526}
+\centerat{562}{518}{graytext}{24}{Same four vectors}
+\foreach \y in {565,604}{
+ \tile{242}{\y}{teal}{Project and pack}{120}
+ \foreach \j in {0,...,22}{\fill[teal] ({334+4.1*\j},\y-10) rectangle ++(3,20);}
+ \joinat{430}{462}{\y}
+ \tile{504}{\y}{teal}{Unpack}{77}}
+\joinat{544}{553}{565}
+\tile{611}{565}{teal}{Writer + current Q}{108}
+\joinat{666}{675}{565}
+\joinat{544}{674}{604}
+\centerat{608}{595}{graytext}{23}{Restored frames}
+\end{scope}
+\headat{34}{614}{04}{Do we keep the original answers and gain new ones?}
+\leftat{35}{641}{graytext}{29}{\medium \postercohort}
+\fitat{60}{658}{718}{poster_pairs_rows}
+\leftat{35}{869}{navy}{30}{\heavy \posterdelta}
+\rightat{806}{869}{graytext}{25}{95\% intervals by group, six fits per model}
+\draw[gridcolor,line width=2pt] (34,889)--(807,889);
+\draw[gridcolor,line width=1.8pt] (419,906)--(419,1063);
+\headat{34}{918}{05}{What if the names change?}
+\headat{436}{918}{06}{Do we need the entire file?}
+\bodyat{34}{942}{368}{ink}{29}{\posterbound}
+\leftat{34}{998}{graytext}{25}{\heavy Qwen pairs}
+\rightat{236}{998}{graytext}{25}{\heavy Original}
+\rightat{313}{998}{orange}{25}{\heavy Frame}
+\rightat{398}{998}{teal}{25}{\heavy Adaptive}
+\draw[gridcolor,line width=1.5pt] (34,1010)--(398,1010);
+\fill[pale] (327,1012) rectangle (402,1056);
+\leftat{34}{1023}{navy}{28}{\medium 128 groups, prior names}
+\leftat{34}{1045}{navy}{28}{\medium 64 groups, new names}
+\rightat{236}{1023}{navy}{29}{\rnum{follow/qwen/repeat/summary/matched/match_pair}\%}
+\rightat{236}{1045}{navy}{29}{\rnum{follow/qwen/novel/summary/matched/match_pair}\%}
+\rightat{313}{1023}{orange}{29}{\rnum{follow/qwen/repeat/summary/frame/redirect_pair}\%}
+\rightat{313}{1045}{orange}{29}{\rnum{follow/qwen/novel/summary/frame/redirect_pair}\%}
+\rightat{398}{1023}{teal}{29}{\heavy \rnum{follow/qwen/repeat/summary/adaptive/redirect_pair}\%}
+\rightat{398}{1045}{teal}{29}{\heavy \rnum{follow/qwen/novel/summary/adaptive/redirect_pair}\%}
+\bodyat{436}{942}{368}{ink}{29}{\posterread}
+\leftat{436}{980}{graytext}{24}{\medium Qwen, 128 groups \enspace / \enspace mean bytes transferred per request}
+\pgfmathsetmacro{\endpoint}{804-3.68*\rnum{suffix/qwen/repeat/transfer/saved/two}}
+\fill[teal] (436,992) rectangle (620,1011);
+\fill[navy] (620,992) rectangle (\endpoint,1011);
+\fill[pale] (\endpoint,992) rectangle (804,1011);
+\centerat{528}{1001.5}{white}{24}{\heavy First read \enspace 50\%}
+\centerat{310+0.5*\endpoint}{1001.5}{white}{22}{\heavy +\fpeval{round(50-\rnum{suffix/qwen/repeat/transfer/saved},1)}\%}
+\centerat{402+0.5*\endpoint}{1001.5}{teal}{24}{\heavy Saved \enspace \rnum{suffix/qwen/repeat/transfer/saved}\%}
+\bodyat{436}{1020}{368}{ink}{28}{\postercost}
+\fill[navy] (0,1080) rectangle (841,1189);
+\leftat{35}{1099}{mint}{32}{\heavy \posterfoot}
+\leftat{35}{1122}{white}{28}{\postergen}
+\leftat{35}{1145}{white}{27}{\posterlimit}
+\leftat{35}{1168}{white}{22}{ESC-50 training \enspace / \enspace FSD50K source swaps \enspace / \enspace DESED home recordings \enspace / \enspace Clotho-AQA human questions}
+\rightat{807}{1168}{white}{21}{Example from FSD50K group 01}
+\end{scope}
+\end{tikzpicture}
+\end{document}
