@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When to Bind a Question to Audio Memory · Talk guide</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#102f43;background:#f0f4f2;font:17px/1.58 "Lato","Noto Sans TC",sans-serif}
+main{max-width:820px;margin:20px auto;background:white;border-top:6px solid #036a60;padding:26px 5% 34px}
+nav,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:#486172;font-size:.9rem}
+a{color:#08685f;text-underline-offset:4px}button{font:inherit;border:1px solid #bdcec5;color:inherit;border-radius:7px;margin-left:auto;padding:6px 14px;background:white;cursor:pointer}
+h1{font-size:clamp(1.7rem,4.5vw,2.2rem);line-height:1.21;letter-spacing:-.03em;margin:.7em 0 .42em}
+h2{font-size:1.08rem;margin:0}p{margin:.3em 0 .7em}
+section{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:14px 0 7px;border-bottom:1px solid #d6e1de}
+time{font-weight:bold;color:#087367;font-variant-numeric:tabular-nums}
+article>p{color:#385767}aside{margin:18px 0 14px;padding:14px 17px;background:#eaf5f1;border-left:3px solid #007368}
+aside p:last-child{margin-bottom:0}
+html[lang=en] [lang=zh-Hant],html[lang=zh-Hant] [lang=en]{display:none}
+@media(max-width:550px){main{margin:0}section{grid-template-columns:45px 1fr;gap:9px}nav{gap:9px}}
+@page{size:A4;margin:14mm}
+@media print{html[lang=en] body{font-size:11pt;line-height:1.35}html[lang=en] h1{font-size:20pt}html[lang=en] p{margin:.2em 0 .5em}body{font-size:11.5pt;background:white}main{border-top:none;margin:0;padding:0}nav{display:none}section,aside{break-inside:avoid}h1{margin-top:0;font-size:22pt}section{padding:10px 0 4px}}
+</style>
+<main>
+<nav>
+ <a href="../reuse/tour/start.html"><span lang="zh-Hant">回到展示</span><span lang="en">Demo</span></a>
+ <a href="../submission/report.pdf"><span lang="zh-Hant">17 頁論文</span><span lang="en">Paper</span></a>
+ <a href="../reuse/poster.pdf"><span lang="zh-Hant">海報</span><span lang="en">Poster</span></a>
+ <button id="switch">English</button>
+</nav>
+<article lang="zh-Hant">
+<h1>同一段錄音，換個問題還能答對嗎？</h1>
+<p>三分鐘講解卡 · Qwen，種子 17，A 代表有。現場重播實驗後挑選的案例與封存答案。</p>
+<section><time>0:00</time><div><h2>讓觀眾找鍵盤聲</h2>
+<p>兩段錄音都有同一段笑聲。請聽後半段，哪一段有打字聲？第一段有，第二段換成引擎。兩段都判斷正確才算成功，這能排除每次都答「有」的做法。</p></div></section>
+<section><time>0:35</time><div><h2>只改第一題，保持錄音和追問相同</h2>
+<p>追問固定是「有打字聲嗎？」第一題問笑聲時，原系統兩次都說有。改問火車，兩次都變成沒有。兩種情況都只對一半，光看答對率會漏掉這個翻轉。</p></div></section>
+<section><time>1:05</time><div><h2>為什麼會翻轉？</h2>
+<p>我們固定正確標籤，只換讀取題在訓練時配到的記憶。配給答案相同或相反的第一題，就能讓錯誤跟著換方向。只要換掉目標聲音後仍給同一個答案，那一對必定失敗。</p></div></section>
+<section><time>1:35</time><div><h2>指海報中間的三條路徑</h2>
+<p>原先四個向量已經看過第一題。我們改存不含問題的聲學資料，等看到當前問題再解讀。每段包含標頭仍只占 32 或 28 KiB。同檔案、相同呼叫次數，只換寫入器收到哪一題，效果也能重現。</p></div></section>
+<section><time>2:05</time><div><h2>指海報的換題和原題兩列</h2>
+<p>在 80 組新聲源、熟悉名稱上，Qwen 換題成對率從 <b>6.8% 升到 65.7%</b>，MiDashengLM 從 <b>5.4% 升到 69.7%</b>。兩個模型都通過原題保留要求。這是整批結果，個別例子仍可能答錯。</p></div></section>
+<section><time>2:35</time><div><h2>哪些成本還在？</h2>
+<p>儲存量相同，讀取工作量仍不同。論文主測試分別展開 256 和 51 個位置，降到 128 和 8 個也過關。論文測過的四位置方法未能通過兩個模型的聯合要求。</p></div></section>
+<aside><b>追問備答</b>
+<p>能換陌生名稱嗎？逐段調整壓縮方向可以修復一部分退步，但 Qwen 在全新名稱上仍只有 34.05%。</p>
+<p>人寫的問題呢？80 段錄音的兩題全對率都有提升。Qwen 平均只省 28.85% 傳輸量，未達預設的 30% 要求。</p></aside>
+</article>
+<article lang="en">
+<h1>Can one recording answer a different question?</h1>
+<p>Three-minute guide · Start with Qwen, seed 17, A for yes. The demo replays saved predictions. We selected this example after the experiment.</p>
+<section><time>0:00</time><div><h2>Ask the audience to find the keyboard</h2><p>Both clips begin with the same laughter. Which one contains typing in the second half? The first does. An engine replaces it in the second. We require both answers to be correct, so always saying yes fails.</p></div></section>
+<section><time>0:35</time><div><h2>Change only the first question</h2><p>Keep asking about the keyboard. Start with laughter and the original system says yes twice. Start with a train and it says no twice. Both settings score 50% on individual answers. That average hides the reversal.</p></div></section>
+<section><time>1:05</time><div><h2>What causes the reversal?</h2><p>We kept the reader labels correct and varied which memory each question received during training. Pairing it with the same or opposite initial truth reversed the direction of the errors. Whenever the answer stays the same after the relevant sound changes, the pair must fail.</p></div></section>
+<section><time>1:35</time><div><h2>Point to the three paths on the poster</h2><p>The old four vectors had already seen the first question. We store acoustic features before any question arrives. Only the current question guides interpretation. Each file still fits in 32 or 28 KiB, including its header. Changing the writer question alone works even with the same file and number of calls.</p></div></section>
+<section><time>2:05</time><div><h2>Show both rows of bars</h2><p>On 80 new source groups with familiar names, paired accuracy on new questions rose from <b>6.8% to 65.7%</b> on Qwen and <b>5.4% to 69.7%</b> on MiDashengLM. Both passed the original-question retention test. Individual examples can still fail.</p></div></section>
+<section><time>2:35</time><div><h2>What still costs more?</h2><p>Holding storage fixed still allows more work during reading. The paper used 256 or 51 positions. Shorter reads at 128 and eight also passed. The four-position methods tested in the paper failed the joint requirement across both models.</p></div></section>
+<aside><b>Two likely follow-ups</b>
+<p>Unfamiliar names? Fitting the compression basis per recording helped, but Qwen still scored only 34.05% on entirely new names.</p>
+<p>Human questions? On 80 recordings, both readers improved at getting two answers right. Qwen saved 28.85% of bytes on average, below our 30% target.</p></aside>
+</article>
+<footer>Multimodal AI Final Project &nbsp;·&nbsp; When to Bind a Question to Audio Memory</footer>
+</main>
+<script>
+const sw=document.getElementById('switch');
+sw.onclick=()=>{const en=document.documentElement.lang==='en';document.documentElement.lang=en?'zh-Hant':'en';sw.textContent=en?'English':'中文'};
+</script>
+</html>
