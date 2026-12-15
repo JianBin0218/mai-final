@@ -31,6 +31,22 @@ $$
 
 The normalizers cancel because both distributions sum to one. Equal means imply zero symmetric divergence and hence identical weights. With nonzero scales, independent basis columns and nonzero gains, the same holds for the slot output before BF16 rounding. Different allocations of attention cannot in general be replaced by a single vector while preserving that exact representation. Correct answers require much less. Training a separate static writer tests whether one representation will suffice for the decisions.
 
+## Cost of a request
+
+The audio encoder runs once per recording. Both methods below start with the same temporary four-bit projection. Its dense matrix product costs $TDr$ multiply-accumulates (MACs). The shared transform file contains the FP32 center, 1,056 basis vectors and their scales. Qwen uses only the first 256. The weights and transform of Fixed can stay at ingestion. The alternative Cued needs both its weights and the active transform at the requesting machine.
+
+| Per-record or per-question cost | Qwen2-Audio | MiDashengLM |
+|---|---:|---:|
+| Creating the projection, once per recording | 268,435,456 MACs | 193,019,904 MACs |
+| Fixed pooling and reconstruction, once per recording | 4,718,592 MACs | 15,569,664 MACs |
+| Fixed, frame coordinates rescanned per question | 0 | 0 |
+| Cued, frame coordinates decoded per question | 65,536 | 53,856 |
+| Cued selection and reconstruction per question | 8,978,432 MACs | 19,043,456 MACs |
+| Cued, learned selector and affine parameters | 311,808 | 326,144 |
+| Either method, acoustic positions per question | 4 | 4 |
+
+For Fixed the three products are scoring, pooling and basis reconstruction, giving $8Tr+4rD$ MACs. Cued uses a 64-dimensional projection of a stem, frame keys, four attention rows, pooling and reconstruction, giving $64D+64rT+256T+4Tr+4rD$. These counts cover matrix products outside the encoder and decoder. The conversion also unpacks nibbles, restores signed squared coefficients, scales coordinates, adds four quarter priors, takes four length-$T$ softmaxes, applies a per-slot affine map and rounds $4D$ numbers to BF16. Cued sums and normalizes token embeddings, computes gated queries and uses the same temporal and affine operations. Both readers construct a short position array and attention mask. All reported reader timings include these operations where needed and synchronize the GPU. Clip encoding, disk access, model loading and tokenization of cached prompts are outside the request timer.
+
 ## One recording
 
 Use the repository's configured model environment and [original feature interface](../reuse/INTERFACE.md). The writer and the model must match. A frame file and a four-vector file have the same size, so keep their filenames distinct. The example uses one fit (17) without an ensemble. The remaining seeds are 23, 41, 53, 67 and 79.

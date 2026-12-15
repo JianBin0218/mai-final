@@ -49,3 +49,9 @@ For context compare with the published temporally optimized four positions, the 
 ### Separating training coverage from duration
 
 After Qwen chose the cropped expansion, one ambiguity remained in the fixed-count comparison. Its difference from repetition combines extra parents with different sound lengths. Before opening the new recordings, include the other expansion at the selected epoch and the same six seeds as a descriptive control. This allows two paired differences, full-duration extra parents versus repetitions, and cropped versus full duration using the same parents. No additional candidate participates in selection. The previously specified primary tests, development gate and source list stay fixed. Also report average paired accuracy giving each observed target name equal weight. Intervals still resample quartets.
+
+### Final pilot choices before opening proposed sources
+
+Both models selected the cropped expansion and epoch two. The fixed pilot gave 79.6875% for Qwen and 82.2265625% for MiDashengLM on the 32 development quartets before folding. At the same epoch, using the current question in the selector gave 67.1875% and 82.6171875%. These are development values. They do not establish the benefit of either algorithm. In particular, restricting the cued version to the selected epoch can favor the fixed writer. No pilot score takes the place of a decision read from the stored record.
+
+The within-fit cue comparison already supplies a second, training-matched reference. A selector run at ingestion with the initial question receives the current cue on original pairs and the earlier cue on changed pairs. Thus the two corresponding differences from Fixed are the existing `vs_current` and `vs_earlier` columns. Report them as descriptive contrasts. The primary reference remains the published Matched writer.

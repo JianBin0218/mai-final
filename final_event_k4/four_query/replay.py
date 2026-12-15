@@ -85,6 +85,14 @@ def timed(m,meta,logits):
     info = read(OUT/(m+"-time.json"))
     assert info["model"]==m and len(info["measurements"])==128
     assert info["bytes"]==8*WIDTH[m] and info["decoder_positions"]==4
+    t,d = T[m],WIDTH[m]
+    r = min(1056,16*d//t)
+    assert (info["frame_positions"],info["rank"])==(t,r)
+    assert info["selector_matrix_macs"]==64*d+64*r*t+256*t+4*t*r+4*r*d
+    assert info["parameters"]==64*(d+r+8)+8*d
+    cost = dict(input_transform_macs=t*d*r,fixed_pool_macs=8*t*r+4*r*d,
+                temporary_coordinates=t*r,writer_weights=4*r+8*d,bytes=8*d,
+                positions_per_read=4,frame_coordinates_per_read=0)
     ratios,absolute,peak = {},{},{}
     rows = info["measurements"]
     assert len(info["conversions_ms"])==128
@@ -98,6 +106,13 @@ def timed(m,meta,logits):
         peak[method] = float(np.median([r["peak_increment"][method] for r in rows]))/2**20
     primary = next(t for t in meta["jobs"] if t["job"]["arm"]=="fixed" and t["job"]["seed"]==17)
     assert info["file"]==primary["files"]["outputs"]["fixed"]["sha"]
+    assert info["fixed_checkpoint"]==primary["files"]["checkpoint"]
+    assert info["job"]==primary["job"]["name"] and info["epoch"]==primary["job"]["epoch"]
+    for row in rows:
+        assert sorted(row["sequence"])==sorted(info["arms"])
+        assert set(row["scores"])==set(info["arms"])==set(row["ms"])==set(row["peak_increment"])
+        assert row["q"]==(row["index"]%4)^2 and row["decision_order"]==(row["index"]//4)%2
+    assert len({r["packet"] for r in rows})==128
     isolated = logits["pilot_isolated"].reshape(128,4,2,2)
     changes = 0
     for row in rows:
@@ -106,7 +121,7 @@ def timed(m,meta,logits):
         changes += int((r[1]>r[0])!=(v[1]>v[0]))
     write = np.percentile(info["conversions_ms"],[25,50,75])
     assert np.allclose(write,info["conversion_quartiles"])
-    return dict(device=info["device"],read_ms=absolute,ratio_to_fixed=ratios,peak_MiB=peak,
+    return dict(fixed_cost=cost,device=info["device"],read_ms=absolute,ratio_to_fixed=ratios,peak_MiB=peak,
                 cpu_write_ms=write.tolist(),single_write_changes=info["single_write_changed"],
                 timing_answer_changes=changes,parameters=info["parameters"],macs=info["selector_matrix_macs"])
 
