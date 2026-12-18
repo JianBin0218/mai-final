@@ -48,9 +48,31 @@ def toy():
         assert row["total"]==16*g*n*(1 if measure=="M" else 2)
         assert row["lost_range"][0]<=row["lost"]<=row["lost_range"][1]
         assert np.isclose((row["gained"]-row["lost"])/row["total"],toy["fixed"]["P"].mean()-toy["matched"][measure].mean())
+    transfer_design(toy)
     report = macro(data,classes)
     assert len(report["P"]["by_label"])==8
     return g
+
+
+def transfer_design(results):
+    """Check the held-name contrasts and the strict endpoints without using real scores."""
+    from transfer_replay import contrasts,mechanism,CONTRASTS
+    from rates import decision
+    scores = dict(results)
+    for name,source in zip(("frame","keys","values","in_span","outside"),
+                           ("current","earlier","neutral","fixed","no_content")):
+        scores[name] = results[source]
+    data = contrasts(scores)
+    assert np.array_equal(data["values_minus_keys"],results["neutral"]["P"]-results["earlier"]["P"])
+    assert np.array_equal(data["outside_only"],results["no_content"]["P"]-results["current"]["P"])
+    intervals = {k:[2,1,3] for k in CONTRASTS}
+    assert mechanism(intervals)
+    for k in CONTRASTS:
+        assert not mechanism(dict(intervals,**{k:[2,0,3]}))
+    good = dict(delta_M=[1,-5,7],delta_P=[2,.01,4],single=[60,50.01,70])
+    assert decision(good)
+    for k,t in (("delta_M",-5.001),("delta_P",0),("single",50)):
+        assert not decision(dict(good,**{k:[0,t,100]}))
 
 
 def query_identity():
@@ -103,6 +125,45 @@ def projected_keys():
     # When values lie entirely in the represented subspace, both means agree.
     y = (project(x)*sigma) @ basis.T + mu
     np.testing.assert_allclose(a @ y,(a @ project(x)*sigma) @ basis.T + mu,atol=1.e-13,rtol=0)
+    # Simulate rounding inside the retained subspace. The two restorations are orthogonal.
+    q4 = (a @ np.round(project(x)*sigma,1)) @ basis.T + mu
+    inside = a @ y-q4
+    outside = a @ x-a @ y
+    np.testing.assert_allclose((inside*outside).sum(1),0,atol=1.e-13)
+    np.testing.assert_allclose(inside+outside,a @ x-q4,atol=1.e-13)
+
+
+def merge_test():
+    """Compare each bipartite round against direct enumeration, including odd lengths and ties."""
+    from merging import merge,step,WINDOW
+    rng = np.random.default_rng(407)
+    for n in (5,7,10,51,256):
+        z = rng.normal(size=(n,11))
+        for key,window in (("local",WINDOW),("global",n)):
+            v = z
+            while len(v)>4:
+                options = []
+                groups = {j:[v[j]] for j in range(1,len(v),2)}
+                for i in range(0,len(v),2):
+                    matches = []
+                    for j in groups:
+                        if abs(i//2-j//2)<=window:
+                            cosine = (v[i] @ v[j])/(np.linalg.norm(v[i])*np.linalg.norm(v[j]))
+                            matches.append((-cosine,i,j))
+                    options.append(min(matches))
+                for k,(_,i,j) in enumerate(sorted(options)):
+                    if k<len(v)-4:
+                        groups[j].append(v[i])
+                    else:
+                        groups[i] = [v[i]]
+                y = np.stack([np.mean(groups[j],axis=0) for j in sorted(groups)])
+                np.testing.assert_allclose(step(v,4,window),y,atol=1.e-12,rtol=0)
+                v = y
+            np.testing.assert_allclose(merge(z,key),v,atol=1.e-12,rtol=0)
+        for kind in ("local","mean","global"):
+            np.testing.assert_allclose(merge(np.ones_like(z),kind),1.)
+    # Ties choose the earlier source and earliest eligible destination.
+    np.testing.assert_allclose(step(np.arange(1.,6.)[:,None]).ravel(),[1.5,3,4,5])
 
 
 def shortcut():
@@ -126,9 +187,10 @@ def shortcut():
 if __name__=="__main__":
     assert __debug__
     shortcut()
+    merge_test()
     query_identity()
     projected_keys()
     g = toy()
     plan = screen_sources(OUT/"parents.json")
-    print("Pooling and projection identities, agreement shortcut, ties, independent enumeration and direct two-way resampling passed",
+    print("Local and global merging, pooling and projection identities, agreement shortcut, ties, independent enumeration and direct two-way resampling passed",
           g,"simulated groups,",B,"draws and",len(plan),"proposed quartets")

@@ -9,13 +9,16 @@ from rates import columns,summarize,B,GROUP_SEED,FIT_SEED
 from integrity import check_logits,OUT,WIDTH,T
 from anchors import item
 from measures import BITS
+from ingestion import audit
 
 A = K/"reuse"
-COHORTS = {"fresh":80,"unseen":64,"repeat":128,"novel":64}
+COHORTS = {"fresh":80,"unseen":64,"repeat":128,"novel":64,"transfer":80}
 SCORE_DIR = OUT/"width"
 
 
 def arms(split):
+    if split=="transfer":
+        return ("frame","keys","values","full_width","in_span","outside","quarter")
     if split in ("fresh","unseen"):
         return ("frame","keys","values","full_width")
     return ("frame","full_width")
@@ -24,11 +27,14 @@ def arms(split):
 def clips(split):
     if split=="fresh":
         groups = [g["clips"] for g in read(OUT/"mixtures.json")["groups"]]
+    elif split=="transfer":
+        meta = read(OUT/"transfer/mixtures.json")
+        groups = [g["clips"] for g in meta["groups"]]
     elif split=="unseen":
         groups = [g["clips"][::2] for g in read(A/"rendered.json")[split]]
     else:
         groups = [g["clips"] for g in read(A/"reserve_waves.json")["parts"][split]]
-    assert len(groups)==COHORTS[split]
+    assert len(groups)+(len(meta["excluded"]) if split=="transfer" else 0)==COHORTS[split]
     for g in groups:
         assert len(g)==4 and np.array_equal([c["bits"] for c in g],BITS)
         assert all(c["stems"]==g[0]["stems"] and len(set(c["stems"]))==4 for c in g)
@@ -44,6 +50,15 @@ def study_id(m,split,items):
 
 
 def baselines(m,split,items):
+    if split=="transfer":
+        values,ref = get_scores(OUT/"transfer"/f"{m}-reference.npz")
+        assert set(values)=={"matched","original"} and ref["identity"]==study_id(m,split,items)
+        assert ref["proposal"]==sha(OUT/"transfer/parents.json")
+        assert ref["training"]==sha(K/f"coupling/{m}/fit/complete.json")
+        assert values["matched"].shape==(len(items)//4,len(SEEDS),4,4,4,2,2)
+        assert values["original"].shape==(len(items)//4,1,4,4,2,2)
+        assert all(v.dtype==np.float32 for v in values.values())
+        return values,None
     if split in ("fresh","unseen"):
         values,info = get_scores(OUT/f"{m}-{split}.npz")
         assert [v for g in info["waves"] for v in g]==[c["wave"] for c in items]
@@ -56,7 +71,7 @@ def baselines(m,split,items):
     return dict(matched=np.stack(groups)),None
 
 
-def evaluate(m,split):
+def load_trial(m,split):
     items = clips(split)
     scores,meta = get_scores(SCORE_DIR/f"{m}-{split}.npz")
     proof = meta["ingestion"]
@@ -65,13 +80,18 @@ def evaluate(m,split):
     assert meta["read_order"]==list(arms(split)) and meta["calls_per_request"]==1
     assert len(set(proof["identity"]["waves"]))==len(items)
     for key,x in scores.items():
-        assert x.shape==(COHORTS[split],len(SEEDS),4,4,2,2)
+        assert x.shape==(len(items)//4,len(SEEDS),4,4,2,2)
         assert x.dtype==np.float32 and np.isfinite(x).all()
         records = proof["files"][key]
         assert len(records)==len(SEEDS) and all(
             len(v["sha"])==64 and v["bytes"]==len(items)*8*WIDTH[m] for v in records)
     old,info = baselines(m,split,items)
     joined = {**old,"fixed":scores["full_width"],**{k:v for k,v in scores.items() if k!="full_width"}}
+    return joined,info,proof
+
+
+def evaluate(m,split):
+    joined,info,proof = load_trial(m,split)
     computed = check_logits(joined)
     data = columns(computed)
     if "keys" in computed:
@@ -91,7 +111,7 @@ def evaluate(m,split):
         match = proof["packet_id"]==info["packet_id"]
         if match:
             assert all(same)
-        x,y = old["archived"],scores["frame"]
+        x,y = joined["archived"],joined["frame"]
         result["reference"] = dict(same_packet=match,same_files=same,
             changed=int(((x[...,1]>x[...,0])!=(y[...,1]>y[...,0])).sum()),decisions=x.size//2)
     r = estimates["source"]
@@ -114,7 +134,8 @@ def run(initial_only=False):
         for m in MODELS:
             for split in ("repeat","novel"):
                 results[m][split] = evaluate(m,split)
-    return dict(models=results,follow=follow,draws=B,group_seed=GROUP_SEED,fit_seed=FIT_SEED)
+    return dict(models=results,follow=follow,draws=B,group_seed=GROUP_SEED,fit_seed=FIT_SEED,
+                ingestion={m:audit(m) for m in MODELS})
 
 
 if __name__=="__main__":

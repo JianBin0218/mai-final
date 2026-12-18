@@ -7,7 +7,7 @@ import numpy as np
 from cohorts import HERE, SPLITS, get_scores, read, sha
 from selection import MODELS, ARMS, SEEDS, EPOCHS, PILOTS
 from integrity import OUT, T, WIDTH, direct_count, verify_sources, validate_trials, check_logits
-from rates import analyze, metrics, macro, orientation_loss, B, GROUP_SEED, FIT_SEED
+from rates import analyze, metrics, macro, pair_changes, orientation_loss, B, GROUP_SEED, FIT_SEED
 
 
 def summary_rows(v):
@@ -169,6 +169,7 @@ def run(split_list=SPLITS):
                 bounds["diagonal_changes"] = flips(base,diagonal)
                 bounds["fixed_original"] = orientation_loss(diagonal,values["fixed"])
             result["bounds"] = bounds
+            result["pair_changes"] = pair_changes(values)
             if split=="fresh":
                 groups = read(OUT/"mixtures.json")["groups"]
                 candidates = read(OUT/"parents.json")["groups"]

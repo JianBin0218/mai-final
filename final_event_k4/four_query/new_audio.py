@@ -45,9 +45,9 @@ def history():
     return prior
 
 
-def download(sources):
-    (ROOT/"audio").mkdir(parents=True,exist_ok=True)
-    fetch.C = ROOT
+def download(sources,root=ROOT):
+    (root/"audio").mkdir(parents=True,exist_ok=True)
+    fetch.C = root
     flat = [r for g in sources for r in g]
     failures = []
     with ThreadPoolExecutor(max_workers=3) as executor:
@@ -60,8 +60,8 @@ def download(sources):
         raise RuntimeError(f"{len(failures)} incomplete downloads. Keep the same IDs.")
 
 
-def signal(row):
-    path = ROOT/"audio"/row["name"]
+def signal(row,root=ROOT):
+    path = root/"audio"/row["name"]
     assert sha(path)==row["sha256"] and path.stat().st_size==row["bytes"]
     x,sr = sf.read(path,dtype="float64")
     assert sr==RATE and x.ndim==1 and .299<=len(x)/RATE<=5 and np.isfinite(x).all()
@@ -73,19 +73,19 @@ def signal(row):
     return y/rms,dict(frames=len(x),start=start,pcm=fingerprint(path),sha256=sha(path),rms=rms)
 
 
-def create(sources,prior):
-    (ROOT/"mixtures").mkdir(exist_ok=True)
+def create(sources,prior,root=ROOT,proposal=PROPOSAL):
+    (root/"mixtures").mkdir(exist_ok=True)
     ids = {}
     for i,g in enumerate(sources):
         for entry in g:
-            key = fingerprint(ROOT/"audio"/entry["name"])
+            key = fingerprint(root/"audio"/entry["name"])
             ids.setdefault(key,[]).append(i)
     excluded = sorted({i for k,v in ids.items() if len(v)>1 or k in prior for i in v})
     kept = []
     for i,g in enumerate(sources):
         if i in excluded:
             continue
-        raw, stats = zip(*(signal(r) for r in g))
+        raw, stats = zip(*(signal(r,root) for r in g))
         gain = .94/(max(abs(v).max() for v in raw[:2])+max(abs(v).max() for v in raw[2:]))
         clips = []
         for a in (0,1):
@@ -94,7 +94,7 @@ def create(sources,prior):
                 x[:SLOT],x[-SLOT:] = gain*raw[a],gain*raw[b]
                 assert abs(x).max()<=.940000001
                 pcm = np.rint(32767*x).astype("<i2")
-                path = ROOT/"mixtures"/f"fresh-{i:02}-{a}{b}.wav"
+                path = root/"mixtures"/f"fresh-{i:02}-{a}{b}.wav"
                 if not path.exists():
                     sf.write(path,pcm,RATE,subtype="PCM_16")
                 v, rate = sf.read(path,dtype="int16")
@@ -103,11 +103,11 @@ def create(sources,prior):
                                   stems=[r["stem"] for r in g],path=str(path),wave=sha(path)))
         kept.append(dict(index=i,strict=all(r["strict"] for r in g),gain=gain,sources=stats,clips=clips))
     assert len({c["wave"] for g in kept for c in g["clips"]})==4*len(kept)
-    info = dict(proposal=PROPOSAL,requested=len(sources),distinct_pcm=len(ids),prior=len(prior),
+    info = dict(proposal=proposal,requested=len(sources),distinct_pcm=len(ids),prior=len(prior),
                 excluded=excluded,groups=kept)
-    save(ROOT/"waves.json",info)
+    save(root/"waves.json",info)
     print("kept",len(kept),"excluded",excluded,"fully new uploader quartets",sum(g["strict"] for g in kept),
-          "SHA-256",sha(ROOT/"waves.json"))
+          "SHA-256",sha(root/"waves.json"))
 
 
 if __name__=="__main__":

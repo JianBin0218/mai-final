@@ -7,7 +7,7 @@ import time
 import numpy as np
 import torch
 # Resolve this study's rates and anchors before the legacy codec extends the import path.
-from width_replay import A,OUT,SEEDS,COHORTS,SCORE_DIR,arms,clips,study_id,sha,read
+from width_replay import K,A,OUT,SEEDS,COHORTS,SCORE_DIR,arms,clips,study_id,sha,read,baselines
 from rates import metrics
 from worker import check_guard,load_model
 from sources import save
@@ -37,7 +37,10 @@ def write(x,m,split):
     root = BUILD/"width"/m/split
     root.mkdir(exist_ok=True,parents=True)
     proof = root/"written.json"
+    transfer = split=="transfer"
     if proof.exists():
+        if transfer:
+            baselines(m,split,items)
         verify(root,read(proof),identity)
         print("verified",m,split,"stored records",flush=True)
         return
@@ -45,6 +48,10 @@ def write(x,m,split):
     bank = arrays(A/m/"frame_pca.npz")
     device_bank = {key:v.to(x.device) for key,v in bank.items()}
     writers = [FullWidthWriter(m,compile_width(m,bank,v)) for v in weights]
+    if transfer:
+        from reader import checkpoints,prefix,all_pairs,write_states,direct
+        matched = checkpoints(m,SEEDS,"matched",x.device)
+        original,history = [],[]
     h = hashlib.sha256()
     start = time.perf_counter()
     with ExitStack() as stack:
@@ -59,10 +66,9 @@ def write(x,m,split):
             h.update(packet.numpy().tobytes())
             features = raw.cpu()
             x.audio.cache_clear()
-            del raw
             for s,w,v in zip(SEEDS,weights,writers,strict=True):
                 if "keys" in arms(split):
-                    buffers = combinations(m,features,packet,bank,w,v)
+                    buffers = combinations(m,features,packet,bank,w,v,decompose=transfer)
                 else:
                     buf = encode(m,packet[None],bank,w)[0].numpy().tobytes()
                     buffers = dict(frame=buf,full_width=v.ingest(features))
@@ -70,6 +76,14 @@ def write(x,m,split):
                 for k,r in buffers.items():
                     assert len(r)==8*D[m]
                     handles[k,s].write(r)
+            if transfer:
+                # No question enters the computation of any record above.
+                stems = c["stems"]
+                original.append(direct(x,raw,stems).float().cpu().numpy())
+                states = write_states(x,prefix(x,raw),stems,matched)
+                history.append(all_pairs(x,states,stems).float().cpu().numpy())
+                del states
+            del raw
             if i==0 or (i+1)%64==0:
                 print(m,split,"written",i+1,"/",len(items),round(time.perf_counter()-start,2),"s",flush=True)
     result = dict(identity=identity,packet_id=h.hexdigest(),device=torch.cuda.get_device_name(),
@@ -82,6 +96,16 @@ def write(x,m,split):
             rows.append(dict(sha=sha(dest),bytes=dest.stat().st_size))
         result["files"][key] = rows
     verify(root,result,identity)
+    if transfer:
+        n = len(items)//4
+        assert len({v["sha"] for v in result["files"]["quarter"]})==1
+        base = dict(matched=np.stack(history).reshape(n,4,len(SEEDS),4,4,2,2).swapaxes(1,2),
+                    original=np.stack(original).reshape(n,1,4,4,2,2))
+        ref = dict(identity=identity,proposal=sha(OUT/"transfer/parents.json"),
+                   training=sha(K/f"coupling/{m}/fit/complete.json"),packet_id=h.hexdigest(),
+                   device=result["device"],torch=result["torch"])
+        write_scores(OUT/"transfer"/f"{m}-reference.npz",base,ref)
+        baselines(m,split,items)
     save(proof,result)
 
 
@@ -118,7 +142,12 @@ def ask(x,m,split):
                 assert proof["job"]==job
                 value = v["scores"]
             else:
-                value = score(reader,m,raw,ids)
+                # Quarter is deterministic. Reuse a forward only for a byte-identical record set.
+                if key=="quarter" and rows:
+                    assert info["files"][key][0]==entry
+                    value = rows[0].reshape(len(items),4,2,2)
+                else:
+                    value = score(reader,m,raw,ids)
                 write_scores(path,dict(scores=value),dict(job=job,device=torch.cuda.get_device_name()))
             assert value.shape==(len(items),4,2,2)
             rows.append(value.reshape(-1,4,4,2,2))
@@ -134,8 +163,16 @@ if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model",choices=D)
     parser.add_argument("action",choices=("write","read"))
-    parser.add_argument("splits",nargs="+",choices=COHORTS)
+    parser.add_argument("splits",nargs="+",choices=(*COHORTS,"human","merging"))
     args = parser.parse_args()
     model = load_model(args.model)
     for split in args.splits:
-        (write if args.action=="write" else ask)(model,args.model,split)
+        if split=="merging":
+            import merging
+            for key in merging.SETS:
+                (merging.write if args.action=="write" else merging.ask)(model,args.model,key)
+        elif split=="human":
+            from human import ingest,retrieve
+            (ingest if args.action=="write" else retrieve)(model,args.model)
+        else:
+            (write if args.action=="write" else ask)(model,args.model,split)

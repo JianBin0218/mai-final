@@ -12,6 +12,7 @@ from allocate import MUSIC,VOICE
 from sources import read,sha,rows,freeze,digest
 
 TARGETS = {**HELD,**PROMPTS}
+PROPOSAL = "068491e61caa0b733053d683808645d72e98fcd030fbdda5bc582fbcad0b31ca"
 SEED = 2026121901
 N = 80
 OUT = HERE/"evidence"/"transfer"
@@ -163,4 +164,5 @@ if __name__=="__main__":
     if args.freeze:
         OUT.mkdir(exist_ok=True,parents=True)
         freeze(PLAN,design)
+        assert sha(PLAN)==PROPOSAL
         print("Source list",sha(PLAN))
