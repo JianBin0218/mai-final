@@ -37,7 +37,12 @@ def run(args):
         if args.record.exists():
             raise FileExistsError(args.record)
         x = load_model(m)
-        raw = Writer(m,args.seed,x.device).ingest(x.audio(str(args.wav)))
+        if args.full_width:
+            from full_width import FullWidthWriter
+            writer = FullWidthWriter.from_fixed(m,args.seed)
+        else:
+            writer = Writer(m,args.seed,x.device)
+        raw = writer.ingest(x.audio(str(args.wav)))
         return write(m,args.record,raw)
     raw = args.record.read_bytes()
     result = inspect(m,raw)
@@ -64,6 +69,9 @@ def main():
         if k in ("convert","write"):
             a.add_argument("frame" if k=="convert" else "wav",type=Path)
             a.add_argument("--seed",type=int,default=17,choices=(17,23,41,53,67,79))
+        if k=="write":
+            a.add_argument("--full-width",action="store_true",
+                           help="Exploratory. Use the encoder outputs directly for keys and values")
         if k=="ask":
             a.add_argument("questions",nargs="+")
             a.add_argument("--layout",type=int,choices=(0,1),default=0)

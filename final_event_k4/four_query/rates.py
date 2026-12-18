@@ -156,6 +156,42 @@ def macro(values,parents):
     return output
 
 
+def pair_changes(logits):
+    """Descriptive after the primary test. Count each pair once, starting at its positive clip."""
+    from itertools import permutations
+    clip,q = np.nonzero(BITS)
+    twin = clip ^ np.where(q<2,2,1)
+    assert len(q)==8 and not BITS[twin,q].any()
+    old = pred(logits["matched"])
+    new = pred(logits["fixed"])
+    original = old[:,:,clip,q,q] & ~old[:,:,twin,q,q]
+    fixed = new[:,:,clip,q] & ~new[:,:,twin,q]
+    redirected = np.stack([old[:,:,clip,k,q] & ~old[:,:,twin,k,q] for k in OTHER[q].T],axis=-1)
+    a = metrics(logits["matched"])
+    b = metrics(logits["fixed"])
+    assert np.array_equal(original.mean((2,3)),a["M"])
+    assert np.array_equal(redirected.mean((2,3,4)),a["P"])
+    assert np.array_equal(fixed.mean((2,3)),b["M"]) and np.array_equal(b["P"],b["M"])
+
+    def count(earlier,later):
+        assert earlier.shape==later.shape and earlier.shape[1]==len(SEEDS)
+        hit = int((earlier & later).sum())
+        gain = int((~earlier & later).sum())
+        loss = int((earlier & ~later).sum())
+        miss = int((~earlier & ~later).sum())
+        assert hit+gain+loss+miss==earlier.size
+        # Pairings between training runs are arbitrary. Report the range over all 6! alignments.
+        n = len(SEEDS)
+        cross = (earlier.swapaxes(0,1).reshape(n,-1).astype(np.int64) @
+                 (~later).swapaxes(0,1).reshape(n,-1).T)
+        assert cross.trace()==loss
+        losses = [int(cross[np.arange(n),perm].sum()) for perm in permutations(range(n))]
+        return dict(total=earlier.size,kept=hit,lost=loss,gained=gain,neither=miss,
+                    lost_range=[min(losses),max(losses)])
+    return dict(original=count(original,fixed),
+                redirected=count(redirected,np.broadcast_to(fixed[...,None],redirected.shape)))
+
+
 def orientation_loss(before,after):
     """Worst loss under either consistent pairing of the two names with each slot's two sounds."""
     target = BITS[None,None,:,:,None]
