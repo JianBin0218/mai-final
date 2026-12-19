@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import random
 import sys
+import tempfile
 import numpy as np
 import soundfile as sf
 
@@ -16,7 +17,7 @@ A = K / "reuse"
 D = K / "coupling"
 HERE = K / "four_query"
 OUT = HERE / "build/expanded"
-OLD = Path("/tmp2/b12902071/m_final")
+OLD = Path(os.environ.get("MAI_LEGACY_DIR","/tmp2/b12902071/m_final"))
 FOLDERS = [
     "work_ab_writer_20261124_1/runs/b-writer-event-probe-v1/stimuli/sources",
     "work_ab_writer_20261124_1/runs/b-writer-pairs-replication-v1/stimuli/sources",
@@ -40,19 +41,21 @@ def digest(b):
 
 
 def get_paths():
-    dirs = [OLD / folder for folder in FOLDERS]
-    if os.getenv("EXTRA_ESC_DIR"):
+    # Explicit ESC50_AUDIO_DIR is exclusive, including on a host with old caches.
+    direct = os.getenv("ESC50_AUDIO_DIR")
+    dirs = [Path(direct)] if direct else [OLD / folder for folder in FOLDERS]
+    if not direct and os.getenv("EXTRA_ESC_DIR"):
         dirs.append(Path(os.environ["EXTRA_ESC_DIR"]))
     return {p.name:p for folder in dirs for p in folder.glob("[1-5]-[0-9]*-[A-Z]-*.wav")}
 
 
 def eligible():
     files = get_paths()
-    csvfile = OLD / "data/esc50.csv"
+    csvfile = Path(os.environ.get("ESC50_METADATA",OLD / "data/esc50.csv"))
     excl = read(D / "exclusions.json")
     assert digest(csvfile.read_bytes()) == excl["esc_metadata"]
     clips = {r["filename"]:r for r in csv.DictReader(csvfile.read_text().splitlines())}
-    tree = read(K / "cache/coupling/esc-tree.json")
+    tree = read(Path(os.environ.get("ESC50_TREE",K / "cache/coupling/esc-tree.json")))
     assert tree["sha"] == "33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6" and not tree["truncated"]
     blobs = {Path(o["path"]).name:o["sha"] for o in tree["tree"] if o["path"].endswith(".wav")}
     assert len(blobs) == len(clips) == 2000
@@ -150,17 +153,44 @@ def render(data, root=OUT, varied=False):
                     files[-1].update(intervals=[intervals[a],intervals[b]])
         if (i+1) % 48 == 0:
             print(i+1,"groups",flush=True)
-    assert len(files) == REPEATS * 192
+    assert len(files) == 4 * len(data["groups"])
     return files
+
+
+def smoke(design):
+    """Verify 32 regenerated WAV files against both frozen encoder manifests."""
+    sample = dict(groups=design["groups"][:4])
+    paths = get_paths()
+    needed = sorted({s["name"] for g in sample["groups"] for s in g["sources"]})
+    if not set(needed) <= set(paths):
+        raise SystemExit("Point ESC50_AUDIO_DIR at the original files. Missing " +
+                         ", ".join(sorted(set(needed)-set(paths))))
+    with tempfile.TemporaryDirectory() as tmp:
+        for corpus in ("wider","varied"):
+            root = Path(tmp)/corpus
+            root.mkdir()
+            waves = render(sample,root,corpus=="varied")
+            assert len(waves)==16
+            for m in ("qwen","dasheng"):
+                inputs = read(HERE/f"evidence/review/{m}-encoder.json")["files"]
+                assert [v["wave"] for v in waves]==inputs[corpus+"-0000"]["waves"][:16]
+            print(corpus,"16 mixture hashes match both manifests")
 
 
 if __name__ == "__main__":
     assert os.sched_getaffinity(0) <= set(range(4)) and __debug__
-    OUT.mkdir(exist_ok=True, parents=True)
     spec = OUT / "sources.json"
     frozen = HERE / "training_sources.json"
     assert digest(frozen.read_bytes()) == "5cff1f060583d7443b41c3b8ff4d5f8e1b8cfa327b6d5e397ed387f433289aa1"
     design = read(frozen)
+    assert len(design["groups"])==48*REPEATS
+    if "--sample-files" in sys.argv:
+        print("\n".join(sorted({s["name"] for g in design["groups"][:4] for s in g["sources"]})))
+        raise SystemExit(0)
+    if "--smoke" in sys.argv:
+        smoke(design)
+        raise SystemExit(0)
+    OUT.mkdir(exist_ok=True, parents=True)
     if spec.exists():
         assert read(spec) == design
     if "--audit-inventory" in sys.argv:
@@ -173,6 +203,7 @@ if __name__ == "__main__":
         root.mkdir(exist_ok=True)
         waves = render(design, root, True)
         (root/"waves.json").write_text(json.dumps(waves,sort_keys=True,indent=2)+"\n")
+        assert digest((root/"waves.json").read_bytes()) == "897a38c19d2f89f610d8a8d4873e547704bcbcd17338a176f185d35bb4f7e411"
         print("varied", len(waves), "distinct", len({x["wave"] for x in waves}),
               digest((root/"waves.json").read_bytes()), flush=True)
     if "--render" in sys.argv:

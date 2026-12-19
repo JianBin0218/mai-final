@@ -10,7 +10,7 @@ from cohorts import get_scores
 
 def direct(z):
     """Scalar enumeration, including both writing alternatives, using no stored rate."""
-    counts=np.zeros(15,dtype=np.float64)
+    counts=np.zeros(20,dtype=np.float64)
     for target in range(4):
         prior=[2,3] if target<2 else [0,1]
         def present(i,t):
@@ -20,10 +20,19 @@ def direct(z):
             assert present(i,target)!=present(j,target)
             for layout in range(2):
                 extreme=False
+                flag_f=flag_r=repeat=opposite=single=0
                 for clip in (i,j):
                     relation=[z[clip,t,w+1,layout]==present(clip,u)
                               for t in (target,target^1) for w,u in enumerate(prior)]
+                    flag_f+=all(relation)
+                    flag_r+=not any(relation)
+                    for w,u in enumerate(prior):
+                        decision=z[clip,target,w+1,layout]
+                        repeat+=int(decision==z[clip,u,0,layout])
+                        opposite+=int(decision==z[clip,u,0,1-layout])
+                        single+=int(decision==present(clip,target))
                     extreme=extreme or len(set(relation))==1
+                counts[15:]+=[flag_f,flag_r,repeat/2,opposite/2,single/2]
                 invariant=all(z[c,target,1,layout]==z[c,target,2,layout] for c in (i,j))
                 kind=0 if extreme else (1 if invariant else 2)
                 assert not (extreme and invariant)
@@ -37,7 +46,7 @@ def direct(z):
                     counts[:4]+=[current,old,change,change*int(not extreme)]
                     counts[4+kind]+=1
                     counts[7+kind]+=change
-                    counts[10:]+=[oracle,int(current)-int(oracle),int(oracle)-int(old),
+                    counts[10:15]+=[oracle,int(current)-int(oracle),int(oracle)-int(old),
                                   current and not oracle,oracle and not current]
     return counts/32
 
@@ -45,7 +54,8 @@ def direct(z):
 def check(z):
     result=gain(z[:,None])
     keys=("M","P","gain","outside","rate_E","rate_I","rate_B","gain_E","gain_I","gain_B",
-          "oracle","vs_oracle","oracle_minus_P","won_oracle","lost_oracle")
+          "oracle","vs_oracle","oracle_minus_P","won_oracle","lost_oracle",
+          "F","R","repeat","repeat_reverse_layout","single")
     truth=np.stack([direct(row) for row in z])
     found=np.stack([result[k][:,0] for k in keys],1)
     assert np.array_equal(truth,found)

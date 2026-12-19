@@ -12,6 +12,7 @@ from budget_design import (K,HERE,WORK,OUT,CORPORA,STOPS,PROTOCOL,DESIGN,SEEDS,P
          variant,selected,read,sha,freeze,get_scores)
 from measures import BITS
 from review_human import NAT,sample,exchange_groups
+from review_budget import wave_audit,wave_files
 
 Q=HERE/"evidence"
 FAMILIES={"controlled":("discovery","confirmation"),"natural":("original","stress")}
@@ -105,6 +106,7 @@ def check_sources(kind):
     names=["review_lock","review_infer","review_cues","review_human","review_fits","review_sources","review_scope",
            "budget_train","budget_design","budget_audio","read_fixed","cohorts","four","fixed","full_width","codec"]
     files=[HERE/f"{a}.py" for a in names]
+    files.extend([HERE/"review_budget.py",HERE/"expand.py",*wave_files()])
     files.extend([K/f"reuse/{n}.py" for n in ("acoustic","worker","memory","positions")])
     files.extend([K/"coupling/sources.py",K/"coupling/pairing.py",K/"reuse/exclusions.json",HERE/"rates.py",
                   HERE/"review_scope.md",DESIGN,HERE/"review_reference.md",*c,*h,Q/"mixtures.json",Q/"parents.json",Q/"transfer/parents.json",
@@ -149,6 +151,7 @@ def role_path(m,role,s):
 
 def model_files(m,kind):
     files={}
+    wave_audit(m)
     if kind=="controlled":
         config=reconstruct_selection(m)
         spec=inputs(m)
