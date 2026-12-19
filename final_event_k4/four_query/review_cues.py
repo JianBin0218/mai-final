@@ -8,6 +8,7 @@ from budget_design import SEEDS,HERE,OUT,PROTOCOL,read,sha,freeze
 from measures import BITS,OTHER,behavioral
 from rates import resampling,GROUP_SEED,FIT_SEED
 from cohorts import get_scores
+from review_scope import oracle_terms
 
 MODELS=("qwen","dasheng")
 CONDITIONS=("matched","equal","selected","cued","tuned")
@@ -76,6 +77,8 @@ def gain(z):
                 assert not np.any(early_pattern&same_cue)
                 masks={"E":early_pattern,"I":same_cue,"B":~early_pattern&~same_cue}
                 assert np.all(sum(q.astype(int) for q in masks.values())==1)
+                for name,val in oracle_terms(now,earlier,left[:,:,1:]==BITS[i,t],right[:,:,1:]==BITS[j,t],same_cue).items():
+                    put(name,val)
                 put("P",earlier)
                 put("M",now)
                 put("gain",change)
@@ -88,6 +91,8 @@ def gain(z):
     result={k:np.concatenate([v.reshape(*shape,-1) for v in val],axis=-1).mean(-1)
             for k,val in fields.items()}
     assert np.array_equal(result["gain"],result["M"]-result["P"])
+    assert np.array_equal(result["gain"],result["vs_oracle"]+result["oracle_minus_P"])
+    assert np.array_equal(result["vs_oracle"],result["won_oracle"]-result["lost_oracle"])
     assert np.array_equal(result["gain"],result["gain_E"]+result["outside"])
     assert np.array_equal(result["outside"],result["gain_B"]+result["gain_I"])
     assert np.all(result["F"]+result["R"]<=result["rate_E"])
@@ -187,7 +192,8 @@ def decide(models):
 
 
 def report():
-    from review_lock import check_scores
+    from review_lock import check_scores,verify
+    verify("controlled")
     out=dict(protocol=PROTOCOL,models=list(MODELS),draws=B,group_seed=GROUP_SEED,
              fit_seed=FIT_SEED,second_fit_seed=INDEPENDENT,splits={})
     for split in ("discovery","confirmation"):

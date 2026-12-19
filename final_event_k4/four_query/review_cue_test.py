@@ -10,7 +10,7 @@ from cohorts import get_scores
 
 def direct(z):
     """Scalar enumeration, including both writing alternatives, using no stored rate."""
-    counts=np.zeros(10,dtype=np.float64)
+    counts=np.zeros(15,dtype=np.float64)
     for target in range(4):
         prior=[2,3] if target<2 else [0,1]
         def present(i,t):
@@ -29,6 +29,7 @@ def direct(z):
                 assert not (extreme and invariant)
                 def good(w):
                     return all(z[c,target,w,layout]==present(c,target) for c in (i,j))
+                oracle=all(any(z[c,target,u,layout]==present(c,target) for u in (1,2)) for c in (i,j))
                 for w in (1,2):
                     current=good(0)
                     old=good(w)
@@ -36,12 +37,15 @@ def direct(z):
                     counts[:4]+=[current,old,change,change*int(not extreme)]
                     counts[4+kind]+=1
                     counts[7+kind]+=change
+                    counts[10:]+=[oracle,int(current)-int(oracle),int(oracle)-int(old),
+                                  current and not oracle,oracle and not current]
     return counts/32
 
 
 def check(z):
     result=gain(z[:,None])
-    keys=("M","P","gain","outside","rate_E","rate_I","rate_B","gain_E","gain_I","gain_B")
+    keys=("M","P","gain","outside","rate_E","rate_I","rate_B","gain_E","gain_I","gain_B",
+          "oracle","vs_oracle","oracle_minus_P","won_oracle","lost_oracle")
     truth=np.stack([direct(row) for row in z])
     found=np.stack([result[k][:,0] for k in keys],1)
     assert np.array_equal(truth,found)
@@ -66,9 +70,20 @@ def exhaustive():
     z[0,0,:,:,0,:]=perfect[:,:,None]
     r=gain(z)
     assert r["S"].item()==r["rate_E"].item()==0 and r["rate_I"].item()==r["gain_I"].item()==1
+    # With exactly the same older answers, an incorrect diagonal makes the gain zero.
+    original=z.copy()
+    z[0,0,:,:,0,:]=~perfect[:,:,None]
+    r=gain(z)
+    assert r["S"].item()==r["rate_E"].item()==r["gain"].item()==0
+    # With the same perfect diagonal and no direction, earlier decisions can
+    # instead be perfect. These examples span the allowed [M - 1, M] interval.
+    z=original
     z[:,:,:,:,1:,:]=z[:,:,:,:,:1,:]
     r=gain(z)
     assert not r["S"].item() and r["M"].item()==r["P"].item()==1
+    z[0,0,:,:,0,:]=~perfect[:,:,None]
+    r=gain(z)
+    assert r["S"].item()==0 and r["rate_I"].item()==1 and r["gain_I"].item()==-1
 
 
 def actual(m,data):
