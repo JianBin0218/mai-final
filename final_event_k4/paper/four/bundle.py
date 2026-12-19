@@ -30,6 +30,9 @@ def payload(folder):
     data["code/"+(FIRST/"report.pdf").relative_to(ROOT).as_posix()] = data["report.pdf"]
     files = [p for p in Q.iterdir() if p.suffix in {".py",".json",".md"}]
     files += list((Q/"evidence").rglob("*.json"))+list((Q/"evidence").rglob("*.npz"))
+    # Preserve the reviewed snapshot while a separate natural-audio study is in progress.
+    files = [p for p in files if (Q/"evidence/natural") not in p.parents
+             and (not p.name.startswith("natural_") or p.name == "natural_pilot.py")]
     files += [p for p in HERE.iterdir() if p.suffix in {".tex",".bib",".py",".tpl",".md",".sh"}
               and p.name!="bundle.py"]
     for p in files:
