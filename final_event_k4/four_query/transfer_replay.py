@@ -85,6 +85,15 @@ def evaluate(m,parents):
     result = dict(estimates=estimates,without_pilot=summarize(data,seeds=slice(1,None)),
                   names=macro(values,parents),pair_changes=pair_changes(values),
                   parameters=12*WIDTH[m],macs=8*WIDTH[m]*T[m])
+    # Descriptive after scoring. Reuse the same paired draws for the original Fixed writer.
+    # Neither its point estimate nor its interval enters either prospective decision.
+    trial = summarize(columns(check_logits(dict(matched=values["matched"],fixed=values["frame"]))))
+    result["frame_retention_diagnostic"] = {}
+    for mode in ("source","crossed"):
+        before = trial[mode]["delta_M"]
+        after = estimates[mode]
+        assert abs(before[0]+after["vs_frame"][0]-after["delta_M"][0])<1.e-10
+        result["frame_retention_diagnostic"][mode] = before
     result["controls_by_name"] = {key:macro(dict(matched=values["matched"],fixed=values[key]),parents)["P"]
                                   for key in ("frame","keys","values","in_span","outside","quarter","original")}
     for name in ("source","crossed"):
