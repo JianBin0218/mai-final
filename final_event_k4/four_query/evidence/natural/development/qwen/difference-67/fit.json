@@ -1,0 +1,67 @@
+{
+  "amplitude": 0.5800805262430756,
+  "completed": 2,
+  "device": "NVIDIA RTX A6000",
+  "epochs": [
+    {
+      "epoch": 1,
+      "objectives": [
+        1.0874336957931519,
+        0.7720150947570801,
+        1.2616742849349976,
+        1.6907947063446045
+      ],
+      "steps": 236
+    },
+    {
+      "checkpoint": "b950c25b63f464ed725e09dc452d53d110d22da2e92028483139f03e818265ad",
+      "development": {
+        "fp": 28.4375,
+        "hit": 87.5,
+        "pair": 62.65625
+      },
+      "epoch": 2,
+      "objectives": [
+        0.6202018857002258,
+        0.45153963565826416,
+        0.6746490001678467,
+        1.0000358819961548
+      ],
+      "scores": "7a9f7ae383063b69c85e93b49a43cd9d59d3c110d77a1c0311b1366ef43e90c9",
+      "steps": 236
+    }
+  ],
+  "identity": {
+    "arm": "difference",
+    "bank": "f6412d0c5f5b6b22c3d70854ae00f76e8675447147cdcd6bf6ebf7d4bd948c40",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "geometry": 256,
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_pilot": "39037e438ffe2bb719829ccbe44fef7e5b3dff320ca487ebb5634981c84b11b6",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "model": "qwen",
+    "seed": 67,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "770591b2a0e000a191dc96c75fd4107b7596f849be19eb363ab10ac6e5a72b8c",
+    "weight": 0.25,
+    "wide": "13b6324ff83c98d046a29e159fc0e8805f0a5f00eddc4d5b6e344b755822c245"
+  },
+  "peak_MiB": 21944,
+  "seconds": 328.27,
+  "torch": "2.11.0+cu130"
+}
