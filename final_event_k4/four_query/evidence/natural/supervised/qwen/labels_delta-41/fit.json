@@ -1,0 +1,87 @@
+{
+  "amplitude": 0.5800805262430756,
+  "completed": 4,
+  "device": "NVIDIA RTX A6000",
+  "epochs": [
+    {
+      "epoch": 1,
+      "objectives": [
+        0.7928231954574585,
+        0.5658944845199585,
+        0.90771484375,
+        0.776695728302002
+      ],
+      "steps": 236
+    },
+    {
+      "epoch": 2,
+      "objectives": [
+        0.6385142207145691,
+        0.4825410544872284,
+        0.623892068862915,
+        0.4804406762123108
+      ],
+      "steps": 236
+    },
+    {
+      "epoch": 3,
+      "objectives": [
+        0.5011600852012634,
+        0.37829360365867615,
+        0.4914659559726715,
+        0.36450663208961487
+      ],
+      "steps": 236
+    },
+    {
+      "checkpoint": "a4199101976ac31e9f53376656f654faf1ba7d5947d004205a4e3fe2038d89b3",
+      "development": {
+        "fp": 16.875,
+        "hit": 86.25,
+        "pair": 72.96875
+      },
+      "epoch": 4,
+      "objectives": [
+        0.4672718942165375,
+        0.35775721073150635,
+        0.43805915117263794,
+        0.3363010287284851
+      ],
+      "scores": "5e9f138d3f8a109aef43dde4053a225ecf6a8cf9e33fc29af151061c76625e5a",
+      "steps": 236
+    }
+  ],
+  "identity": {
+    "arm": "labels_delta",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_label": "a3b95b3df3e6b235eb34c4f79c1af04bcb22a516762b241c464de90f7bda3210",
+      "natural_supervised": "0dfeca3a5c794a747f2d041ca19aa06e2cf21c816768251940a01c69411b33f3",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "labels": "11ea4c5e4e0ab2fef1d89f90c03e0206b707960e1d974940ada8f46cd3e65d13",
+    "model": "qwen",
+    "penalty": 0.25,
+    "seed": 41,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "770591b2a0e000a191dc96c75fd4107b7596f849be19eb363ab10ac6e5a72b8c",
+    "weights": "5a30cd52b718758f01b01ae10775112993738c90fe4ee83df285dd3669fb3e0e"
+  },
+  "peak_MiB": 21944,
+  "seconds": 648.07,
+  "torch": "2.11.0+cu130"
+}
