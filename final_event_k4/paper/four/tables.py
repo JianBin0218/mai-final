@@ -120,6 +120,8 @@ def additional():
     width = base.data(RESEARCH/"width.json")
     lost = base.data(RESEARCH/"transfer.json")
     field = base.data(RESEARCH/"human.json")
+    audit = base.data(RESEARCH/"prediction_check.json")
+    assert audit["post_hoc"] and audit["resamples"]==20000
     merge = base.data(RESEARCH/"merging.json")
     assert lost["draws"]==width["draws"]==merge["draws"]==field["resampling"]["n"]==20000
     assert lost["joint"] and lost["joint_crossed"] and lost["mechanism"] and lost["mechanism_crossed"]
@@ -127,6 +129,7 @@ def additional():
         for m in base.MODELS:
             verdict = field["models"][m]["decisions"][mode]["full_width"]
             assert verdict["passed"] == (m=="dasheng")
+            assert field["models"][m]["decisions"][mode]["quarter"]["passed"] == (m=="dasheng")
             assert (verdict["lower"]["old"]>=-5)==(m=="dasheng")
     d = lost["sources"]
     numbers = {"transfer/groups":d["groups"],"transfer/n":d["n"],"transfer/names":len(d["labels"])}
@@ -152,6 +155,22 @@ def additional():
             put("transfer/fixed/"+mode,fmt(delta[0],2,True))
             put("transfer/fixed/"+mode+"/ci",bracket(delta))
             put("transfer/fixed/"+mode+"/lower",fmt(delta[1],2,True))
+        post = audit["models"][m]
+        for condition in ("agree", "oppose"):
+            scores = post["first"][condition]
+            assert scores["comparisons"] == 4*scores["grids"] == 24576
+            assert abs(100*scores["identical"]/scores["comparisons"]-scores["agreement"]["mean"]) < 1.e-9
+            for key in ("original", "agreement", "swapped"):
+                put(condition+"/"+key,fmt(scores[key]["mean"]))
+        for key in ("both_orders","ranking"):
+            s = post["transfer"][key]
+            put("check/"+key,fmt(s["mean"],2,True))
+            put("check/"+key+"/ci",bracket([s["mean"],*s["crossed"]]))
+        track = q["pair_changes"]["original"]
+        assert abs(100*(track["gained"]-track["lost"])/track["total"]-x["delta_M"][0])<1.e-9
+        put("transfer/kept",format(track["kept"],","))
+        put("transfer/pre",format(track["kept"]+track["lost"],","))
+        put("transfer/retained",fmt(100*track["kept"]/(track["kept"]+track["lost"])))
         put("transfer/equal",fmt(q["names"]["P"]["average"]))
         put("transfer/without",fmt(q["without_pilot"]["source"]["P"][0]))
         for name,r in width["models"][m].items():
@@ -252,7 +271,7 @@ def outcomes():
         for arm,stats in timing["read_ms"].items():
             put("time/"+arm,fmt(stats[1]))
         put("time/write",fmt(timing["cpu_write_ms"][1]))
-        front.append(row(label,*(fmt(x[k][0]) for k in ["matched_M","matched_P","old4_P","full_P","current_P"]),
+        front.append(row(label,*(fmt(x[k][0]) for k in ["matched_M","matched_P","old4_P","full_P","earlier_P","current_P"]),
                          r"\textbf{%s}"%fmt(x["P"][0]),fmt(x["single"][0]),change(x["delta_M"]),change(x["delta_P"])))
     for label,key in [
             ("Fixed, cropped expansion", "P"), ("Fixed, no pilot seed","without_pilot"), ("Fixed, stricter uploader set","strict"),

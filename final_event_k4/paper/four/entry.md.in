@@ -9,18 +9,19 @@ The paper and poster open independently. For an offline demonstration keep these
 | Research question | Where to look |
 |---|---|
 | Can correct labels teach the wrong dependence on the first question? | Figures 1–2 and Sections 3–4 |
+| Do follow-ups contradict the model’s own prediction? | [First-question check and both-order sensitivity](code/final_event_k4/four_query/prediction_check.json) |
 | Why do bytes and acoustic inputs measure different things? | Figure 3 |
 | Does changing the writer's question matter on identical stored features? | Figure 4 and Table 1 |
 | Can the writer commit to just four stored vectors? | Table 2 and Figure 5 |
 | What if questions use names held out of fitting or are written by people? | Sections 7.2–7.3 and Table 3 |
 | What changed with more training audio? | Appendix F and the [per-fit results](code/final_event_k4/four_query/results.json) |
-| Do the pooled values matter more than the attention scores? | [Decision rule](code/final_event_k4/four_query/TRANSFER.md) and [31-name study](code/final_event_k4/four_query/transfer.json) |
+| What does the existing scorer lose during pooling? | [Decision rule](code/final_event_k4/four_query/TRANSFER.md) and [31-name study](code/final_event_k4/four_query/transfer.json) |
 | How much does a trained writer add over training-free pooling? | [Equal-length comparisons](code/final_event_k4/four_query/merging.json) |
 | Do four inputs work on unmodified recordings? | [Natural-recording check](code/final_event_k4/four_query/human.json) |
 
 ## Run from the extracted folder
 
-Verify the checksums from this directory with `sha256sum -c SHA256SUMS`. The commands below run on CPU. The first six Python commands require Python 3.10 and NumPy 2.2.6. They audit the four-vector experiment from saved option scores and reproduce every estimate and interval, including the negative results. No model, GPU, network connection or waveform is needed.
+Verify the checksums from this directory with `sha256sum -c SHA256SUMS`. The commands below run on CPU. The first seven Python commands require Python 3.10 and NumPy 2.2.6. They audit the four-vector experiment from saved option scores and reproduce every estimate and interval, including the negative results. No model, GPU, network connection or waveform is needed.
 
 ```sh
 cd code
@@ -31,6 +32,7 @@ taskset -c 0-3 python3 -B final_event_k4/four_query/width_replay.py
 taskset -c 0-3 python3 -B final_event_k4/four_query/transfer_replay.py
 taskset -c 0-3 python3 -B final_event_k4/four_query/human.py
 taskset -c 0-3 python3 -B final_event_k4/four_query/merging.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/prediction_check.py
 taskset -c 0-3 python3 -B final_event_k4/paper/four/viewer.py
 bash final_event_k4/paper/four/build.sh strict
 ```

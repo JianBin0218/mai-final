@@ -1,16 +1,13 @@
 \begin{table*}[t]
 \sformat
-\caption{\textbf{Four stored vectors, one call per question.}
-A separate test uses \fourval{groups} new source quartets and \fourval{names} familiar names.
-\arm{Matched} writes with the original question. All other columns use only the current question at retrieval and have $M=P$.
-Mean averages four segments. Full uses all frames. Both use \arm{Rebind} on Qwen and \arm{Direct} on MiDashengLM. \arm{Cued} scans the file for each question. \arm{Fixed} saves four embeddings at ingestion.
-Single gives individual accuracy for \arm{Fixed}. The last columns give changes in pp from \arm{Matched} to \arm{Fixed} with paired 95\% quartet intervals.}
+\caption{\textbf{When does the selector see the question?} Paired accuracy (\%) on \fourval{groups} new quartets with \fourval{names} familiar names.
+\arm{Matched} and \arm{Fixed} store four vectors and use one call. Mean and Full use four segments and all frames, with two calls on Qwen and one on MiDashengLM. Both have $M=P$. \arm{Cued} scans the file per request. Its two columns change only the selector's cue. The reader gets the current prompt throughout. Single is individual \arm{Fixed} accuracy. Changes compare entire systems with paired 95\% quartet intervals in pp.}
 \label{tab:fixed}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrcc@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrcc@{}}
 \toprule
- &\multicolumn{2}{c}{Matched}&\multicolumn{4}{c}{Original and new pairs (\%)}& &\multicolumn{2}{c}{Fixed vs.\ Matched}\\
-\cmidrule(lr){2-3}\cmidrule(lr){4-7}\cmidrule(l){9-10}
-Model & $M$ & $P$ & Mean & Full & Cued & Fixed & Single & $\Delta M$ & $\Delta P$\\
+ &\multicolumn{2}{c}{Matched}&\multicolumn{2}{c}{Frame}&\multicolumn{2}{c}{Cued ($P$)}&\multicolumn{2}{c}{Fixed}&\multicolumn{2}{c}{Fixed vs.\ Matched}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+Model & $M$ & $P$ & Mean & Full & Earlier & Current & $M{=}P$ & Single & $\Delta M$ & $\Delta P$\\
 \midrule
 \rows{four_rows}
 \bottomrule

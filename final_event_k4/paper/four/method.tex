@@ -2,24 +2,25 @@
 \label{sec:method}
 
 \paragraph{Store evidence once.}
-The original system keeps $W(A(x),q_0)$ for the initial question $q_0$. We encode the projected acoustic sequence $A(x)\in\mathbb R^{T\times D}$ before receiving a question (Fig.~\ref{fig:paths}). Every full file occupies $8D$ bytes including headers and padding, equal to four BF16 vectors. This is 32\,KiB on Qwen and 28\,KiB on MiDashengLM. A fresh process with waveform access disabled recovers $\hat A$.
+Instead of $W(A(x),q_0)$ for initial question $q_0$, store an encoding of $A(x)\in\mathbb R^{T\times D}$ (Fig.~\ref{fig:paths}). Each file uses $8D$ bytes including headers and padding, equal to four BF16 vectors (32\,KiB on Qwen, 28\,KiB on MiDashengLM). A fresh process recovers $\hat A$ without the waveform.
 
 \paragraph{Two ways to read.}
-When $q$ arrives, \arm{Rebind} evaluates $R(W(\hat A,q),q)$. The four outputs of the trained \arm{Matched} writer live for one request. \arm{Direct} evaluates $R(\hat A,q)$ in one pass. On our 10.25-second mixtures $T$ is 256 for Qwen and 51 for MiDashengLM. \arm{Rebind} pays for $T$ acoustic inputs in the writer and four in the reader. \arm{Direct} pays for $T$ in the reader.
+\arm{Rebind} runs $R(W(\hat A,q),q)$ using $T$ acoustic inputs in the writer and four in the reader. \arm{Direct} runs $R(\hat A,q)$ in one pass. Our 10.25-second mixtures give $T=256$ on Qwen and $51$ on MiDashengLM.
 
 \paragraph{Isolating the question.}
-Give a control the same file and the first question $q_0$ for free. It computes $R(W(\hat A,q_0),q)$. Compared with \arm{Rebind}, this \emph{Early 4-bit} control uses identical bytes, weights, calls, input lengths and final question. Only the question supplied to $W$ changes. On original questions the computations coincide.
+\emph{Early 4-bit} gets $q_0$ for free and runs $R(W(\hat A,q_0),q)$. Bytes, weights, calls, input lengths and reader question match \arm{Rebind}. Only the writer's question changes. The computations coincide for $q=q_0$.
 
 \input{comparison}
 \paragraph{A shared code.}
-\arm{Frame} keeps every time step. We fit a principal component basis to 6,144 training frames, project onto the leading axes, standardize and quantize coefficients to four bits. The shared transform requires 16.5\,MiB on Qwen or 14.5\,MiB on MiDashengLM. On 32 earlier FSD50K quartets, \arm{Rebind} and \arm{Direct} score 73.9\% and 46.9\% on Qwen and 68.7\% and 80.1\% on MiDashengLM. We fix the better reader for each model on the binary tests of reconstructed frames.
+\arm{Frame} projects every frame onto principal components fitted to 6,144 training frames, then standardizes and quantizes to four bits. The transform uses 16.5 or 14.5\,MiB. On 32 earlier FSD50K quartets \arm{Rebind} and \arm{Direct} score 73.9\% and 46.9\% on Qwen, 68.7\% and 80.1\% on MiDashengLM. We fix each winner for binary tests on restored frames.
 
 \input{four_method}
 \paragraph{Transfer beyond the training names.}
-For longer reads we also study a failure of the shared basis. After observing a loss on withheld names, we fit singular directions to each recording, charging their storage to the same file. For singular values $\sigma_i$ and cosines $c_{ib},d_{ib}$ between true and quantized directions at precision $b$, \arm{Adaptive} chooses a rank and precisions to maximize
+After a transfer loss we also test a longer read with directions fitted per recording. For singular values $\sigma_i$ and cosines $c_{ib},d_{ib}$ between true and quantized directions at precision $b$, \arm{Adaptive} picks rank and precisions to maximize
 \begin{equation}
  \sum_{i=1}^{r} \sigma_i^2 c_{i b_i}^2 d_{i b_i}^2
  \quad\text{subject to the byte limit}.
  \label{eq:objective}
 \end{equation}
-We refit amplitudes jointly. The objective approximates retained energy. We test its effect on answers separately. A half-file preview can request the remaining bytes when the option logit gap is small (Appendices~\ref{app:records}, \ref{app:recovery}).
+We refit amplitudes jointly. A half-file preview can request the remaining bytes for small logit gaps (Appendices~\ref{app:records}, \ref{app:recovery}).
+\input{primary}

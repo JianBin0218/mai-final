@@ -210,7 +210,7 @@ The [natural-audio check](human.py) reuses all 80 Clotho-AQA recordings and the 
 | Qwen2-Audio | 65.55 | 15.17 | 63.75 | 20.94 | 29.90 | 26.88 | 63.28 | 79.71 |
 | MiDashengLM | 50.39 | 22.84 | 84.69 | 35.78 | 28.44 | 69.84 | 72.24 | 84.77 |
 
-Both readers beat text alone and duration-matched record exchanges. Only MiDashengLM meets all five criteria. Against Matched, Qwen's original-pair change is −2.27 points. Its lower endpoint is −7.32 using the 40 exchanges and −9.51 also resampling fits. This misses the −5 margin. MiDashengLM passes the comparison with Matched while losing 12.45 points [−17.81, −7.11] against uncompressed audio. Its gain over the untrained quarter prior is 2.40 points [−1.35, 6.12]. Both quoted intervals here also resample fits. These checks do not establish broad retention on natural audio.
+Both readers beat text alone and duration-matched record exchanges. Only MiDashengLM meets all five criteria. Against Matched, Qwen's original-pair change is −2.27 points. Its lower endpoint is −7.32 using the 40 exchanges and −9.51 also resampling fits. This misses the −5 margin. MiDashengLM passes the comparison with Matched while losing 12.45 points [−17.81, −7.11] against uncompressed audio. Its gain over the untrained quarter prior is 2.40 points [−1.35, 6.12]. The untrained prior also meets all five criteria on MiDashengLM in both resampling analyses. Both quoted intervals here also resample fits. These checks do not establish broad retention on natural audio.
 
 For the [ingestion timing](ingestion.py) the start point is one projected BF16 encoder sequence already in host memory. The endpoint is one raw byte string. The fixed version includes the four-bit transform. The compiled version uses the encoder features directly. After eight warmups, interleave the two operations three times per clip on one CPU thread, take a median per clip, then summarize those medians on 128 development clips. Timings exclude audio encoding, file I/O and one-time compilation.
 
@@ -228,7 +228,10 @@ taskset -c 0-3 python3 -B "$q/width_replay.py"
 taskset -c 0-3 python3 -B "$q/transfer_replay.py"
 taskset -c 0-3 python3 -B "$q/human.py"
 taskset -c 0-3 python3 -B "$q/merging.py"
+taskset -c 0-3 python3 -B "$q/prediction_check.py"
 ```
+
+The [post hoc checks](prediction_check.json) compare the first question’s ground truth with the reader’s own prediction on the 64 earlier FSD50K quartets. For each model and assignment, read the same memory for the original and two cross-slot prompts separately. Use the same fit and layout, then deliberately reverse the second layout. Each of the 6,144 response grids supplies four comparisons. Resample quartets and fits as in the original study. Under Oppose, follow-up predictions match the original prediction 90.54% of the time on Qwen and 80.55% on MiDashengLM. The negative signed score counts inverted grids relative to the first true label. The second set of checks on the 80 withheld-name quartets requires both layouts correct, ranks positive against negative recordings by the yes-minus-no score in each layout with ties worth half, and excludes entire quartets containing each name in turn. All use existing scores. These diagnostics do not change either prospective decision.
 
 See [the exact selection and tests](PLAN.md). The local directory `build/` holds temporary files including waveforms, feature packets, unreleased checkpoints, logs and raw four-vector records. It can be omitted when replaying saved results.
 

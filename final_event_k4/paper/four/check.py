@@ -123,15 +123,23 @@ def evidence(report,poster):
         assert sha((RESEARCH.parent/name).read_bytes())==stamp,name
     study = json.loads(SOURCE.read_bytes())
     held,people,merge = [json.loads((RESEARCH/(k+".json")).read_bytes()) for k in ("transfer","human","merging")]
-    assert all("four_query/"+k+".json" in inputs for k in ("width","transfer","human","merging"))
+    assert all("four_query/"+k+".json" in inputs for k in ("width","transfer","human","merging","prediction_check"))
     def require(text,expected):
         assert all(s in text for s in expected),[s for s in expected if s not in text]
     require(report[5],["65.16","6.78","65.74","58.96","64.28","11.15"])
     require(" ".join(report[6:8]),["65.31","83.13","37.80","48.17"])
+    diagnostics = json.loads((RESEARCH/"prediction_check.json").read_bytes())["models"]
     for m,model in study["models"].items():
         r = model["fresh"]["all"]["source"]
+        first = diagnostics[m]["first"]
+        audit = diagnostics[m]["transfer"]["both_orders"]
+        require(" ".join(report[6:8]),[fmt(v,2,True) for v in (audit["mean"],*audit["crossed"])])
+        require(" ".join(report[2:4]),[fmt(first[k]["agreement"]["mean"]) for k in ("agree","oppose")])
+        require(poster,[fmt(first["oppose"]["agreement"]["mean"])])
+        t = held["models"][m]
+        require(" ".join(report[6:8]+[report[15]]),[fmt(t["names"]["P"]["average"]),fmt(t["without_pilot"]["source"]["P"][0])])
         require(report[0],[fmt(r[k][0]) for k in ("matched_P","P","delta_M")])
-        require(report[6],[fmt(r[k][0]) for k in ("matched_M","matched_P","P","old4_P","full_P","current_P","single")])
+        require(report[6],[fmt(r[k][0]) for k in ("matched_M","matched_P","P","old4_P","full_P","earlier_P","current_P","single")])
         require(report[15],[fmt(r[k][0]) for k in ("P","repeat_P","wider","original_P","short_P","current_P","earlier_P","prior_P")])
         require(poster,[fmt(r[k][0],1)+"%" for k in ("matched_M","matched_P","P")])
         require(poster,[fmt(r[k][0]) for k in ("current_P","earlier_P","P","delta_P")])

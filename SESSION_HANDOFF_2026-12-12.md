@@ -8,6 +8,10 @@
 
 [前一版](final_event_k4/paper/submission/report.pdf)已合併至 [main](https://github.com/JianBin0218/mai-final/commit/c19222851a58ea2c29b5817a9cb6d7f83f7b2633)，也保留 `release/audio-memory-course-v1`。兩版都是 8 頁正文、2 頁參考文獻、7 頁附錄。研究分支是後續加強版，尚未合併至 main，未代交課程。沿用 GitHub 的四個歷史分數封存檔和 `restore_scores.py`。本機舊資料採直接展開儲存，兩邊歷史提交雜湊不同。同步時保留遠端既有封存檔，並逐項核對新增檔案。
 
+## 12 月 19 日獨立審稿後的修訂
+
+首題正解與模型預測必須分開。改變訓練配對會反轉追問相對於首題正解的方向。原題和追問是同一記憶上的兩次獨立呼叫，沒有將上一個回答傳給下一題。Oppose 的原題單題正確率只有 18.99%、25.28%，原題預測與追問預測仍有 90.54%、80.55% 相同。第 3 頁和[額外重算](final_event_k4/four_query/prediction_check.json)標示為事後分析。第 7 頁表 2 區分完整系統改善與同一 Cued 的提示替換。第 8 頁說明在 80 段自然錄音上 MiDashengLM 的免訓練四分段對照也通過五項條件。第 16 頁補上第二批的名稱等權、排除先導種子及保留舊成功試次的結果。頁數未增加。
+
 ## 本輪結論
 
 同樣的 32 或 28 KiB，前一版能把重點延到讀取時再決定，但可能要讀 256 或 51 個聲學位置。新版在第一題出現前把聲音存成四個 BF16 向量。讀取時停用音訊介面，每次只給凍結的語言模型這四個向量和當前問題，呼叫一次。兩模型各六次獨立訓練。題目正確率與成對答對率分開報告。
@@ -21,7 +25,7 @@
 
 ## 本機交付檔
 
-在 `final_event_k4/paper/four/` 開 `speaker.html`。離線展示檔 `audio-memory-four-demo.zip` 共 526,595 bytes，只含兩份 PDF 和兩個網頁。完整檔 `audio-memory-four.zip` 為 200,602,558 bytes，SHA-256 `9d02a904a268661a6f30f7eb432e3a5fe439928bfe6f1fa52829f3ebbb28f2f5`。已從乾淨解壓目錄重算分數，重編論文、海報和互動頁並逐位元組核對。兩份 ZIP 留在本機。GitHub 收錄原始碼、分數、凍結寫入器權重、圖文和檢查紀錄，可在專案根目錄以 `taskset -c 0-3 python3 -B final_event_k4/paper/four/bundle.py` 重建兩檔。
+在 `final_event_k4/paper/four/` 開 `speaker.html`。離線展示檔 `audio-memory-four-demo.zip` 共 525,121 bytes，只含兩份 PDF 和兩個網頁。完整檔 `audio-memory-four.zip` 為 200,612,104 bytes，SHA-256 `b2ec42c0b5db8eb85a3e3d3101c7568076c274d5a835faec234afe5e6f3f83d6`。已從乾淨解壓目錄重算分數，重編論文、海報和互動頁並逐位元組核對。兩份 ZIP 留在本機。GitHub 收錄原始碼、分數、凍結寫入器權重、圖文和檢查紀錄，可在專案根目錄以 `taskset -c 0-3 python3 -B final_event_k4/paper/four/bundle.py` 重建兩檔。
 
 ## 執行環境
 

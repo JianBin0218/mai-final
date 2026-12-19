@@ -68,10 +68,10 @@
 \draw[gridcolor,line width=1.8pt] (34,344)--(398,344);
 \leftat{34}{362}{navy}{31}{\heavy Can you hear typing on a keyboard?}
 \bodyat{34}{380}{366}{ink}{30}{The reader must say \textbf{yes} for File 1 and \textbf{no} for File 2. A repeated answer fails this pair.}
-\bodyat{436}{199}{368}{ink}{31}{Each label stays correct. Pair a question with a memory whose first answer agrees with that label, disagrees, or does each equally often.}
+\bodyat{436}{199}{368}{ink}{31}{Keep all labels correct. Pair questions whose correct answers match (Agree), differ (Oppose) or do each equally often (Balanced).}
 \fitat{436}{250}{365}{poster_reversal_rows}
-\bodyat{436}{330}{370}{ink}{29}{On four balanced follow-ups, count how often every reply repeats the first truth, then subtract how often every reply reverses it. Both patterns score 50\%.}
-\bodyat{436}{377}{370}{graytext}{25}{Difference in points. 64 source groups. Five training conditions $\times$ six fits $\times$ two frozen models, three conditions shown.}
+\bodyat{436}{330}{370}{ink}{29}{The bars use the first question's correct label. Under Oppose, replies still match the model's own first prediction \fourval{qwen/oppose/agreement}\% and \fourval{dasheng/oppose/agreement}\% of the time.}
+\bodyat{436}{377}{370}{graytext}{25}{Share of grids where all four follow the first label minus the share where all four invert it. 64 groups and six fits.}
 \end{scope}
 \fill[paper] (0,396) rectangle (841,598);
 \headat{34}{422}{03}{What is in the four vectors?}
@@ -103,7 +103,7 @@
 \headat{34}{623}{04}{Can four stored vectors answer both questions?}
 \leftat{35}{647}{graytext}{28}{\medium Both files must be correct. We test \fourval{groups} new groups with \fourval{names} familiar event names. Each request uses one model call.}
 \fitat{60}{663}{718}{board_rows}
-\leftat{35}{873}{navy}{29}{\heavy New paired accuracy changes by \fourval{qwen/fresh/delta_P} and \fourval{dasheng/fresh/delta_P} points.}
+\leftat{35}{873}{navy}{29}{\heavy System gains on new pairs are \fourval{qwen/fresh/delta_P} and \fourval{dasheng/fresh/delta_P} points.}
 \rightat{806}{873}{graytext}{25}{95\% intervals by group, six fits per model}
 \draw[gridcolor,line width=2pt] (34,892)--(807,892);
 \draw[gridcolor,line width=1.8pt] (419,906)--(419,1063);
@@ -135,8 +135,8 @@
  \rightat{804}{\y}{teal}{28}{\heavy \fourval{\m/transfer/P}\%}}
 \fill[navy] (0,1080) rectangle (841,1189);
 \leftat{35}{1099}{mint}{33}{\heavy Four vectors can answer later questions. Keeping the original features helps.}
-\leftat{35}{1122}{white}{28}{Fixed and Wide each pass the five-point retention test on their own controlled samples. Wide needs no retraining.}
-\leftat{35}{1145}{white}{26}{We use extra training audio. On natural recordings with human questions, only MiDashengLM meets the margin.}
+\leftat{35}{1122}{white}{28}{Fixed and Wide each retain original accuracy within five points of Matched on their own controlled samples.}
+\leftat{35}{1145}{white}{26}{We use extra training audio. On 80 natural recordings, Wide and untrained pooling both pass only on MiDashengLM.}
 \leftat{35}{1168}{white}{22}{ESC-50 training \enspace / \enspace FSD50K source substitutions \enspace / \enspace 10.25 seconds per recording \enspace / \enspace Two option orders}
 \rightat{807}{1168}{white}{21}{Example from FSD50K group 01}
 \end{scope}

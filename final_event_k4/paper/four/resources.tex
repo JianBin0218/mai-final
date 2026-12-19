@@ -31,19 +31,22 @@ Model & Names & Avg & Local & Global & Avg & Local & Global & Learned\\
 
 \begin{twoparts}
 \paragraph{Training.}
-Repeat 48 templates six times with other sources. Center the highest-energy crop of random length 0.30--5.00\,s with 10\,ms fades. Each expansion includes 192 originals. The exposure control repeats those seven times. Reverse layouts on alternate epochs. Use 24 questions per batch, AdamW, unit norm clipping and a six-epoch cosine schedule starting at 0.0004 for attention and 0.004 for gains and offsets.
+Use 48 templates six times with new sources. Center the highest-energy crop of random length 0.30--5.00\,s with 10\,ms fades. Include the 192 originals. The exposure control repeats those seven times. Alternate layouts by epoch. Use 24 questions per batch, AdamW, unit norm clipping and a six-epoch cosine schedule starting at 0.0004 for attention and 0.004 for gains and offsets.
 
-On 32 development quartets rank epochs 1, 2, 4 and 6 by paired accuracy for seed 17. Break ties by earlier epoch then full duration. Both selected crops and epoch two. Collection required one model within five points of its reference across fits. Confirmation required both.
+Rank epochs 1, 2, 4 and 6 by seed 17 paired accuracy on 32 development quartets. Break ties by earlier epoch then full duration. Both selected crops at epoch two. Collection required one model within five points of its reference across fits.
 
 \paragraph{Selector.}
-A linear key maps $z_t$ to 64 dimensions. A slot query adds a gated linear map of the stem to a learned vector. Sum frozen suffix embeddings without options, center over 49 training stems and normalize to norm $\sqrt D$. For the static control feed ones throughout fitting. Multiply the constant queries by the key matrix and divide by eight to obtain $c_j$. With gains and offsets, this requires 132 or 128.5\,KiB in FP32 at ingestion. Retrieval needs none of these parameters.
+Use 64-dimensional keys. Add a gated linear stem projection to each learned query. Sum frozen suffix embeddings without options, center over 49 stems and normalize to $\sqrt D$. For \arm{Fixed} feed ones, then fold each query into the key matrix and divide by eight for $c_j$. With gains and offsets this costs 132 or 128.5\,KiB in FP32 at ingestion only.
 
 \paragraph{Positions.}
-For boundaries $\lfloor jT/4\rfloor$, use each quarter's earlier midpoint and the original positions for text. Add the log represented length to each acoustic key's attention score. At that key's own position count only its visible part. Using four consecutive positions and ordinary attention instead gives \fourval{qwen/dev/pilot_dense_P}\% and \fourval{dasheng/dev/pilot_dense_P}\% on development with seed 17 without refitting.
+Use each quarter's earlier midpoint between boundaries $\lfloor jT/4\rfloor$ and keep text positions. Add log visible length to acoustic attention scores. Four consecutive positions with ordinary attention give \fourval{qwen/dev/pilot_dense_P}\% and \fourval{dasheng/dev/pilot_dense_P}\% on development for seed 17 without refitting.
 
 \paragraph{Controls.}
-Calibrate the larger half-file cosine similarity on training data. Time interleaved requests over 128 clips with cached prompts, host bytes, reconstruction, all calls and GPU synchronization.
+Calibrate maximum half-file centroid cosine on training data. Time interleaved reads of 128 clips with cached prompts, host bytes, reconstruction, all calls and GPU synchronization.
 
 \paragraph{Merging.}
-Match odd tokens to even ones by cosine within eight indices in the parity lists for Local. Average at matched destinations and repeat in time order. Group five frames first for MiDashengLM. The original work retained 25--75\%~\cite{ltbm}.
+Match odd to even tokens by cosine within eight parity indices for Local. Average into destinations and iterate in time order. Group five frames first on MiDashengLM. The original study kept 25--75\%~\cite{ltbm}.
+
+\paragraph{Withheld names.}
+With equal weights per name \arm{Wide} scores \fourval{qwen/transfer/equal}\% and \fourval{dasheng/transfer/equal}\%. Omitting the pilot gives \fourval{qwen/transfer/without}\% and \fourval{dasheng/transfer/without}\%. With matched seeds it keeps \fourval{qwen/transfer/kept} of \fourval{qwen/transfer/pre} and \fourval{dasheng/transfer/kept} of \fourval{dasheng/transfer/pre} successful \arm{Matched} original trials.
 \end{twoparts}

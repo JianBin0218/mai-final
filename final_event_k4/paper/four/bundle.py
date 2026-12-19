@@ -105,6 +105,7 @@ def check(out,content,folder):
     commands = [ [sys.executable,"-B",q/"test_cpu.py"],[sys.executable,"-B",q/"replay.py"],
                  [sys.executable,"-B",q/"width_replay.py"],[sys.executable,"-B",q/"transfer_replay.py"],
                  [sys.executable,"-B",q/"human.py"],[sys.executable,"-B",q/"merging.py"],
+                 [sys.executable,"-B",q/"prediction_check.py"],
                  ["bash",v/"build.sh","strict"],[sys.executable,"-B",v/"viewer.py"] ]
     for command in commands:
         print(" ".join(map(str,command)),flush=True)
@@ -151,7 +152,8 @@ def main():
                     documents={k:sha(content[k]) for k in MEDIA},results=digest(Q/"results.json"),
                     study_archive=old["ORIGINAL"],demo=demo(folder,prior,args.release,args.check),
                     width=digest(Q/"width.json"),transfer=digest(Q/"transfer.json"),
-                    human=digest(Q/"human.json"),merging=digest(Q/"merging.json"))
+                    human=digest(Q/"human.json"),merging=digest(Q/"merging.json"),
+                    post_hoc=digest(Q/"prediction_check.json"))
         if not args.release:
             assert all(prior[k]==v for k,v in info.items())
         if args.check or args.release:

@@ -1,7 +1,7 @@
 \section{Discussion}
 \label{sec:discussion}
 \paragraph{Could we store the answers?}
-For 49 known stems and two layouts, 98 bits (13 bytes) suffice with a shared index. Reproducing \arm{Matched} costs 49 writer evaluations and 98 decisions in advance. Withheld stems have no entries. Alternatively, thresholding similarity to training centroids on either half gives \fourval{qwen/fresh/centroid_expanded_P}\% and \fourval{dasheng/fresh/centroid_expanded_P}\% without a decoder. This needs the inventory and slot structure (Appendix~\ref{app:resources}).
+For 49 known stems and two layouts, caching \arm{Matched}'s original-question decisions needs 49 writes, 98 decisions and 13 bytes with a shared index. Withheld stems have no entries. Thresholding similarity to training centroids on either half gives \fourval{qwen/fresh/centroid_expanded_P}\% and \fourval{dasheng/fresh/centroid_expanded_P}\% without a decoder, given the inventory and slot boundaries (Appendix~\ref{app:resources}).
 
 \paragraph{What does training buy?}
 With equal updates and labels, substituting new full-length sources for repeats changes $P$ by \fourval{qwen/fresh/coverage} and \fourval{dasheng/fresh/coverage} pp. Both intervals include zero. Cropping those sources adds \fourval{qwen/fresh/duration} and \fourval{dasheng/fresh/duration} pp (Fig.~\ref{fig:effects}). This changes duration and content. Refitting only gains and offsets with the quarter bonus gives \fourval{qwen/fresh/prior_P}\% and \fourval{dasheng/fresh/prior_P}\%. The epoch chosen for \arm{Fixed} need not favor \arm{Cued}.
@@ -9,7 +9,7 @@ With equal updates and labels, substituting new full-length sources for repeats 
 \paragraph{Training-free pooling.}
 Merging similar tokens before projection~\cite{ltbm} benefits from adjusted positions but still trails both writers (Table~\ref{tab:merging}). Four inputs retain just 1.6\% and 7.8\% of the lengths.
 
-Direct reading of raw audio scores \fourval{qwen/fresh/original_P}\% and \fourval{dasheng/fresh/original_P}\% on familiar names. Beating this reference includes the benefit of training on 1,344 mixtures. It does not imply higher acoustic fidelity.
+Raw audio scores \fourval{qwen/fresh/original_P}\% and \fourval{dasheng/fresh/original_P}\% on familiar names. Higher scores after training on 1,344 mixtures need not imply higher acoustic fidelity.
 
 \paragraph{What does a request cost?}
 Starting with host bytes, median warm times in ms are \fourval{qwen/time/fixed} and \fourval{dasheng/time/fixed} for \arm{Fixed}, \fourval{qwen/time/current} and \fourval{dasheng/time/current} for \arm{Cued}, and \fourval{qwen/time/full} and \fourval{dasheng/time/full} for full \arm{Frame}. Compare within devices (RTX 6000 Ada and RTX PRO 5000 Blackwell, respectively). Full \arm{Frame} makes an extra call on Qwen.
@@ -17,10 +17,10 @@ Starting with host bytes, median warm times in ms are \fourval{qwen/time/fixed} 
 On one Xeon Gold 6248R thread, pooling and serialization take \fourval{qwen/ingest/fixed} and \fourval{dasheng/ingest/fixed}\,ms for \arm{Fixed} versus \fourval{qwen/ingest/full_width} and \fourval{dasheng/ingest/full_width}\,ms for \arm{Wide}. These medians over 128 development clips, three trials each, exclude encoding and disk access.
 
 \paragraph{Longer reads and short answers.}
-Selective \arm{Adaptive} scores \fourval{qwen/people/long}\% and \fourval{dasheng/people/long}\% on the human binary task. Qwen misses the 30\% byte-saving target. On 328 short answers the full file scores \fourval{qwen/people/answers}\% and \fourval{dasheng/people/answers}\%. Both pass against raw audio if any reference counts. Changing this rule can reverse a decision (Appendix~\ref{app:people}).
+On human prompts, selective \arm{Adaptive} scores \fourval{qwen/people/long}\% and \fourval{dasheng/people/long}\%. On 328 short answers, full \arm{Adaptive} scores \fourval{qwen/people/answers}\% and \fourval{dasheng/people/answers}\%. Both pass against raw audio if any reference counts. This depends on scoring and tests longer reads only (Appendix~\ref{app:people}).
 
 \paragraph{Scope.}
 Both decoders belong to the Qwen family. Four-bit \arm{Rebind} transfers poorly to MERaLiON and Voxtral (Appendix~\ref{app:controls}). The equality $P=M$ uses balanced substitutions. Controlled tests share timing and question forms. Dialogue and privacy remain open.
 
 \paragraph{Conclusion.}
-Correct labels can teach a dependence on the wrong question. A writer can avoid it by committing to four embeddings before any question arrives. On held-out names, keeping acoustic detail in the values was more useful than refining the attention scores.
+Correct labels can teach dependence on the wrong question. Pooling before any question arrives removes that dependence. On Qwen, restoring acoustic detail outside the fitted scoring subspace recovers most of the improvement on withheld names.
