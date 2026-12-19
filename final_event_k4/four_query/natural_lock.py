@@ -53,7 +53,7 @@ def protocol():
     extra = supervised_decisions()
     assert extra==read(CHOICES)
     files = [DESIGN,HERE/"natural_design.md",HERE/"natural_supervision.md",REV,DEV,OUT/"development.json",
-             CHOICES,LABELS,HERE/"natural_label.py",HERE/"natural_supervised.py"]
+             CHOICES,LABELS,HERE/"natural_label.py",HERE/"natural_supervised.py",HERE/"natural_replicate.py"]
     files += [OUT/f for f in ("sources.json","audio.json","support.json")]
     files += [HERE/(name+".py") for name in
               ("natural_sources","natural_lock","natural_eval","natural_metrics","natural_replay","natural_dev",
