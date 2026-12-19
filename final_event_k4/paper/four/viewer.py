@@ -82,9 +82,11 @@ def script(study,held,out):
         return (("+" if signed and z>0 else "")+str(z)).replace("-","−")
     data = {"groups":str(study["sources"]["groups"])}
     agreement = read(Q/"prediction_check.json")["models"]
+    natural = read(Q/"evidence/natural/results.json")["models"]
     for m,code in (("qwen","q"),("dasheng","d")):
         row = study["models"][m]
         data[code+"_same"] = number(agreement[m]["first"]["oppose"]["agreement"]["mean"])
+        data[code+"_lab"] = number(natural[m]["evaluation"]["full"]["summary"]["labels"]["redirect_pair"]["mean"])
         values = row["fresh"]["all"]["source"]
         for key,field in (("p","P"),("old","matched_P"),("dm","delta_M")):
             data[code+"_"+key] = number(values[field][0],field=="delta_M")

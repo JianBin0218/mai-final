@@ -22,18 +22,20 @@ Clotho-AQA & Short answers & 164 & -- & 80 files above plus 84 more\\
 ESC-50 & Additional training & 841 & 288 & Train four-input writers on 48 templates\\
 FSD50K & Four inputs & \fourval{clips} & \fourval{groups} & Test fixed pooling on familiar names\\
 FSD50K & Full width & \fourval{transfer/n} & \fourval{transfer/groups} & Test \arm{Wide} with withheld names\\
-Clotho-AQA & Four inputs & 80 & -- & Revisit the same binary questions\\
+Clotho-AQA & Development & 80 & -- & Select settings on earlier binary questions\\
+Clotho-AQA & Adaptation & 472 & -- & Fit writers with a frozen reader or labels\\
+Clotho-AQA & Four inputs & 100 & -- & Test on 400 questions from other files\\
 \bottomrule
 \end{tabular*}
 \end{panel}}
 \begin{twoparts}
 \paragraph{Original writers.}
-Use seeds 17, 23, 41, 53, 67 and 79. Initial parameters match across assignments per model and seed. Draw queries from a zero-mean Gaussian with the embedding table's standard deviation. Start bias at zero and scale at the ratio of the root mean squares of acoustic features and query states on 16 fixed training files with no stem. Apply the affine map in FP32 and give the reader BF16 embeddings.
+Use seeds 17, 23, 41, 53, 67 and 79. Initialize all assignments identically per model and seed. Draw zero-mean Gaussian queries with the embedding table's standard deviation. Set bias to zero. Set scale to embedding RMS divided by query-state RMS on 16 fixed training files without a stem. Apply the affine map in FP32, then read BF16 embeddings.
 
 Peak-normalize training clips to 0.9 and insert a quarter second of silence. Visit all 192 mixtures twice with opposite option orders. Use 384 AdamW updates with learning rate $10^{-3}$, zero weight decay, norm clipping at one and four targets per update in Eq.~\eqref{eq:loss}.
 
 \paragraph{What is controlled?}
-Each cross-slot text pair has four truth combinations. Each intervention uses that text pair twice per layout. Among 1,536 targets, \arm{Agree} has 768 yes--yes and 768 no--no assignments. \arm{Oppose} has 768 of each mismatch. \arm{Balanced} has 384 of each combination. Only these three interventions share text counts.
+Each cross-slot text pair has four truth combinations. Each intervention uses it twice per layout. Of 1,536 targets, \arm{Agree} has 768 yes--yes and 768 no--no assignments, \arm{Oppose} 768 of each mismatch and \arm{Balanced} 384 of each combination. Only these three share text counts.
 
 \paragraph{Selecting sources.}
 Use both FSD50K partitions. Require clips of 0.30--5 seconds, a known uploader and one mapped name in the relevant inventory. Other tags can occur. Exclude familiar tags from the withheld pool. Require supporting tags for narrow mappings, such as a door tag for a knock. For the first 576 sources and 768 subsequent ones, check earlier IDs, uploader names and decoded audio against ESC-50, FSD50K, UrbanSound8K~\cite{urban} and Clotho~\cite{clotho} where available. Modified duplicates can evade these checks.
@@ -46,5 +48,5 @@ The subsequent \arm{Wide} test enforces the wider uploader ban and excludes all 
 Center sources in five-second slots and normalize to unit RMS including padding. For maximum absolute samples $a,b$ across the two choices per slot, apply gain $0.94/(a+b)$ throughout. Quantize at 16 bits, 44.1\,kHz. Sequential substitutions leave the entire retained slot unchanged.
 
 \paragraph{Domestic recordings.}
-For each triad from distinct videos ask about one event on its own recording and another. Use the third event for an initial question negative on both. Keep all six choices in one resampling unit. Other contents can change, so the grid analysis does not apply.
+Within each triad of distinct videos, ask about an event on its own recording and another. The third event gives an initial question negative on both. Resample all six choices together. Other content changes preclude the grid analysis.
 \end{twoparts}

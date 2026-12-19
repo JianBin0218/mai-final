@@ -122,10 +122,16 @@ def evidence(report,poster):
     for name,stamp in inputs.items():
         assert sha((RESEARCH.parent/name).read_bytes())==stamp,name
     study = json.loads(SOURCE.read_bytes())
-    held,people,merge = [json.loads((RESEARCH/(k+".json")).read_bytes()) for k in ("transfer","human","merging")]
+    held,merge = [json.loads((RESEARCH/(k+".json")).read_bytes()) for k in ("transfer","merging")]
+    natural = RESEARCH/"evidence/natural"
+    trial = json.loads((natural/"results.json").read_bytes())
+    assert trial["lock"]==inputs["four_query/evidence/natural/lock.json"]
+    assert all(f"four_query/evidence/natural/{k}.json" in inputs
+               for k in ("sources","development","supervised","lock","results"))
     assert all("four_query/"+k+".json" in inputs for k in ("width","transfer","human","merging","prediction_check"))
     def require(text,expected):
         assert all(s in text for s in expected),[s for s in expected if s not in text]
+    require(poster,["1,344","192","1,888"])
     require(report[5],["65.16","6.78","65.74","58.96","64.28","11.15"])
     require(" ".join(report[6:8]),["65.31","83.13","37.80","48.17"])
     diagnostics = json.loads((RESEARCH/"prediction_check.json").read_bytes())["models"]
@@ -146,9 +152,38 @@ def evidence(report,poster):
         transfer = held["models"][m]["estimates"]["source"]
         require(poster,[fmt(transfer[k][0])+"%" for k in ("matched_M","frame_P","P")])
         require(report[7],[fmt(transfer[k][0]) for k in ("matched_M","matched_P","original_P","frame_P","keys_P","values_P","P","single")])
-        natural = people["models"][m]["summary"]
-        require(report[7],[fmt(natural[k]["redirect_pair"]["mean"]) for k in
-                           ("matched","native","text","swap_full_width","quarter","full_width")])
+        test = trial["models"][m]["evaluation"]["full"]
+        rates = test["summary"]
+        def learn(arms):
+            return [fmt(rates[k]["redirect_pair"]["mean"]) for k in arms]
+        assert trial["decision"]["selected"]=="difference"
+        require(report[7],learn(("matched","native","text","quarter","wide","difference","labels")))
+        require(report[7],[fmt(rates["matched"]["match_pair"]["mean"])])
+        require(poster,[fmt(rates["labels"]["redirect_pair"]["mean"])+"%"])
+        require(report[16],learn(("wide","cal_wide","simple","direct","difference","labels","labels_delta")))
+        gates = trial["decision"]
+        assert not gates["gain"] and not gates["task"] and not gates["weighting_helps_accuracy"]
+        assert gates["supervised"]["delta_reduces_error"] and not gates["supervised"]["delta_improves_accuracy"]
+        for mode in ("groups","crossed"):
+            verdict = test["checks"][mode]
+            assert verdict["wide"]["passed"]==(m=="dasheng")
+            assert verdict["primary"]["gain"]==(m=="dasheng")
+            for arm in ("labels","labels_delta"):
+                assert verdict[arm]["passed"]
+                assert verdict["secondary_"+arm]["gain"]==(m=="qwen")
+        strict = trial["models"][m]["evaluation"]["intact"]
+        assert (strict["recordings"],strict["clusters"])==(48,24)
+        error = trial["models"][m]["margin_error"]["labels_delta-labels"]["difference"]
+        gain = strict["contrasts"]["labels-wide"]["redirect_pair"]
+        for item in (error,gain):
+            require(report[16],[fmt(x,2,True) for x in (item["mean"],*item["crossed"])])
+        require(report[7],[fmt(test["contrasts"]["labels-matched"]["match_pair"]["crossed"][0],2,True)])
+        for page,key,metric,mode in (
+                (7,"difference-wide","redirect_pair","crossed"),(7,"labels-wide","redirect_pair","crossed"),
+                (7,"wide-matched","match_pair","groups"),(7,"wide-matched","redirect_pair","groups"),
+                (16,"difference-direct","redirect_pair","crossed"),(16,"labels_delta-labels","redirect_pair","crossed")):
+            cell = test["contrasts"][key][metric]
+            require(report[page],[fmt(x,2,True) for x in (cell["mean"],*cell[mode])])
         for test in merge["models"][m].values():
             r = test["estimates"]["source"]
             require(report[15],[fmt(r[k][0]) for k in ("mean_P","local_P","global_P","mean_dense_P","local_dense_P","global_dense_P","P")])

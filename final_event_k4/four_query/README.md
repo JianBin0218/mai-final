@@ -201,7 +201,7 @@ The [training-free comparisons](merging.py) implement the local and global bipar
 
 The first three pooling columns use consecutive positions. Q denotes quarter geometry, with the same timing adjustments as the learned writer. Learned is a same-pass rerun of Fixed on familiar names and Wide on withheld names. Flips count changed A/B decisions among 15,360 after rerunning the learned comparator, including the encoder. On the first cohort both models used different devices from the main confirmation. The paired rates shift by under 0.2 points. We keep the original estimates for that confirmation. On the second cohort the rerun gives identical decisions on both backbones. Even the stronger position convention leaves all three training-free controls below the learned comparator at this extreme compression ratio.
 
-### Human questions on unmodified recordings
+### Earlier human questions on unmodified recordings
 
 The [natural-audio check](human.py) reuses all 80 Clotho-AQA recordings and the 40 exchanges from the earlier study. We run the original Matched and uncompressed references again on the same encoder output as Wide, disable audio access for the new reader and use all 320 binary questions. The earlier comparison also required an advantage over text and exchanging the files. We keep these two checks and the three task criteria. Both conditions in a file exchange stay together in each of 20,000 bootstrap draws. There is no selective retrieval in this follow-up. These data are retrospective and use a different definition of a pair, two opposite answers to distinct questions on one file. [Results](human.json) include changes from rerunning the old references.
 
@@ -213,6 +213,12 @@ The [natural-audio check](human.py) reuses all 80 Clotho-AQA recordings and the 
 Both readers beat text alone and duration-matched record exchanges. Only MiDashengLM meets all five criteria. Against Matched, Qwen's original-pair change is −2.27 points. Its lower endpoint is −7.32 using the 40 exchanges and −9.51 also resampling fits. This misses the −5 margin. MiDashengLM passes the comparison with Matched while losing 12.45 points [−17.81, −7.11] against uncompressed audio. Its gain over the untrained quarter prior is 2.40 points [−1.35, 6.12]. The untrained prior also meets all five criteria on MiDashengLM in both resampling analyses. Both quoted intervals here also resample fits. These checks do not establish broad retention on natural audio.
 
 For the [ingestion timing](ingestion.py) the start point is one projected BF16 encoder sequence already in host memory. The endpoint is one raw byte string. The fixed version includes the four-bit transform. The compiled version uses the encoder features directly. After eight warmups, interleave the two operations three times per clip on one CPU thread, take a median per clip, then summarize those medians on 128 development clips. Timings exclude audio encoding, file I/O and one-time compilation.
+
+### Human questions on 100 other recordings
+
+The 80 files above became development data. We then [locked the comparison](evidence/natural/lock.json) before testing on 400 binary questions written for 100 different recordings. Each writer still commits to four vectors before seeing any question. On these files Wide reaches 60.27% and 73.25% paired accuracy. In the primary test, a writer adapted to the raw reader's scores reaches 57.00% and 77.38%. Only MiDashengLM passes the primary test.
+
+In a separate supervised comparison, training on 1,888 answers from 472 other files gives **65.52% and 76.06%**. Both readers pass all five task criteria. The gain over Wide is clear only for Qwen2-Audio. Adding a loss on the teacher's response to exchanged recordings reduces recording-difference error on both readers. Its added value for accuracy is inconclusive. See the [results, caveats and reproduction steps](natural_study.md), [development choices](evidence/natural/development.json) and [test scores](evidence/natural/results.json).
 
 ## Replay
 
@@ -227,6 +233,13 @@ taskset -c 0-3 python3 -B "$q/replay.py"
 taskset -c 0-3 python3 -B "$q/width_replay.py"
 taskset -c 0-3 python3 -B "$q/transfer_replay.py"
 taskset -c 0-3 python3 -B "$q/human.py"
+taskset -c 0-3 python3 -B "$q/natural_sources.py" check
+taskset -c 0-3 python3 -B "$q/natural_score_test.py"
+taskset -c 0-3 python3 -B "$q/natural_dev.py" check
+taskset -c 0-3 python3 -B "$q/natural_label.py" check
+taskset -c 0-3 python3 -B "$q/natural_lock.py" check
+taskset -c 0-3 python3 -B "$q/natural_replay.py"
+taskset -c 0-3 python3 -B "$q/natural_verify.py"
 taskset -c 0-3 python3 -B "$q/merging.py"
 taskset -c 0-3 python3 -B "$q/prediction_check.py"
 ```

@@ -1,0 +1,49 @@
+\apppage{Human questions, recording exchanges and reader supervision}{people}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Do longer reads use the right recording?} Differences in pp on earlier Clotho-AQA samples. Binary pairs on 80 files use selective \arm{Adaptive}. Short answers on 164 files use full \arm{Adaptive}. Intervals resample exchange pairs and fits. Only the short-answer test here requires a five-point margin against Raw.}
+\label{tab:controls}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcccc@{}}
+\toprule
+Task & Model & vs.\ Matched & vs.\ Text & vs.\ Swap & vs.\ Raw\\
+\midrule
+\rows{controls_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Can a teacher improve four stored vectors?} Paired accuracy on the 100 new recordings (\%). Cal shifts \arm{Wide}'s yes margin. Spread changes the dispersion of its slots. Fit and Diff learn from a frozen reader. Lab uses human answers. Lab+$\Delta$ adds the teacher's signed change when exchanging recordings. Paired differences in pp include 95\% intervals resampling exchanges and fits.}
+\label{tab:naturallearning}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrcc@{}}
+\toprule
+Model & Wide & Cal & Spread & Fit & Diff & Lab & Lab+$\Delta$ & Diff $-$ Fit & Lab+$\Delta$ vs.\ Lab\\
+\midrule
+\rows{training_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Earlier samples.}
+We previously kept 198 balanced test files, 131 seen earlier. A separate study used 80 balanced training files from new uploaders (Table~\ref{tab:controls}). These 80 now serve as development data.
+
+\paragraph{Short answers.}
+Each of those 80 and 84 further files contributed two other prompts. We ask for one word or number, decode greedily for up to eight tokens and require an exact match to any normalized reference. We apply NFKC, case folding, punctuation and whitespace normalization, and map zero through twenty to digits. On \rnum{ref/ties} of 328 prompts the three references differ. Choosing the least favorable reference for each tie moves the lower limits against Raw to $\rnum{ref/qwen/low}$ and $\rnum{ref/dasheng/low}$ pp. MiDashengLM then misses the margin. Fractional credit by vote preserves both decisions.
+
+\paragraph{New sample.}
+We excluded earlier filenames and source IDs and checked 6,620 waveform fingerprints. From 112 eligible files a hash order selected one per uploader, omitting the last of 101. We evaluated on 80 public train and 20 validation files, disjoint by uploader from adaptation and development. Of 400 stems, 89 occur in those sets. Earlier inventories contain other files by 51 test uploaders.
+
+\paragraph{Scoring.}
+Each file has two positive and two negative majority answers. Choose an initial stem and two others with opposite answers. Ask both separately in the same layout. Average eight triples and both layouts. $M$ uses the two original writes, $P$ the shared initial write. For Swap keep questions and labels fixed. Resample 50 duration-matched exchanges. Among 24 intact pairs with both uploaders absent from earlier inventories, Lab gains \fourval{qwen/natural/intact/gain} and \fourval{dasheng/natural/intact/gain} pp over \arm{Wide}, also resampling fits.
+
+\paragraph{Learning from changes.}
+Earlier work matches logits~\cite{ba2014logits} or relations across examples~\cite{park2019relations,huang2022dist}. We fix the question and change only the recording. On 472 other files we ask each stem in both layouts on its own and an exchanged recording, costing 7,552 raw calls per reader. Let $e_i=s_i-t_i$ be the stored minus raw yes--no logit margin on the original ($i=1$) or exchanged recording ($i=2$). Write $d=(e_1-e_2)/2$ and $c=(e_1+e_2)/2$. Fit minimizes $d^2+c^2$, the mean of the two squared errors. Diff minimizes $d^2+c^2/4$. The primary comparison selects one objective across readers by development accuracy and tests for gains over \arm{Wide} and the quarter prior alongside the five task criteria.
+
+\paragraph{Human labels.}
+After observing Qwen development errors we added Lab, class-balanced logistic loss on 1,888 original questions. Lab+$\Delta$ adds $d^2/4$. A common teacher bias cancels in $d$. We assume no label for the exchange. Relative to Lab, mean $d^2$ changes by $\fourval{qwen/natural/error/labels_delta-labels}$ \fourval{qwen/natural/error/labels_delta-labels/interval} and $\fourval{dasheng/natural/error/labels_delta-labels}$ \fourval{dasheng/natural/error/labels_delta-labels/interval} in squared logit units, resampling exchanges and fits.
+
+\paragraph{Shared choices.}
+Start at \arm{Wide}. Select a shared epoch from 1, 2 and 4 for each comparison and model by mean development accuracy on fit 17. Retain it for six fits. Cal shifts the yes margin. Spread restores half the gap in temporal RMS dispersion between slots and frames. Among ten pilot settings, Qwen preferred half the shared position span, MiDashengLM the original span.
+\end{twoparts}

@@ -32,9 +32,27 @@
 
 Wide 在兩模型都通過三項條件。額外重算同批 Qwen 的原題差距，同時重抽整組錄音與訓練種子時，Fixed 的 95% 區間下限為 −9.24 點，Wide 為 −2.67 點，跨過了 −5 點的保留門檻。Qwen 的三個預定比較也都通過。只恢復投影保留範圍之外的聲學特徵就有 40.52%，只修正範圍內的誤差為 34.36%。這項補充分析顯示，Qwen 的改善主要來自投影原先捨棄的聲學資訊。絕對答對率仍只有約四成。Qwen 原先答對的 2,918 個重複試次中，Wide 留住 2,000 個，另有 1,109 個新成功。兩種選項順序都必須答對時，Wide 相對 Fixed 的提升為 5.94 點 [3.02, 8.80] 和 1.69 點 [−0.13, 3.46]。這是額外的事後檢查。
 
-### 自然錄音的限制
+### 自然錄音上，什麼方法能保住原題？
 
-重新測試 80 段 Clotho-AQA 自然錄音。這裡以同段錄音上的兩道人類問題為一對，一題應答有，另一題應答沒有。Wide 在 Qwen 和 MiDashengLM 分別得到 63.28% 和 72.24%，都高於只看文字和拿錯錄音。只有 MiDashengLM 通過全部五項條件。Qwen 的原題差距為 −2.27 點，95% 區間下限 −7.32 點，沒達到 −5 點的要求。MiDashengLM 則比直接提供完整音訊低 12.45 點。它的免訓練四分段加權也通過五項條件。Wide 相對這個對照為 +2.40 點 [−1.35, 6.12]，尚無法確認額外改善。
+前期用過的 [80 段 Clotho-AQA 錄音](../../four_query/human.json)改供開發。我們先[封存評估設定](https://github.com/JianBin0218/mai-final/commit/e9baab822faeae7668c9ab47de37112585ceb367)，再於另外 100 位上傳者的 100 段錄音上評估 400 道人工是非題。每對問題出自同一段錄音，一題應答有，另一題應答沒有，兩題都答對才得分。這和前面在兩段混音上問同一題的測試不同。
+
+| 方法 | Qwen2-Audio | MiDashengLM |
+|---|---:|---:|
+| Matched 寫入時看過正確問題 | 64.90% | 51.06% |
+| Matched 改問另一題 | 12.95% | 22.88% |
+| 完整音訊 Raw | 62.38% | 81.00% |
+| 既有四向量 Wide | 60.27% | 73.25% |
+| 主要實驗 Diff，學完整音訊的分數變化 | 57.00% | 77.38% |
+| 次要實驗 Lab，學人工答案 | **65.52%** | **76.06%** |
+| Lab+Δ，人工答案再加分數變化 | 66.15% | 76.98% |
+
+**五項條件**要求換題優於 Matched、原題退步不超過五個百分點、單題準確率高於一半，並且勝過只看文字與拿錯錄音。判定同時檢查重抽 50 對交換錄音和一併重抽六個種子的 95% 區間下限。所有四向量方法在寫入時都看不到問題，各自只用一份檔案、每題一次模型呼叫。
+
+- **原訂主實驗只在 MiDashengLM 成立。** 在另外 472 段訓練錄音上固定問題、替換聲音，用同一個凍結模型提供 7,552 次完整音訊的分數。Diff 相對 Wide 的改變為 −3.27 [−7.08, +0.42] 和 +4.13 [+0.19, +8.21] 點。MiDashengLM 在只保留上傳者區隔最嚴格的 24 對錄音時，區間也包含零。
+- **人工答案讓兩個模型都通過任務條件。** Lab 在相同的 472 段錄音上使用 1,888 個人工答案。相對 Wide 提高 +5.25 [+0.75, +9.73] 和 +2.81 [−1.35, +7.27] 點。只有 Qwen 能確定優於 Wide，且原題保留的下限為 −4.58 點，接近 −5 點門檻。MiDashengLM 仍比完整音訊低 4.94 點。
+- **模仿得更像，能否答得更準？** 加入換錄音的分數差異後，兩個模型的差異預測誤差都降低了。但相對只用人工答案，成對答對率僅改變 +0.63 [−2.42, +3.52] 與 +0.92 [−2.50, +4.46] 點，無法確認它額外提高答對率。
+
+[第 8 頁主表與第 17 頁對照](report.pdf) · [實驗沿革與限制](../../four_query/natural_study.md) · [完整計分](../../four_query/evidence/natural/results.json) · [獨立 NumPy 核對程式](../../four_query/natural_verify.py)
 
 ## 展示
 
@@ -55,7 +73,7 @@ Wide 在兩模型都通過三項條件。額外重算同批 Qwen 的原題差距
 | 11–12 | 資料沿革、抽樣與證明 | [聲源清單](../../four_query/evidence/parents.json) |
 | 13–15 | 編碼、額外模型與長讀取修復 | [舊方法完整資料](../../reuse/README.md) |
 | 16 | 同樣訓練量、免訓練方法與計時 | [控制條件](../../four_query/PLAN.md)與[四個位置的合併比較](../../four_query/merging.json) |
-| 17 | 真人問題與評分方式 | [自然錄音四向量測試](../../four_query/human.json)與[長讀取短答評估](../../reuse/reply_decision.json) |
+| 17 | 人工提問與訓練對照 | [100 段新錄音](../../four_query/evidence/natural/results.json)、[80 段開發錄音](../../four_query/human.json)與[長讀取短答評估](../../reuse/reply_decision.json) |
 
 ## Rebuild from the repository root
 
@@ -81,6 +99,13 @@ taskset -c 0-3 python3 -B "$q/transfer_replay.py"
 taskset -c 0-3 python3 -B "$q/human.py"
 taskset -c 0-3 python3 -B "$q/merging.py"
 taskset -c 0-3 python3 -B "$q/prediction_check.py"
+taskset -c 0-3 python3 -B "$q/natural_sources.py" check
+taskset -c 0-3 python3 -B "$q/natural_score_test.py"
+taskset -c 0-3 python3 -B "$q/natural_dev.py" check
+taskset -c 0-3 python3 -B "$q/natural_label.py" check
+taskset -c 0-3 python3 -B "$q/natural_lock.py" check
+taskset -c 0-3 python3 -B "$q/natural_replay.py"
+taskset -c 0-3 python3 -B "$q/natural_verify.py"
 bash "$v/build.sh" strict
 taskset -c 0-3 python3 -B "$v/viewer.py"
 taskset -c 0-3 python3 -B "$v/check_viewer.py"

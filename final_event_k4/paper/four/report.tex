@@ -67,8 +67,14 @@ pdfauthor={\projectauthor},pdfsubject={Reusing a fixed-size acoustic record for 
 \input{implications}
 \clearpage
 \pdfbookmark[1]{References}{biblio}
-{\interlinepenalty=10000\bibliographystyle{ieeenat_fullname}\bibliography{reuse,four}}
-\balance
+{\interlinepenalty=10000
+% Start column balancing on the second reference page as soon as an item begins.
+\edef\firstrefpage{\thepage}%
+\let\originalbibitem\bibitem
+\def\bibitem{\ifnum\value{page}>\firstrefpage\relax
+   \balance\let\bibitem\originalbibitem
+ \fi\originalbibitem}
+\bibliographystyle{ieeenat_fullname}\bibliography{reuse,four}}
 \clearpage
 \nobalance
 \appendix

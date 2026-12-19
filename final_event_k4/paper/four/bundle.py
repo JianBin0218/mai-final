@@ -30,9 +30,6 @@ def payload(folder):
     data["code/"+(FIRST/"report.pdf").relative_to(ROOT).as_posix()] = data["report.pdf"]
     files = [p for p in Q.iterdir() if p.suffix in {".py",".json",".md"}]
     files += list((Q/"evidence").rglob("*.json"))+list((Q/"evidence").rglob("*.npz"))
-    # Preserve the reviewed snapshot while a separate natural-audio study is in progress.
-    files = [p for p in files if (Q/"evidence/natural") not in p.parents
-             and (not p.name.startswith("natural_") or p.name == "natural_pilot.py")]
     files += [p for p in HERE.iterdir() if p.suffix in {".tex",".bib",".py",".tpl",".md",".sh"}
               and p.name!="bundle.py"]
     for p in files:
@@ -109,6 +106,13 @@ def check(out,content,folder):
                  [sys.executable,"-B",q/"width_replay.py"],[sys.executable,"-B",q/"transfer_replay.py"],
                  [sys.executable,"-B",q/"human.py"],[sys.executable,"-B",q/"merging.py"],
                  [sys.executable,"-B",q/"prediction_check.py"],
+                 [sys.executable,"-B",q/"natural_sources.py","check"],
+                 [sys.executable,"-B",q/"natural_score_test.py"],
+                 [sys.executable,"-B",q/"natural_dev.py","check"],
+                 [sys.executable,"-B",q/"natural_label.py","check"],
+                 [sys.executable,"-B",q/"natural_lock.py","check"],
+                 [sys.executable,"-B",q/"natural_replay.py"],
+                 [sys.executable,"-B",q/"natural_verify.py"],
                  ["bash",v/"build.sh","strict"],[sys.executable,"-B",v/"viewer.py"] ]
     for command in commands:
         print(" ".join(map(str,command)),flush=True)
@@ -156,7 +160,8 @@ def main():
                     study_archive=old["ORIGINAL"],demo=demo(folder,prior,args.release,args.check),
                     width=digest(Q/"width.json"),transfer=digest(Q/"transfer.json"),
                     human=digest(Q/"human.json"),merging=digest(Q/"merging.json"),
-                    post_hoc=digest(Q/"prediction_check.json"))
+                    post_hoc=digest(Q/"prediction_check.json"),
+                    lock=digest(Q/"evidence/natural/lock.json"),natural=digest(Q/"evidence/natural/results.json"))
         if not args.release:
             assert all(prior[k]==v for k,v in info.items())
         if args.check or args.release:

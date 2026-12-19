@@ -1,6 +1,6 @@
 # When to Bind a Question to Audio Memory
 
-**Multimodal AI Final Project · 19 December 2026**
+**Multimodal AI Final Project · 20 December 2026**
 
 [Paper · 8 pages plus references and appendix](final_event_k4/paper/four/report.pdf) · [A0 poster](final_event_k4/paper/four/poster.pdf) · [Three-minute guide](final_event_k4/paper/four/speaker.html) · [Interactive examples](final_event_k4/paper/four/four.html) · [中文摘要與展示](final_event_k4/paper/four/README.md) · [Code and evidence](final_event_k4/four_query/README.md)
 
@@ -21,7 +21,20 @@ Intervals resample whole source quartets. Both studies also pass when resampling
 
 **What should survive compression?** On the second Qwen test, Fixed reaches 33.92%. Replacing its attention scores alone gives 33.83%. Pooling the original encoder features with the old weights gives 40.42%. Wide restores both paths using the same learned parameters. Adding back only the component outside the projection basis gives 40.52%. The key loss here is acoustic information in the pooled features. The [archived decisions](final_event_k4/four_query/transfer.json) also show that many individual answers still regress.
 
-**Where does it fail?** On 80 previously evaluated natural recordings with 320 human questions, Wide reaches 63.28% on Qwen and 72.24% on MiDashengLM. This pairs two human questions with opposite answers on one file. Only MiDashengLM meets all five task criteria. Qwen's lower bound on the original-pair change falls below the −5 point margin. MiDashengLM still trails uncompressed audio by 12.45 points. Its untrained quarter prior also passes the five criteria. The gain from Wide over this prior is 2.40 points with a 95% interval of [−1.35, 6.12] resampling both exchanges and fits. See the [natural-recording check](final_event_k4/four_query/human.json).
+### Do four vectors work on natural recordings?
+
+The [earlier 80 Clotho-AQA files](final_event_k4/four_query/human.json) became development data. Before either model evaluated the next 100 files, we [locked the data, writers, readers and scoring rules](https://github.com/JianBin0218/mai-final/commit/e9baab822faeae7668c9ab47de37112585ceb367). The 400 human questions on those new files form **pairs of opposite answers on one recording**. Two separate calls must both be correct. The [test archive](https://github.com/JianBin0218/mai-final/commit/f3f434123dd3aee15c5a71c2f20cb4ce2e52b7dd) preserves A/B logits, bootstrap intervals and failed checks.
+
+| Reader | Matched original | Matched changed | Raw audio | Wide | Reader scores only, Diff | Human answers, Lab |
+|---|---:|---:|---:|---:|---:|---:|
+| Qwen2-Audio | 64.90% | 12.95% | 62.38% | 60.27% | 57.00% | **65.52%** |
+| MiDashengLM | 51.06% | 22.88% | 81.00% | 73.25% | 77.38% | **76.06%** |
+
+- **Primary test.** Training on a frozen reader’s scores for 472 other recordings passes only on MiDashengLM. Giving more weight to the change in scores across recordings shows no clear accuracy advantage over ordinary distillation.
+- **Secondary test.** Training on the 1,888 human answers for those files passes all five task criteria on both readers. Gains over Wide are +5.25 [0.75, 9.73] and +2.81 [−1.35, 7.27] percentage points, resampling 50 recording exchanges and six fits. The gain is clear only for Qwen. MiDashengLM still trails raw audio by 4.94 points.
+- **What the teacher contributes.** Adding its change in score to the supervised loss reduces error in predicting recording-dependent changes on both readers. The two accuracy differences from Lab include zero in their intervals. See [natural recordings, controls and sensitivity tests](final_event_k4/four_query/natural_study.md).
+
+### Reproduce the release
 
 Download the two PDFs and two HTML files together and open `speaker.html`. For a clean checkout, the following CPU command rebuilds both ZIPs from the tracked files using the Python standard library. The [verification receipt](final_event_k4/paper/four/release.json) records the hashes. The archives contain no audio. See [replay instructions](final_event_k4/paper/four/README.md) to recompute the scores and build the documents.
 

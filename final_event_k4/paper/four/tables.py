@@ -11,6 +11,7 @@ BUILD = HERE/"build"
 RESEARCH = HERE.parents[1]/"four_query"
 sys.path.insert(0,str(HERE.parent/"submission"))
 import evidence as base
+import natural_numbers
 
 base.BUILD = BUILD
 fmt = base.fmt
@@ -210,6 +211,7 @@ def additional():
     base.output("transfer_rows",changed)
     base.output("human_rows",real)
     base.output("benchmark_rows",bench)
+    numbers.update(natural_numbers.render(base,RESEARCH,change,bracket))
     return numbers
 
 

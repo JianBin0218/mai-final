@@ -1,20 +1,20 @@
 \begin{table*}[t]
 \sformat
-\caption{\textbf{Does the four-vector writer transfer?} Paired accuracy (\%) except for Single. Raw feeds the full encoder sequence to the reader.
-Top, a new test on \fourval{transfer/groups} quartets with \fourval{transfer/names} stems withheld from fitting. Keys and Values replace one path of \arm{Fixed}. \arm{Wide} replaces both.
-Bottom, a retrospective test on 80 natural recordings with two different follow-up questions per pair. Text omits audio. Swap exchanges records. Prior pools original features with the quarter bonus alone. Single and both changes refer to \arm{Wide}. Intervals resample quartets or whole exchanges.}
+\caption{\textbf{Does the four-vector writer transfer?} Paired accuracy (\%). Raw uses all encoder frames.
+Top, \fourval{transfer/groups} quartets with \fourval{transfer/names} withheld names. Keys and Values replace one path of \arm{Fixed}. \arm{Wide} replaces both. Single gives its per-question accuracy.
+Bottom, two human questions per pair on 100 new recordings. Text omits audio. Prior uses only the quarter bonus. Diff and Lab adapt \arm{Wide} using reader scores and human answers, respectively. Intervals resample quartets or exchanges.}
 \label{tab:transfer}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrcc@{}}
 \toprule
- &\multicolumn{2}{c}{Matched}&\multicolumn{5}{c}{Original and new pairs}& &\multicolumn{2}{c}{Wide vs.\ Matched (pp)}\\
-\cmidrule(lr){2-3}\cmidrule(lr){4-8}\cmidrule(l){10-11}
+ &\multicolumn{2}{c}{Matched}&\multicolumn{6}{c}{Other systems and controls}&\multicolumn{2}{c}{Wide vs.\ Matched (pp)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-9}\cmidrule(l){10-11}
 \textbf{Withheld names} & $M$ & $P$ & Raw & Fixed & Keys & Values & Wide & Single & $\Delta M$ & $\Delta P$\\
 \midrule
 \rows{transfer_rows}
 \midrule
-\textbf{Human prompts} & $M$ & $P$ & Raw & Text & Swap & Prior & Wide & Single & $\Delta M$ & $\Delta P$\\
+\textbf{Human prompts} & $M$ & $P$ & Raw & Text & Prior & Wide & Diff & Lab & $\Delta M$ & $\Delta P$\\
 \midrule
-\rows{human_rows}
+\rows{prospective_rows}
 \bottomrule
 \end{tabular*}
 \end{table*}

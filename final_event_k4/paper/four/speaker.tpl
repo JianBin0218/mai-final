@@ -41,7 +41,7 @@ html[lang=en] [lang=zh-Hant],html[lang=zh-Hant] [lang=en]{display:none}
 <section><time>2:00</time><div><h2>看上下兩組長條</h2>
 <p>用 @@groups@@ 組新聲源、熟悉的名稱，換整套系統後，Qwen 換題成對率從 <b>@@q_old@@% 到 @@q_p@@%</b>，MiDashengLM 從 <b>@@d_old@@% 到 @@d_p@@%</b>。原題分別改變 @@q_dm@@ 和 @@d_dm@@ 個百分點。六次訓練分開作答，再平均成績。</p></div></section>
 <section><time>2:30</time><div><h2>讓觀眾比較一得一失</h2>
-<p>先按「只換首題」。再看兩個事後挑的例子。Qwen 恢復完整特徵後，答對了<a href="four.html#phone">電話與鼓</a>，卻漏掉<a href="four.html#cutlery">餐具碰撞</a>。六個種子、兩種選項順序都一樣。在 80 段自然錄音上，只有 MiDashengLM 達到原題保留要求，簡單的四分段加權也能過關。</p></div></section>
+<p>先按「只換首題」。再看兩個事後挑的例子。Qwen 恢復完整特徵後，答對了<a href="four.html#phone">電話與鼓</a>，卻漏掉<a href="four.html#cutlery">餐具碰撞</a>。六個種子、兩種選項順序都一樣。用另外 1,888 題的人工答案訓練後，在 100 段新錄音上，兩題都答對的比例是 @@q_lab@@% 和 @@d_lab@@%。兩個模型都通過原題保留門檻。</p></div></section>
 <aside><b>常見追問</b>
 <p>有沒有多給訓練資料？有。額外用了 841 個 ESC-50 原始聲源。論文附錄 F 比較相同更新次數下的重複訓練和新增聲源。</p>
 <p>另 @@held@@ 組用訓練沒用過的 @@names@@ 種名稱。Wide 讓 Qwen 從 @@q_frame@@% 到 @@q_un@@%，MiDashengLM 從 @@d_frame@@% 到 @@d_un@@%。Qwen 只換打分得 @@q_keys@@%，只換被加權的特徵得 @@q_values@@%。</p></aside>
@@ -54,7 +54,7 @@ html[lang=en] [lang=zh-Hant],html[lang=zh-Hant] [lang=en]{display:none}
 <section><time>1:00</time><div><h2>Remove the first question</h2><p>With no access to the first question, both paired rates coincide on this balanced test. Both could be low. We require the lower end of the 95% interval for the change on original pairs to be at least −5 points.</p></div></section>
 <section><time>1:30</time><div><h2>Trace the three paths</h2><p>Matched already saw the first question. Cued scans the file for each request. Fixed learns four rules for pooling the recording before questions arrive. The four vectors take 32 or 28 KiB. Reading them takes one model call.</p></div></section>
 <section><time>2:00</time><div><h2>Read both rows of bars</h2><p>On @@groups@@ new source groups with familiar names, changing systems raised new paired accuracy from <b>@@q_old@@% to @@q_p@@%</b> on Qwen and <b>@@d_old@@% to @@d_p@@%</b> on MiDashengLM. Original performance changed by @@q_dm@@ and @@d_dm@@ points. We averaged six separate fits.</p></div></section>
-<section><time>2:30</time><div><h2>Show a gain and a loss</h2><p>Flip the first question. Then open two examples chosen after scoring. With full features, Qwen distinguishes <a href="four.html#phone-en">a phone from a drum</a> but misses <a href="four.html#cutlery-en">clinking cutlery</a> across all six fits and both orders. On 80 natural recordings, only MiDashengLM passes retention. Untrained pooling passes there too.</p></div></section>
+<section><time>2:30</time><div><h2>Show a gain and a loss</h2><p>Flip the first question. Then open two examples chosen after scoring. With full features, Qwen distinguishes <a href="four.html#phone-en">a phone from a drum</a> but misses <a href="four.html#cutlery-en">clinking cutlery</a> across all six fits and both orders. After training on 1,888 human answers, both readers meet the five-point margin on 100 new recordings. Paired accuracy reaches @@q_lab@@% on Qwen and @@d_lab@@% on MiDashengLM.</p></div></section>
 <aside><b>Two likely questions</b>
 <p>More training audio? Yes. We added 841 ESC-50 sources. Appendix F compares them to repeated training for the same update count.</p>
 <p>Names held out of fitting? On @@held@@ new quartets with @@names@@ such names, Wide takes Qwen from @@q_frame@@% to @@q_un@@% and MiDashengLM from @@d_frame@@% to @@d_un@@%. For Qwen, changing just the scores gives @@q_keys@@%. Restoring just the pooled features gives @@q_values@@%.</p></aside>

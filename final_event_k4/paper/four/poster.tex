@@ -101,7 +101,7 @@
 \joinat{633}{662}{512}
 \centerat{418}{581}{navy}{28}{Fixed learns four rules for weighting frames. Every request sends four acoustic embeddings to a frozen reader.}
 \headat{34}{623}{04}{Can four stored vectors answer both questions?}
-\leftat{35}{647}{graytext}{28}{\medium Both files must be correct. We test \fourval{groups} new groups with \fourval{names} familiar event names. Each request uses one model call.}
+\leftat{35}{647}{graytext}{28}{\medium Both files must be correct. We test \fourval{groups} new groups and \fourval{names} familiar names. Fixed trains on 1,344 mixtures, Matched on 192.}
 \fitat{60}{663}{718}{board_rows}
 \leftat{35}{873}{navy}{29}{\heavy System gains on new pairs are \fourval{qwen/fresh/delta_P} and \fourval{dasheng/fresh/delta_P} points.}
 \rightat{806}{873}{graytext}{25}{95\% intervals by group, six fits per model}
@@ -136,8 +136,8 @@
 \fill[navy] (0,1080) rectangle (841,1189);
 \leftat{35}{1099}{mint}{33}{\heavy Four vectors can answer later questions. Keeping the original features helps.}
 \leftat{35}{1122}{white}{28}{Fixed and Wide each retain original accuracy within five points of Matched on their own controlled samples.}
-\leftat{35}{1145}{white}{26}{We use extra training audio. On 80 natural recordings, Wide and untrained pooling both pass only on MiDashengLM.}
-\leftat{35}{1168}{white}{22}{ESC-50 training \enspace / \enspace FSD50K source substitutions \enspace / \enspace 10.25 seconds per recording \enspace / \enspace Two option orders}
+\leftat{35}{1145}{white}{26}{On 100 natural recordings, training on 1,888 human answers from other files yields \fourval{qwen/natural/labels/redirect_pair}\% paired accuracy on Qwen and \fourval{dasheng/natural/labels/redirect_pair}\% on MiDashengLM.}
+\leftat{35}{1168}{white}{22}{ESC-50 training \enspace / \enspace FSD50K substitutions (10.25 s) \enspace / \enspace Clotho-AQA human questions \enspace / \enspace Two option orders}
 \rightat{807}{1168}{white}{21}{Example from FSD50K group 01}
 \end{scope}
 \end{tikzpicture}

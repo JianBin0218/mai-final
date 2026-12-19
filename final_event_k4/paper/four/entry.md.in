@@ -17,11 +17,12 @@ The paper and poster open independently. For an offline demonstration keep these
 | What changed with more training audio? | Appendix F and the [per-fit results](code/final_event_k4/four_query/results.json) |
 | What does the existing scorer lose during pooling? | [Decision rule](code/final_event_k4/four_query/TRANSFER.md) and [31-name study](code/final_event_k4/four_query/transfer.json) |
 | How much does a trained writer add over training-free pooling? | [Equal-length comparisons](code/final_event_k4/four_query/merging.json) |
-| Do four inputs work on unmodified recordings? | [Natural-recording check](code/final_event_k4/four_query/human.json) |
+| Do four inputs work on unmodified recordings? | [Earlier 80 recordings](code/final_event_k4/four_query/human.json), [100 new recordings](code/final_event_k4/four_query/evidence/natural/results.json) |
+| Can a frozen reader teach a four-vector writer what changes with the sound? | [Design and outcomes](code/final_event_k4/four_query/natural_study.md), [pre-evaluation lock](code/final_event_k4/four_query/evidence/natural/lock.json) and Appendix G |
 
 ## Run from the extracted folder
 
-Verify the checksums from this directory with `sha256sum -c SHA256SUMS`. The commands below run on CPU. The first seven Python commands require Python 3.10 and NumPy 2.2.6. They audit the four-vector experiment from saved option scores and reproduce every estimate and interval, including the negative results. No model, GPU, network connection or waveform is needed.
+Verify the checksums from this directory with `sha256sum -c SHA256SUMS`. The commands below run on CPU. The Python replay commands require Python 3.10 and NumPy 2.2.6. They audit the four-vector experiment from saved option scores and reproduce every estimate and interval, including the negative results. No model, GPU, network connection or waveform is needed.
 
 ```sh
 cd code
@@ -33,11 +34,19 @@ taskset -c 0-3 python3 -B final_event_k4/four_query/transfer_replay.py
 taskset -c 0-3 python3 -B final_event_k4/four_query/human.py
 taskset -c 0-3 python3 -B final_event_k4/four_query/merging.py
 taskset -c 0-3 python3 -B final_event_k4/four_query/prediction_check.py
+q=final_event_k4/four_query
+taskset -c 0-3 python3 -B "$q/natural_sources.py" check
+taskset -c 0-3 python3 -B "$q/natural_score_test.py"
+taskset -c 0-3 python3 -B "$q/natural_dev.py" check
+taskset -c 0-3 python3 -B "$q/natural_label.py" check
+taskset -c 0-3 python3 -B "$q/natural_lock.py" check
+taskset -c 0-3 python3 -B "$q/natural_replay.py"
+taskset -c 0-3 python3 -B "$q/natural_verify.py"
 taskset -c 0-3 python3 -B final_event_k4/paper/four/viewer.py
 bash final_event_k4/paper/four/build.sh strict
 ```
 
-The last line requires TeX Live with pdfLaTeX, BibTeX, XeLaTeX, TikZ, the Lato fonts and PyMuPDF. The four rebuilt files appear in `code/final_event_k4/paper/four/`. The original copies at the top level stay intact.
+The optional second implementation in `natural_verify.py` recomputes the natural-recording estimates and paired intervals from saved A/B scores with NumPy alone. The last line requires TeX Live with pdfLaTeX, BibTeX, XeLaTeX, TikZ, the Lato fonts and PyMuPDF. The four rebuilt files appear in `code/final_event_k4/paper/four/`. The original copies at the top level stay intact.
 
 - [Experimental design and decision criteria](code/final_event_k4/four_query/PLAN.md)
 - [Method, file format, inference interface and training](code/final_event_k4/four_query/README.md)
