@@ -3,6 +3,7 @@ from collections import Counter
 import numpy as np
 from natural_dev import shifted
 from natural_fit import SEEDS, ARMS, margin
+from natural_label import LABELLED
 import sys
 from cohorts import K
 sys.path.insert(0,str((K/"reuse").resolve()))
@@ -11,7 +12,7 @@ from nat_report import verdict, pair_hits
 
 BOOT = dict(n=20000,groups=2026121907,seeds=2026121908)
 FIXED = ("text","native","quarter")
-WRITERS = ("wide","simple",*ARMS)
+WRITERS = ("wide","simple",*ARMS,*LABELLED)
 METHODS = (*FIXED,*WRITERS)
 SWAPPED = ("native","quarter",*WRITERS)
 FIELDS = ("match","redirect","match_pair","redirect_pair")
@@ -91,11 +92,13 @@ def subset(rows,pairs,values,mask,choice,config):
         if name!="matched":
             stats.update(match=stats["redirect"],match_pair=stats["redirect_pair"])
         summary[name] = stats
-    for arm in ("wide","quarter","simple",*ARMS,"cal_wide","cal_quarter"):
+    for arm in ("wide","quarter","simple",*ARMS,*LABELLED,"cal_wide","cal_quarter"):
         controls = ["matched","text","swap_"+arm,"native","quarter","wide","simple",
                     "cal_native","cal_wide","cal_quarter"]
-        if arm in ARMS:
+        if arm in ARMS or arm in LABELLED:
             controls.extend(ARMS)
+        if arm in LABELLED:
+            controls.extend(LABELLED)
         for ref in controls:
             if ref==arm:
                 continue
@@ -105,7 +108,7 @@ def subset(rows,pairs,values,mask,choice,config):
     checks = {}
     for mode in ("groups","crossed"):
         checks[mode] = {k:verdict(summary,contrasts,k,mode) for k in
-                        ("wide","quarter","simple",*ARMS,"cal_wide","cal_quarter")}
+                        ("wide","quarter","simple",*ARMS,*LABELLED,"cal_wide","cal_quarter")}
         def lower(key):
             return contrasts[choice+"-"+key]["redirect_pair"][mode][0]
         passes = checks[mode][choice]["passed"]
@@ -113,6 +116,14 @@ def subset(rows,pairs,values,mask,choice,config):
         strong = gain and all(lower(k)>0 for k in ("simple","cal_wide","cal_quarter"))
         checks[mode]["primary"] = dict(task=passes,gain=gain,simple_controls=strong,
                                        within_five_of_raw=lower("native")>=-5.)
+        # The secondary writers never enter the original selection or acceptance tests.
+        for arm in LABELLED:
+            bounds = {c:contrasts[arm+"-"+c]["redirect_pair"][mode][0]
+                      for c in ("wide","quarter","simple","cal_wide","cal_quarter","native")}
+            meets = checks[mode][arm]["passed"]
+            improved = meets and bounds["wide"]>0 and bounds["quarter"]>0
+            checks[mode]["secondary_"+arm] = dict(task=meets,gain=improved,within_five_of_raw=bounds["native"]>=-5.,
+                    simple_controls=improved and all(bounds[c]>0 for c in ("simple","cal_wide","cal_quarter")))
     return dict(recordings=int(mask.sum()),clusters=len(set(labels)),sizes={str(k):v for k,v in Counter(Counter(labels).values()).items()},
                 summary=summary,contrasts=contrasts,checks=checks)
 
@@ -132,7 +143,7 @@ def analyse(rows,pairs,logits,calibration,choice,config=BOOT):
         # Clusters.ci multiplies by 100 for rates. Here the unit is a squared native logit margin.
         return {k:draw.ci(v/100.) for k,v in d.items()}
     err = {arm:squared(d) for arm,d in errors.items()}
-    for left,right in (("difference","direct"),("direct","wide"),("difference","wide")):
+    for left,right in (("difference","direct"),("direct","wide"),("difference","wide"),("labels_delta","labels")):
         err[left+"-"+right] = squared({k:x-errors[right][k] for k,x in errors[left].items()})
     return dict(evaluation=estimates,margin_error=err,objective=choice,calibration=calibration,bootstrap=config)
 
@@ -143,7 +154,13 @@ def decision(models,choice):
             for r in models.values() for mode in ("groups","crossed")]
     keys = ("task","gain","simple_controls","within_five_of_raw")
     primary = {key:all(x["checks"][mode]["primary"][key] for x,_,mode in both) for key in keys}
-    return dict(selected=choice,**primary,
+    extra = {arm:{k:all(x["checks"][mode]["secondary_"+arm][k] for x,_,mode in both) for k in keys}
+             for arm in LABELLED}
+    extra["delta_improves_accuracy"] = all(x["contrasts"]["labels_delta-labels"]["redirect_pair"][mode][0]>0
+                                           for x,_,mode in both)
+    extra["delta_reduces_error"] = all(err["labels_delta-labels"]["difference"][mode][1]<0
+                                       for _,err,mode in both)
+    return dict(selected=choice,**primary,supervised=extra,
                 weighting_helps_accuracy=all(x["contrasts"]["difference-direct"]["redirect_pair"][mode][0]>0
                                             for x,_,mode in both),
                 weighting_reduces_error=all(err["difference-direct"]["difference"][mode][1]<0

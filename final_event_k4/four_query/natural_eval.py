@@ -14,6 +14,7 @@ from read_fixed import score
 from natural_pilot import variants
 from natural_lock import inputs, fitted_path, OUT, CACHE, SEEDS, ARMS
 from natural_metrics import exchange_indices, WRITERS
+from natural_label import LABELLED
 
 
 def wall(m):
@@ -42,8 +43,9 @@ class Writers:
         self.kind,_ = simple_parts(settings)
         self.models = {}
         for seed in SEEDS:
-            for arm in ("wide",*ARMS):
-                path = fitted_path(m,arm,seed,settings["epochs"])
+            for arm in ("wide",*ARMS,*LABELLED):
+                epoch = settings["supervised_epochs"] if arm in LABELLED else settings["epochs"]
+                path = fitted_path(m,arm,seed,epoch)
                 tag = f"{arm}-{seed}"
                 assert sha(path)==settings["writers"][tag]
                 if arm=="wide":

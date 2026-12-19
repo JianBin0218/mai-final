@@ -70,12 +70,14 @@ def display(result):
                   "vs Wide",interval(row["contrasts"][chosen+"-wide"]["redirect_pair"]))
         full = r["evaluation"]["full"]
         for k in ("matched","text","quarter","wide","simple","cal_wide","cal_quarter",
-                  "native","cal_native","direct","difference","swap_"+chosen):
+                  "native","cal_native","direct","difference","labels","labels_delta","swap_"+chosen):
             print(m,k,interval(full["summary"][k]["redirect_pair"]))
         print(m,"Matched original",interval(full["summary"]["matched"]["match_pair"]))
         print(m,"selected original difference",interval(full["contrasts"][chosen+"-matched"]["match_pair"]))
         print(m,"weighting accuracy difference",interval(full["contrasts"]["difference-direct"]["redirect_pair"]))
         print(m,"weighting error difference",interval(r["margin_error"]["difference-direct"]["difference"]))
+        print(m,"labelled accuracy difference",interval(full["contrasts"]["labels_delta-labels"]["redirect_pair"]))
+        print(m,"labelled error difference",interval(r["margin_error"]["labels_delta-labels"]["difference"]))
 
 
 if __name__=="__main__":
