@@ -1,0 +1,34 @@
+{
+  "epoch": 4,
+  "identity": {
+    "arm": "labels_delta",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_label": "a3b95b3df3e6b235eb34c4f79c1af04bcb22a516762b241c464de90f7bda3210",
+      "natural_supervised": "0dfeca3a5c794a747f2d041ca19aa06e2cf21c816768251940a01c69411b33f3",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "labels": "11ea4c5e4e0ab2fef1d89f90c03e0206b707960e1d974940ada8f46cd3e65d13",
+    "model": "dasheng",
+    "penalty": 0.25,
+    "seed": 17,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "bbe62cb5ada2cf0d0aa1ab70646695b783a848956e3625992710a3743282809a",
+    "weights": "9fb1c38dd9a18b24961d49f65754230a5c0771d6fb47fae3bf6c4b0cff9ea624"
+  },
+  "scores": "5ae881c2a6bfc820948d559f6b757320d4fb67f281ee364ea1c639c204a3ffac"
+}

@@ -1,0 +1,101 @@
+{
+  "amplitude": 1.164603110343847,
+  "completed": 4,
+  "device": "NVIDIA RTX A6000",
+  "epochs": [
+    {
+      "checkpoint": "3b00dc9fc038e0d04d0372ce4036005fc5d2cb243399bbc63aded2168cadb91b",
+      "development": {
+        "fp": 14.6875,
+        "hit": 86.875,
+        "pair": 74.21875
+      },
+      "epoch": 1,
+      "objectives": [
+        0.5017333030700684,
+        0.5017333030700684,
+        5.995034217834473,
+        0.30111223459243774
+      ],
+      "scores": "d6c883148ddec8c09c6d1fd0357909bcdec229d4fa90c4ec34e6d4a6e46237f8",
+      "steps": 236
+    },
+    {
+      "checkpoint": "ec6234aff314f7037cb5c114b8fb685495f0e002283df209371c5da1764f9fc9",
+      "development": {
+        "fp": 16.875,
+        "hit": 87.8125,
+        "pair": 73.28125
+      },
+      "epoch": 2,
+      "objectives": [
+        0.36513325572013855,
+        0.36513325572013855,
+        5.949817180633545,
+        0.22663341462612152
+      ],
+      "scores": "3ad1d1aaeb490fb834ce929f32ae5eaf0206c85de118dd75973670bec9d6dc3a",
+      "steps": 236
+    },
+    {
+      "epoch": 3,
+      "objectives": [
+        0.2831524610519409,
+        0.2831524610519409,
+        6.185422897338867,
+        0.19982029497623444
+      ],
+      "steps": 236
+    },
+    {
+      "checkpoint": "6e6296aa95098ede758266a01a09b9b86ec424800b4e43daa3815c3d272dcf56",
+      "development": {
+        "fp": 18.125,
+        "hit": 89.0625,
+        "pair": 72.34375
+      },
+      "epoch": 4,
+      "objectives": [
+        0.2455461174249649,
+        0.2455461174249649,
+        5.919448375701904,
+        0.1883944272994995
+      ],
+      "scores": "f2606cbe8b4c777b023145a386edd230ba9ff858479ad74e1c9b80bcd4dd4e37",
+      "steps": 236
+    }
+  ],
+  "identity": {
+    "arm": "labels",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_label": "a3b95b3df3e6b235eb34c4f79c1af04bcb22a516762b241c464de90f7bda3210",
+      "natural_supervised": "0dfeca3a5c794a747f2d041ca19aa06e2cf21c816768251940a01c69411b33f3",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "labels": "11ea4c5e4e0ab2fef1d89f90c03e0206b707960e1d974940ada8f46cd3e65d13",
+    "model": "dasheng",
+    "penalty": 0.0,
+    "seed": 17,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "bbe62cb5ada2cf0d0aa1ab70646695b783a848956e3625992710a3743282809a",
+    "weights": "9fb1c38dd9a18b24961d49f65754230a5c0771d6fb47fae3bf6c4b0cff9ea624"
+  },
+  "peak_MiB": 23745,
+  "seconds": 712.5,
+  "torch": "2.11.0+cu130"
+}

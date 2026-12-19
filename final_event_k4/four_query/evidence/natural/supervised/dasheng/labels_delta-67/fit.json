@@ -1,0 +1,57 @@
+{
+  "amplitude": 1.164603110343847,
+  "completed": 1,
+  "device": "NVIDIA RTX A6000",
+  "epochs": [
+    {
+      "checkpoint": "8aed68bd89c90668a20d162986b0f8ff04ccb00ed24f0808682628097e37bc84",
+      "development": {
+        "fp": 13.4375,
+        "hit": 86.25,
+        "pair": 74.53125
+      },
+      "epoch": 1,
+      "objectives": [
+        1.421233892440796,
+        0.6372929811477661,
+        3.135762929916382,
+        1.4685090780258179
+      ],
+      "scores": "72e6a538af2c1e7ac970cc040342cfd09429222026fe3c1c8619d8c82a506e11",
+      "steps": 236
+    }
+  ],
+  "identity": {
+    "arm": "labels_delta",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_label": "a3b95b3df3e6b235eb34c4f79c1af04bcb22a516762b241c464de90f7bda3210",
+      "natural_supervised": "0dfeca3a5c794a747f2d041ca19aa06e2cf21c816768251940a01c69411b33f3",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "labels": "11ea4c5e4e0ab2fef1d89f90c03e0206b707960e1d974940ada8f46cd3e65d13",
+    "model": "dasheng",
+    "penalty": 0.25,
+    "seed": 67,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "bbe62cb5ada2cf0d0aa1ab70646695b783a848956e3625992710a3743282809a",
+    "weights": "5b588588ee344067247ee6e80e390b79f4c2521474783b2fc0d8aeb698c08e47"
+  },
+  "peak_MiB": 23745,
+  "seconds": 183.21,
+  "torch": "2.11.0+cu130"
+}
