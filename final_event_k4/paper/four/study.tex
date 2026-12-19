@@ -1,0 +1,24 @@
+\section{Tests on new recordings}
+\label{sec:design}
+
+\paragraph{Two tests with familiar names.}
+For \arm{Frame}, we fixed the source list, code, writers, reader choices and comparisons before collecting responses on 80 FSD50K quartets with 24 of the 49 training names. For \arm{Fixed} we subsequently selected \fourval{groups} separate quartets with \fourval{names} familiar names. Each cohort excludes every cross-slot name pair used in training. Each slot lasts five seconds including padding. A 250\,ms gap separates the slots. Common gain within a quartet holds the retained source fixed. We include every eligible quartet, even when the original writer fails.
+
+\input{primary}
+\paragraph{What qualifies as a repair?}
+Compare each policy against its own \arm{Matched} writer. The lower endpoints of paired two-sided 95\% intervals must meet \emph{all three} requirements on \emph{both} models.
+\begin{enumerate}\setlength\itemsep{0pt}
+ \item New paired gain $\Delta P$ exceeds zero.
+ \item Original paired change $\Delta M$ is at least $-5$ percentage points (pp).
+ \item New single-question accuracy exceeds 50\%.
+\end{enumerate}
+An 80-quartet test gives 7,680 original and 15,360 new paired trials across six fits. There are eight source pairs per quartet before repeating layouts and seeds. Either initial question can precede a new pair. We average repeats within each quartet. We use 20,000 paired draws of whole quartets with replacement. A sensitivity check independently resamples fits, sharing the same fit indices across quartets and conditions. Intervals are pointwise.
+
+\paragraph{Training at four positions.}
+We add 1,152 mixtures from 841 other ESC-50 parents to the original 192. The two expansions use identical sources and labels. One uses the full sounds and one varies their duration. On the same 32 development quartets, one pilot seed chooses the expansion and checkpoint maximizing \arm{Fixed} paired accuracy per model. All comparisons keep those choices. We average six independent fits, including that seed, and also check the other five alone. The reference writer retains its original training. We control training exposure separately (Appendix~\ref{app:resources}).
+
+\paragraph{Names held out of writer training.}
+A retrospective check of \arm{Fixed} on 64 quartets with 32 withheld names motivated \arm{Wide}. We then locked \fourval{transfer/groups} new quartets with \fourval{transfer/names} stems absent from fitting (Appendix~\ref{app:protocol}). We apply the same three tests to \arm{Wide}. Separately, we ask if restoring values explains Qwen's improvement. We restore the original inputs to scoring alone (Keys) or to pooling alone (Values). We require positive lower limits for \arm{Wide} and Values against \arm{Fixed}, and for Values against Keys.
+
+\paragraph{Other checks.}
+We also examine simultaneous mixtures, 48 DESED triads~\cite{desed} and further names. On Clotho-AQA~\cite{clothoaqa} we pair opposite answers to two human questions on one recording. We resample recording exchanges (Appendix~\ref{app:people}).

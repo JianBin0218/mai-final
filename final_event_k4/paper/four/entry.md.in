@@ -1,0 +1,46 @@
+# When to Bind a Question to Audio Memory
+
+**Multimodal AI Final Project**
+
+[Course paper](report.pdf) · [A0 portrait poster](poster.pdf) · [Interactive decisions](four.html) · [Three-minute guide](speaker.html)
+
+The paper and poster open independently. For an offline demonstration keep these four files together and open `speaker.html`. The guide prints on a single A4 page in English or Traditional Chinese. The interactive display replays saved A/B decisions without running a model. Select familiar or withheld event names, either reader and a training seed. Change the initial question and inspect both recordings. Choose a reference method to find the pairs that improved and the ones that regressed. The guide links to two Qwen examples selected after scoring, one recovery and one regression. The outcomes repeat across six training fits and both answer orders.
+
+| Research question | Where to look |
+|---|---|
+| Can correct labels teach the wrong dependence on the first question? | Figures 1–2 and Sections 3–4 |
+| Why do bytes and acoustic inputs measure different things? | Figure 3 |
+| Does changing the writer's question matter on identical stored features? | Figure 4 and Table 1 |
+| Can the writer commit to just four stored vectors? | Table 2 and Figure 5 |
+| What if questions use names held out of fitting or are written by people? | Sections 7.2–7.3 and Table 3 |
+| What changed with more training audio? | Appendix F and the [per-fit results](code/final_event_k4/four_query/results.json) |
+| Do the pooled values matter more than the attention scores? | [Decision rule](code/final_event_k4/four_query/TRANSFER.md) and [31-name study](code/final_event_k4/four_query/transfer.json) |
+| How much does a trained writer add over training-free pooling? | [Equal-length comparisons](code/final_event_k4/four_query/merging.json) |
+| Do four inputs work on unmodified recordings? | [Natural-recording check](code/final_event_k4/four_query/human.json) |
+
+## Run from the extracted folder
+
+Verify the checksums from this directory with `sha256sum -c SHA256SUMS`. The commands below run on CPU. The first six Python commands require Python 3.10 and NumPy 2.2.6. They audit the four-vector experiment from saved option scores and reproduce every estimate and interval, including the negative results. No model, GPU, network connection or waveform is needed.
+
+```sh
+cd code
+export CUDA_VISIBLE_DEVICES='' OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+taskset -c 0-3 python3 -B final_event_k4/four_query/test_cpu.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/replay.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/width_replay.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/transfer_replay.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/human.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/merging.py
+taskset -c 0-3 python3 -B final_event_k4/paper/four/viewer.py
+bash final_event_k4/paper/four/build.sh strict
+```
+
+The last line requires TeX Live with pdfLaTeX, BibTeX, XeLaTeX, TikZ, the Lato fonts and PyMuPDF. The four rebuilt files appear in `code/final_event_k4/paper/four/`. The original copies at the top level stay intact.
+
+- [Experimental design and decision criteria](code/final_event_k4/four_query/PLAN.md)
+- [Method, file format, inference interface and training](code/final_event_k4/four_query/README.md)
+- [Individual-record interface](code/final_event_k4/four_query/record.py)
+- [Source-level check and independent enumerator](code/final_event_k4/four_query/integrity.py)
+- [Evidence before the four-input study](code/final_event_k4/paper/reuse/REPLAY.md)
+
+The `code/` directory retains the earlier research archive, its original checksums and the added study. The top-level checksums cover both. The public package contains no audio, full feature records or foundation-model weights. Source manifests identify the original datasets. Repeating training or waveform inference requires the corresponding models and datasets.

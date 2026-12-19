@@ -1,5 +1,34 @@
 # When to Bind a Question to Audio Memory
 
+**Multimodal AI Final Project · 19 December 2026**
+
+[Paper · 8 pages plus references and appendix](final_event_k4/paper/four/report.pdf) · [A0 poster](final_event_k4/paper/four/poster.pdf) · [Three-minute guide](final_event_k4/paper/four/speaker.html) · [Interactive examples](final_event_k4/paper/four/four.html) · [中文摘要與展示](final_event_k4/paper/four/README.md) · [Code and evidence](final_event_k4/four_query/README.md)
+
+**Can we store four acoustic vectors before the first question and answer a different question in one call?** We test this by changing one sound while keeping the other fixed. A pair counts only if the reader answers both recordings correctly in the same answer order. A writer that saw a question at ingestion can carry its answer into an unrelated request. We change the assignment of questions to memories during training, show how this dependence can reverse with correct labels, and derive a bound on its cost.
+
+A separately trained writer pools a recording into four BF16 vectors. Each later request uses those four acoustic inputs and the current question. There is no need to keep the waveform, first question, intermediate frames or previous reply. The record is 32 KiB for Qwen2-Audio and 28 KiB for MiDashengLM. We ran two prospective studies with 80 disjoint source quartets each. These results average the decisions of six individual fits.
+
+| Reader and study | Original question with Matched | Changed question with Matched | Four stored vectors, either question | Change on original pairs (pp), 95% interval |
+|---|---:|---:|---:|---:|
+| Qwen2-Audio · familiar names | 64.71% | 6.96% | **69.28%** Fixed | +4.57 [1.77, 7.41] |
+| MiDashengLM · familiar names | 59.88% | 5.77% | **71.93%** Fixed | +12.04 [9.17, 15.03] |
+| Qwen2-Audio · withheld names | 37.99% | 7.11% | **40.48%** Wide | +2.49 [0.29, 4.71] |
+| MiDashengLM · withheld names | 43.57% | 6.56% | **62.73%** Wide | +19.17 [16.33, 22.03] |
+
+Intervals resample whole source quartets. Both studies also pass when resampling fits. The [first protocol](final_event_k4/four_query/PLAN.md) uses 26 familiar event names. The [second protocol](final_event_k4/four_query/TRANSFER.md) uses 31 question stems absent from writer fitting. All appeared in earlier evaluations. The models could have encountered related concepts in pretraining.
+
+**What should survive compression?** On the second Qwen test, Fixed reaches 33.92%. Replacing its attention scores alone gives 33.83%. Pooling the original encoder features with the old weights gives 40.42%. Wide restores both paths using the same learned parameters. Adding back only the component outside the projection basis gives 40.52%. The key loss here is acoustic information in the pooled features. The [archived decisions](final_event_k4/four_query/transfer.json) also show that many individual answers still regress.
+
+**Where does it fail?** On 80 previously evaluated natural recordings with 320 human questions, Wide reaches 63.28% on Qwen and 72.24% on MiDashengLM. This pairs two human questions with opposite answers on one file. Only MiDashengLM meets all five task criteria. Qwen's lower bound on the original-pair change falls below the −5 point margin. MiDashengLM still trails uncompressed audio by 12.45 points. See the [natural-recording check](final_event_k4/four_query/human.json).
+
+Download the two PDFs and two HTML files together and open `speaker.html`. For a clean checkout, the following CPU command rebuilds both ZIPs from the tracked files using the Python standard library. The [verification receipt](final_event_k4/paper/four/release.json) records the hashes. The archives contain no audio. See [replay instructions](final_event_k4/paper/four/README.md) to recompute the scores and build the documents.
+
+```sh
+taskset -c 0-3 python3 -B final_event_k4/paper/four/bundle.py
+```
+
+## Previous course release · storage budget
+
 **Multimodal AI Final Project · 15 December 2026**
 
 [Course paper · 17 pages](final_event_k4/paper/submission/report.pdf) · [Code and packaging](final_event_k4/paper/submission/README.md) · [Technical report · 56 pages](final_event_k4/paper/reuse/reuse.pdf) · [A0 poster](final_event_k4/paper/reuse/poster.pdf) · [Offline experiments](final_event_k4/paper/reuse/explorer.html) · [中文摘要](final_event_k4/reuse/README.md) · [中文口試稿](final_event_k4/paper/reuse/PRESENTATION.md) · [Handoff](SESSION_HANDOFF_2026-12-12.md)
@@ -25,7 +54,7 @@ For [328 short-answer prompts](final_event_k4/paper/reuse/explorer.html#tab=word
 
 The [course paper](final_event_k4/paper/submission/report.pdf) is self-contained. It has eight pages of main text, two pages of references and seven pages of selected appendices. [Build instructions and the page guide](final_event_k4/paper/submission/README.md) cover the release and its checks.
 
-From the repository root, the following command reconstructs the course ZIP using the tracked PDF, code and data. It first runs [restore_scores.py](restore_scores.py) to verify and expand the four per-model score archives. Two scores used directly by the paper build are already available. The [release receipt](final_event_k4/paper/submission/release.json) pins the archive hash. Open the top-level `report.pdf` in the extracted package.
+From the repository root, the following command reconstructs the course ZIP using the tracked PDF, code and data. On GitHub checkouts it uses `restore_scores.py` to verify and expand the four per-model score archives. Two scores used directly by the paper build are already available. The [release receipt](final_event_k4/paper/submission/release.json) pins the archive hash. Open the top-level `report.pdf` in the extracted package.
 
 ```sh
 taskset -c 0-3 python3 -B final_event_k4/paper/submission/bundle.py
@@ -42,7 +71,7 @@ Start with the [bilingual poster companion](final_event_k4/paper/reuse/tour/star
 Run these commands from the repository root on Linux with Python 3.10. The CPU replay requires NumPy 2.2.6 and cores 0–3. Rebuilding the PDFs also requires the [document dependencies](final_event_k4/paper/reuse/REPLAY.md).
 
 ```sh
-taskset -c 0-3 python3 -B restore_scores.py
+if [ -f restore_scores.py ]; then taskset -c 0-3 python3 -B restore_scores.py; fi
 s=final_event_k4/paper/reuse
 taskset -c 0-3 python3 "$s/restore_archive.py"
 bash "$s/build.sh" cpu

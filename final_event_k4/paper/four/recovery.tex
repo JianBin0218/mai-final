@@ -1,0 +1,54 @@
+\apppage{Which decisions survive a change of code or a partial read?}{recovery}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Retention after fitting directions per recording.} Repeat tests 21 withheld names again. New tests 35 further names. Constant uses one precision. Scores are percentages. Changes from \arm{Matched} to \arm{Adaptive} give 95\% quartet intervals in pp. Opus uses the same bytes and reruns the acoustic encoder.}
+\label{tab:fresh}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrcc@{}}
+\toprule
+&&\multicolumn{2}{c}{Matched}&\multicolumn{4}{c}{Current question only ($M=P$)}&\multicolumn{2}{c}{Adaptive vs.\ Matched}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-8}\cmidrule(l){9-10}
+Model & Names ($n$) & $M$ & $P$ & Frame & Constant & Adaptive & Opus & $\Delta M$ & $\Delta P$\\
+\midrule
+\rows{fresh_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Choosing whether to read the second half.} Half and Select give paired success (\%). Fetch counts requests that continue. Saved measures the reduction in bytes per request. Changed and Random give disagreement with a full read using selective or equally frequent random continuation. Gain is Random minus Changed, in pp. Intervals resample quartets or whole human recording exchanges.}
+\label{tab:fetch}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrccrc@{}}
+\toprule
+Model & Cohort & Half & Select & Fetch & Saved & Changed & Random & Gain\\
+\midrule
+\rows{fetch_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Development.}
+We advanced the new code if it improved the mean original score over \arm{Frame} and came within five points of \arm{Matched} on the first 16 withheld-name groups. Both models passed. On Qwen the constant-width alternative actually scored higher, 50.2\% versus 49.0\%. We retained both for the separate tests in Table~\ref{tab:fresh}. The design and local commitments preceded these new test outcomes. They were not publicly preregistered.
+
+\paragraph{What was recovered?}
+For corresponding original trials let $B,F,H$ indicate paired success of \arm{Matched}, \arm{Frame} and \arm{Adaptive}. Then
+\begin{align*}
+ \mathbb E[H-F] ={}& \mathbb E[B(H-F)]\\
+ &+\mathbb E[(1-B)(H-F)] .
+\end{align*}
+The first term counts restorations minus displacements divided by all trials. On Qwen it contributes $+14.6$ pp $[13.1,16.1]$ and $+8.0$ pp $[6.5,9.5]$ on repeated and new names. The second term contributes $-2.8$ and $-3.8$ pp. Among the restored pairs, \rnum{new/repeat/restored_unordered} and \rnum{new/novel/restored_unordered} had tied or reversed \arm{Frame} margins. No single threshold on those scores could fix even one such pair. On MiDashengLM both intervals for the first term include zero.
+
+\paragraph{Ordering the bits.}
+For a standard normal coordinate, let $Y$ denote its centered quantizer output and $V_d$ the leading $d$ bits. Use the conditional mean given $V_d$ and renormalize the vector. Approximate the retained energy by
+\begin{equation*}
+ q(p,d)=\mathbb E[\mathbb E(Y\mid V_d)^2]/\mathbb E[Y^2].
+\end{equation*}
+At component $i$ multiply $w_i^2$ by $q(b_i,d_i)q(b_i+h,d_i+h)$ for active directions and use zero for the rest. Scale weights by the largest squared amplitude. Round factors to multiples of $2^{-16}$ with a minimum weight of $2^{-16}$. This makes the stage choices in Fig.~\ref{fig:planes} reproducible from the header. Multiply each decoded amplitude by the square root of the two-factor product.
+
+\paragraph{Fixed cutoffs.}
+We use the 20th percentile of the development half-read gaps. Continue strictly below 3.125 or 1.375 on Qwen or MiDashengLM respectively. Given $k$ continuations and $h$ half-read disagreements in a block of $n$ requests, random continuation leaves $h(1-k/n)$ disagreements in expectation. Match the number of continuations within quartet, fit and layout, or within a human recording, fit and layout.
+
+\paragraph{Efficiency decision.}
+Require the lower endpoint on savings to reach 30\%, the upper endpoint on disagreement to be at most 2.5\%, and the lower endpoint on gain over random to be positive. A changed pair needs at least one changed answer, so equal weighting bounds the paired shift by twice the disagreement rate. Qwen misses the savings criterion on human questions (Table~\ref{tab:fetch}). Network overhead, physical read-ahead and reuse between requests are outside this measure.
+\end{twoparts}

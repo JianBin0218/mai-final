@@ -1,0 +1,36 @@
+\begin{figure*}[t]
+\centering
+\resizebox{\linewidth}{!}{\begin{tikzpicture}[x=1pt,y=1pt,>=Latex,font=\sffamily\footnotesize,
+ nodebox/.style={minimum height=16pt,rounded corners=2pt,anchor=center,inner sep=1pt},
+ arr/.style={-Latex,line width=.65pt,draw=graytext}]
+\fill[pale,rounded corners=3pt] (156,0) rectangle (230,155);
+\foreach \x/\title in {24/Method,102/At ingestion,193/Store $8D$ bytes,331/For each question,459/Positions}{
+ \node[font=\sffamily\bfseries\footnotesize,text=navy] at (\x,145) {\title};}
+\draw[gridcolor] (0,134)--(483,134);
+\foreach \y in {106,29}{\draw[gridcolor,dashed] (0,\y)--(483,\y);}
+\foreach \y/\name/\hue/\cost in {120/Matched/orange/4,93/Rebind/teal/T+4,68/Direct/teal/T,43/Cued/teal/4,15/Fixed/teal/4}{
+ \node[text=\hue,font=\sffamily\bfseries\footnotesize,anchor=west] at (2,\y) {\name};
+ \draw[arr] (144,\y)--(164,\y);
+ \node[nodebox,fill=navy,text=white,minimum width=56pt] at (395,\y) {Reader $(q)$};
+ \node[text=navy] at (459,\y) {$\cost$};}
+\foreach \y/\hue/\action in {120/orange/Writer $(q_0)$,15/teal/Learned pooling}{
+ \node[nodebox,fill=\hue,text=white,minimum width=82pt] at (102,\y) {\action};
+ \foreach \j in {0,1,2,3}{\fill[\hue,rounded corners=.9pt] (168+13*\j,\y-7) rectangle (179+13*\j,\y+7);}
+ \draw[arr] (221,\y)--(365,\y) node[midway,above,text=\hue] {four stored embeddings};}
+\foreach \y in {93,68,43}{
+ \node[nodebox,draw=teal,text=teal,minimum width=82pt] at (102,\y) {Project and pack};
+ \foreach \j in {0,...,16}{\fill[teal] (168+3*\j,\y-6) rectangle (170+3*\j,\y+6);}
+ \draw[arr] (221,\y)--(241,\y);}
+\foreach \y in {93,68}{
+ \node[nodebox,draw=teal,text=teal,minimum width=47pt] at (266,\y) {Unpack};}
+\node[nodebox,fill=teal,text=white,minimum width=52pt] at (328,93) {Writer $(q)$};
+\draw[arr] (291,93)--(301,93);
+\draw[arr] (355,93)--(366,93);
+\draw[arr] (291,68)--(365,68) node[midway,above,text=graytext] {$T$ frames};
+\node[nodebox,draw=teal,text=teal,minimum width=111pt] at (298,43) {Scan and pool for $q$};
+\draw[arr] (355,43)--(366,43);
+\end{tikzpicture}}
+\caption{\textbf{What survives between questions?} Only the shaded column persists per recording.
+Positions count acoustic inputs to the language model at retrieval. $T=256$ or $51$. \arm{Cued} scans the whole file per request. \arm{Fixed} and its variant \arm{Wide} finish pooling at ingestion. All three use four positions in one call. Only the top row stores a record that depends on the first question $q_0$.}
+\label{fig:paths}
+\end{figure*}

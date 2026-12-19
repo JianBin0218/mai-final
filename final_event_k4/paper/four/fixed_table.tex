@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\sformat
+\caption{\textbf{Four stored vectors, one call per question.}
+A separate test uses \fourval{groups} new source quartets and \fourval{names} familiar names.
+\arm{Matched} writes with the original question. All other columns use only the current question at retrieval and have $M=P$.
+Mean averages four segments. Full uses all frames. Both use \arm{Rebind} on Qwen and \arm{Direct} on MiDashengLM. \arm{Cued} scans the file for each question. \arm{Fixed} saves four embeddings at ingestion.
+Single gives individual accuracy for \arm{Fixed}. The last columns give changes in pp from \arm{Matched} to \arm{Fixed} with paired 95\% quartet intervals.}
+\label{tab:fixed}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrcc@{}}
+\toprule
+ &\multicolumn{2}{c}{Matched}&\multicolumn{4}{c}{Original and new pairs (\%)}& &\multicolumn{2}{c}{Fixed vs.\ Matched}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}\cmidrule(l){9-10}
+Model & $M$ & $P$ & Mean & Full & Cued & Fixed & Single & $\Delta M$ & $\Delta P$\\
+\midrule
+\rows{four_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}

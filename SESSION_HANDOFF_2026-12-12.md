@@ -1,12 +1,42 @@
-# 音訊記憶 final project 交接｜2026-12-16
+# 音訊記憶 final project 交接｜2026-12-19
 
-## 目前研究
+## 最新作品
 
-請沿用 cml30 的既有 worktree `/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final`。分支為 `study/question-conditioned-four`。登入位置的交接檔連到這裡。保留未提交檔案、實驗快取與其他 session 的 `final_event_k4/coupling/LEARNING.md`。
+沿用 cml30 的既有 worktree `/tmp2/b12902071/codex/state/worktrees/audio-memory-paper/mai-final`，分支 [study/question-conditioned-four](https://github.com/JianBin0218/mai-final/tree/study/question-conditioned-four)。登入位置的交接檔連到這裡。保留未提交檔、音檔、訓練快取和另一個 session 的 `final_event_k4/coupling/LEARNING.md`。署名沿用 Multimodal AI Final Project。
 
-[17 頁課程版](final_event_k4/paper/submission/report.pdf)已合併至 [main](https://github.com/JianBin0218/mai-final/commit/c19222851a58ea2c29b5817a9cb6d7f83f7b2633)，另保留分支 `release/audio-memory-course-v1`。後續研究限定在同一個問題。保留四個向量的儲存量，能否把每次提問也壓至四個實體聲學位置、單次模型呼叫。見[先定的判準](final_event_k4/four_query/PLAN.md)、[方法與重現](final_event_k4/four_query/README.md)。開發集只選配方。正式驗證須以新錄音和實際儲存的 BF16 檔案計分。
+[新版論文](final_event_k4/paper/four/report.pdf) · [A0 直式海報](final_event_k4/paper/four/poster.pdf) · [中英講稿](final_event_k4/paper/four/speaker.html) · [互動展示](final_event_k4/paper/four/four.html) · [摘要與展示說明](final_event_k4/paper/four/README.md) · [數據和單檔介面](final_event_k4/four_query/README.md) · [封裝與核對紀錄](final_event_k4/paper/four/release.json)
 
-沿用共用帳號同時最多一張實體 GPU、CPU 0–3 和單執行緒數值運算。可直接等待現有程序，無需安排喚醒事件或另開監控。重試前先確認原作業是否仍在執行。這項更新取代下列舊紀錄中的喚醒規範。
+[前一版](final_event_k4/paper/submission/report.pdf)已合併至 [main](https://github.com/JianBin0218/mai-final/commit/c19222851a58ea2c29b5817a9cb6d7f83f7b2633)，也保留 `release/audio-memory-course-v1`。兩版都是 8 頁正文、2 頁參考文獻、7 頁附錄。研究分支是後續加強版，尚未合併至 main，未代交課程。沿用 GitHub 的四個歷史分數封存檔和 `restore_scores.py`。本機舊資料採直接展開儲存，兩邊歷史提交雜湊不同。同步時保留遠端既有封存檔，並逐項核對新增檔案。
+
+## 本輪結論
+
+同樣的 32 或 28 KiB，前一版能把重點延到讀取時再決定，但可能要讀 256 或 51 個聲學位置。新版在第一題出現前把聲音存成四個 BF16 向量。讀取時停用音訊介面，每次只給凍結的語言模型這四個向量和當前問題，呼叫一次。兩模型各六次獨立訓練。題目正確率與成對答對率分開報告。
+
+- [第一批](final_event_k4/four_query/PLAN.md)使用訓練用過的 26 種名稱，80 組新聲源。Qwen2-Audio 的換題成對答對率從 6.96% 到 69.28%，MiDashengLM 從 5.77% 到 71.93%，原題分別 +4.57 和 +12.04 點。[補齊對照後](https://github.com/JianBin0218/mai-final/commit/36dc6dda151637f61c7c3dd3c5116a1e2a2db95c)，逐筆從四位元檔案重建 12,288 份 Fixed，核對兩模型各 117 筆封存估計以及六組檔案雜湊。所有結果與暫停快照相符。
+- 舊的 64 組保留名稱上，Qwen 的 Fixed 只有 42.01%，原題相對舊方法損失 8.89 點。沿用權重，把打分轉到完整編碼器座標，並對未壓縮的特徵加權。這使得 Wide 到 52.56%。對另外兩批歷史 128、64 組的改善為 11.96、6.02 點。全部屬回溯分析。
+- [第二批設計](final_event_k4/four_query/TRANSFER.md)與[聲源清單](https://github.com/JianBin0218/mai-final/commit/3fd1c97edab85819768ea88f0916a3ca753f1bba)在取得新音訊前已固定，[程式與查核](https://github.com/JianBin0218/mai-final/commit/79c0045808896f22e76d797aa332adadbba419dc)也早於推論。共 80 組，320 個未用過的聲源，320 位不同上傳者。31 種名稱已在先前評估用過，但未出現在寫入器訓練。不可推論成模型預訓練從沒見過的概念。
+- [第二批結果](https://github.com/JianBin0218/mai-final/commit/3fc6acb2323d8a08258eded893d024c20a6e8d11)的兩項預定檢驗都通過。Qwen 原題參考 37.99%，換題 7.11%，Fixed 33.92%，Wide 40.48%。只換分數 33.83%，只換被加權的特徵 40.42%。進一步只恢復投影捨棄的部分有 40.52%。MiDashengLM 對應原題 43.57%、換題 6.56%、Fixed 61.11%、Wide 62.73%。兩個模型都是四個向量，容量隨模型寬度而異。看各模型內同批的成對差距和 95% 區間。
+- 在已使用過的 Clotho-AQA 80 段自然錄音與 320 題人類提問上，Wide 的成對答對率為 63.28%、72.24%。Qwen 原題差距的區間下限為 −7.32 點，沒達到 −5 點。MiDashengLM 達標，但比完整音訊低 12.45 點。論文表 3 將兩種測試的成對定義和結論分開。免訓練的三種同長度對照見第 16 頁。
+- 互動頁可離線核對 465,920 筆 A/B 決策。講稿中的兩個連結可直接展示 Qwen 第 79 組的電話聲和第 75 組的餐具聲。兩例是看過結果後挑的改善與退步，跨六次訓練和兩種選項順序都成立。資料夾 `final_event_k4/paper/four/build/listen.html` 可聽本機 640 段混音，對外的 HTML 和 ZIP 都不含錄音。
+
+## 本機交付檔
+
+在 `final_event_k4/paper/four/` 開 `speaker.html`。離線展示檔 `audio-memory-four-demo.zip` 共 526,595 bytes，只含兩份 PDF 和兩個網頁。完整檔 `audio-memory-four.zip` 為 200,602,558 bytes，SHA-256 `9d02a904a268661a6f30f7eb432e3a5fe439928bfe6f1fa52829f3ebbb28f2f5`。已從乾淨解壓目錄重算分數，重編論文、海報和互動頁並逐位元組核對。兩份 ZIP 留在本機。GitHub 收錄原始碼、分數、凍結寫入器權重、圖文和檢查紀錄，可在專案根目錄以 `taskset -c 0-3 python3 -B final_event_k4/paper/four/bundle.py` 重建兩檔。
+
+## 執行環境
+
+共用帳號同時最多一張實體 GPU。CPU 0–3，單執行緒數值運算。沿用 `four_query/launch.py` 的單卡鎖。可直接等待，不設喚醒事件或額外排程。這段取代舊紀錄中的喚醒流程。重試前先確認原作業是否仍在執行。
+
+## 2026-12-16 04:06 台北時間，依使用者要求暫停
+
+**本節為 12/16 暫停時的歷史紀錄。** 本機沿用上面的 worktree 和分支。保留未提交的程式、分數、權重和論文草稿。這批新結果還沒有合併到 main。完整可交的是已合併的 17 頁版。
+
+- 主判準已由實際存檔重讀的兩模型各六個種子驗證。新收 80 組共 320 個不同聲源與上傳者，26 種訓練見過的事件名稱。Qwen 的原題／換題基準是 64.71%／6.96%，Fixed 兩者都是 69.28%，單題 84.17%。MiDashengLM 對應為 59.88%／5.77%、71.93%、85.55%。換題成對率增加 62.32／66.16 個百分點，原題增加 4.57／12.04 個百分點。兩套重抽都通過。原題的整體保留不表示每一對都保住。
+- 只讀兩模型主比較的本機快照在 `final_event_k4/four_query/build/paused-primary.json`，SHA-256 為 `86ac2bbec6257eb9bb40e69e452092c362aaf935c21744a9f884e6fa27e99524`。可用同目錄 `paused_primary.py` 重新核對。正式結果須等對照收完再用 `replay.py` 產生。
+- Qwen 四組資料、所有對照、6,144 筆單檔重建和獨立 CPU 重算都已完成。之前的 64 組未見名稱，原題基準 50.90%，換題基準 8.04%，Fixed 42.01%，未通過原題保留。新 80 組的 Cued 給當前題時 59.78%，改給早先題為 28.50%。較晚提出的完整寬度測試只做了 CPU 公式與開發檔驗算，排隊的 GPU 寫檔已取消，沒有新分數。方法和判斷條件在 `four_query/README.md`。不可把這項探索誤當原本確認性實驗。
+- MiDashengLM 已完成 Fixed 與 current 的六個種子。原程序於 current 第六個檢查點寫完並通過驗證時停止，操作者主動中止的結束碼可忽略。其餘對照未完成。下次從 `replicate dasheng repeat prior alternate` 開始，沿用 `launch.py` 的單卡鎖。原有的 `dasheng-controls.log` 要保留，改用新檔或附加寫入。
+- 接著做 MiDashengLM 的 `serialize.py`、`trials` 靜態與 current、`collate.py`、`check_records.py`。已有的 dev 和 fresh 固定版由程式核對後略過。用兩模型的 `test_cpu.py` 和 `replay.py` 產出與核對 `results.json`。GPU 與 CPU 具體命令見 `four_query/README.md`。需要最新 torch 的 CPU 程式可以將 `final_event_k4/reuse/build/cuda13`、`final_event_k4/reuse`、`final_event_k4/four_query` 的絕對路徑依序放入 PYTHONPATH。另有 `width_trials <model> write fresh unseen`、`width_trials <model> read fresh unseen` 與 CPU 的 `width_replay.py --initial`，只在恢復後進行。
+- 新稿 `final_event_k4/paper/four/` 仍在本機。待補齊真實結果、討論與限制，重建文件、海報、互動頁與中英導覽，驗證印刷版、封裝和離線重現。不要發佈 `build/` 排版測試、原音訊或本機快取。舊的展示檔仍對應原課程版，勿混用。
 
 ## 已合併的課程版
 

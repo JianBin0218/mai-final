@@ -1,0 +1,144 @@
+\RequirePackage{fix-cm}
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xfp}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[unicode]{hyperref}
+\setmainfont{Lato}
+\setsansfont{Lato}
+\newfontfamily\heavy{Lato Black}
+\newfontfamily\medium{Lato Semibold}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\input{identity}
+\input{first_numbers}
+\input{numbers}
+\newcommand{\rnum}[1]{\ifcsname stat/#1\endcsname\csname stat/#1\endcsname\else\PackageError{poster}{Missing number #1}{}\fi}
+\input{four_numbers}
+\newcommand{\fourval}[1]{\rnum{four/#1}}
+\hypersetup{pdftitle={When to Bind a Question to Audio Memory},pdfauthor={\projectauthor}}
+\definecolor{navy}{HTML}{112F44}
+\definecolor{ink}{HTML}{172F40}
+\definecolor{teal}{HTML}{006C64}
+\definecolor{orange}{HTML}{AF431C}
+\definecolor{graytext}{HTML}{465D6C}
+\definecolor{mint}{HTML}{95E3CC}
+\definecolor{pale}{HTML}{E4F3EE}
+\definecolor{clay}{HTML}{F9E8DB}
+\definecolor{paper}{HTML}{F5F7F4}
+\definecolor{gridcolor}{HTML}{CCDBDC}
+\newcommand{\psize}[1]{\fontsize{#1pt}{\fpeval{1.20*#1}pt}\selectfont}
+\newcommand{\leftat}[5]{\node[anchor=west,text=#3,font=\psize{#4}] at (#1,#2) {#5};}
+\newcommand{\centerat}[5]{\node[text=#3,font=\psize{#4}] at (#1,#2) {#5};}
+\newcommand{\rightat}[5]{\node[anchor=east,text=#3,font=\psize{#4}] at (#1,#2) {#5};}
+\newcommand{\bodyat}[6]{\node[anchor=north west,text=#4,text width=#3mm,font=\psize{#5},align=left] at (#1,#2) {#6};}
+\newcommand{\headat}[4]{\leftat{#1}{#2}{teal}{28}{\heavy #3}\leftat{#1+22}{#2}{navy}{42}{\heavy #4}}
+\newcommand{\fitat}[4]{\node[anchor=north west] at (#1,#2){\resizebox{#3mm}{!}{\begin{tikzpicture}[x=1pt,y=1pt,every node/.style={inner sep=0pt,outer sep=0pt}]\input{#4}\end{tikzpicture}}};}
+\newcommand{\tile}[5]{\fill[#3,rounded corners=2.1mm] (#1-#5/2,#2-12) rectangle (#1+#5/2,#2+12);
+\centerat{#1}{#2}{white}{26}{\heavy #4}}
+\newcommand{\joinat}[3]{\draw[graytext,line width=2.7pt,-{Latex[length=4mm,width=3.7mm]}] (#1,#3)--(#2,#3);}
+\begin{document}
+\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,every node/.style={inner sep=0pt,outer sep=0pt},line cap=round]
+\begin{scope}[shift={(current page.north west)}]
+\fill[white] (0,0) rectangle (841,1189);
+\fill[navy] (0,0) rectangle (841,125);
+\fill[mint] (34,22) rectangle (50,25);
+\leftat{59}{23}{mint}{28}{\heavy \projectauthor}
+\rightat{807}{23}{mint}{27}{\medium AUDIO MEMORY \enspace / \enspace 2026}
+\leftat{32}{64}{white}{97}{\heavy When to Bind a Question to Audio Memory}
+\leftat{35}{102}{mint}{39}{\medium Write four vectors before the first question. Reuse them in one call per request.}
+\begin{scope}[shift={(0,-26)}]
+\headat{34}{177}{01}{Which sound changed?}
+\headat{436}{177}{02}{How does training steer the next answer?}
+\draw[gridcolor,line width=1.8pt] (419,170)--(419,409);
+\bodyat{34}{199}{365}{ink}{31}{An initial question asks about laughter. Later we ask about a keyboard. Replace only the typing with a running engine.}
+\begin{scope}[shift={(78,272)}]
+\input{waveform_rows}
+\end{scope}
+\leftat{35}{272}{graytext}{27}{\heavy File 1}
+\leftat{35}{312}{graytext}{27}{\heavy File 2}
+\centerat{153}{248}{navy}{25}{\medium Same laughter}
+\centerat{310}{248}{teal}{25}{\medium Typing}
+\centerat{310}{331}{orange}{25}{\medium Engine}
+\draw[gridcolor,line width=1.8pt] (34,344)--(398,344);
+\leftat{34}{362}{navy}{31}{\heavy Can you hear typing on a keyboard?}
+\bodyat{34}{380}{366}{ink}{30}{The reader must say \textbf{yes} for File 1 and \textbf{no} for File 2. A repeated answer fails this pair.}
+\bodyat{436}{199}{368}{ink}{31}{Each label stays correct. Pair a question with a memory whose first answer agrees with that label, disagrees, or does each equally often.}
+\fitat{436}{250}{365}{poster_reversal_rows}
+\bodyat{436}{330}{370}{ink}{29}{On four balanced follow-ups, count how often every reply repeats the first truth, then subtract how often every reply reverses it. Both patterns score 50\%.}
+\bodyat{436}{377}{370}{graytext}{25}{Difference in points. 64 source groups. Five training conditions $\times$ six fits $\times$ two frozen models, three conditions shown.}
+\end{scope}
+\fill[paper] (0,396) rectangle (841,598);
+\headat{34}{422}{03}{What is in the four vectors?}
+\rightat{804}{422}{teal}{28}{\heavy 32 KiB Qwen2-Audio \enspace / \enspace 28 KiB MiDashengLM}
+\fill[pale,rounded corners=4mm] (318,441) rectangle (442,563);
+\centerat{206}{452}{graytext}{25}{\heavy WRITE ONCE}
+\centerat{380}{452}{teal}{25}{\heavy STORED}
+\centerat{610}{452}{graytext}{25}{\heavy FOR EACH QUESTION}
+\foreach \y/\name/\tone in {478/Matched/orange,512/Cued/navy,546/Fixed/teal}{
+ \leftat{34}{\y}{\tone}{34}{\heavy \name}
+ \tile{123}{\y}{navy}{Audio}{49}
+ \joinat{149}{166}{\y}
+ \joinat{303}{329}{\y}
+ \tile{708}{\y}{navy}{Read now}{84}
+ \joinat{753}{779}{\y}
+ \centerat{797}{\y}{navy}{25}{\heavy Y/N}}
+\tile{235}{478}{orange}{Writer + first question}{132}
+\tile{235}{512}{navy}{Compress frames}{132}
+\tile{235}{546}{teal}{Learned pooling}{132}
+\foreach \y/\tone in {478/orange,546/teal}{
+ \foreach \j in {0,1,2,3}{\fill[\tone,rounded corners=1mm] ({334+24*\j},\y-10) rectangle ++(20,20);}
+ \joinat{430}{662}{\y}
+ \centerat{548}{\y-7}{graytext}{23}{Four stored vectors}}
+\foreach \j in {0,...,22}{\fill[navy] ({334+4.1*\j},502) rectangle ++(3,20);}
+\joinat{430}{465}{512}
+\tile{549}{512}{navy}{Pool for current question}{162}
+\joinat{633}{662}{512}
+\centerat{418}{581}{navy}{28}{Fixed learns four rules for weighting frames. Every request sends four acoustic embeddings to a frozen reader.}
+\headat{34}{623}{04}{Can four stored vectors answer both questions?}
+\leftat{35}{647}{graytext}{28}{\medium Both files must be correct. We test \fourval{groups} new groups with \fourval{names} familiar event names. Each request uses one model call.}
+\fitat{60}{663}{718}{board_rows}
+\leftat{35}{873}{navy}{29}{\heavy New paired accuracy changes by \fourval{qwen/fresh/delta_P} and \fourval{dasheng/fresh/delta_P} points.}
+\rightat{806}{873}{graytext}{25}{95\% intervals by group, six fits per model}
+\draw[gridcolor,line width=2pt] (34,892)--(807,892);
+\draw[gridcolor,line width=1.8pt] (419,906)--(419,1063);
+\headat{34}{918}{05}{Does the cue matter?}
+\headat{436}{918}{06}{What if the names change?}
+\bodyat{34}{943}{364}{ink}{29}{Keep the reader's question correct. Give the same trained pooling module either the earlier question or the current one. Compare with a separately trained Fixed writer.}
+\leftat{34}{1001}{graytext}{25}{\heavy New pairs}
+\rightat{250}{1001}{graytext}{25}{\heavy Earlier cue}
+\rightat{331}{1001}{navy}{25}{\heavy Current cue}
+\rightat{396}{1001}{teal}{25}{\heavy Fixed}
+\draw[gridcolor,line width=1.5pt] (34,1012)--(398,1012);
+\fill[pale] (339,1014) rectangle (402,1060);
+\foreach \y/\m/\model in {1025/qwen/Qwen2-Audio,1048/dasheng/MiDashengLM}{
+ \leftat{34}{\y}{navy}{28}{\medium \model}
+ \rightat{250}{\y}{graytext}{28}{\fourval{\m/fresh/earlier_P}\%}
+ \rightat{331}{\y}{navy}{28}{\fourval{\m/fresh/current_P}\%}
+ \rightat{396}{\y}{teal}{28}{\heavy \fourval{\m/fresh/P}\%}}
+\bodyat{436}{943}{368}{ink}{29}{On \fourval{transfer/groups} new groups with \fourval{transfer/names} names held out of fitting, Wide pools the original encoder features. On Qwen, changing only attention scores gives \fourval{qwen/transfer/keys_P}\%. Restoring only the pooled features gives \fourval{qwen/transfer/values_P}\%.}
+\leftat{436}{1001}{graytext}{25}{\heavy Paired accuracy}
+\rightat{650}{1001}{orange}{24}{\heavy Matched (orig.)}
+\rightat{724}{1001}{navy}{25}{\heavy Fixed}
+\rightat{804}{1001}{teal}{25}{\heavy Wide}
+\draw[gridcolor,line width=1.5pt] (436,1012)--(804,1012);
+\fill[pale] (734,1014) rectangle (809,1060);
+\foreach \y/\m/\model in {1025/qwen/Qwen2-Audio,1048/dasheng/MiDashengLM}{
+ \leftat{436}{\y}{navy}{28}{\medium \model}
+ \rightat{650}{\y}{orange}{28}{\fourval{\m/transfer/matched_M}\%}
+ \rightat{724}{\y}{navy}{28}{\fourval{\m/transfer/frame_P}\%}
+ \rightat{804}{\y}{teal}{28}{\heavy \fourval{\m/transfer/P}\%}}
+\fill[navy] (0,1080) rectangle (841,1189);
+\leftat{35}{1099}{mint}{33}{\heavy Four vectors can answer later questions. Keeping the original features helps.}
+\leftat{35}{1122}{white}{28}{Fixed and Wide each pass the five-point retention test on their own controlled samples. Wide needs no retraining.}
+\leftat{35}{1145}{white}{26}{We use extra training audio. On natural recordings with human questions, only MiDashengLM meets the margin.}
+\leftat{35}{1168}{white}{22}{ESC-50 training \enspace / \enspace FSD50K source substitutions \enspace / \enspace 10.25 seconds per recording \enspace / \enspace Two option orders}
+\rightat{807}{1168}{white}{21}{Example from FSD50K group 01}
+\end{scope}
+\end{tikzpicture}
+\end{document}
