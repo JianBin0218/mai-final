@@ -54,6 +54,28 @@ def feasible(point):
     return all(sum(a*b for a,b in zip(point,row[:4],strict=True))<=row[-1] for row in PLANES)
 
 
+def construct(m,p,s,j):
+    """Explicit mixture realizing every feasible point in Appendix B."""
+    m,p,s,j=map(F,(m,p,s,j))
+    assert feasible((m,p,s,j))
+    d,v=max(-j,F(0)),max(j,F(0))
+    h=min(m-v,p-d)
+    b,c=m-v-h,2*(p-d-h)
+    a=1-d-v-h-b-c
+    assert a==min(1-m-d,1+m-2*p+d-2*v)
+    reach=a+b+c/2
+    assert reach==1-p-v and abs(s)<=reach
+    weights={(0,1,0,-1):d,(1,0,0,1):v,(1,1,0,0):h}
+    for sign in (-1,1):
+        q=(1+sign*s/reach)/2 if reach else F(1,2)
+        weights[0,0,sign,0]=a*q
+        weights[1,0,sign,0]=b*q
+        weights[0,F(1,2),F(sign,2),0]=c*q
+    assert sum(weights.values())==1 and min(weights.values())>=0
+    assert all(x==sum(k[i]*w for k,w in weights.items()) for i,x in enumerate((m,p,s,j)))
+    return weights
+
+
 def corner(four):
     """Unique intersection of the four boundary hyperplanes, if nonsingular."""
     mat=[list(map(F,r)) for r in four]
@@ -87,6 +109,21 @@ def prove():
     expected.update((0,F(1,2),F(s,2),0) for s in (-1,1))
     expected.update({(0,1,0,-1),(1,0,0,1),(1,1,0,0)})
     assert vertices==expected<=realizable.keys()
+    for v in realizable:
+        assert construct(*v).keys()==vertices
+    # Cross-check the explicit construction at both sharp limits and the
+    # midpoint on a rational grid, including asymmetric mixtures of F and R.
+    tested=0
+    for M,P,S in product(range(15),range(15),range(-14,15)):
+        if P+abs(S)>14:
+            continue
+        m,p,s=F(M,14),F(P,14),F(S,14)
+        lower,upper=interval(m,p,s)
+        assert lower<=upper
+        for j in {lower,upper,(lower+upper)/2}:
+            assert construct(m,p,s,j).keys()==vertices
+            tested+=1
+    print(tested,"feasible points reconstructed as mixtures of the nine vertices.")
     # The lower endpoint never excludes zero on its positive side. In particular
     # even with NO full directional grids one can keep M,P,S fixed and move J
     # from zero to one. On both files switch which target is predicted positive.
