@@ -1,0 +1,836 @@
+{
+  "draws": 100000,
+  "models": {
+    "dasheng": {
+      "alternative": {
+        "contrasts": {
+          "adapt": {
+            "exchanges": [
+              -1.5625,
+              5.9375
+            ],
+            "independent": [
+              -2.0625,
+              6.4
+            ],
+            "mean": 2.05
+          },
+          "new": {
+            "exchanges": [
+              44.49359375,
+              55.275
+            ],
+            "independent": [
+              42.7375,
+              56.675
+            ],
+            "mean": 49.98125
+          },
+          "original": {
+            "exchanges": [
+              19.5,
+              30.6
+            ],
+            "independent": [
+              17.0,
+              33.25
+            ],
+            "mean": 25.0625
+          },
+          "raw": {
+            "exchanges": [
+              -9.6125,
+              -2.15
+            ],
+            "independent": [
+              -10.0125,
+              -1.9125
+            ],
+            "mean": -5.825
+          },
+          "sound": {
+            "exchanges": [
+              29.4625,
+              43.6625
+            ],
+            "independent": [
+              29.15,
+              43.95
+            ],
+            "mean": 36.5625
+          },
+          "text": {
+            "exchanges": [
+              29.5125,
+              45.2878125
+            ],
+            "independent": [
+              29.35,
+              45.425
+            ],
+            "mean": 37.425
+          }
+        },
+        "decision": {
+          "exchanges": {
+            "criteria": {
+              "M": true,
+              "P": true,
+              "single": true,
+              "sound": true,
+              "text": true
+            },
+            "margins": {
+              "10": true,
+              "3": true,
+              "5": true
+            },
+            "raw_retention": false,
+            "task": true,
+            "wide_gain": false
+          },
+          "independent": {
+            "criteria": {
+              "M": true,
+              "P": true,
+              "single": true,
+              "sound": true,
+              "text": true
+            },
+            "margins": {
+              "10": true,
+              "3": true,
+              "5": true
+            },
+            "raw_retention": false,
+            "task": true,
+            "wide_gain": false
+          }
+        },
+        "fits": 10,
+        "groups": 50,
+        "n_files": 100,
+        "pairs": 400,
+        "precision": {
+          "mc99_lower": [
+            16.9125,
+            17.075
+          ],
+          "omit_one_lab_mean": [
+            24.6930555556,
+            25.4986111111
+          ],
+          "omit_one_reference_mean": [
+            23.9111111111,
+            26.675
+          ],
+          "rank_one_based": [
+            2374,
+            2629
+          ]
+        },
+        "summary": {
+          "lab": {
+            "M": {
+              "exchanges": [
+                70.5,
+                79.625
+              ],
+              "independent": [
+                70.1875,
+                79.9
+              ],
+              "mean": 75.175
+            },
+            "P": {
+              "exchanges": [
+                70.5,
+                79.625
+              ],
+              "independent": [
+                70.1875,
+                79.9
+              ],
+              "mean": 75.175
+            },
+            "balanced": {
+              "exchanges": [
+                83.8125,
+                89.0625
+              ],
+              "independent": [
+                83.625,
+                89.2125
+              ],
+              "mean": 86.5
+            },
+            "single": {
+              "exchanges": [
+                83.8125,
+                89.0625
+              ],
+              "independent": [
+                83.625,
+                89.2125
+              ],
+              "mean": 86.5
+            }
+          },
+          "matched": {
+            "M": {
+              "exchanges": [
+                45.6875,
+                54.5125
+              ],
+              "independent": [
+                42.95,
+                57.4
+              ],
+              "mean": 50.1125
+            },
+            "P": {
+              "exchanges": [
+                22.00625,
+                28.53125
+              ],
+              "independent": [
+                20.2875,
+                30.73125
+              ],
+              "mean": 25.19375
+            }
+          },
+          "native": {
+            "M": {
+              "exchanges": [
+                75.75,
+                85.875
+              ],
+              "independent": [
+                75.75,
+                85.875
+              ],
+              "mean": 81.0
+            },
+            "P": {
+              "exchanges": [
+                75.75,
+                85.875
+              ],
+              "independent": [
+                75.75,
+                85.875
+              ],
+              "mean": 81.0
+            },
+            "balanced": {
+              "exchanges": [
+                86.75,
+                92.5
+              ],
+              "independent": [
+                86.75,
+                92.5
+              ],
+              "mean": 89.75
+            },
+            "single": {
+              "exchanges": [
+                86.75,
+                92.5
+              ],
+              "independent": [
+                86.75,
+                92.5
+              ],
+              "mean": 89.75
+            }
+          },
+          "swap_lab": {
+            "M": {
+              "exchanges": [
+                32.1875,
+                45.225
+              ],
+              "independent": [
+                32.025,
+                45.35
+              ],
+              "mean": 38.6125
+            },
+            "P": {
+              "exchanges": [
+                32.1875,
+                45.225
+              ],
+              "independent": [
+                32.025,
+                45.35
+              ],
+              "mean": 38.6125
+            },
+            "balanced": {
+              "exchanges": [
+                60.8625,
+                69.3875
+              ],
+              "independent": [
+                60.8,
+                69.4625
+              ],
+              "mean": 65.1625
+            },
+            "single": {
+              "exchanges": [
+                60.8625,
+                69.3875
+              ],
+              "independent": [
+                60.8,
+                69.4625
+              ],
+              "mean": 65.1625
+            }
+          },
+          "text": {
+            "M": {
+              "exchanges": [
+                31.375,
+                44.125
+              ],
+              "independent": [
+                31.375,
+                44.125
+              ],
+              "mean": 37.75
+            },
+            "P": {
+              "exchanges": [
+                31.375,
+                44.125
+              ],
+              "independent": [
+                31.375,
+                44.125
+              ],
+              "mean": 37.75
+            },
+            "balanced": {
+              "exchanges": [
+                56.375,
+                66.75
+              ],
+              "independent": [
+                56.375,
+                66.75
+              ],
+              "mean": 61.625
+            },
+            "single": {
+              "exchanges": [
+                56.375,
+                66.75
+              ],
+              "independent": [
+                56.375,
+                66.75
+              ],
+              "mean": 61.625
+            }
+          },
+          "wide": {
+            "M": {
+              "exchanges": [
+                67.95,
+                77.975
+              ],
+              "independent": [
+                67.6875,
+                78.2125
+              ],
+              "mean": 73.125
+            },
+            "P": {
+              "exchanges": [
+                67.95,
+                77.975
+              ],
+              "independent": [
+                67.6875,
+                78.2125
+              ],
+              "mean": 73.125
+            },
+            "balanced": {
+              "exchanges": [
+                82.325,
+                88.2375
+              ],
+              "independent": [
+                82.1875,
+                88.375
+              ],
+              "mean": 85.4
+            },
+            "single": {
+              "exchanges": [
+                82.325,
+                88.2375
+              ],
+              "independent": [
+                82.1875,
+                88.375
+              ],
+              "mean": 85.4
+            }
+          }
+        }
+      },
+      "decisions": {
+        "lab": {
+          "changed": 27,
+          "mean_abs_logit_change": 0.0665546875,
+          "n": 8000
+        },
+        "matched": {
+          "changed": 309,
+          "mean_abs_logit_change": 0.0792021484375,
+          "n": 32000
+        },
+        "swap_lab": {
+          "changed": 44,
+          "mean_abs_logit_change": 0.0678203125,
+          "n": 8000
+        },
+        "wide": {
+          "changed": 33,
+          "mean_abs_logit_change": 0.0697421875,
+          "n": 8000
+        }
+      },
+      "primary": "NVIDIA RTX PRO 5000 Blackwell",
+      "replay": "NVIDIA RTX A6000",
+      "same_decisions": {
+        "exchanges": true,
+        "independent": true
+      },
+      "scores": "bd47771c4f9e1212aca4758403df6027b7eb6d06500a7cd175bdde8a5786d469"
+    },
+    "qwen": {
+      "alternative": {
+        "contrasts": {
+          "adapt": {
+            "exchanges": [
+              1.8625,
+              8.375
+            ],
+            "independent": [
+              1.375,
+              9.0875
+            ],
+            "mean": 5.1
+          },
+          "new": {
+            "exchanges": [
+              42.15,
+              49.8625
+            ],
+            "independent": [
+              32.1,
+              55.83125
+            ],
+            "mean": 46.01875
+          },
+          "original": {
+            "exchanges": [
+              -2.7875,
+              4.225
+            ],
+            "independent": [
+              -13.65,
+              10.8375
+            ],
+            "mean": 0.6875
+          },
+          "raw": {
+            "exchanges": [
+              -5.6875,
+              1.2
+            ],
+            "independent": [
+              -16.1125,
+              6.9375
+            ],
+            "mean": -2.2375
+          },
+          "sound": {
+            "exchanges": [
+              23.9125,
+              35.1625
+            ],
+            "independent": [
+              20.95,
+              37.7625
+            ],
+            "mean": 29.55
+          },
+          "text": {
+            "exchanges": [
+              35.5,
+              45.45
+            ],
+            "independent": [
+              26.325,
+              50.8375
+            ],
+            "mean": 40.5125
+          }
+        },
+        "decision": {
+          "exchanges": {
+            "criteria": {
+              "M": true,
+              "P": true,
+              "single": true,
+              "sound": true,
+              "text": true
+            },
+            "margins": {
+              "10": true,
+              "3": true,
+              "5": true
+            },
+            "raw_retention": false,
+            "task": true,
+            "wide_gain": true
+          },
+          "independent": {
+            "criteria": {
+              "M": false,
+              "P": true,
+              "single": true,
+              "sound": true,
+              "text": true
+            },
+            "margins": {
+              "10": false,
+              "3": false,
+              "5": false
+            },
+            "raw_retention": false,
+            "task": false,
+            "wide_gain": true
+          }
+        },
+        "fits": 10,
+        "groups": 50,
+        "n_files": 100,
+        "pairs": 400,
+        "precision": {
+          "mc99_lower": [
+            -13.8,
+            -13.5125
+          ],
+          "omit_one_lab_mean": [
+            -0.3666666667,
+            6.9111111111
+          ],
+          "omit_one_reference_mean": [
+            -0.6402777778,
+            1.2208333333
+          ],
+          "rank_one_based": [
+            2374,
+            2629
+          ]
+        },
+        "summary": {
+          "lab": {
+            "M": {
+              "exchanges": [
+                56.275,
+                64.0
+              ],
+              "independent": [
+                46.4125,
+                69.8125
+              ],
+              "mean": 60.1375
+            },
+            "P": {
+              "exchanges": [
+                56.275,
+                64.0
+              ],
+              "independent": [
+                46.4125,
+                69.8125
+              ],
+              "mean": 60.1375
+            },
+            "balanced": {
+              "exchanges": [
+                76.1625,
+                80.85
+              ],
+              "independent": [
+                71.6,
+                83.675
+              ],
+              "mean": 78.525
+            },
+            "single": {
+              "exchanges": [
+                76.1625,
+                80.85
+              ],
+              "independent": [
+                71.6,
+                83.675
+              ],
+              "mean": 78.525
+            }
+          },
+          "matched": {
+            "M": {
+              "exchanges": [
+                55.1375,
+                63.7125
+              ],
+              "independent": [
+                54.0625,
+                64.7625
+              ],
+              "mean": 59.45
+            },
+            "P": {
+              "exchanges": [
+                11.88125,
+                16.48125
+              ],
+              "independent": [
+                11.4,
+                16.975
+              ],
+              "mean": 14.11875
+            }
+          },
+          "native": {
+            "M": {
+              "exchanges": [
+                57.5,
+                67.375
+              ],
+              "independent": [
+                57.5,
+                67.375
+              ],
+              "mean": 62.375
+            },
+            "P": {
+              "exchanges": [
+                57.5,
+                67.375
+              ],
+              "independent": [
+                57.5,
+                67.375
+              ],
+              "mean": 62.375
+            },
+            "balanced": {
+              "exchanges": [
+                76.875,
+                82.5
+              ],
+              "independent": [
+                76.875,
+                82.5
+              ],
+              "mean": 79.625
+            },
+            "single": {
+              "exchanges": [
+                76.875,
+                82.5
+              ],
+              "independent": [
+                76.875,
+                82.5
+              ],
+              "mean": 79.625
+            }
+          },
+          "swap_lab": {
+            "M": {
+              "exchanges": [
+                26.1375,
+                35.1375
+              ],
+              "independent": [
+                23.0,
+                37.5
+              ],
+              "mean": 30.5875
+            },
+            "P": {
+              "exchanges": [
+                26.1375,
+                35.1375
+              ],
+              "independent": [
+                23.0,
+                37.5
+              ],
+              "mean": 30.5875
+            },
+            "balanced": {
+              "exchanges": [
+                57.9,
+                63.9625
+              ],
+              "independent": [
+                57.1125,
+                64.875
+              ],
+              "mean": 60.95
+            },
+            "single": {
+              "exchanges": [
+                57.9,
+                63.9625
+              ],
+              "independent": [
+                57.1125,
+                64.875
+              ],
+              "mean": 60.95
+            }
+          },
+          "text": {
+            "M": {
+              "exchanges": [
+                15.875,
+                23.5
+              ],
+              "independent": [
+                15.875,
+                23.5
+              ],
+              "mean": 19.625
+            },
+            "P": {
+              "exchanges": [
+                15.875,
+                23.5
+              ],
+              "independent": [
+                15.875,
+                23.5
+              ],
+              "mean": 19.625
+            },
+            "balanced": {
+              "exchanges": [
+                49.625,
+                55.375
+              ],
+              "independent": [
+                49.625,
+                55.375
+              ],
+              "mean": 52.5
+            },
+            "single": {
+              "exchanges": [
+                49.625,
+                55.375
+              ],
+              "independent": [
+                49.625,
+                55.375
+              ],
+              "mean": 52.5
+            }
+          },
+          "wide": {
+            "M": {
+              "exchanges": [
+                50.875,
+                59.1875
+              ],
+              "independent": [
+                42.0625,
+                64.3625
+              ],
+              "mean": 55.0375
+            },
+            "P": {
+              "exchanges": [
+                50.875,
+                59.1875
+              ],
+              "independent": [
+                42.0625,
+                64.3625
+              ],
+              "mean": 55.0375
+            },
+            "balanced": {
+              "exchanges": [
+                73.0,
+                78.1625
+              ],
+              "independent": [
+                69.0625,
+                80.6875
+              ],
+              "mean": 75.625
+            },
+            "single": {
+              "exchanges": [
+                73.0,
+                78.1625
+              ],
+              "independent": [
+                69.0625,
+                80.6875
+              ],
+              "mean": 75.625
+            }
+          }
+        }
+      },
+      "decisions": {
+        "lab": {
+          "changed": 59,
+          "mean_abs_logit_change": 0.0319638671875,
+          "n": 8000
+        },
+        "matched": {
+          "changed": 116,
+          "mean_abs_logit_change": 0.030138671875,
+          "n": 32000
+        },
+        "swap_lab": {
+          "changed": 54,
+          "mean_abs_logit_change": 0.03120068359375,
+          "n": 8000
+        },
+        "wide": {
+          "changed": 39,
+          "mean_abs_logit_change": 0.03573874092102051,
+          "n": 8000
+        }
+      },
+      "primary": "NVIDIA RTX PRO 5000 Blackwell",
+      "replay": "NVIDIA RTX A6000",
+      "same_decisions": {
+        "exchanges": true,
+        "independent": true
+      },
+      "scores": "aa6e9fe5e22da3275dcf33704ecd70177e746e70241e7e15cd502ab8394fb3f2"
+    }
+  },
+  "primary": "08e81eefe8bc33d238738ab30d194c1db22b8177023c84ca4e083085572a60e4"
+}
