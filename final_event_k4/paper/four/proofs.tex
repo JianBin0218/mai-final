@@ -1,0 +1,49 @@
+\apppage{Sharp bounds for paired accuracy and recovery}{bounds}{%
+\begin{panel}
+\tformat
+\caption{\textbf{How much of the failure is forced by the observed responses?} On the first 80 familiar-name quartets, Sign uses $1-|S|$, Grid uses the first bound in Eq.~\eqref{eq:bound}, and $C$ uses Eq.~\eqref{eq:row}. The last four percentages partition paired trials. Follows and Opposes indicate an unchanged answer equal or opposite to the initial truth. Wrong flip means both answers are wrong.}
+\label{tab:limits}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+Model & System & $100S$ & Sign & Grid & $C$ & $P$ & Follows & Opposes & Wrong flip\\
+\midrule
+\rows{limits_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Two grids.}
+Use the same writing and target texts on both recordings, fixing layout and fit. Each of four cells must be correct twice. Target truths flip and writing truths stay fixed. All rates below are fractions.
+
+\paragraph{Grid bound.}
+Call a grid outside F and R a U. FF and RR give zero successes. FR gives two. FU and RU allow two. UU allows four. Making each U correct attains these maxima since the two column truths differ. With $N$ directional grids and $H$ indicating FR in either order, the minimum failure fraction is $(N-H)/2$. Its expectation is $f+r-u/2$. Pair each minority grid with a majority grid to attain $u=2\min(f,r)$. Given only $S$, use $f=\max(S,0)$, $r=\max(-S,0)$.
+
+\paragraph{Row bound.}
+At a fixed writing question, a constant row precludes success on one column. Two such rows preclude both if they persist and exactly one if they flip. Making all other rows correct attains this bound. Both rows persist on FF or RR, both flip on FR and at least one grid has constant rows on FU and RU. Thus the row bound implies the grid bound. Table~\ref{tab:limits} splits failures into persistent judgments in either direction and answers that flip incorrectly.
+
+\paragraph{What can three rates identify?}
+For $J=G_{\mathcal I}$ allow any mixture of deterministic binary responses in the controlled design. Given $0\le M\le1$, $P\ge0$ and $P+|S|\le1$, the sharp region is
+\begin{equation}
+\begin{aligned}
+\max(-P,M-1)&\le J\le M,\\
+P+J+|S|&\le 1,\\
+2P+J+\max(J,0)&\le 1+M .
+\end{aligned}
+\label{eq:region}
+\end{equation}
+Thus no triple forces a \emph{positive} $J$. At the minimum, use two perfect grids with probability $P$ and otherwise FF or RR in proportions giving $S$. Assign current successes to earlier failures first.
+
+\paragraph{Necessity.}
+For one target let $j=(t-e)\mathbf 1_{\mathcal I}$. The first line follows from $-e\le j\le t$ and $j\ge t-1$. For the second, $e+j$ replaces earlier success by $t$ only on invariant trials. Such trials occur only in UU. Even making them perfect leaves the grid bound valid. For the third, $2e+j+\max(j,0)\le1+t$. On $\mathcal I$ this follows by checking binary $e,t$. Else one file changes its answer, so $e\le 1/2$ and $j=0$. Average and use convexity of the positive part.
+
+\paragraph{Attainability.}
+Take any feasible $(M,P,S,J)$. Put masses $d=\max(-J,0)$, $v=\max(J,0)$ and $h=\min(M-v,P-d)$ on $(0,1,0,-1)$, $(1,0,0,1)$ and $(1,1,0,0)$, respectively. Use identical answers under both earlier cues, perfect for $P=1$ and constant otherwise.
+
+Put $b=M-v-h$ on $(1,0,\pm1,0)$ using FF or RR. Put $c=2(P-d-h)$ on $(0,\frac12,\pm\frac12,0)$ using one perfect grid and one F or R. Put the rest $a$ on $(0,0,\pm1,0)$. All masses are nonnegative since $a=\min(1-M-d,1+M-2P+d-2v)\ge0$ by Eq.~\eqref{eq:region}. Mixing signs realizes any $|S|\le a+b+c/2=1-P-v$. Each construction works in both slot directions.
+
+The $2^{12}$ assignments give 48 distinct summaries. Intersecting 12 bounding planes four at a time verifies all nine vertices. On the 40 new quartets the Cued summaries admit $J$ in \rv{qwen/new/cued/region} pp on Qwen and \rv{dasheng/new/cued/region} pp on MiDashengLM. Both ranges contain zero. These are identification bounds. Fig.~\ref{fig:effects} instead shows sampling uncertainty using the individual answers.
+
+\paragraph{Reuse.}
+A writer and reader ignoring the earlier question repeat the same paired outcome under either cue. With complete, equally weighted trials this gives $\Mc=\Pc$. The identity may fail if some cues are missing or weights differ.
+\end{twoparts}

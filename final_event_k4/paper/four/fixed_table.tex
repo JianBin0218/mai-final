@@ -1,15 +1,12 @@
 \begin{table*}[t]
 \sformat
-\caption{\textbf{When does the selector see the question?} Paired accuracy (\%) on \fourval{groups} new quartets with \fourval{names} familiar names.
-\arm{Matched} and \arm{Fixed} store four vectors and use one call. Mean and Full use four segments and all frames, with two calls on Qwen and one on MiDashengLM. Both have $M=P$. \arm{Cued} scans the file per request. Its two columns change only the selector's cue. The reader gets the current prompt throughout. Single is individual \arm{Fixed} accuracy. Changes compare entire systems with paired 95\% quartet intervals in pp.}
+\caption{\textbf{What does the first question cost?} On \rv{groups} further quartets we change only the writing cue within a row ($G=M-P$), then replace the entire writer with \arm{Fixed} ($\Delta M,\Delta P$). $M,P$ and repetition of the model's own initial decision are percentages. $100S$ is signed. Changes in pp include 95\% intervals resampling quartets and fits together. Matched uses 192 mixtures. Matched$+$, Cued and Fixed share the same exposure on 1,344. A star selects each writer's own development optimum. A repeated row uses identical weights.}
 \label{tab:fixed}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrcc@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrccc@{}}
 \toprule
- &\multicolumn{2}{c}{Matched}&\multicolumn{2}{c}{Frame}&\multicolumn{2}{c}{Cued ($P$)}&\multicolumn{2}{c}{Fixed}&\multicolumn{2}{c}{Fixed vs.\ Matched}\\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
-Model & $M$ & $P$ & Mean & Full & Earlier & Current & $M{=}P$ & Single & $\Delta M$ & $\Delta P$\\
+Reader & Early writer & $M$ & $P$ & $100S$ & Repeat & $G$ within writer & Fixed $\Delta M$ & Fixed $\Delta P$\\
 \midrule
-\rows{four_rows}
+\rows{review_confirmation}
 \bottomrule
 \end{tabular*}
 \end{table*}

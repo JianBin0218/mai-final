@@ -1,0 +1,41 @@
+\apppage{Equal training exposure and independent development choices}{records}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Which budgets match?} Per fit, including the pilot. Full and Crop add 1,152 mixtures to 192 originals. Questions count training exposures. Options count distinct development candidates used for that row's own selection. Dev gives $M$ (\%) for seed 17. Minutes are medians over six runs to the retained epoch, excluding model loading. Hardware, contention, cached prefixes and development scoring differ across methods.}
+\label{tab:budget}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+Reader & Writer & Data & Epoch & Updates & Questions & Batch & Options & Dev & Minutes\\
+\midrule
+\rows{review_budgets}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\centering
+\captionsetup{type=figure}
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\scriptsize,text=navy]
+\input{review_development}
+\end{tikzpicture}
+\caption{\textbf{Paired accuracy on the 32 development quartets.} Matched (navy circles) and Cued (orange squares) see the target stem. Fixed (teal triangles) sees no question. The horizontal axis gives training epochs. Rings mark the settings chosen for each writer.}
+\label{fig:development}
+\end{minipage}}
+
+\begin{twoparts}
+\paragraph{Exposure.}
+We match waveform hashes, read targets, batch size, layout rule and update count for Matched$+$, \arm{Cued} and \arm{Fixed}. All see each of 5,376 questions in both option orders, one per epoch. The language-model writer keeps its $6D$ parameters, AdamW at $10^{-3}$, zero decay and unit clipping. It reads four consecutive positions. The selectors use the optimizer and positions of Appendix~\ref{app:resources}. The number of parameters, prefix work and floating-point cost still differ.
+
+\paragraph{Search.}
+For each writer and backbone use the best original paired accuracy, breaking ties by earlier epoch then full duration. Matched$^\star$ uses \rv{qwen/selected/corpus} at epoch \rv{qwen/selected/epochs} and \rv{dasheng/selected/corpus} at epoch \rv{dasheng/selected/epochs}. Cued$^\star$ uses crops at epochs 4 and 2. We keep the six-epoch learning-rate horizon when stopping early. The same checkpoint can serve two comparisons. The search uses 32 development quartets that were part of the earlier 64-quartet intervention test.
+
+\paragraph{Four-bit intermediate.}
+For \arm{Frame}, fit a mean, principal axes and coefficient RMS on 32 frames per original training mixture. Keep $k=\min(1056,\lfloor16D/T\rfloor)$ axes. Encode each standardized coefficient $a$ as
+\[
+  7+\operatorname{sgn}(a)\min(7,\operatorname{round}(3.4\sqrt{|a|})).
+\]
+Pack two codes per byte. Store $T$ in the final two bytes and decode any overwritten coefficients to zero. After subtracting seven from each remaining code $b$, decode as $\operatorname{sgn}(b)(b/3.4)^2$ and undo the projection and scaling.
+
+\paragraph{Storage and reading.}
+Shared transforms are outside the per-record limit. Each stored four-vector record occupies $8D$ bytes. For early Cued we serialize a different record for each possible initial stem. Just one record is accessible per read. Current Cued requires the frame file to survive until the question arrives. For \arm{Fixed} and \arm{Wide} the read process needs only the four vectors, the current question and the common reader.
+\end{twoparts}

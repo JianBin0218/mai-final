@@ -4,21 +4,24 @@
 
 [Course paper](report.pdf) · [A0 portrait poster](poster.pdf) · [Interactive decisions](four.html) · [Three-minute guide](speaker.html)
 
-The paper and poster open independently. For an offline demonstration keep these four files together and open `speaker.html`. The guide prints on a single A4 page in English or Traditional Chinese. The interactive display replays saved A/B decisions without running a model. Select familiar or withheld event names, either reader and a training seed. Change the initial question and inspect both recordings. Choose a reference method to find the pairs that improved and the ones that regressed. The guide links to two Qwen examples selected after scoring, one recovery and one regression. The outcomes repeat across six training fits and both answer orders.
+Open `speaker.html` beside the two PDFs and `four.html` for the offline demonstration. The guide prints on one A4 page in English or Traditional Chinese. To examine the main result, follow its link to the knocking example. Run through the two earlier questions and the current question. The target question, the audio pair and the reader stay fixed. The display uses archived A/B decisions. The example was chosen after scoring.
 
-| Research question | Where to look |
+The 80 familiar-name groups motivated a test on 40 additional groups. The 80 withheld-name groups answer a separate question. The natural-recording panel shows why the same average difference can lead to different conclusions when training fits are paired or resampled independently. Set the margin to −3, −5 or −10 points. The prespecified value is −5. Select seed 2015 below the chart to inspect the low-scoring Qwen fit. The panel keeps every run. The separate Qwen stability sample reuses those recordings and leaves both original decisions intact.
+
+| Research question | Evidence |
 |---|---|
-| Can correct labels teach the wrong dependence on the first question? | Figures 1–2 and Sections 3–4 |
-| Do follow-ups contradict the model’s own prediction? | [First-question check and both-order sensitivity](code/final_event_k4/four_query/prediction_check.json) |
-| Why do bytes and acoustic inputs measure different things? | Figure 3 |
-| Does changing the writer's question matter on identical stored features? | Figure 4 and Table 1 |
-| Can the writer commit to just four stored vectors? | Table 2 and Figure 5 |
-| What if questions use names held out of fitting or are written by people? | Sections 7.2–7.3 and Table 3 |
-| What changed with more training audio? | Appendix F and the [per-fit results](code/final_event_k4/four_query/results.json) |
-| What does the existing scorer lose during pooling? | [Decision rule](code/final_event_k4/four_query/TRANSFER.md) and [31-name study](code/final_event_k4/four_query/transfer.json) |
-| How much does a trained writer add over training-free pooling? | [Equal-length comparisons](code/final_event_k4/four_query/merging.json) |
-| Do four inputs work on unmodified recordings? | [Earlier 80 recordings](code/final_event_k4/four_query/human.json), [100 new recordings](code/final_event_k4/four_query/evidence/natural/results.json) |
-| Can a frozen reader teach a four-vector writer what changes with the sound? | [Design and outcomes](code/final_event_k4/four_query/natural_study.md), [pre-evaluation lock](code/final_event_k4/four_query/evidence/natural/lock.json) and Appendix G |
+| How can changing the memory read during training reverse a shortcut? | Figures 1–2 and Section 3 |
+| Do follow-ups contradict the model’s own prediction? | [First-question audit](code/final_event_k4/four_query/prediction_check.json) |
+| What do the two accuracies and signed score fail to identify? | Section 4, Appendix B and [exact region check](code/final_event_k4/four_query/review_region.py) |
+| Does changing the writer’s question matter on identical stored features? | Figures 3–4 and Table 1 |
+| What happens when writers see the same 10,752 question exposures? | Table 2 and [training ledger](code/final_event_k4/four_query/evidence/review/budget.json) |
+| What can an oracle choosing between two earlier answers recover? | Figure 5, Appendix E and [cue analysis](code/final_event_k4/four_query/review_scope.md) |
+| What if questions use names held out of fitting? | Table 3 and [31-name study](code/final_event_k4/four_query/transfer.json) |
+| How much do learned weights add to training-free pooling? | [Equal-length comparisons](code/final_event_k4/four_query/merging.json) |
+| Can the frozen reader teach the writer? | Table 4 and [original natural study](code/final_event_k4/four_query/natural_study.md) |
+| What survives independent refitting and an expanded reference? | Appendix G and [complete follow-up](code/final_event_k4/four_query/review_study.md) |
+| Did the Qwen training flag recur? | [Separate plan](code/final_event_k4/four_query/stability.md) and [all 30 additional fits per family](code/final_event_k4/four_query/stability_results.md) |
+| Does retrieval hardware matter? | [Reading the same records on the original hardware](code/final_event_k4/four_query/evidence/review/retrieval.json) |
 
 ## Run from the extracted folder
 
@@ -42,12 +45,29 @@ taskset -c 0-3 python3 -B "$q/natural_label.py" check
 taskset -c 0-3 python3 -B "$q/natural_lock.py" check
 taskset -c 0-3 python3 -B "$q/natural_replay.py"
 taskset -c 0-3 python3 -B "$q/natural_verify.py"
+taskset -c 0-3 python3 -B "$q/review_lock.py" check controlled
+taskset -c 0-3 python3 -B "$q/review_lock.py" check natural
+taskset -c 0-3 python3 -B "$q/review_witness.py"
+for stage in review_budget review_cues review_human review_scope review_device review_exact
+do
+    taskset -c 0-3 python3 -B "$q/$stage.py" complete || exit 1
+done
+for stage in review_cue_test review_region review_human_test
+do
+    taskset -c 0-3 python3 -B "$q/$stage.py" --complete || exit 1
+done
+taskset -c 0-3 python3 -B "$q/review_report.py" check
+taskset -c 0-3 python3 -B "$q/review_stability.py" check
+taskset -c 0-3 python3 -B "$q/stability_scores.py" complete
+taskset -c 0-3 python3 -B "$q/stability_scores.py" audit
+taskset -c 0-3 python3 -B "$q/stability_report.py" check
 taskset -c 0-3 python3 -B final_event_k4/paper/four/viewer.py
 bash final_event_k4/paper/four/build.sh strict
 ```
 
-The optional second implementation in `natural_verify.py` recomputes the natural-recording estimates and paired intervals from saved A/B scores with NumPy alone. The last line requires TeX Live with pdfLaTeX, BibTeX, XeLaTeX, TikZ, the Lato fonts and PyMuPDF. The four rebuilt files appear in `code/final_event_k4/paper/four/`. The original copies at the top level stay intact.
+The independent checks include all 4,096 response patterns, a constructive proof checked on 9,929 feasible points, both answer orders, all 14 nonconstant four-label patterns, and the recorded exchanges. The complete six-fit bootstrap distribution in `review_exact.py` takes several minutes. The other commands can use its archived results. The last line requires TeX Live with pdfLaTeX, BibTeX, XeLaTeX, TikZ, the Lato fonts and PyMuPDF. The four rebuilt files appear in `code/final_event_k4/paper/four/`. The original copies at the top level stay intact.
 
+- [Follow-up design](code/final_event_k4/four_query/review_protocol.md), [controlled lock](code/final_event_k4/four_query/evidence/review/lock-controlled.json) and [natural lock](code/final_event_k4/four_query/evidence/review/lock-natural.json)
 - [Experimental design and decision criteria](code/final_event_k4/four_query/PLAN.md)
 - [Method, file format, inference interface and training](code/final_event_k4/four_query/README.md)
 - [Individual-record interface](code/final_event_k4/four_query/record.py)

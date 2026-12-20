@@ -87,13 +87,133 @@ code{font-size:12px;overflow-wrap:anywhere}
 @media(max-width:1020px){.grid{grid-template-columns:minmax(0,1.56fr) minmax(290px,1fr)}.panel{padding:17px}.titlebar{padding-top:18px}main{padding:14px 18px 28px}}
 @media(max-width:890px){main{max-width:730px}.grid{grid-template-columns:minmax(0,1fr)}.fields{gap:8px}.rail button{font-size:14px}.titlebar{gap:16px}}
 @media(max-width:545px){main{padding:12px 10px 22px}.panel{padding:14px}.brand{font-size:11px;letter-spacing:0;gap:7px}.eyebrow{font-size:11px}.fields{grid-template-columns:minmax(0,1fr);gap:6px;margin-top:10px}.fields.sub{grid-template-columns:1fr .6fr}.fields.sub label:last-child{grid-column:span 2}.sample{padding:8px 9px}.spaced{flex-wrap:wrap;gap:6px}.sound{font-size:14px}.pager{gap:5px}.panel h2{font-size:18px}td,th{font-size:12px;padding:6px 2px}td:first-child{max-width:100px}body{font-size:14px}.lead{font-size:14px}.rail{width:100%}.rail button{flex:1;padding:7px 6px}.actions button{font-size:12px;padding:7px}.note{font-size:13px}.tally{font-size:13px}.pairs{gap:6px}.legal{font-size:11px}.titlebar h1{font-size:26px}}
+#cuePanel{border:1px solid #c7d9d1;border-radius:9px;margin:16px 0 18px;padding:14px 15px;background:#f8fbf9}
+#cuePanel[hidden]{display:none}
+#mixture label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;font-weight:bold;margin-top:17px}
+#mixture input{accent-color:var(--teal);width:100%;margin:4px 0 14px;height:26px;cursor:pointer}
+#shareValue{font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal)}
+#mixValue{color:var(--ink);font-size:14px;font-variant-numeric:tabular-nums;font-weight:650;line-height:1.4}
+#mixture .hint{margin-bottom:0}
+#cuePanel h3{font-size:16px;line-height:1.32;margin:0}
+#cuePanel .spaced{flex-wrap:wrap;gap:8px}
+#cuePanel table{margin:11px 0 7px;background:white}
+#cueWriter{font-weight:600;font-size:13px;width:auto;max-width:100%}
+#cuePanel th,#cuePanel td{font-size:13px;padding:5px 8px}
+#cuePanel td:first-child{overflow-wrap:anywhere}
+#cuePanel .chosen{box-shadow:inset 3px 0 var(--rust)}
+#cuePanel .target{background:#daf1eb;font-weight:650}
+#cuePanel td small{font-size:11px;font-weight:400}
+#cueComment{font-size:13px;line-height:1.52}
+#cueLinks{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#cueLinks button{font-size:12px;padding:6px 8px}
+.cueRate{font-size:13px;padding:13px 0 0;margin-top:14px;border-top:1px solid var(--line)}
+.cueRate h3{font-size:15px;margin:0 0 6px}
+.cueRate .tally{gap:8px;padding:2px 0;font-variant-numeric:tabular-nums}
+.cueRate b{color:var(--teal)}
+.cueRate .hint{margin:5px 0 0}
+.cueRate .range{font-size:12px;font-weight:500;white-space:nowrap;color:var(--muted)}
+.cueRate b{text-align:right}
+#identified .spaced{flex-wrap:wrap;gap:3px}
+@media(max-width:545px){#cuePanel{padding:11px 9px}#cuePanel th,#cuePanel td{font-size:12px;padding:6px 3px}#cuePanel td small{display:block}#cueWriter{width:100%}#cueLinks button{flex:auto}#cuePanel table{table-layout:fixed}#cuePanel td:first-child,#cuePanel th:first-child{width:45%}}
+[hidden]{display:none!important}
+#identified{margin:13px 0 0;padding:12px 0 0;border-top:1px solid var(--line);font-size:13px}
+#identified .measure{margin:10px 0 3px}
+#identified .measure i{background:var(--ink);opacity:.7}
+#identified .measure b{background:var(--teal);outline:2px solid white}
+#identified strong{color:var(--teal)}
+#fitRuns{display:grid;gap:5px;grid-template-columns:repeat(10,minmax(0,1fr));margin:12px 0}
+#fitRuns button{font-variant-numeric:tabular-nums;font-size:12px;display:grid;align-content:end;justify-items:center;border-color:var(--line);padding:5px 0;gap:2px;font-weight:560}
+#fitRuns button[aria-pressed=true]{background:#f2f6f4;outline:2px solid var(--ink);outline-offset:-2px}
+#fitRuns i{display:block;background:var(--teal);width:55%;max-width:28px;border-radius:2px 2px 0 0}
+#fitRuns .flag i{background:var(--rust)}
+#fitRuns .flag{color:var(--rust)}
+#fitRuns small{font-size:11px}
+#fitTrace{display:grid;grid-template-columns:1fr 1fr;gap:6px 17px;font-size:13px}
+#fitTrace .spaced{border-bottom:1px solid var(--line);padding:4px 0;gap:4px;flex-wrap:wrap}
+#fitTrace .spaced b{margin-left:auto}
+#fitTrace strong{grid-column:1/-1}
+#fitNote,#retryIntro{margin-top:6px}
+#humanGrid #retryChoice,#humanGrid #sizeChoice{margin:10px 0 2px;font-size:13px;max-width:100%}
+#humanGrid .retryResult{font-size:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+#humanGrid .retryResult strong{display:block}
+#humanGrid .retryResult span{font-size:13px;color:var(--muted)}
+#humanGrid #retryChoice button,#humanGrid #sizeChoice button{padding:5px 9px}
+@media(max-width:650px){#fitRuns{grid-template-columns:repeat(5,minmax(0,1fr))}#fitTrace{grid-template-columns:1fr}}
+#humanGrid article,#humanGrid aside{font-variant-numeric:tabular-nums}
+#humanGrid h2{margin-bottom:10px}
+#humanGrid .rail{width:max-content;max-width:100%;flex-wrap:wrap}
+#humanGrid .rail button{padding:5px 13px;flex:1 1 auto}
+#humanGrid .selections{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:21px 0}
+#humanGrid .selections label{flex:1 1 210px;min-width:0}
+#humanGrid label span,#humanGrid .criteria{font-size:13px;font-weight:650}
+#humanGrid .criteria{display:block;margin-bottom:4px}
+#methodChoice{margin-top:4px;font-size:14px;min-height:44px}
+#humanGrid .reading{font-size:14px;line-height:1.6;color:var(--muted)}
+#humanGrid .take{margin:18px 0}
+#humanGrid .eyebrow{margin:0 0 5px}
+#humanGrid .sideNote{padding-top:20px;margin-top:23px;border-top:1px solid var(--line)}
+#humanGrid .sideNote h3{margin:0;font-size:17px}
+#passCount{font-size:35px;line-height:1.3;font-weight:750;margin:9px 0;color:var(--teal)}
+#sweep{height:83px;position:relative;margin:19px 0 4px;display:flex;align-items:end;background:linear-gradient(#fff,#f3f6f6);border-bottom:1px solid var(--line)}
+#sweep i{display:block;flex:1 1 0}
+#sweep .line{height:90px;border-left:2px solid var(--ink);position:absolute;bottom:-1px}
+#humanGrid .chart{position:relative;padding:4px 1px 0}
+#humanGrid .fieldRow{padding:9px 0;border-bottom:1px solid var(--line)}
+#humanGrid .fieldRow .spaced{font-size:14px;gap:4px 10px;flex-wrap:wrap}
+#humanGrid .fieldRow .low{color:var(--rust)}
+#humanGrid .fieldRow .pass{color:var(--teal)}
+#humanGrid .fieldRow .reading{font-size:13px}
+.measure{position:relative;height:24px;margin:6px 0 2px;background:#f6f8f7}
+.measure i,.measure b,.measure em{display:block;position:absolute}
+.measure i{height:3px;top:10.5px;background:currentColor}
+.measure b{height:11px;width:11px;border-radius:50%;background:currentColor;top:6.5px;transform:translateX(-50%)}
+.measure em{height:24px;top:0;border-left:1px solid #9bb8bd}
+.measure em.margin{border-left:2px dashed #182f3e}
+#humanGrid .scale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);align-items:center}
+#humanGrid .foot{margin-top:12px;font-size:13px;color:var(--muted)}
+@media(max-width:545px){#humanGrid .fieldRow .spaced,#humanGrid .reading{font-size:13px}#humanGrid .scale{font-size:11px}#humanGrid .selections{gap:9px}}
 </style>
 <body>
 <main>
 <header><div class="brand"><span class="sig" aria-hidden="true"><b></b><b></b><b></b><b></b></span>When to Bind a Question to Audio Memory</div><button id="language">English</button></header>
 <div class="titlebar"><div><h1 id="title"></h1><p class="lead" id="lead"></p></div>
 <div class="controls"><select id="study"></select><div class="rail"><button id="qwen">Qwen2-Audio</button><button id="dasheng">MiDashengLM</button></div></div></div>
-<div class="grid">
+<div class="grid" id="humanGrid" hidden>
+<article class="panel">
+<p class="eyebrow" id="fieldKicker"></p><h2 id="fieldTitle"></h2>
+<p class="reading" id="fieldIntro"></p>
+<div class="selections">
+<label><span id="criterion"></span><select id="methodChoice"></select></label>
+<div><span id="marginTitle" class="criteria"></span><div class="rail" id="tolerance"><button data-k="3">−3</button><button data-k="5">−5</button><button data-k="10">−10</button></div></div>
+</div>
+<div id="fieldPlot" class="chart" aria-live="polite"></div>
+<p class="take" id="fieldSummary"></p>
+<p class="foot" id="fieldFoot"></p>
+<div class="sideNote">
+<h3 id="fitHeading"></h3>
+<div class="rail" id="sizeChoice"><button data-size="10"></button><button data-size="30"></button></div>
+<p class="reading" id="fitNote"></p>
+<div id="fitRuns" role="group" aria-labelledby="fitHeading"></div>
+<div id="fitTrace" aria-live="polite"></div>
+<p class="foot" id="fitEnd"></p>
+</div>
+</article>
+<aside class="panel">
+<p class="eyebrow" id="sweepKicker"></p><h2 id="sweepTitle"></h2>
+<p id="passCount"></p>
+<p id="sweepDesc" class="reading"></p>
+<div id="sweep" aria-hidden="true"></div>
+<div id="sweepAxis" class="scale"></div>
+<p id="sweepHint" class="foot"></p>
+<div class="sideNote"><h3 id="extraTitle"></h3><div id="extraValues"></div><p class="foot" id="extraHint"></p></div>
+<div class="sideNote" id="retryPanel">
+<h3 id="retryTitle"></h3><p id="retryIntro" class="reading"></p>
+<div class="rail" id="retryChoice"><button data-files="original"></button><button data-files="stress"></button></div>
+<div id="retryValues" aria-live="polite"></div>
+<p id="retryFoot" class="foot"></p></div>
+</aside>
+</div>
+<div class="grid" id="controlledGrid">
 <article class="panel">
 <div class="spaced"><h2 id="pairTitle"></h2><div class="pager"><button id="back">←</button><select id="group"></select><button id="next">→</button></div></div>
 <div class="fields">
@@ -107,9 +227,23 @@ code{font-size:12px;overflow-wrap:anywhere}
 </div>
 <div class="prompt"><span class="question" id="prompt"></span></div>
 <div class="pairs" id="samples"></div>
+<div id="cuePanel" hidden>
+<div class="spaced"><h3 id="cueHeading"></h3><select id="cueWriter"></select></div>
+<table><thead><tr id="cueHeaders"></tr></thead><tbody id="cueRows"></tbody></table>
+<p id="cueComment" aria-live="polite"></p>
+<div id="cueLinks"><button id="sameCase"></button><button id="directionCase"></button><button id="knock"></button></div>
+</div>
 <table><thead><tr id="thead"></tr></thead><tbody id="answers" aria-live="polite"></tbody></table>
 <div class="spaced actions"><label><select id="reference"></select></label><button id="rescue"></button><button id="miss"></button><button id="swap"></button></div>
 <p class="hint" id="tip"></p>
+<details id="mixture" hidden>
+<summary id="mixTitle"></summary>
+<label for="share"><span id="mixLabel"></span><output for="share" id="shareValue"></output></label>
+<input type="range" id="share" min="0" max="100" step="1" value="50">
+<div id="mixBars"></div>
+<p id="mixValue" aria-live="polite"></p>
+<p id="mixCaption" class="hint"></p>
+</details>
 </article>
 <aside class="panel" id="aside">
 <p class="eyebrow" id="n"></p><h2 id="headline"></h2>
@@ -117,6 +251,7 @@ code{font-size:12px;overflow-wrap:anywhere}
 <div id="bars"></div>
 <p class="hint" id="baseline"></p>
 <div class="readouts" id="stats"></div>
+<div class="cueRate" id="cueRate" hidden></div>
 <p class="take" id="explain"></p>
 <p id="size"></p>
 </aside>
@@ -124,21 +259,29 @@ code{font-size:12px;overflow-wrap:anywhere}
 <details id="notes"><summary id="how"></summary><div class="note" id="method"></div><code id="hash"></code></details>
 <div class="legal"><span id="credit"></span><span>Multimodal AI Final Project</span></div>
 </main>
+<script id="natural" type="application/json">@@NATURAL@@</script>
 <script id="data" type="application/json">@@PAYLOAD@@</script>
 <script>
 'use strict';
 const archive=JSON.parse(document.getElementById('data').textContent);
+const field=JSON.parse(document.getElementById('natural').textContent);
+let humanMode=false,margin=5,condition='standard';
 let split='fresh',data=archive.fresh,against='matched';
 const $=id=>document.getElementById(id);
 let lang='zh',model='qwen',g=0,q=2,a=0,b=0,s=0,l=0;
 const text=(zh,en)=>lang==='zh'?zh:en;
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const strip=t=>t.replace(/^Can you hear /,'').replace(/\?$/,'');
-const fmt=x=>x.toFixed(2)+'%';
-const point=x=>(x>0?'+':'')+x.toFixed(2);
+// Match the paper's decimal half-up convention at values such as 4.925.
+const twoDigits=new Intl.NumberFormat('en-US',{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:false});
+const decimal=x=>twoDigits.format(x).replace(/^-0\.00$/,'0.00');
+const fmt=x=>decimal(x)+'%';
+const point=x=>{const v=decimal(x);return (Number(v)>0?'+':'')+v};
 const tag=(id,v)=>{$(id).textContent=v};
 let methods=Object.keys(data.models.qwen.readers);
 const held=()=>split==='transfer';
+const confirmed=()=>split==='confirmation';
+let cueWriter='cued';
 const clips=(q,b)=>q<2?[b,b+2]:[b*2,b*2+1];
 const initial=(q,a)=>q<2?2+a:a;
 const yes=(q,c)=>q<2?q===Math.floor(c/2):q-2===c%2;
@@ -146,8 +289,10 @@ const pairData=(k,group,target,first,held,seed,layout,own=false)=>{
   const r=data.models[model].readers[k],i=own?target:initial(target,first);
   return clips(target,held).map(c=>{
     let ix=(group*r.n+(r.n===1?0:seed))*4+c;
-    if(k==='matched')ix=ix*4+i;
-    const code=r.letters[(ix*4+target)*2+layout];
+    if(['matched','equal','selected'].includes(k))ix=ix*4+i;
+    ix=ix*4+target;
+    if(k==='cued'||k==='tuned')ix=ix*3+(own?0:1+first);
+    const code=r.letters[ix*2+layout];
     if(!'AB='.includes(code))throw Error('Missing decision');
     const response=(code==='B'?1:0)===layout;
     return {ok:response===yes(target,c),value:response,letter:code};
@@ -165,7 +310,7 @@ function totals(k){
   return {n,hit,original};
 }
 function label(k){
-  return {matched:text('依首題寫入','Matched'),old4:text('四段平均','Four segments'),
+  return {matched:text('首題寫入','Matched'),equal:'Matched+',selected:'Matched★',cued:text('首題選取','Early Cued'),tuned:'Cued★',old4:text('四段平均','Four segments'),
     full:text('完整讀取','Full record'),current:text('當前題選取','Current cue'),
     frame:text('固定四向量','Fixed four'),keys:text('只換打分','Keys only'),values:text('只換特徵','Values only'),
     fixed:held()?text('完整特徵','Wide'):text('固定四向量','Fixed four')}[k];
@@ -196,9 +341,245 @@ function attachAudio(sample){
  });
  for(const el of players)el.onplay=()=>{for(const peer of players)if(peer!==el)peer.pause()};
 }
+function cueTrial(k,u,t,keep,j,o){
+ const get=(i,q=t,own=false)=>pairData(k,u,q,i,keep,j,o,own);
+ const earlier=[get(0),get(1)],partner=[get(0,t^1),get(1,t^1)],target=get(0,t,true);
+ const success=v=>Number(v.every(d=>d.ok));
+ const e=(success(earlier[0])+success(earlier[1]))/2,now=success(target);
+ const locks=earlier[0].every((d,h)=>d.value===earlier[1][h].value);
+ const oracle=Number(target.every((_,h)=>earlier.some(v=>v[h].ok)));
+ const signs=[0,1].map(h=>{
+   const flag=earlier.map((row,i)=>[row[h].value,partner[i][h].value].map(y=>y===(i===keep))).flat();
+   return flag.every(Boolean)?1:flag.every(y=>!y)?-1:0;
+ });
+ const E=signs.some(v=>v!==0);
+ if(locks && E)throw Error('Incompatible trial classes');
+ return {earlier,target,signs,e,now,g:now-e,S:(signs[0]+signs[1])/2,oracle,kind:E?'E':locks?'I':'B'};
+}
+function auditCues(k){
+ const rec=data.models[model].readers[k], totals={gain:0,S:0,outside:0,gain_I:0,gain_B:0,gain_E:0,vs_oracle:0};
+ let n=0;
+ for(let i=0;i<data.groups.length;i++)for(let t=0;t<4;t++)for(let b=0;b<2;b++)
+ for(let j=0;j<rec.n;j++)for(let o=0;o<2;o++){
+  const v=cueTrial(k,i,t,b,j,o);
+  totals.gain+=v.g;totals.S+=v.S;totals.outside+=v.kind==='E'?0:v.g;
+  totals['gain_'+v.kind]+=v.g;totals.vs_oracle+=v.now-v.oracle;n++;
+ }
+ for(const key of Object.keys(totals)){
+   totals[key]*=100/n;
+   if(Math.abs(totals[key]-rec.diagnostic[key])>1e-7)throw Error('Cue recount mismatch '+key);
+ }
+ return totals;
+}
+function withInterval(rec,key){
+ const v=rec.diagnostic[key];
+ if(!rec.intervals)return point(v);
+ const limits=rec.intervals[key].map(point);
+ return point(v)+'<br><span class="range">['+limits[0]+', '+limits[1]+']</span>';
+}
+function identification(rec){
+ const m=rec.m,p=rec.p,s=rec.diagnostic.S,j=rec.diagnostic.gain_I;
+ const bound=100+m-2*p;
+ const lo=Math.max(-p,m-100),hi=Math.min(m,100-p-Math.abs(s),bound,bound/2);
+ if(j<lo-1e-8||j>hi+1e-8||Math.abs(rec.limits[0]-lo)+Math.abs(rec.limits[1]-hi)>1e-7)
+   throw Error('Incompatible cue bounds');
+ const left=Math.min(lo,0),right=Math.max(hi,0),pad=Math.max(1,.055*(right-left));
+ const x=t=>100*(t-left+pad)/(right-left+2*pad);
+ const v=t=>point(t).replace('-','−');
+ return '<div id="identified"><div class="spaced"><strong>'+text('首題同答的貢獻','Invariant contribution')+
+  '</strong><b>'+withInterval(rec,'gain_I')+'</b></div><div class="measure" aria-hidden="true"><em style="left:'+x(0)+'%"></em>'+
+  '<i style="left:'+x(lo)+'%;width:'+(x(hi)-x(lo))+'%"></i><b style="left:'+x(j)+'%"></b></div>'+
+  '<div class="spaced"><span>'+v(lo)+'</span><span>'+text('可行範圍（點）','Possible range (pp)')+'</span><span>'+v(hi)+'</span></div>'+
+  '<p class="hint">'+text('只知道原題、追問正確率和方向分數時，橫線上的每個值都可能成立。圓點來自逐題比對。這條線不表示抽樣誤差。','Every value on the line is compatible with the two accuracies and signed score. The dot uses the individual responses. This range concerns identification, separate from sampling error.')+'</p></div>';
+}
+function compareMix(){
+  $('mixture').hidden=!confirmed();
+  if(!confirmed())return;
+  const record=data.models[model],mix=record.mix[against];
+  const share=Number($('share').value),x=share/100;
+  const earlier=record.readers[against],fixed=record.readers.fixed.p;
+  const expected=(1-x)*earlier.m+x*earlier.p;
+  const [lo,hi]=mix.bands[share];
+  const pp=text(' 點',' pp');
+  tag('mixTitle',text('如果只有部分問題會換題呢？','What if only some requests change the question?'));
+  tag('mixLabel',text('換題比例','Share of changed questions'));
+  tag('shareValue',share+'%');
+  const compare=(name,v,hue)=>'<div class="tally bar"><span>'+name+'</span><b>'+fmt(v)+'</b></div><div class="track"><i style="width:'+v+'%;background:var(--'+hue+')"></i></div>';
+  $('mixBars').innerHTML=compare(label(against),expected,'rust')+compare('Fixed',fixed,'teal');
+  tag('mixValue',text('Fixed 的差距 ','Fixed minus ' + label(against)+' · ')+point(fixed-expected)+pp+' ['+point(lo)+', '+point(hi)+']');
+  const different=mix.intersection===undefined?'':mix.intersection>=0?
+    text('兩個樣本平均值在換題率 '+fmt(mix.intersection)+' 時相同。','The two sample means coincide at '+fmt(mix.intersection)+' changed questions. '):
+    text('在這批樣本中，全部問原題時 Fixed 的平均值也較高。','On this sample Fixed also has the higher mean at zero changes. ');
+  tag('mixCaption',different+text('事後試算。依比例加權原題和換題，兩類內部的題目分布固定。每個比例的 95% 區間重抽整組聲源和訓練種子。原題的 −5 點判準不變。','This post hoc calculation reweights the same original and follow-up pairs. Each pointwise 95% interval resamples quartets and fits together. The −5 point rule for original pairs stays separate.'));
+}
+function showCue(st,truth){
+ const set=data.models[model].readers;
+ const supported=Object.keys(set).filter(k=>set[k].diagnostic);
+ $('cuePanel').hidden=$('cueRate').hidden=!supported.length;
+ if(!supported.length)return;
+ if(!supported.includes(cueWriter))cueWriter='cued';
+ const k=cueWriter,v=cueTrial(k,g,q,b,s,l),r=set[k],d=r.diagnostic;
+ const name=k=>k==='cued'?'Cued':k==='matched'?'Matched':label(k);
+ tag('cueHeading',text('同一個寫入器，換三種提示','One writer, three cues'));
+ $('cueWriter').setAttribute('aria-label',text('要比較的寫入器','Writer for cue substitution'));
+ setSelect('cueWriter',supported.map(n=>[n,name(n)]),k);
+ $('cueHeaders').innerHTML=[text('寫入時問','Writing cue'),'I','II',text('成對','Pair')].map(p=>'<th>'+p+'</th>').join('');
+ $('cueRows').innerHTML=[...v.earlier,v.target].map((pair,i)=>{
+    const word=esc(strip(st[i===2?q:initial(q,i)]));
+    const sub=i===2?text('當前題','current'):text('首題正解 ','prior truth ')+truth(i===b);
+    const ok=pair.every(y=>y.ok);
+    return '<tr class="'+(i===a?'chosen':i===2?'target':'')+'"><td>'+word+' <small>'+sub+'</small></td>'+
+      pair.map(y=>'<td class="'+(y.ok?'good':'bad')+'">'+truth(y.value)+'</td>').join('')+
+      '<td class="'+(ok?'good':'bad')+'">'+(ok?text('成功','Pass'):text('失敗','Miss'))+'</td></tr>';
+ }).join('');
+ const kinds={I:text('換兩個首題，兩段的答案都不變。','Both recordings keep the same answers under either earlier cue.'),
+   E:text('至少一段錄音的四格全跟隨或全反轉首題真值。','At least one recording follows or inverts the initial truth in all four cells.'),
+   B:text('首題會改變答案，但兩段都沒有完整的跟隨或反轉。','An answer changes across earlier cues without a complete follow or invert grid.')};
+ const sign=v.signs.map(x=>x===1?'F':x===-1?'R':text('無','none')).join(' / ');
+ tag('cueComment',text(v.kind+' 類','Class '+v.kind)+' · '+kinds[v.kind]+' '+text('兩段方向 ','Grids ')+sign+' · '+text('這一對的增益 ','Pair change ')+point(v.g));
+ tag('sameCase',text('找首題同答且改善','Find invariant gain'));
+ tag('directionCase',text('找跟隨或反轉','Find a full grid'));
+ tag('knock',text('敲門範例 · 舊 80 組','Knock example · first 80'));
+ for(const button of ['sameCase','directionCase'])$(button).disabled=false;
+ const line=(key,n)=>'<div class="tally"><span>'+key+'</span><b>'+n+'</b></div>';
+ $('cueRate').innerHTML='<h3>'+name(k)+' · '+text('只換提示','Only the cue changes')+'</h3>'+
+   line(text('首題 → 當前題','Earlier → current'),fmt(r.p)+' → '+fmt(r.m))+
+   line(text('方向分數 100S','Signed score 100S'),point(d.S))+
+   line(text('配對淨增益 G','Net gain G'),withInterval(r,'gain'))+
+   line(text('無完整方向的貢獻','Outside full grids'),withInterval(r,'outside'))+
+   '<p class="hint">'+text('貢獻以全部題對為分母，改善減去退步，單位為百分點。','Each contribution is wins minus losses over all pairs, in percentage points.')+'</p>'+identification(r);
+}
+function findCue(kind){
+ const n=data.groups.length*data.seeds.length*16;
+ const start=((((g*4+q)*2+b)*data.seeds.length+s)*2+l);
+ for(let i=1;i<=n;i++){
+   let t=(start+i)%n;
+   const ol=t%2;t=Math.floor(t/2);const os=t%data.seeds.length;t=Math.floor(t/data.seeds.length);
+   const ob=t%2;t=Math.floor(t/2);const oq=t%4,og=Math.floor(t/4);
+   const v=cueTrial(cueWriter,og,oq,ob,os,ol);
+   if(v.kind===kind&&(kind!=='I'||v.g>0)){
+     g=og;q=oq;b=ob;s=os;l=ol;display();return true;
+   }
+ }
+ $(kind==='I'?'sameCase':'directionCase').disabled=true;
+ return false;
+}
+function knockExample(){
+  split='fresh';data=archive.fresh;methods=Object.keys(data.models[model].readers);
+  g=10;q=2;b=1;a=s=l=0;against=cueWriter='cued';
+  $('miss').disabled=$('rescue').disabled=false;display();
+}
+let runCount=10,runIndex={10:6,30:23},retrySplit='original';
+function showFit(j){
+ runIndex[runCount]=j;
+ const r=(runCount===30?field[model].stability:field[model]).fits[j];
+ const entries=[[text('訓練單題','Single · training'),r.train],[text('開發題對','Pairs · development'),r.dev],
+  [text('Wide 題對','Wide · pairs'),r.wide],[text('Lab 題對','Lab · pairs'),r.lab]];
+ $('fitTrace').innerHTML='<strong>'+text('種子 ','Seed ')+r.seed+'</strong>'+entries.map(([name,val])=>
+  '<div class="spaced"><span>'+name+'</span><b>'+fmt(val)+'</b></div>').join('');
+ Array.from($('fitRuns').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===j?'true':'false'));
+}
+function drawLineages(r,print){
+ if(!r.stability)runCount=10;
+ $('sizeChoice').hidden=!r.stability;
+ tag('fitHeading',text('同樣的資料，重新訓練會差多少？','How much do individual fits vary?'));
+ const expanded=runCount===30;
+ for(const button of document.querySelectorAll('#sizeChoice button')){
+   const n=+button.dataset.size,on=n===runCount;
+   button.textContent=n===10?text('重現實驗 · 10 次','Replication · 10'):text('穩定性檢查 · 30 次','Separate check · 30');
+   button.setAttribute('aria-pressed',String(on));
+   button.className=on?'on':'';
+   button.onclick=()=>{runCount=n;drawLineages(r,print)};
+ }
+ const fits=(expanded?r.stability:r).fits;
+ tag('fitNote',text('每條是一次 Lab 在原訂 100 段錄音的成對正確率（%）。點選種子查看過程。橘色表示第二輪訓練正確率不超過 50%。','Each bar shows one Lab fit on the original 100 files (% of pairs). Pick a seed to trace training. Orange marks epoch-two accuracy at or below 50%.'));
+ $('fitRuns').innerHTML=fits.map(f=>'<button class="'+(f.train<=50?'flag':'')+'" aria-label="'+text('種子 ','Seed ')+f.seed+', Lab '+fmt(f.lab)+'"><small>'+f.lab.toFixed(1)+'</small><i style="height:'+Math.max(f.lab*.92,1)+'px"></i>'+f.seed+'</button>').join('');
+ Array.from($('fitRuns').children).forEach((b,i)=>b.onclick=()=>showFit(i));
+ showFit(runIndex[runCount]);
+ const fixed=expanded?r.stability.original.onlyExchanges:r.onlyExchanges;
+ tag('fitEnd',text('上列是 Fixed 第二輪單題和開發題對，下列是 Wide 和人工調整後的 Lab。保留每次訓練。只重抽錄音交換對，Lab 減 Matched 原題為 ','The first row shows Fixed on training questions and development pairs. The second compares Wide and its supervised update Lab. Retaining every fit and resampling exchanges alone gives Lab minus Matched on original pairs of ')+print(fixed)+text(' 點。',' pp.'));
+}
+function drawRetry(z,print){
+ $('retryPanel').hidden=!z;
+ if(!z)return;
+ tag('retryTitle',text('另做 30 次，訓練失敗有再發生嗎？','Did the flag recur in 30 more runs?'));
+ tag('retryIntro',text('同樣錄音，兩邊各另訓練 30 次。用第二輪答對率不超過一半作為警示，Matched 有 0 次，Fixed 有 1 次（種子 4124）。Fixed 發生率的單側 95% 上限是 ','In a separate Qwen check on the same recordings, epoch-two accuracy was at or below 50% for 0/30 Matched and 1/30 Fixed runs (4124). The one-sided 95% upper limit for Fixed is ')+fmt(z.upper)+text('。','.'));
+ for(const b of document.querySelectorAll('#retryChoice button')){
+   const key=b.dataset.files,on=key===retrySplit;
+   b.textContent=key==='original'?text('100 段平衡錄音','100 balanced'):text('另 20 段','20 unbalanced');
+   b.setAttribute('aria-pressed',String(on));b.className=on?'on':'';
+   b.onclick=()=>{retrySplit=key;drawRetry(z,print)};
+ }
+ const v=z[retrySplit],rows=[[text('全數保留 · Lab 減 Matched 原題','All fits · Lab minus Matched M'),v.first],[text('若觸發即重訓一次 · 相同差距','One retry on a flag · same gap'),v.retry],[text('重訓帶來的改變','Change from allowing a retry'),v.shift]];
+ $('retryValues').innerHTML=rows.map(([label,a])=>'<div class="retryResult"><span>'+label+'</span><strong>'+print(a)+'</strong></div>').join('');
+ tag('retryFoot',text('單位為百分點，區間同時重抽錄音與訓練。重訓是次要估算，第二次一定接受。Fixed 平均需訓練 ','Points with 95% intervals over exchanges and fits. The retry estimate always keeps the second attempt. Fixed averages ')+z.attempts.toFixed(3)+text(' 次。重訓帶來的改變仍包含零。每題只讀一份記憶。另 30 次在兩批錄音都過關，原訂十次的判定保持不變。',' attempts. The interval for the change includes zero. Each question uses one record. The 30-run sample passes on both sets. It leaves the ten-fit decision unchanged.'));
+}
+function displayHuman(){
+ const r=field[model],h=r.tests;
+ const opts=[
+  ['standard',text('原訂題對 · 100 段','All pairs · 100 files')],
+  ['both_layouts',text('兩種選項順序皆須答對','Both answer orders')],
+  ['novel_stems',text('未逐字重複的題對 · 88 段','Unrepeated stems · 88 files')],
+  ['intact',text('上傳者嚴格分開 · 48 段','Strict uploaders · 48 files')],
+  ['unanimous',text('三票一致的題對 · 43 段','Unanimous labels · 43 files')]
+ ];
+ setSelect('methodChoice',opts,condition);
+ tag('title',text('換一批訓練，結論還在嗎？','Does the result survive refitting?'));
+ tag('lead',text('一段自然錄音，兩個答案相反的問題。兩題都答對才算成功。','On one natural recording, answer two questions with opposite labels correctly.'));
+ tag('fieldKicker',text('Clotho-AQA · 訓練隨機性','Clotho-AQA · Training variability'));
+ tag('fieldTitle',text('Lab 相對 Matched 原題的準確率變化','Lab minus Matched on original questions'));
+ tag('fieldIntro',text('Lab 在不知道問題時就寫好四個向量，另用 1,888 個人類答案訓練。Matched 可以為兩道題各寫一次。橫線是 95% 區間，虛線是容許的損失。','Lab writes four vectors before the questions arrive and uses 1,888 extra human labels in training. Matched may write separately for each target. Bars show 95% intervals. The dashed line marks the allowed loss.'));
+ tag('criterion',text('如何計分','Scoring rule'));
+ tag('marginTitle',text('容許下限（百分點）','Lower limit required (pp)'));
+ for(const button of document.querySelectorAll('#tolerance button')){
+    const on=Number(button.dataset.k)===margin;
+    button.className=on?'on':'';button.setAttribute('aria-pressed',String(on));
+ }
+ const entries=[];
+ if(condition==='standard'){
+   entries.push([text('原始六次 · 同號種子','Original six · same seeds'),r.original],
+     [text('六次 · 同號種子配對的完整分布','Six · paired, full law'),r.paired],
+     [text('六次 · 獨立重抽的完整分布','Six · independent, full law'),r.independent]);
+ }else entries.push([text('原始六次 · 獨立重抽','Original six · independent'),h.six[condition]]);
+ if(h.ten)entries.push([text('另十次 · 獨立重抽','Ten fresh · independent'),h.ten[condition]]);
+ if(h.sixteen)entries.push([text('合併十六次 · 獨立重抽','All sixteen · independent'),h.sixteen[condition]]);
+ const lo=5*Math.floor(Math.min(-11,...entries.map(e=>e[1][1]-1))/5);
+ const hi=5*Math.ceil(Math.max(6,...entries.map(e=>e[1][2]+1))/5);
+ const x=t=>100*(t-lo)/(hi-lo);
+ const num=z=>point(z).replace('-','−');
+ const print=z=>num(z[0])+' ['+num(z[1])+', '+num(z[2])+']';
+ const profile=z=>'<div class="measure '+(z[1]>=-margin?'pass':'low')+'" aria-hidden="true"><em style="left:'+x(0)+'%"></em><em class="margin" style="left:'+x(-margin)+'%"></em><i style="left:'+x(z[1])+'%;width:'+(x(z[2])-x(z[1]))+'%"></i><b style="left:'+x(z[0])+'%"></b></div>';
+ const verdict=z=>z[1]>=-margin?text('達到下限','Limit met'):text('未達下限','Limit missed');
+ $('fieldPlot').innerHTML=entries.map(([label,z])=>'<div class="fieldRow"><div class="spaced"><strong>'+label+'</strong><span>'+print(z)+'</span></div>'+profile(z)+'<div class="reading '+(z[1]>=-margin?'pass':'low')+'">'+verdict(z)+'</div></div>').join('')+
+   '<div class="scale"><span>−'+Math.abs(lo)+'</span><span>'+text('虛線 −','Boundary −')+margin+text(' 點',' pp')+'</span><span>+'+hi+'</span></div>';
+ tag('fieldSummary',text('預先設定為 −5 點。−3 與 −10 是敏感度分析。未達下限表示證據不足以排除較大的損失。這裡只檢查原題保留這一項。','The prespecified limit is −5 pp. The other two settings are sensitivity checks. Missing a limit means larger losses remain compatible with the data. This panel checks original-question retention only.'));
+ tag('fieldFoot',text('原訂用 20,000 次重抽。完整分布涵蓋六次訓練的所有重抽可能。其餘用 100,000 次重抽，方法之間共享錄音交換對，各自重抽訓練。新增訓練不會增加獨立錄音數。','The original test used 20,000 draws. Full law integrates over all resamples of the original six fits and exchanges. Other rows use 100,000 draws with shared recording exchanges and independently resampled fits. More fits add no recordings.'));
+ drawLineages(r,print);
+ drawRetry(r.stability,print);
+ tag('sweepKicker',text('固定原訂題對 · 六次訓練','Original scoring · six fits'));
+ tag('sweepTitle',text('如果只換種子的配對','Change only the fit pairing'));
+ const limits=r.limits.slice().sort((a,b)=>a-b);
+ const count=limits.filter(v=>v>=-margin).length;
+ tag('passCount',count+' / '+limits.length);
+ tag('sweepDesc',text('種配對達到所選下限。下圖依 95% 區間的下限排序。','one-to-one fit pairings meet the selected limit. Each line below is a pairing, ordered by its lower endpoint.'));
+ const left=limits[0],right=limits[limits.length-1];
+ const n=limits.length;
+ $('sweep').innerHTML=limits.map(v=>'<i style="height:'+(9+70*(v-left)/Math.max(right-left,1e-9))+'px;background:'+(v>=-margin?'var(--teal)':'var(--rust)')+'"></i>').join('')+
+  (count!==n&&count!==0?'<span class="line" style="left:'+100*(1-count/n)+'%"></span>':'');
+ $('sweepAxis').innerHTML='<span>'+num(left)+'</span><span>'+text('下限範圍（點）','Lower endpoints (pp)')+'</span><span>'+num(right)+'</span>';
+ tag('sweepHint',text('所有配對的平均差相同。這個比例衡量對配對選擇的敏感度，無法當作成功機率。','All pairings have the same mean difference. This fraction shows sensitivity to the pairing and has no probability interpretation for success.'));
+ tag('extraTitle',text('換比較對象與錄音','Other references and recordings'));
+ const extra=[[text('Lab 減 Wide','Lab minus Wide'),r.wide],[text('Lab 減完整音訊','Lab minus Raw'),r.raw]];
+ if(r.extra.equal)extra.push(['Lab − Matched+',r.extra.equal],['Lab − Matched★',r.extra.selected]);
+ if(h.stress)extra.push([text('另 20 段 · Lab 減 Matched','20 other files · Lab minus Matched'),h.stress.standard]);
+ $('extraValues').innerHTML=extra.map(([title,z])=>'<div class="fieldRow"><div class="reading">'+title+'</div><b>'+print(z)+'</b></div>').join('');
+ tag('extraHint',text('這裡固定用十次新訓練的 Lab 和原訂計分。Matched+ 採用相同訓練量，Matched★ 自選開發集最佳設定，各六次。另 20 段標籤不平衡，單獨列出。','These comparisons use ten fresh Lab fits and standard scoring. Matched+ uses equal exposure. Matched★ uses its own development choice. Each uses six fits. The 20 additional recordings have unbalanced labels and are kept separate.'));
+ tag('credit',text('離線展示 · 已封存的區間與配對分布','Offline replay · archived intervals and full pairing distribution'));
+ document.documentElement.lang=lang==='zh'?'zh-Hant':'en';
+}
 function display(){
  document.querySelectorAll('#samples audio').forEach(el=>el.pause());
- const r=data.models[model],m=r.readers,ref=m.matched.m;
+ const r=data.models[model],m=r.readers,ref=m[confirmed()?against:'matched'].m;
  for(const k of ['qwen','dasheng']){
    $(k).className=k===model?'on':'';
    $(k).setAttribute('aria-pressed',String(k===model));
@@ -207,7 +588,9 @@ function display(){
  tag('lead',text('只替換一種聲音。兩段都答對才算成功。','Replace one sound. The answer must be right on both recordings.'));
  tag('language',text('English','繁體中文'));
  $('study').setAttribute('aria-label',text('測試資料','Study'));
- setSelect('study',[['fresh',text('訓練用過的名稱','Familiar names')],['transfer',text('訓練沒用過的名稱','Withheld names')]],split);
+ setSelect('study',[['fresh',text('熟悉名稱 · 80 組','Familiar · 80')],['confirmation',text('同預算驗證 · 40 組','Equal exposure · 40')],['transfer',text('保留名稱 · 80 組','Withheld · 80')],['natural',text('自然錄音 · 訓練穩健性','Natural · Fit sensitivity')]].filter(o=>archive[o[0]]||(o[0]==='natural'&&field[model])),humanMode?'natural':split);
+ $('controlledGrid').hidden=$('notes').hidden=humanMode;$('humanGrid').hidden=!humanMode;
+ if(humanMode){displayHuman();return}
  $('reference').setAttribute('aria-label',text('搜尋案例的比較對象','Reference for example search'));
  setSelect('reference',methods.filter(k=>k!=='fixed').map(k=>[k,text('對照 ','Compare to ')+label(k)]),against);
  tag('pairTitle',text('逐題檢查','Inspect a pair'));
@@ -234,6 +617,8 @@ function display(){
    return '<div class="sample"><span class="eyebrow">'+text('錄音 ','Recording ')+(k?'II':'I')+'</span><div class="sound">'+sounds.join('<i>→</i>')+'</div><div class="truth">'+text('正解　','Correct · ')+truth(yes(q,c))+'</div></div>';
  }).join('');
  attachAudio(sample);
+ showCue(st,truth);
+ compareMix();
  $('thead').innerHTML=[text('讀取方式','Readout'),'I','II',text('成對','Pair')].map(t=>'<th>'+t+'</th>').join('');
  $('answers').innerHTML=methods.map(k=>{
    const v=pairData(k,g,q,a,b,s,l),ok=v.every(y=>y.ok);
@@ -244,7 +629,7 @@ function display(){
  tag('miss',text('找退步案例','Find a regression'));
  tag('swap',text('只換首題','Flip first question'));
  tag('tip',text('只換首題時，兩段音訊和當前題都不變。A* 表示同分，依原規則選 A。','Flip the first question without changing the pair or the current question. A* marks a tie resolved as A.'));
- tag('n',text(data.groups.length+' 組新聲源 · '+data.seeds.length+' 次訓練',data.groups.length+' fresh quartets · '+data.seeds.length+' fits'));
+ tag('n',text(data.groups.length+' 組聲源 · '+data.seeds.length+' 次訓練',data.groups.length+' quartets · '+data.seeds.length+' fits'));
  tag('headline',held()?text('Wide 成對答對率','Wide paired accuracy'):text('固定四向量的成對正確率','Fixed paired accuracy'));
  const counts=totals('fixed');
  $('mainRate').innerHTML='<div class="big">'+fmt(m.fixed.p)+'</div><p class="hint">'+text('換題後答對 ','Correct after a change · ')+counts.hit.toLocaleString('en-US')+' / '+counts.n.toLocaleString('en-US')+text(' 次成對試驗',' paired trials')+'</p>';
@@ -252,13 +637,17 @@ function display(){
   const p=m[k].p;
   return '<div class="tally bar"><span>'+label(k)+'</span><b>'+fmt(p)+'</b></div><div class="track"><i style="width:'+p+'%;background:'+(k==='fixed'?'var(--teal)':k==='matched'?'var(--rust)':'#6c899b')+'"></i><span class="dot" style="left:'+ref+'%"></span></div>';
  }).join('');
- tag('baseline',text('虛線代表首題寫入後回答原題的成對率 ','Dashed line · original-question accuracy for the first writer ')+fmt(ref));
+ tag('baseline',text('虛線代表','Dashed line · ')+label(confirmed()?against:'matched')+text('回答原題的成對率 ',' on original questions ')+fmt(ref));
  const row=(label,v)=>'<div class="tally"><span>'+label+'</span><b>'+v+'</b></div>';
  const delta=(pts,ci)=>point(pts)+(ci?'<br><small>['+point(ci[1])+', '+point(ci[2])+']</small>':'');
  const contrast=(key,description)=>row(description,delta(m.fixed.p-m[key].p,r.ci['vs_'+key]));
- $('stats').innerHTML=contrast('matched',text('換題較首題寫入（點）','New vs. Matched (pp)'))
-   +row(text('原題較首題寫入（點）','Original vs. Matched (pp)'),delta(m.fixed.p-ref,r.ci.delta_M))
+ $('stats').innerHTML=contrast('matched',text('換題相對 Matched（點）','New vs. Matched (pp)'))
+   +row(text('原題相對 Matched（點）','Original vs. Matched (pp)'),delta(m.fixed.p-ref,r.ci.delta_M))
    +(against==='matched'?'':contrast(against,text('換題較','New vs. ')+label(against)+text('（點）',' (pp)')));
+ if(confirmed()){
+   $('stats').innerHTML=contrast(against,text('換題較 ','Follow-up vs. ')+label(against)+text('（點）',' (pp)'))+
+     row(text('原題較 ','Original vs. ')+label(against)+text('（點）',' (pp)'),delta(m.fixed.m-ref,r.ci['orig_'+against]));
+ }
  tag('explain',held()?text('同一個模型、同一段聲音。先分別替換決定權重的分數和被加權的特徵，再同時替換兩者。最後存下的仍是四個向量。','The encoder output stays fixed. Change the scores that set the weights, the features being averaged, or both. Each file still holds four vectors.'):text('先把整段聲音存成四個向量。提問時只讀這四個向量，無須記住第一題或重新聽音訊。','The writer saves four embeddings before any question. One call reads them without the first question or the original recording.'));
  tag('size',(model==='qwen'?'32 KiB · 4 × 4,096':'28 KiB · 4 × 3,584')+' BF16 · '+text('每段 10.25 秒','10.25 s per recording'));
  tag('how',text('計分、對照與適用範圍','Scoring, controls and scope'));
@@ -268,6 +657,15 @@ function display(){
  held()?text('固定四向量先把編碼器特徵投影並壓成四位元，再計算注意力和加權平均。「只換打分」使用原始特徵計算注意力分數。「只換特徵」沿用原權重，直接加權原始特徵。Wide 在兩步都使用原始特徵。每次提問都只讀四個向量。','Fixed four scores and pools four-bit projected features. Keys only computes attention scores from the original features. Values only uses the original features for pooling with the old weights. Wide uses the original features for both. Each question reads four embeddings.'):text('完整讀取和四段平均都使用同容量的四位元檔案。四段平均會先選出讓段內誤差最小的分界。Qwen 使用兩次模型呼叫，MiDashengLM 使用一次。當前題選取先掃過所有資料再取四個向量。固定四向量在寫入時就已完成選取。兩者用相同的時間位置和注意力權重修正。','Full and four-segment reads start with four-bit features of equal file size. The segments minimize within-segment error. Qwen uses two calls, MiDashengLM one. Current cue scans the whole record for each request. Fixed four finishes pooling at ingestion. Both use the same timing and attention-mass adjustments.'),
  held()?text('這批錄音和上傳者都沒用過。題目名稱沿用較早評估的詞彙，未出現在寫入器訓練中。無法排除預訓練或相關概念的影響。','These recordings and uploaders are new. The question stems occurred in earlier evaluations and were withheld from writer fitting. Related concepts or pretraining exposure remain possible.'):text('這裡顯示既有作答紀錄，可以找出成功和失敗的例子。聲音名稱在訓練中出現過。這項測試無法代表任意長度、未見名稱或自由對話。','This display replays logged choices, including failures. Sound names occurred in training. These results apply to controlled substitutions, familiar names and a fixed duration.')
  ];
+ if(!held()){
+   notes.push(text('每個方向格固定一段錄音，交叉配對兩個首題和兩個當前問題。四格全同首題正解為 F，全相反為 R。100S 是兩者比例相減後乘百。E 代表任一錄音有完整 F 或 R。I 代表兩段對所選當前問題的回答各自不受首題切換影響。B 是其餘。當前提示的成對成功指標減去兩個首題提示的平均成功率，得到本對淨變化。','Each grid crosses both earlier and both target questions on one recording. F follows the initial truth throughout. R inverts it. 100S is their difference in percentage units. E marks a full F or R on either recording. I marks identical answers under both earlier cues on each recording for this target. B covers the rest. Pair change is current success minus average success under the two earlier cues.'));
+ }
+ if(confirmed()){
+   notes[1]=text('區間以 20,000 次重抽整組聲源和訓練種子計算。兩方法共用抽到的種子序號，論文另列獨立重抽。','Intervals use 20,000 joint resamples of entire quartets and fit seeds. The same seed indices are used across writers. The report also examines independent resampling.');
+   notes[3]=text('40 組涵蓋 160 個新聲源，來自 160 位不同的上傳者。18 個名稱在訓練用過。已排除兩批各 80 組和主要訓練、開發資料的上傳者。141 位上傳者仍有其他檔案出現在歷史清單。','The 40 quartets use 160 distinct new sources and uploaders, and 18 familiar names. The uploaders differ from the two previous 80-group studies and the main training and development sets. Earlier inventories contain other files by 141 of these uploaders.');
+   notes[2]=text('Matched 原本用 192 段訓練。Matched+、Cued 與 Fixed 都用相同 1,344 段、448 次更新和 10,752 題次。星號是按各方法開發分數選出的版本，可能與等量版本相同。上表只改寫入提示，下表比較不同系統。','Matched used 192 mixtures. Matched+, Cued and Fixed share 1,344 mixtures, 448 updates and 10,752 question exposures. Stars indicate separate development selection, which can choose the same fit. The first table changes only the cue. The second compares systems.');
+   tag('explain',text('同樣的訓練題次，仍可能有不同的計算量。請分開看同一寫入器換提示，以及改用固定四向量的效果。','Equal exposure can require different compute. Compare changing a cue within one writer separately from switching to Fixed.'));
+ }
  $('method').innerHTML=notes.map(t=>'<p>'+esc(t)+'</p>').join('');
  tag('hash','SHA-256 · '+r.sha);
  tag('credit',sample.audio?text('本機試聽 · FSD50K 混音僅供人耳比對，模型答案來自封存分數。','Local audio · Listen to the FSD50K mixtures. All decisions come from archived scores.'):text('離線展示 · 由封存的原生選項結果重算','Offline replay · recomputed from archived native decisions'));
@@ -289,12 +687,20 @@ function findCase(want){
  return false;
 }
 function selectStudy(key){
+ humanMode=key==='natural';if(humanMode){display();return}
  split=key;data=archive[key];methods=Object.keys(data.models[model].readers);
- against=held()?'frame':'matched';g=0;q=2;a=b=s=l=0;
+ against=held()?'frame':confirmed()?'equal':'matched';cueWriter=confirmed()?'equal':'cued';g=0;q=2;a=b=s=l=0;
  $('miss').disabled=$('rescue').disabled=false;display();
 }
+$('cueWriter').onchange=()=>{cueWriter=$('cueWriter').value;against=cueWriter;$('miss').disabled=$('rescue').disabled=false;display()};
+$('share').oninput=compareMix;
+$('sameCase').onclick=()=>findCue('I');
+$('directionCase').onclick=()=>findCue('E');
+$('knock').onclick=()=>knockExample();
+$('methodChoice').onchange=()=>{condition=$('methodChoice').value;displayHuman()};
+for(const button of document.querySelectorAll('#tolerance button'))button.onclick=()=>{margin=Number(button.dataset.k);displayHuman()};
 $('study').onchange=()=>selectStudy($('study').value);
-$('reference').onchange=()=>{against=$('reference').value;$('miss').disabled=$('rescue').disabled=false;display()};
+$('reference').onchange=()=>{against=$('reference').value;if(data.models[model].readers[against].diagnostic)cueWriter=against;$('miss').disabled=$('rescue').disabled=false;display()};
 $('language').onclick=()=>{lang=lang==='zh'?'en':'zh';display()};
 for(const k of ['qwen','dasheng'])$(k).onclick=()=>{
  model=k;$('miss').disabled=$('rescue').disabled=false;display();
@@ -314,13 +720,17 @@ for(const dataset of Object.values(archive)){
  data=dataset;
  for(const m of ['qwen','dasheng']){model=m;for(const k of Object.keys(data.models[m].readers))totals(k)}
 }
-// The guide links to two illustrations picked after scoring, one gain and one loss.
+// The guide links to the controlled and natural analyses and three post-hoc examples.
 function openExample(){
  const [key,language]=location.hash.slice(1).split('-');
  lang=language==='en'?'en':'zh';
- model='qwen';
+ model='qwen';humanMode=false;
+ if(key==='natural'&&field.qwen){margin=5;condition='standard';selectStudy('natural');return}
+ if(key==='knock'){knockExample();return}
+ if(key==='mixture'&&archive.confirmation){selectStudy('confirmation');$('mixture').open=true;$('mixture').scrollIntoView({block:'center'});return}
+ if(key==='confirmation'&&archive.confirmation){selectStudy('confirmation');cueWriter=against='cued';display();return}
  const example=key==='phone'?[78,2]:key==='cutlery'?[74,0]:null;
- if(!example){selectStudy(key==='transfer'?'transfer':'fresh');return}
+ if(!example){selectStudy(key==='transfer'?'transfer':key==='fresh'||!archive.confirmation?'fresh':'confirmation');return}
  split='transfer';data=archive[split];methods=Object.keys(data.models[model].readers);
  [g,q]=example;a=b=1;s=l=0;against='frame';
  $('miss').disabled=$('rescue').disabled=false;display();

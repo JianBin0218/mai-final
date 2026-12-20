@@ -1,6 +1,7 @@
 """Regenerate the manuscript tables from option-level replay estimates and the first study."""
 from pathlib import Path
 import json
+import os
 import hashlib
 import math
 import numpy as np
@@ -10,8 +11,10 @@ HERE = Path(__file__).resolve().parent
 BUILD = HERE/"build"
 RESEARCH = HERE.parents[1]/"four_query"
 sys.path.insert(0,str(HERE.parent/"submission"))
+sys.path.insert(1,str(RESEARCH))
 import evidence as base
 import natural_numbers
+import review_numbers
 
 base.BUILD = BUILD
 fmt = base.fmt
@@ -63,35 +66,6 @@ def forest(study):
             mark = r"circle (2.2pt)" if not i else r"++(-2,-2) rectangle ++(4,4)"
             rows.append(r"\fill[%s] (%s,%d) %s;"%(color,scale(v),r,mark))
     base.output("four_contrasts",rows)
-
-
-def poster_rows(study):
-    rows = []
-    titles = ("Qwen2-Audio","MiDashengLM")
-    for i,m in enumerate(base.MODELS):
-        rows.append(r"\begin{scope}[shift={(%d,0)}]"%(255*i))
-        def node(x,y,value,align="west",color="navy",style=r"\bfseries\normalsize"):
-            rows.append(r"\node[font=\sffamily%s,anchor=%s,text=%s] at (%d,%d) {%s};"%
-                        (style,align,color,x,y,value))
-        node(119,126,titles[i],"center",style=r"\bfseries\large")
-        for j,name in enumerate(("Original question","New question")):
-            height = 101-61*j
-            node(0,height,name)
-            for side,key,title,color in [(0,"matched_"+("M","P")[j],"Matched","orange"),
-                                          (1,"P","Fixed","teal")]:
-                y = height-18-18*side
-                node(0,y,title,color=color,style=r"\small")
-                rows.append(r"\fill[gridcolor!55!white] (62,%d) rectangle ++(134,10);"%(y-5))
-                value,lo,hi = study["models"][m]["fresh"]["all"]["source"][key]
-                assert 0 <= lo <= value <= hi <= 100
-                a,b = 62+lo*1.34,62+hi*1.34
-                rows.append(r"\fill[%s] (62,%d) rectangle ++(%.4f,10);"%(color,y-5,value*1.34))
-                rows.append(r"\draw[navy,line width=.85pt] (%.4f,%d)--(%.4f,%d);"%(a,y,b,y))
-                for x in (a,b):
-                    rows.append(r"\draw[navy,line width=.85pt] (%.4f,%.1f)--(%.4f,%.1f);"%(x,y-2.7,x,y+2.7))
-                node(239,y,fmt(value,1)+r"\%","east",color)
-        rows.append(r"\end{scope}")
-    base.output("board_rows",rows)
 
 
 def same_case():
@@ -222,7 +196,6 @@ def outcomes():
     assert study["joint"] and study["joint_crossed"]
     same_case()
     forest(study)
-    poster_rows(study)
     d = study["sources"]
     numbers = dict(groups=d["groups"],clips=d["n"],names=len(d["labels"]),strict=d["strict"])
     numbers.update(additional())
@@ -298,6 +271,8 @@ def outcomes():
 
 if __name__=="__main__":
     assert __debug__
+    os.chdir(RESEARCH.parents[1])
     earlier()
     outcomes()
+    print("Follow-up entries",review_numbers.render(base,RESEARCH))
     (BUILD/"sources.json").write_text(json.dumps(base.inputs,sort_keys=True,indent=2)+"\n")

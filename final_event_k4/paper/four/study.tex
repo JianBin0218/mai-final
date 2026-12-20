@@ -1,23 +1,21 @@
-\section{Tests on new recordings}
+\section{Tests of reuse}
 \label{sec:design}
 
-\paragraph{Two tests with familiar names.}
-For \arm{Frame}, we fixed the source list, code, writers, reader choices and comparisons before collecting responses on 80 FSD50K quartets with 24 of the 49 training names. For \arm{Fixed} we subsequently selected \fourval{groups} separate quartets with \fourval{names} familiar names. Each cohort excludes every cross-slot name pair used in training. Each slot lasts five seconds including padding. A 250\,ms gap separates the slots. Common gain within a quartet holds the retained source fixed. We include every eligible quartet, even when the original writer fails.
+\paragraph{Independent sources.}
+We fixed the source list, writers, reader choices and comparisons for \arm{Frame} before scoring 80 FSD50K quartets. For \arm{Fixed} we later selected \fourval{groups} separate quartets with \fourval{names} familiar names. We exclude training pairs of cross-slot names. Each slot lasts five seconds including padding. A 250\,ms gap separates the slots. Gain is shared within a quartet. We keep every eligible quartet, even if the original writer fails.
 
 \paragraph{What qualifies as a repair?}
-Compare each policy against its own \arm{Matched} writer. The lower endpoints of paired two-sided 95\% intervals must meet \emph{all three} requirements on \emph{both} models.
-\begin{enumerate}\setlength\itemsep{0pt}
- \item New paired gain $\Delta P$ exceeds zero.
- \item Original paired change $\Delta M$ is at least $-5$ percentage points (pp).
- \item New single-question accuracy exceeds 50\%.
-\end{enumerate}
-Each quartet gives four distinct recording pairs with two target questions each. Two layouts and six fits give 7,680 original trials across 80 quartets, doubled to 15,360 new trials by two possible initial prompts. We average within quartets and draw 20,000 paired bootstrap samples of whole quartets. We also resample fits independently of quartets, sharing fit indices across quartets and methods. Intervals are pointwise.
+Against a specified early writer all three lower endpoints of paired two-sided 95\% intervals must pass on \emph{both} readers. The new paired gain $\Delta P$ must exceed zero, original paired change $\Delta M$ must be at least $-5$ percentage points (pp), and new single accuracy must exceed 50\%. Five points is a design tolerance of one net loss per twenty pairs.
 
-\paragraph{Training at four positions.}
-We add 1,152 mixtures from 841 ESC-50 parents to the original 192. Two expansions use identical sources and labels, one with full duration and one with crops. On 32 development quartets a pilot seed selects the expansion and epoch maximizing \arm{Fixed} paired accuracy per model. We hold both choices fixed and average six fits, also checking the five nonpilot fits. \arm{Matched} uses only the original 192 mixtures. Appendix~\ref{app:resources} controls training exposure separately.
+Four recording pairs per quartet, two targets, two layouts and six fits give 7,680 original trials per 80 quartets. Two earlier prompts double this for new questions. We average within quartets and draw 20,000 paired bootstrap samples of whole quartets. A second interval also resamples fits, sharing indices across conditions. Both are required. We check independent fit draws across writer families separately. Intervals are pointwise.
 
-\paragraph{Names held out of writer training.}
-After testing \arm{Fixed} on 64 quartets with 32 withheld names, we designed \arm{Wide}. We then locked \fourval{transfer/groups} new quartets with \fourval{transfer/names} names used in previous evaluations but absent from fitting (Appendix~\ref{app:protocol}). We apply the three tests to \arm{Wide}. To explain Qwen's gain we restore unquantized scores (Keys) or full features for pooling (Values). We require positive lower limits for \arm{Wide} and Values against \arm{Fixed}, and for Values against Keys.
+\paragraph{Matching training exposure.}
+The original \arm{Matched} uses 192 mixtures. We refit it on exactly the 1,344 mixtures used by \arm{Fixed} and \arm{Cued}, with identical exposure, batch size, update count and layout rule. Separately, give each writer eight development options on the same 32 quartets. We maximize $M$ at seed 17, freeze the choice and report all six fits (Appendix~\ref{app:records}).
 
-\paragraph{Other checks.}
-We also examine simultaneous mixtures, 48 DESED triads~\cite{desed} and further names. On Clotho-AQA~\cite{clothoaqa} we pair opposite answers to two human questions on one recording. Here $P$ must also beat text alone and exchanged recordings. We resample whole exchanges (Appendix~\ref{app:people}).
+\paragraph{A further test of the cue hypothesis.}
+The 80 \arm{Fixed} quartets suggested Eq.~\eqref{eq:pieces}. Before testing \rv{groups} additional quartets we specified two positive lower limits for equal-exposure \arm{Cued} on both readers, $G$ and $G_{\mathcal B}+G_{\mathcal I}$. The stronger claim requires $G$ and $G_{\mathcal I}$ separately. Both intervals share the same fits across cues. The new sources span \rv{names} familiar names (Appendix~\ref{app:protocol}).
+
+\paragraph{Generalization.}
+After testing \arm{Fixed} on 64 quartets with withheld names we designed \arm{Wide}. We then locked \fourval{transfer/groups} new quartets with \fourval{transfer/names} names absent from fitting. For Qwen we also require positive lower limits for \arm{Wide} and Values against \arm{Fixed}, and Values against Keys. Further tests cover simultaneous mixtures and 48 DESED triads~\cite{desed}.
+
+On Clotho-AQA~\cite{clothoaqa} a pair instead comprises two opposite-answer questions on one recording. We require two more positive gains, over text alone and over exchanged recordings. We resample intact exchanges (Appendix~\ref{app:people}).

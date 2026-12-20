@@ -1,18 +1,16 @@
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[x=.975pt,y=1pt,font=\sffamily\scriptsize, text=navy]
+\begin{tikzpicture}[x=.985pt,y=1pt,font=\sffamily\scriptsize, text=navy]
 \fill[teal] (5,127) circle (2pt);
 \node[anchor=west] at (8,127) {Qwen2-Audio};
 \fill[orange] (80,125) rectangle (84,129);
 \node[anchor=west] at (85,127) {MiDashengLM};
-\node[align=right,anchor=east,text=graytext] at (238,127) {Change in $P$ (pp)};
-\foreach \y/\itemname in {108/Current vs.\ earlier cue,90/Fixed vs.\ Cued,72/Fixed vs.\ temporal prior,54/More sources vs.\ repeats,36/Crops vs.\ full duration,18/Fixed vs.\ full read}{
+\node[anchor=east,text=graytext] at (235,127) {Net change (pp)};
+\foreach \y/\itemname in {108/All trials $G$,90/Extreme $\mathcal E$,72/Other $\mathcal B$,54/Invariant $\mathcal I$,36/Outside $\mathcal E$,18/vs.\ oracle}{
 \node[anchor=west,inner sep=0pt] at (1,\y) {\itemname};
-\draw[gridcolor!65,very thin] (94,\y-9)--(233,\y-9);}
-\input{four_contrasts}
+\draw[gridcolor!65,very thin] (74,\y-9)--(233,\y-9);}
+\input{review_forest}
 \end{tikzpicture}
-\caption{\textbf{When does a question help?}
-The top row changes only the cue reaching the selector. The next two rows compare separately trained writers. Positive values favor the first method named in each row.
-Bars give paired 95\% intervals resampling both source quartets and fits on the four-input test.}
+\caption{\textbf{Where does the current cue help?} Equal-exposure \arm{Cued} on the 40 quartets of Table~\ref{tab:fixed}. The three contributions in Eq.~\eqref{eq:pieces} sum to $G$. The final row instead compares with choosing the better earlier answer separately for each recording, knowing the labels. Bars resample quartets and fits.}
 \label{fig:effects}
 \end{figure}

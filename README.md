@@ -4,35 +4,57 @@
 
 [Paper · 8 pages plus references and appendix](final_event_k4/paper/four/report.pdf) · [A0 poster](final_event_k4/paper/four/poster.pdf) · [Three-minute guide](final_event_k4/paper/four/speaker.html) · [Interactive examples](final_event_k4/paper/four/four.html) · [中文摘要與展示](final_event_k4/paper/four/README.md) · [Code and evidence](final_event_k4/four_query/README.md)
 
-**Can we store four acoustic vectors before the first question and answer a different question in one call?** We test this by changing one sound while keeping the other fixed. A pair counts only if the reader answers both recordings correctly in the same answer order. A writer that saw a question at ingestion can carry its answer into an unrelated request. We change the assignment of questions to memories during training, show how this dependence can reverse with correct labels, and derive a bound on its cost.
+**Can a first question cost us a later answer even when two different first questions elicit the same reply?** We study a recording that must be stored for later questions. The reader receives four acoustic vectors and the current prompt in one call. Every pair requires two correct decisions with the same option order. No earlier answer enters the prompt.
 
-A separately trained writer pools a recording into four BF16 vectors. Each later request uses those four acoustic inputs and the current question. There is no need to keep the waveform, first question, intermediate frames or previous reply. The record is 32 KiB for Qwen2-Audio and 28 KiB for MiDashengLM. We ran two prospective studies with 80 disjoint source quartets each. These results average the decisions of six individual fits.
+- **Training can reverse the direction of errors.** Across 60 fitted writers we change which memory each supervised question reads. The label for that question stays correct. Later answers can follow or invert the first question's truth. Even under inversion, Qwen2-Audio and MiDashengLM agree with their [own first predictions](final_event_k4/four_query/prediction_check.json) 90.54% and 80.55% of the time.
+- **Three summary scores miss part of the loss.** We give [sharp bounds and a constructive proof](final_event_k4/four_query/review_region.py) for what can be learned from original accuracy, follow-up accuracy and a signed direction score. These three alone never establish a positive gain on pairs with invariant earlier responses. Individual answers let us measure that gain.
+- **The choice of reference matters.** A writer that sees no question can rescue follow-ups. Matching training exposure strengthens the original-question baseline enough to change the retention conclusion for Qwen.
 
-| Reader and study | Original question with Matched | Changed question with Matched | Four stored vectors, either question | Change on original pairs (pp), 95% interval |
-|---|---:|---:|---:|---:|
-| Qwen2-Audio · familiar names | 64.71% | 6.96% | **69.28%** Fixed | +4.57 [1.77, 7.41] |
-| MiDashengLM · familiar names | 59.88% | 5.77% | **71.93%** Fixed | +12.04 [9.17, 15.03] |
-| Qwen2-Audio · withheld names | 37.99% | 7.11% | **40.48%** Wide | +2.49 [0.29, 4.71] |
-| MiDashengLM · withheld names | 43.57% | 6.56% | **62.73%** Wide | +19.17 [16.33, 22.03] |
+### Testing the cue on 40 new source quartets
 
-Intervals resample whole source quartets. Both studies also pass when resampling fits. The [first protocol](final_event_k4/four_query/PLAN.md) uses 26 familiar event names. The [second protocol](final_event_k4/four_query/TRANSFER.md) uses 31 question stems absent from writer fitting. All appeared in earlier evaluations. The models could have encountered related concepts in pretraining.
+The [plan](final_event_k4/four_query/review_protocol.md) follows an exploratory analysis on 80 earlier quartets. We [froze the writers, data and code](https://github.com/JianBin0218/mai-final/commit/7ec96803d34c5c84bab7129b572cf068a1128df5) before [scoring the 40](https://github.com/JianBin0218/mai-final/commit/a3fc44afc9cae874e5fc4209dcc4ebb52abd2828). Change one sound and ask one question across two recordings. Keep the sound pair, Cued selector weights and read prompt fixed. Compare writing with the current question against two earlier cues whose correct answers are opposite.
 
-**What did the reader actually predict?** The training assignments reverse how follow-ups track the first question’s ground truth. In a [post hoc check](final_event_k4/four_query/prediction_check.json), even under Oppose, follow-ups agree with the model’s own first prediction 90.54% and 80.55% of the time. No previous answer is supplied. The table compares complete systems with different training exposure. Holding the Cued selector fixed and switching only its input from the earlier to the current question raises new paired accuracy by 31.28 and 5.11 points.
+| Net gain from changing the writing question (pp) | Qwen2-Audio | MiDashengLM |
+|---|---:|---:|
+| All trials | +34.93 [29.70, 40.14] | +3.74 [0.52, 6.80] |
+| Contribution outside complete following and inversion patterns | +28.88 [23.55, 34.21] | +3.23 [0.20, 6.07] |
+| Of which, the two earlier cues give identical replies on each file | +20.89 [16.28, 25.70] | −0.13 [−2.60, 2.16] |
 
-**What should survive compression?** On the second Qwen test, Fixed reaches 33.92%. Replacing its attention scores alone gives 33.83%. Pooling the original encoder features with the old weights gives 40.42%. Wide restores both paths using the same learned parameters. Adding back only the component outside the projection basis gives 40.52%. The key loss here is acoustic information in the pooled features. The [archived decisions](final_event_k4/four_query/transfer.json) also show that many individual answers still regress.
+All contributions count wins minus losses over **all trials**. The last row is a subset of the second. Both readers meet the first two criteria with pointwise 95% intervals resampling quartets, then quartets and six fits together (shown). The stronger third result holds only on Qwen. The MiDashengLM second-row lower limit falls to −0.23 when omitting the development fit. See [all estimates, the oracle over earlier responses and sensitivity checks](final_event_k4/four_query/review_study.md).
 
-### Do four vectors work on natural recordings?
+### Matching training exposure
 
-The [earlier 80 Clotho-AQA files](final_event_k4/four_query/human.json) became development data. Before either model evaluated the next 100 files, we [locked the data, writers, readers and scoring rules](https://github.com/JianBin0218/mai-final/commit/e9baab822faeae7668c9ab47de37112585ceb367). The 400 human questions on those new files form **pairs of opposite answers on one recording**. Two separate calls must both be correct. The [test archive](https://github.com/JianBin0218/mai-final/commit/f3f434123dd3aee15c5a71c2f20cb4ce2e52b7dd) preserves A/B logits, bootstrap intervals and failed checks.
+Matched+ writes through a language model given a question. Fixed pools audio before any question arrives. Matched+, Cued and Fixed use the same [1,344 training mixtures, 10,752 question exposures and 448 updates](final_event_k4/four_query/evidence/review/budget.json). Computation, optimizer and parameter count differ. Each file holds four BF16 vectors, 32 KiB for Qwen2-Audio or 28 KiB for MiDashengLM.
 
-| Reader | Matched original | Matched changed | Raw audio | Wide | Reader scores only, Diff | Human answers, Lab |
-|---|---:|---:|---:|---:|---:|---:|
-| Qwen2-Audio | 64.90% | 12.95% | 62.38% | 60.27% | 57.00% | **65.52%** |
-| MiDashengLM | 51.06% | 22.88% | 81.00% | 73.25% | 77.38% | **76.06%** |
+| New 40 · paired accuracy | Matched+ original | Matched+ follow-up | Fixed, either | Fixed − original (pp) | Fixed − follow-up (pp) |
+|---|---:|---:|---:|---:|---:|
+| Qwen2-Audio | 69.38% | 6.12% | **67.16%** | −2.21 [−6.95, 2.19] | +61.04 [54.57, 67.37] |
+| MiDashengLM | 63.57% | 6.21% | **68.72%** | +5.16 [0.03, 10.68] | +62.51 [56.68, 68.39] |
 
-- **Primary test.** Training on a frozen reader’s scores for 472 other recordings passes only on MiDashengLM. Giving more weight to the change in scores across recordings shows no clear accuracy advantage over ordinary distillation.
-- **Secondary test.** Training on the 1,888 human answers for those files passes all five task criteria on both readers. Gains over Wide are +5.25 [0.75, 9.73] and +2.81 [−1.35, 7.27] percentage points, resampling 50 recording exchanges and six fits. The gain is clear only for Qwen. MiDashengLM still trails raw audio by 4.94 points.
-- **What the teacher contributes.** Adding its change in score to the supervised loss reduces error in predicting recording-dependent changes on both readers. The two accuracy differences from Lab include zero in their intervals. See [natural recordings, controls and sensitivity tests](final_event_k4/four_query/natural_study.md).
+We require the lower limit on original accuracy change to reach −5 pp, a clear follow-up gain and single accuracy above 50%. Fixed passes against the original 192-mixture writer and against Cued. **Qwen misses retention against Matched+.** Giving each writer its own best of eight development settings or resampling the two families' fits independently leaves these decisions unchanged.
+
+### Earlier tests on separate recordings
+
+The [familiar-name test](final_event_k4/four_query/PLAN.md) and [withheld-name test](final_event_k4/four_query/TRANSFER.md) each use 80 different quartets and the **192-mixture** Matched reference. They supported the original retention claim. With 31 names absent from writer fitting, pooling full encoder features in Wide raises Qwen paired accuracy from 33.92% to 40.48%. Restoring only the pooled features gives 40.42%. Restoring only the attention scores gives 33.83%. The [archived comparisons](final_event_k4/four_query/transfer.json) track gains and lost answers separately. All names occurred in earlier evaluations. Pretraining exposure is unknown.
+
+### What survives retraining on natural recordings?
+
+On Clotho-AQA we require two correct answers on **one recording**, one yes and one no. We used 80 files for development and [locked the test](https://github.com/JianBin0218/mai-final/commit/e9baab822faeae7668c9ab47de37112585ceb367) before scoring 400 human questions on 100 other files. A fourth set of 472 recordings supplies training examples. These are internal splits of public training and validation data.
+
+The [original study](final_event_k4/four_query/natural_study.md) found that learning from the full reader's scores alone passed only on MiDashengLM. The secondary Lab control uses 1,888 human answers. Both readers passed all five tests with six fits paired by seed. Qwen's retention depended on that choice. Only 296 of the 720 ways to pair the same fits reach the −5 pp lower limit using the full empirical bootstrap distribution.
+
+We [locked ten new fits per side](https://github.com/JianBin0218/mai-final/commit/affb6f40499edde427fe70bdcf9611fd829b0ce5) before reading the same 100 recordings again. The intervals below resample 50 intact exchanges together across methods and training runs independently across families. Lab shares its index with its Wide parent. The Matched reference here uses the original 192 training mixtures.
+
+| Ten new fits | Lab | Matched original | Lab minus original (pp) | Lab minus follow-up (pp) | Lab minus Wide (pp) |
+|---|---:|---:|---:|---:|---:|
+| Qwen2-Audio | 60.14% | 59.55% | +0.59 [−13.84, 10.69] | +46.10 [32.11, 55.91] | +4.93 [1.14, 9.00] |
+| MiDashengLM | 75.11% | 49.95% | +25.16 [17.08, 33.36] | +49.89 [42.73, 56.51] | +2.03 [−1.98, 6.31] |
+
+**Only MiDashengLM passes all five tests in the replication.** Its supervised writer trails raw audio by 5.89 pp. One Qwen fit, seed 2015, reached 48.64% on the second training epoch and 3.625% on paired questions after adaptation. We kept it. On a separate stress test with 20 previously unused, unbalanced files, Qwen misses retention and MiDashengLM has no clear advantage over text. See the [complete follow-up](final_event_k4/four_query/review_study.md) and the [locked stability plan](final_event_k4/four_query/stability.md).
+
+**A separate Qwen result on training stability.** We [specified 30 further fits per family](https://github.com/JianBin0218/mai-final/commit/660e748127f4a8f10f7265c616d6648e68c81784) after seeing the ten, then [locked the weights and flags](https://github.com/JianBin0218/mai-final/commit/ac3cacd5439f098f654f17aa371cdf2137de24c8) before scoring. One Fixed run again failed to exceed chance during the second epoch. Its Lab descendant reached 4.75% paired accuracy. With every run retained, Lab reached 64.53% on the same 100 files and 42.97% on the other 20. Qwen passed all five criteria on both samples in this check. Lab minus Matched on original pairs was +4.01 [−3.05, +10.65] and +6.94 [−1.39, +16.53] pp, respectively. A single training retry on a flag would add an estimated +2.06 [0.00, +6.03] pp on the 100 files. Its benefit remains uncertain. See [all fit outcomes](final_event_k4/four_query/stability_results.md).
+
+These fits use no new recordings. The estimates use the 192-mixture reference and leave the earlier two-reader decision unchanged. A [separate hardware check](final_event_k4/four_query/evidence/review/retrieval.json) replays all 112,000 A/B reads from the ten-fit comparison on the same 100 files. Changing retrieval hardware shifted some replies without changing a threshold decision.
 
 ### Reproduce the release
 

@@ -1,0 +1,40 @@
+\section{What changing the cue can recover}
+\label{sec:limits}
+
+\paragraph{When direction constrains accuracy.}
+Write F and R for the two patterns in Eq.~\eqref{eq:grid}. Changing only the target source yields two grids with unchanged row truths but opposite column truths. Let $u$ be the probability of an F paired with an R. Then
+\begin{equation}
+ P\le 1-f-r+\tfrac{u}{2}
+ \le 1-\max(f,r)\le 1-|S| .
+ \label{eq:bound}
+\end{equation}
+Each grid pair gives four corresponding cells. One F or R rules out at least two successes. Two Fs or two Rs give no successes because no prediction changes. An F paired with an R gives two. All four can succeed otherwise. Average these counts and use $u\le 2\min(f,r)$. Each bound is tight given the statistics it uses (Appendix~\ref{app:bounds}).
+
+\input{paths}
+\paragraph{Identical answers in one row.}
+For a fixed writing stem let $c_i$ indicate identical answers to both targets on recording $i$. Let $o$ indicate that both rows are constant and their common answer flips across recordings. Then
+\begin{equation}
+ P\le C=\mathbb{E}\left[1-\tfrac{c_0+c_1}{2}+\tfrac{o}{2}\right].
+ \label{eq:row}
+\end{equation}
+One constant row loses at least one column. Two such rows lose both columns if they persist, one if they flip. This tightens or matches Eq.~\eqref{eq:bound} without asking which answer is positive. For \arm{Matched} in Fig.~\ref{fig:training}, $S$ alone gives ceilings of 31.3\% and 40.1\%. Row collisions reduce them to \rnum{first/qwen/matched/cap}\% and \rnum{first/dasheng/matched/cap}\%. These are constraints on the observed answers. A different reader might use the same record differently.
+
+\paragraph{When direction misses the loss.}
+Hold one target stem, its two recordings and the option order fixed. Let $e$ be paired success averaged over the two earlier cues. Their correct answers are opposite. Let $t$ be paired success when the same writer gets the target stem instead. The mean gain $G=\mathbb E[t-e]=M-P$ isolates cue substitution within one fit.
+
+Classify trials using only earlier answers. In $\mathcal E$ at least one of the two grids is F or R. In $\mathcal I$ the target answer is identical under the two earlier cues on each recording. Either condition excludes the other. Put all remaining trials in $\mathcal B$. For $G_k=\mathbb E[(t-e)\mathbf 1_k]$,
+\begin{equation}
+ G=G_{\mathcal E}+G_{\mathcal B}+G_{\mathcal I}.
+ \label{eq:pieces}
+\end{equation}
+Each term counts wins minus losses over \emph{all} trials. A positive $G_{\mathcal I}$ cannot arise just from cancellation between F and R. Even an oracle switching between the earlier answers separately on each recording has no effect there.
+
+Knowing $M,P,S$ exactly still cannot establish a positive $G_{\mathcal I}$. Its sharp lower bound is $\max(-P,M-1)$ (Appendix~\ref{app:bounds}). For example, let the current cue be perfect. Have both earlier cues always say yes, or have each choose a different target to call positive on both recordings. Both give $M=1$, $P=S=0$, with no F or R. Yet $G_{\mathcal I}$ is one in the first case and zero in the second.
+
+\paragraph{A sufficient condition for reuse.}
+For a writer and reader independent of the first question, the complete design gives $\Pc=\Mc$ by symmetry. Let $L=\Mzero-\Mc$. Then
+\begin{equation}
+ \Pc-\Pzero \ge \Mzero-L-\Czero .
+ \label{eq:sufficient}
+\end{equation}
+This guarantees a gain if $L<\Mzero-\Czero$ on the sample. An always-yes reader also has $\Pc=\Mc$. The challenge is retaining original accuracy.

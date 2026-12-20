@@ -10,7 +10,7 @@ For slot $j$, give frames in the $j$th quarter a bonus $b_{jt}=4$, zero elsewher
 Here $\mu,B,\sigma$ are the shared center, basis and scales of \arm{Frame}.
 The gain $g_j$ and offset $d_j$ are shared across recordings.
 
-In \arm{Cued}, the current question determines the four scorers $c_j$ at retrieval. A control replaces the question input to the scorer with a constant throughout training. The key projection and constant queries can then be multiplied together once. We call this writer \arm{Fixed}. It saves the four $h_j$ as BF16 and discards the frame file. It needs no language model at ingestion.
+In \arm{Cued}, a question stem determines the four scorers $c_j$. We can supply the first stem at ingestion or the current stem at retrieval. A control replaces the question input to the scorer with a constant throughout training. The key projection and constant queries can then be multiplied together once. We call this writer \arm{Fixed}. It saves the four $h_j$ as BF16 and discards the frame file. It needs no language model at ingestion.
 
 \paragraph{Do the values need compression?}
 The byte limit allows vectors outside the trained subspace. Write $X_t$ for a projected encoder frame. Without quantization, the key score is $w_j^\top(X_t-\mu)$, where $w_j=B(c_j\oslash\sigma)$ and $\oslash$ divides elementwise. The constant $-w_j^\top\mu$ cancels in the softmax. Our follow-up \arm{Wide} therefore scores $X_t$ directly with $w_j$, adds the same bonus, and pools $X_t$ itself before the same affine map. No refitting is needed. Even on full features, the fitted scorer is blind to directions orthogonal to $B$. Only the pooled values can use them. The write needs only $12D$ shared floats and $8TD$ matrix multiply-accumulates after encoding.
@@ -21,6 +21,6 @@ Can one vector reproduce all outputs of a cued selector? Consider a slot and two
  D_{\rm KL}(a\Vert a')+D_{\rm KL}(a'\Vert a)
   = (c-c')^\top(m-m').
 \]
-Equal means force identical weights. With positive scales, a full-column-rank basis and nonzero gains this also holds for equal outputs before rounding. A cue that moves attention therefore changes the representation. We train the static writer to preserve decisions.
+Equal means force identical weights. With positive scales, a full-column-rank basis and nonzero gains this also holds for equal outputs before rounding. Changed attention can change the record while preserving the answer. We evaluate decisions directly.
 
 All three use four acoustic inputs per call with the midpoint rotary indices of the quarters. Proportional attention~\cite{tome} weights their keys by the represented lengths (Appendix~\ref{app:resources}). No extra frames enter the language model. We keep its weights frozen.

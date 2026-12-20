@@ -16,7 +16,7 @@ except ModuleNotFoundError:
 TITLE = "When to Bind a Question to Audio Memory"
 AUTHOR = "Multimodal AI Final Project"
 FIGURES = [1,3,4,5,7,13]
-TABLES = [6,7,8,11,12,14,14,15,15,16,16,17,17]
+TABLES = [6,7,8,8,11,12,13,14,14,15,15,16,16,17,17,17]
 APPENDICES = ["protocol","bounds","records","controls","recovery","resources","people"]
 SOURCE = RESEARCH/"results.json"
 
@@ -116,78 +116,182 @@ def inspect(kind,refs):
     return texts,dict(sha256=sha(path.read_bytes()),pages=images,fonts=len(fonts),links=dict(links),bookmarks=len(toc))
 
 
+TABLE_FILES = {
+    6: ("test_rows",), 7: ("review_confirmation",), 8: ("transfer_rows","review_natural"),
+    12: ("limits_rows",), 13: ("review_budgets",), 14: ("other_rows","decomposition_rows"),
+    15: ("review_discovery","review_terms"), 16: ("ablation_rows","benchmark_rows"),
+    17: ("review_sensitivity","review_extend","review_strict"),
+}
+
+
+def printed_tables(report):
+    """Check every signed decimal cell and its multiplicity on the correct printed page."""
+    total=0
+    def values(text):
+        return Counter(re.findall(r"[-+]?\d+\.\d+",text.replace("−","-")))
+    for page,files in TABLE_FILES.items():
+        printed=values(report[page-1])
+        expected=Counter()
+        for name in files:
+            folder=HERE.parent/"reuse" if name=="limits_rows" else BUILD
+            tex=(folder/(name+".tex")).read_text()
+            assert "phantom" not in tex and "LAYOUT" not in tex
+            nums=values(tex)
+            assert nums,name
+            expected.update(nums)
+        missing=expected-printed
+        assert not missing,(page,missing)
+        total+=sum(expected.values())
+    print(total,"decimal entries in",sum(map(len,TABLE_FILES.values())),"numerical tables agree with the PDF.")
+
+
 def evidence(report,poster):
     inputs = json.loads((BUILD/"sources.json").read_bytes())
     assert inputs["four_query/results.json"]==sha(SOURCE.read_bytes())
     for name,stamp in inputs.items():
         assert sha((RESEARCH.parent/name).read_bytes())==stamp,name
-    study = json.loads(SOURCE.read_bytes())
-    held,merge = [json.loads((RESEARCH/(k+".json")).read_bytes()) for k in ("transfer","merging")]
-    natural = RESEARCH/"evidence/natural"
-    trial = json.loads((natural/"results.json").read_bytes())
+    def load(name):
+        assert "four_query/"+name+".json" in inputs,name
+        return json.loads((RESEARCH/(name+".json")).read_bytes())
+    def followup(name):
+        return load("evidence/review/"+name)
+    def require(text,expected):
+        assert all(s in text for s in expected),[s for s in expected if s not in text]
+    study=load("results")
+    held=load("transfer")
+    merge=load("merging")
+    diagnostics=load("prediction_check")["models"]
+    trial=load("evidence/natural/results")
     assert trial["lock"]==inputs["four_query/evidence/natural/lock.json"]
     assert all(f"four_query/evidence/natural/{k}.json" in inputs
                for k in ("sources","development","supervised","lock","results"))
-    assert all("four_query/"+k+".json" in inputs for k in ("width","transfer","human","merging","prediction_check"))
-    def require(text,expected):
-        assert all(s in text for s in expected),[s for s in expected if s not in text]
-    require(poster,["1,344","192","1,888"])
+    assert all("four_query/"+k+".json" in inputs for k in ("width","human"))
+    for name in ("report","poster"):
+        assert "LAYOUT" not in (BUILD/(name+".log")).read_text(errors="replace")
+    printed_tables(report)
+    require(poster,["1,344","192","1,888","448","10,752","Matched+","40 new groups"])
     require(report[5],["65.16","6.78","65.74","58.96","64.28","11.15"])
-    require(" ".join(report[6:8]),["65.31","83.13","37.80","48.17"])
-    diagnostics = json.loads((RESEARCH/"prediction_check.json").read_bytes())["models"]
+    require(re.sub(r"(?<=[a-z])- (?=[a-z])","",report[11]),["12 bounding","48 distinct"])
+    require(report[12],["10,752","1,536","448","384","1,152"])
+    require(report[16],["720","296","100,000","251","88","24"])
+    control=followup("controlled")
+    decisions=control["splits"]["confirmation"]["decisions"]
+    assert decisions["cued"]["outside_joint"] and not decisions["cued"]["invariant_joint"]
+    assert {k for k,d in decisions.items() if d["repair"]}=={"matched","cued","tuned"}
+    assert all(v["repair"]==v["independent_repair"] for v in decisions.values())
+    confirm=control["splits"]["confirmation"]["models"]
+    assert confirm["dasheng"]["nonpilot"]["cued"]["outside"]["crossed"][0]<0
+    for backbone,d in confirm.items():
+        assert all((d["all"][k]["fixed_minus_M"]["crossed"][0]>=-5)==(backbone=="dasheng")
+                   for k in ("equal","selected"))
+        assert (d["all"]["cued"]["gain_I"]["crossed"][0]>0)==(backbone=="qwen")
+    require(poster,[fmt(confirm["qwen"]["all"]["equal"]["fixed_minus_M"]["crossed"][0],2,True)])
+    natural=followup("human")
+    budget=followup("budget")
+    scope=followup("natural_cues")
+    assert control["draws"]==20000 and natural["draws"]==scope["draws"]==100000
+    assert len(natural["matched"])==len(natural["lab"])==10
+    assert set(natural["matched"]).isdisjoint(natural["lab"])
+    assert budget["lock"]==inputs["four_query/evidence/review/lock-controlled.json"]
+    assert len(followup("parents")["groups"])==40 and len(followup("stress")["recordings"])==20
+    assert followup("witness")["counts"]=={"qwen":8,"dasheng":10}
     for m,model in study["models"].items():
-        r = model["fresh"]["all"]["source"]
-        first = diagnostics[m]["first"]
-        audit = diagnostics[m]["transfer"]["both_orders"]
-        require(" ".join(report[6:8]),[fmt(v,2,True) for v in (audit["mean"],*audit["crossed"])])
+        r=model["fresh"]["all"]["source"]
+        first=diagnostics[m]["first"]
         require(" ".join(report[2:4]),[fmt(first[k]["agreement"]["mean"]) for k in ("agree","oppose")])
         require(poster,[fmt(first["oppose"]["agreement"]["mean"])])
-        t = held["models"][m]
-        require(" ".join(report[6:8]+[report[15]]),[fmt(t["names"]["P"]["average"]),fmt(t["without_pilot"]["source"]["P"][0])])
-        require(report[0],[fmt(r[k][0]) for k in ("matched_P","P","delta_M")])
-        require(report[6],[fmt(r[k][0]) for k in ("matched_M","matched_P","P","old4_P","full_P","earlier_P","current_P","single")])
+        require(" ".join(report[5:7]),[fmt(r[k][0]) for k in ("matched_P","P","current_P","earlier_P")])
         require(report[15],[fmt(r[k][0]) for k in ("P","repeat_P","wider","original_P","short_P","current_P","earlier_P","prior_P")])
-        require(poster,[fmt(r[k][0],1)+"%" for k in ("matched_M","matched_P","P")])
-        require(poster,[fmt(r[k][0]) for k in ("current_P","earlier_P","P","delta_P")])
-        transfer = held["models"][m]["estimates"]["source"]
-        require(poster,[fmt(transfer[k][0])+"%" for k in ("matched_M","frame_P","P")])
+        transfer=held["models"][m]["estimates"]["source"]
         require(report[7],[fmt(transfer[k][0]) for k in ("matched_M","matched_P","original_P","frame_P","keys_P","values_P","P","single")])
-        test = trial["models"][m]["evaluation"]["full"]
-        rates = test["summary"]
-        def learn(arms):
-            return [fmt(rates[k]["redirect_pair"]["mean"]) for k in arms]
-        assert trial["decision"]["selected"]=="difference"
-        require(report[7],learn(("matched","native","text","quarter","wide","difference","labels")))
-        require(report[7],[fmt(rates["matched"]["match_pair"]["mean"])])
-        require(poster,[fmt(rates["labels"]["redirect_pair"]["mean"])+"%"])
-        require(report[16],learn(("wide","cal_wide","simple","direct","difference","labels","labels_delta")))
-        gates = trial["decision"]
+        for item in merge["models"][m].values():
+            u=item["estimates"]["source"]
+            require(report[15],[fmt(u[k][0]) for k in ("mean_P","local_P","global_P","mean_dense_P","local_dense_P","global_dense_P","P")])
+        test=trial["models"][m]["evaluation"]["full"]
+        rates=test["summary"]
+        gates=trial["decision"]
+        assert gates["selected"]=="difference"
         assert not gates["gain"] and not gates["task"] and not gates["weighting_helps_accuracy"]
         assert gates["supervised"]["delta_reduces_error"] and not gates["supervised"]["delta_improves_accuracy"]
         for mode in ("groups","crossed"):
-            verdict = test["checks"][mode]
+            verdict=test["checks"][mode]
             assert verdict["wide"]["passed"]==(m=="dasheng")
             assert verdict["primary"]["gain"]==(m=="dasheng")
             for arm in ("labels","labels_delta"):
                 assert verdict[arm]["passed"]
                 assert verdict["secondary_"+arm]["gain"]==(m=="qwen")
-        strict = trial["models"][m]["evaluation"]["intact"]
+        strict=trial["models"][m]["evaluation"]["intact"]
         assert (strict["recordings"],strict["clusters"])==(48,24)
-        error = trial["models"][m]["margin_error"]["labels_delta-labels"]["difference"]
-        gain = strict["contrasts"]["labels-wide"]["redirect_pair"]
-        for item in (error,gain):
-            require(report[16],[fmt(x,2,True) for x in (item["mean"],*item["crossed"])])
-        require(report[7],[fmt(test["contrasts"]["labels-matched"]["match_pair"]["crossed"][0],2,True)])
-        for page,key,metric,mode in (
-                (7,"difference-wide","redirect_pair","crossed"),(7,"labels-wide","redirect_pair","crossed"),
-                (7,"wide-matched","match_pair","groups"),(7,"wide-matched","redirect_pair","groups"),
-                (16,"difference-direct","redirect_pair","crossed"),(16,"labels_delta-labels","redirect_pair","crossed")):
-            cell = test["contrasts"][key][metric]
-            require(report[page],[fmt(x,2,True) for x in (cell["mean"],*cell[mode])])
-        for test in merge["models"][m].values():
-            r = test["estimates"]["source"]
-            require(report[15],[fmt(r[k][0]) for k in ("mean_P","local_P","global_P","mean_dense_P","local_dense_P","global_dense_P","P")])
-    print(len(inputs),"source digests. Main estimates and printed percentages agree.")
+        require(report[7],[fmt(rates[k]["redirect_pair"]["mean"]) for k in ("matched","native","text","wide","difference","labels")])
+        require(report[7],[fmt(rates["matched"]["match_pair"]["mean"])])
+        cell=test["contrasts"]["labels-simple"]["redirect_pair"]
+        require(report[7],[fmt(x,2,True) for x in (cell["mean"],*cell["crossed"])])
+        recipe=budget["models"][m]
+        for k in ("equal","cued","fixed"):
+            assert [recipe["recipes"][k][x] for x in ("exposures","updates","batch")]==[10752,448,24]
+        assert all(len(v["candidates"])==8 for v in recipe["selection"].values())
+        for cohort,n,p in (("discovery",80,15),("confirmation",40,7)):
+            d=control["splits"][cohort]["models"][m]
+            assert d["groups"]==n
+            for name,run in d["all"].items():
+                count=lambda key:run[key]["mean"]
+                assert abs(count("M")-count("P")-count("gain"))<1.e-8
+                assert abs(count("gain")-sum(count("gain_"+s) for s in "EBI"))<1.e-8
+                if name=="fixed":
+                    assert count("S")==count("gain")==0
+                else:
+                    require(report[p-1],[fmt(count("M")),fmt(count("P")),fmt(count("S"),2,True)])
+                    require(report[14],[fmt(count("gain_"+s),2,True) for s in "EBI"])
+        now=control["splits"]["confirmation"]["models"][m]["all"]
+        for k in ("equal","cued","fixed"):
+            require(poster,[fmt(now[k][t]["mean"],1)+"%" for t in ("M","P")])
+        require(poster,[fmt(now["cued"][k]["mean"],2,True) for k in ("gain","outside","gain_I","S")])
+        require(poster,[fmt(now["equal"]["fixed_minus_M"]["mean"],2,True)])
+        record=natural["models"][m]
+        assert [(record[k]["standard"]["n_files"],record[k]["standard"]["fits"]) for k in
+                ("six","ten","sixteen","stress")]==[(100,6),(100,10),(100,16),(20,10)]
+        ten=record["ten"]
+        assert (ten["intact"]["groups"],ten["novel_stems"]["pairs"],ten["unanimous"]["pairs"])==(24,251,103)
+        lab=ten["standard"]
+        adapt=lab["contrasts"]["adapt"]
+        require(report[7],[fmt(x,2,True) for x in (adapt["mean"],*adapt["independent"])])
+        if m=="qwen":
+            require(report[7],["2015","48.64%","3.63%","63.25","69.38%"])
+        diff=lab["contrasts"]["original"]
+        require(poster,[fmt(x,2,True) for x in (diff["mean"],*diff["independent"])])
+        require(poster,[fmt(lab["summary"]["lab"]["P"]["mean"])+"%"])
+        require(report[7],[fmt(x,2,True) for x in (diff["mean"],*diff["independent"])])
+        law=followup(m+"-six-law")
+        assert law["passing"]=={"qwen":296,"dasheng":720}[m]
+        assert len(law["by_alignment"])==720 and law["alignment_count"]==720
+    replay=followup("retrieval")
+    for m,flips in (("qwen",268),("dasheng",413)):
+        p=replay["models"][m]
+        assert sum(v["n"] for v in p["decisions"].values())==56000
+        assert sum(v["changed"] for v in p["decisions"].values())==flips
+        assert all(p["same_decisions"].values())
+        assert natural["models"][m]["ten"]["standard"]["decision"]["independent"]["task"]==(m=="dasheng")
+        assert not natural["models"][m]["stress"]["standard"]["decision"]["independent"]["task"]
+    stable=followup("stability/results")
+    assert followup("stability/lock")["design"]==inputs["four_query/evidence/review/stability/design.json"]
+    assert stable["draws"]==100000 and stable["lock"]==inputs["four_query/evidence/review/stability/lock.json"]
+    thirty=stable["samples"]["thirty"]
+    assert thirty["timing"]["reference"]["flags"]==[] and thirty["timing"]["wide"]["flags"]==[4124]
+    for split,groups in (("original",50),("stress",10)):
+        sample=thirty[split]
+        z=sample["standard"]
+        assert (z["groups"],z["fits"])==(groups,30)
+        assert sample["scores"]==followup("stability/"+split)["scores"]
+        assert all(d["task"] and d["wide_gain"] and d["raw_retention"] for d in z["decision"].values())
+        c=sample["contrasts"]["original"]
+        assert c["shift"]["independent"][0]==0<c["shift"]["mean"]
+        require(report[16],[fmt(x,2,True) for x in (c["first"]["mean"],*c["first"]["independent"])])
+    shift=thirty["original"]["contrasts"]["original"]["shift"]
+    require(report[16],[fmt(x,2,True) for x in (shift["mean"],*shift["independent"])])
+    require(report[16],["4124",fmt(thirty["original"]["per_fit"]["lab"][23])+"%"])
+    require(report[7],["30 further fits"])
+    require(poster,["30", "same files"])
+    print(len(inputs),"source digests. Main estimates and poster agree with the controlled and natural replays.")
 
 
 def main():

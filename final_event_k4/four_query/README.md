@@ -2,11 +2,42 @@
 
 The [earlier course paper](../paper/submission/report.pdf) tested whether an audio memory that costs the same as four BF16 vectors can support follow-up questions. It worked with 256 or 51 acoustic inputs to a frozen model. The shorter choices on familiar names were 128 and eight. The original four-position versions lost too many original answers.
 
-Here the constraint applies twice. Store exactly 32 KiB on Qwen2-Audio or 28 KiB on MiDashengLM. For each question give the language model four acoustic embeddings in one call. The memory may use features of the recording at ingestion. It has no access to the question at that time.
+Here the constraint applies twice. Store exactly 32 KiB on Qwen2-Audio or 28 KiB on MiDashengLM. For each question give the language model four acoustic embeddings in one call. The memory may use features of the recording at ingestion. Our Fixed and Wide writers have no access to the question at that time. The comparison writers can use an earlier or current question.
 
 [Development plan and decision criteria](PLAN.md) · [First source list](evidence/parents.json) · [Withheld-name protocol](TRANSFER.md) · [Single-record interface](record.py) · [CPU tests](test_cpu.py)
 
-## Fresh recordings
+## Replacing an earlier question and replacing the writer
+
+[Follow-up estimates](review_study.md) · [Decision rules](review_protocol.md) · [Reference sensitivity](review_reference.md) · [Cue oracle](review_scope.md) · [Exact limits](review_region.py)
+
+A two-stage test separates the identity of the writing question from the effect of replacing a writer. The 80 familiar-name quartets motivated the diagnostic. The follow-up uses [40 distinct groups](evidence/review/parents.json) and compares Matched+, Cued and Fixed under the same exposure. Matched+ is the original language-model writer with the larger training set. The two starred systems choose their own data and epoch from the same eight candidates as Fixed. The [budget ledger](evidence/review/budget.json) reports both exposure and measured training time. Timing, architecture, optimizer, and accelerator work can differ. The earlier software kept the randomization rule and seeds without saving the exact GPU permutations. The new language-model fits also archive their question and layout order.
+
+On a pair of recordings keep the target question fixed and try each of two earlier writing cues, then the target itself. Measure current minus earlier paired accuracy within a fit. Divide the net change on trials with invariant earlier replies by the total trial count. The first two accuracies and the signed direction score alone cannot establish a positive contribution on these trials. Appendix B characterizes every compatible value. Run `python3 -B final_event_k4/four_query/review_region.py` for an independent proof by rational arithmetic. Adding `--complete` also matches the tensor implementation to every case. The constructive check recovers 9,929 feasible points from mixtures of the nine vertices.
+
+On the [40 new quartets](evidence/review/controlled.json) both readers meet the planned test for Cued. The net gain outside complete following and inversion is +28.88 pp on Qwen and +3.23 on MiDashengLM. Omitting the pilot brings the second interval across zero. The stronger invariant contribution is +20.89 and −0.13 pp. The same outcome can occur under two opposite earlier labels for reasons other than a lack of dependence on those labels. The claim concerns observed responses.
+
+| Four inputs · new 40 | Matched+ original | Matched+ follow-up | Fixed | Fixed − original (95% CI) | Fixed − follow-up (95% CI) |
+|---|---:|---:|---:|---:|---:|
+| Qwen2-Audio | 69.38% | 6.12% | 67.16% | −2.21 [−6.95, +2.19] | +61.04 [+54.57, +67.37] |
+| MiDashengLM | 63.57% | 6.21% | 68.72% | +5.16 [+0.03, +10.68] | +62.51 [+56.68, +68.39] |
+
+Differences in points resample quartets and fits. With equal exposure Qwen's lower limit misses the original −5 point retention rule. Selecting the writer checkpoints independently gives the same decision. Against either Cued recipe, Fixed passes in both readers.
+
+On natural recordings a pair comprises two questions about the same recording. The original six fits on each side used aligned seeds. The follow-up estimates the complete empirical bootstrap distribution over those six fits under all 720 pairings and under independent draws. The replication fits each side ten more times on disjoint seeds with no reselection. Keep the 100 balanced recordings separate from the 20 additional, unbalanced recordings.
+
+**Ten fresh fits give a different answer from six paired fits.** Only 296 of 720 Qwen pairings reach the original margin under the full empirical bootstrap law. On the 100 files, supervised Lab minus original Matched is +0.59 [−13.84, +10.69] pp on Qwen and +25.16 [+17.08, +33.36] on MiDashengLM under independent fit resampling. Only the second reader passes all five criteria. Against the equal-exposure reference Matched+, the corresponding contrasts are +4.24 [−10.74, +15.40] and +19.78 [+12.92, +26.93] pp. Neither reader passes on the 20 stress files.
+
+All ten Qwen fits count. The parent for seed 2015 reached 48.64% training accuracy in epoch two. Its Wide and Lab descendants scored 3.875% and 3.625% on paired human questions. The other nine Lab fits scored between 63.25% and 69.375%. This prompted a [separate design for training stability](stability.md). The six-fit and ten-fit decisions are unchanged.
+
+**The training problem recurred in one of 30 new Fixed runs.** In the [additional Qwen sample](stability_results.md), Fixed seed 4124 had 48.34% training accuracy in epoch two. After adaptation, it scored 4.75% on the 100 balanced files. The other 29 Lab fits scored at least 62.625%. A one-sided binomial upper limit for a training flag is 14.86%. Neither the decision to keep a run nor its horizon depends on this flag.
+
+With all 30 fits, the five lower limits pass on both the 100 files and the 20 stress files. Lab minus M is +4.01 [−3.05, +10.65] and +6.94 [−1.39, +16.53] pp respectively. The primary reference remains the 192-mixture Matched writer. The extra sample reuses recordings and covers only Qwen. It cannot establish joint replication across the two readers.
+
+For one allowed training retry, a flagged run takes a second draw unconditionally. Evaluate all 870 ordered choices on each side and resample the 30 training runs before forming pairs. On 100 recordings the estimated change in the Lab score is +2.06 [0.00, +6.03] pp, with an average of 1.033 attempts for Fixed. The change is uncertain. Only one set of weights is used at retrieval. The [locked comparison](evidence/review/stability/lock.json) retains every initial fit.
+
+[Same records on different hardware](evidence/review/retrieval.json) compares retrieval on RTX PRO 5000 Blackwell and RTX A6000. Of 56,000 A/B decisions per reader, 268 change on Qwen and 413 on MiDashengLM. All ten-fit threshold decisions on the 100 balanced files remain the same.
+
+## Original four-input study
 
 The [study](../paper/four/report.pdf) reports a separate evaluation on all 80 new FSD50K source quartets. The frozen readers use 26 familiar event names in combinations across the two time slots that were excluded from writer training. The new writer, **Fixed**, passes all three pre-specified criteria on both backbones. We score each stored file after reading back the BF16 bytes. A paired success means getting a question right on both recordings of a substitution, in the same option order.
 
@@ -214,11 +245,11 @@ Both readers beat text alone and duration-matched record exchanges. Only MiDashe
 
 For the [ingestion timing](ingestion.py) the start point is one projected BF16 encoder sequence already in host memory. The endpoint is one raw byte string. The fixed version includes the four-bit transform. The compiled version uses the encoder features directly. After eight warmups, interleave the two operations three times per clip on one CPU thread, take a median per clip, then summarize those medians on 128 development clips. Timings exclude audio encoding, file I/O and one-time compilation.
 
-### Human questions on 100 other recordings
+### Original six-fit study on 100 other recordings
 
 The 80 files above became development data. We then [locked the comparison](evidence/natural/lock.json) before testing on 400 binary questions written for 100 different recordings. Each writer still commits to four vectors before seeing any question. On these files Wide reaches 60.27% and 73.25% paired accuracy. In the primary test, a writer adapted to the raw reader's scores reaches 57.00% and 77.38%. Only MiDashengLM passes the primary test.
 
-In a separate supervised comparison, training on 1,888 answers from 472 other files gives **65.52% and 76.06%**. Both readers pass all five task criteria. The gain over Wide is clear only for Qwen2-Audio. Adding a loss on the teacher's response to exchanged recordings reduces recording-difference error on both readers. Its added value for accuracy is inconclusive. See the [results, caveats and reproduction steps](natural_study.md), [development choices](evidence/natural/development.json) and [test scores](evidence/natural/results.json).
+In a separate supervised comparison, training on 1,888 answers from 472 other files gives **65.52% and 76.06%**. Both readers pass all five task criteria under the original paired six-fit rule. The gain over Wide is clear only for Qwen2-Audio. With ten independent fits the joint task result [fails to replicate](review_study.md). Adding a loss on the teacher's response to exchanged recordings reduces recording-difference error on both readers. Its added value for accuracy is inconclusive. See the [results, caveats and reproduction steps](natural_study.md), [development choices](evidence/natural/development.json) and [test scores](evidence/natural/results.json).
 
 ## Replay
 
@@ -240,6 +271,22 @@ taskset -c 0-3 python3 -B "$q/natural_label.py" check
 taskset -c 0-3 python3 -B "$q/natural_lock.py" check
 taskset -c 0-3 python3 -B "$q/natural_replay.py"
 taskset -c 0-3 python3 -B "$q/natural_verify.py"
+taskset -c 0-3 python3 -B "$q/review_lock.py" check controlled
+taskset -c 0-3 python3 -B "$q/review_lock.py" check natural
+taskset -c 0-3 python3 -B "$q/review_witness.py"
+for stage in review_budget review_cues review_human review_scope review_device review_exact
+do
+    taskset -c 0-3 python3 -B "$q/$stage.py" complete || exit 1
+done
+for stage in review_cue_test review_region review_human_test
+do
+    taskset -c 0-3 python3 -B "$q/$stage.py" --complete || exit 1
+done
+taskset -c 0-3 python3 -B "$q/review_report.py" check
+taskset -c 0-3 python3 -B "$q/review_stability.py" check
+taskset -c 0-3 python3 -B "$q/stability_scores.py" complete
+taskset -c 0-3 python3 -B "$q/stability_scores.py" audit
+taskset -c 0-3 python3 -B "$q/stability_report.py" check
 taskset -c 0-3 python3 -B "$q/merging.py"
 taskset -c 0-3 python3 -B "$q/prediction_check.py"
 ```
@@ -315,5 +362,67 @@ done
 For the two historical transfer cohorts keep the corresponding files at the paths in `reuse/reserve_waves.json`. The human check expects the original 80 clips listed in `reuse/field.json`. The two prospective sets come from the FSD50K files explicitly listed in their manifests. Reconstructing the full selection pool instead of reading the selected list additionally needs the earlier pinned FSD50K metadata.
 
 The optional [record check](check_records.py) rebuilds each of the 6,144 individual files per backbone from its original Frame bytes on CPU using the exported weights. It tests the concatenated digests against exactly the bytes sent to the reader. A newly trained model or different device can change BF16 scores and some A/B decisions. The stored tables always use the decisions after folding the writer, serializing the vectors and reloading them. The separate single-question audit sends one sequence per call. The paired metric gives credit only if both sides of the sound change are correct in the same option order. It never takes the more favorable order.
+
+</details>
+
+<details>
+<summary>Reconstruct the follow-up in a separate experiment directory</summary>
+
+The numerical replay above needs neither audio nor model weights from outside the repository. A new GPU run also needs the pinned base models and the historical caches from the preceding recipes, including the [natural fitting and ingestion stages](natural_study.md). Original selector checkpoints and their development logs, the PCA state, the full- and cropped-duration training mixtures, the 32 development groups, and the natural support and original-test features are required. Set `ESC50_AUDIO_DIR` if the original ESC-50 WAVs are outside the original layout. The `expand.py --sample-files` and `expand.py --smoke` modes support a partial installation.
+
+Use a separate copy. Retain the published archive for CPU replay. Start the new copy's `evidence/review` with only `train-wider.json` and `train-varied.json` from that archive, and start with no `build/review` outputs or previous `review_*` training directories. The scripts verify upstream input digests and refuse to overwrite a different recorded result. Do not mix an old checkpoint with a changed protocol. The original experiments ran from the project root on one physical GPU at a time, with CPU affinity 0–3. The launcher selects one suitable GPU, holds the account lock and runs the listed readers sequentially.
+
+~~~bash
+set -euo pipefail
+q=final_event_k4/four_query
+export CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+review_python() { taskset -c 0-3 .venv/bin/python -B "$@"; }
+review_model() { review_python "$q/launch.py" "$@"; }
+
+review_python "$q/review_sources.py" select audio
+review_model budget_audio qwen,dasheng
+BUDGET_MICRO=24 REUSE_POOL_MIB=33500 review_model budget_train qwen,dasheng all
+REUSE_POOL_MIB=30200 review_model review_fits qwen,dasheng cued
+review_python "$q/review_lock.py" lock controlled
+review_python "$q/review_budget.py" complete
+review_model review_infer qwen,dasheng controlled ingest
+review_model review_infer qwen,dasheng controlled read
+review_python "$q/review_cues.py" complete
+
+REUSE_POOL_MIB=30200 review_model review_fits qwen,dasheng reference wide lab
+review_python "$q/review_lock.py" lock natural
+review_model review_infer qwen,dasheng natural ingest
+review_model review_infer qwen,dasheng natural read
+review_python "$q/review_human.py" complete
+review_python "$q/review_scope.py" complete
+REUSE_POOL_MIB=29500 review_python "$q/review_device.py" run
+review_python "$q/review_device.py" complete
+review_python "$q/review_exact.py" complete
+review_python "$q/review_witness.py"
+review_python "$q/review_report.py" write
+~~~
+
+The optional second retrieval in `review_device.py run` requires the A6000 used in the six-fit study and the serialized natural records from the preceding run. It restricts the existing launcher's hardware candidates to that device family, keeping the shared account lock, memory check and all-device process check. The archived-score command `review_device.py complete` only requires CPU.
+
+### Reconstructing the additional Qwen sample
+
+[Training stability](stability.md) was planned after we observed the original ten-fit results. The separate [per-fit report](stability_results.md) gives all 30 runs in each family, training flags, the original estimates and a single-retry calculation. The full CPU replay above checks the new evidence without acoustic data.
+
+For regeneration on a single A6000 use the prepared acoustic inputs, reference encoders, training support and local model files described above. This separate study binds the exact published ten-fit outputs and natural lock. Keep those files in a dedicated copy, including the original training entries. Start from an empty `evidence/review/stability` directory and a fresh build area for the extra seeds. Omit only the later `reference-31xx`, `wide-41xx` and `lab-41xx` outputs from the copy. Each stage checks the preceding digest. An independent reconstruction with different checksums is a different study.
+
+~~~sh
+REUSE_POOL_MIB=30200
+export REUSE_POOL_MIB
+review_python "$q/review_stability.py" plan
+review_python "$q/review_stability.py" run train
+review_python "$q/review_stability.py" lock
+review_python "$q/review_stability.py" run ingest
+review_python "$q/review_stability.py" run read
+review_python "$q/stability_scores.py" complete
+review_python "$q/stability_scores.py" audit
+review_python "$q/stability_report.py" write
+~~~
+
+A reconstruction yields new timings, feature digests and locks. Numerical differences can also arise from BF16 kernels, model-library versions, batching and device-dependent initialization. The matched-exposure writer batches equal-length prefixes and keeps the original loss, token parameters and calibration rule. Compare each reader's `vectorization.json` with the archived single-example implementation. The exact receipt applies to replay from the original logits. No official Clotho-AQA test answers enter the follow-up.
 
 </details>

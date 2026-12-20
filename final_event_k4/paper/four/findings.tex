@@ -2,58 +2,77 @@
 \label{sec:findings}
 
 \input{fixed_table}
-\paragraph{Changing the writer's question.}
-Start with the same \arm{Frame} file on both sides of Fig.~\ref{fig:pairs}. Giving the writer the current question changes $P$ on Qwen from \rnum{new/qwen/early}\% to \rnum{new/qwen/rebind}\%, a gain of \rnum{new/qwen/gain} pp. On MiDashengLM it changes $P$ from \rnum{new/dasheng/early}\% to \rnum{new/dasheng/rebind}\%, a gain of \rnum{new/dasheng/gain} pp. Original answers coincide exactly. Both sides already use the same number of positions and calls.
-
-For the two recordings in Fig.~\ref{fig:case}, Early 4-bit reproduces all four earlier replies. \arm{Rebind} distinguishes typing from an engine. Replacing the file alone would have left this failure intact.
+\paragraph{Isolating the cue.}
+On the first 80 quartets in Fig.~\ref{fig:pairs}, changing the writer's question on the same \arm{Frame} file raises $P$ from \rnum{new/qwen/early}\% to \rnum{new/qwen/rebind}\% on Qwen and from \rnum{new/dasheng/early}\% to \rnum{new/dasheng/rebind}\% on MiDashengLM. Early 4-bit reproduces all four earlier replies in Fig.~\ref{fig:case}. \arm{Rebind} distinguishes typing from an engine.
 
 \paragraph{How much does the bound explain?}
-On these 80 quartets Qwen's $M=65.16\%$ gives $P\geq60.16\%$ for a first-question-independent system within five points of $M$. Even granting the old record its full ceiling $C=\rnum{new/qwen/cap}\%$, the gain must be at least \rnum{new/qwen/guarantee} pp. With $C=\rnum{new/dasheng/cap}\%$, MiDashengLM's minimum is \rnum{new/dasheng/guarantee} pp. Both guarantees require retention on this sample.
+Qwen's $M=65.16\%$ guarantees $P\geq60.16\%$ for a question-independent writer within five points of $M$. Even granting the old system its ceiling $C=\rnum{new/qwen/cap}\%$, the gain must be at least \rnum{new/qwen/guarantee} pp. With $C=\rnum{new/dasheng/cap}\%$, MiDashengLM's minimum is \rnum{new/dasheng/guarantee} pp. Both statements require retention on this sample.
 
-\paragraph{Comparing deployed systems.}
-The chosen \arm{Frame} policies improve $P$ by \rnum{new/qwen/primary} and \rnum{new/dasheng/primary} pp over \arm{Matched} (Table~\ref{tab:primary}). Both pass with fit resampling. Gains persist on simultaneous mixtures (Appendix~\ref{app:controls}). MiDashengLM also changes readers here. Only the same-file control isolates timing.
+\paragraph{Comparing systems.}
+The chosen \arm{Frame} policies improve $P$ by \rnum{new/qwen/primary} and \rnum{new/dasheng/primary} pp over \arm{Matched} (Table~\ref{tab:primary}). Both pass with fit resampling. Gains persist on simultaneous mixtures (Appendix~\ref{app:controls}). MiDashengLM also changes readers. Pooling four segments costs \rnum{new/qwen/shortfall} and \rnum{new/dasheng/shortfall} pp on original questions, failing retention.
 
 \subsection{Four embeddings per request}
-Both full policies process every frame per question. Averaging four contiguous segments that minimize squared error, even with adjusted positions, costs \rnum{new/qwen/shortfall} and \rnum{new/dasheng/shortfall} pp of original accuracy. Both fail retention. The earlier shorter reads that pass on familiar names use 128 and eight positions, respectively.
+\paragraph{The first four-input test.}
+On 80 new quartets \arm{Fixed} scores \fourval{qwen/fresh/P}\% and \fourval{dasheng/fresh/P}\%, replacing \arm{Matched} at \fourval{qwen/fresh/matched_P}\% and \fourval{dasheng/fresh/matched_P}\% on follow-ups. Both pass our three criteria. With fit resampling, lower limits on $\Delta M$ are $\fourval{qwen/crossed/delta_M/lower}$ and $\fourval{dasheng/crossed/delta_M/lower}$ pp. This changes the architecture and training exposure together.
 
-\paragraph{A control becomes a writer.}
-On the original 192 mixtures, \arm{Cued} gave 62.11\% and 68.55\% on development at epoch eight, versus 40.43\% and 34.96\% with a constant cue. With more varied data and smaller updates, the constant versions reached \fourval{qwen/selected}\% and \fourval{dasheng/selected}\%. This motivated a separate test of \arm{Fixed}.
+\paragraph{What prompted a further test?}
+On these same quartets \arm{Cued} gets \fourval{qwen/fresh/earlier_P}\% and \fourval{dasheng/fresh/earlier_P}\% with the earlier stem, \fourval{qwen/fresh/current_P}\% and \fourval{dasheng/fresh/current_P}\% with the current one. The resulting gains are \fourval{qwen/fresh/cue_vs_earlier} and \fourval{dasheng/fresh/cue_vs_earlier} pp despite $100S$ of $\rv{qwen/old/cued/S}$ and $\rv{dasheng/old/cued/S}$. The invariant trials alone contribute $\rv{qwen/old/cued/gain_I}$ and $\rv{dasheng/old/cued/gain_I}$ pp. These are discovery estimates (Appendix~\ref{app:recovery}).
 
-\paragraph{Independent recordings.}
-Both pass all three criteria (Table~\ref{tab:fixed}). Changing systems raises $P$ by \fourval{qwen/fresh/delta_P} and \fourval{dasheng/fresh/delta_P} pp. This includes changes in architecture and seven times the training examples. With fit resampling, the lower limits on $\Delta M$ are $\fourval{qwen/crossed/delta_M/lower}$ and $\fourval{dasheng/crossed/delta_M/lower}$ pp. Excluding the pilot gives $P=\fourval{qwen/without_pilot/P}\%$ and $\fourval{dasheng/without_pilot/P}\%$. Equal name weights give \fourval{qwen/meanclass}\% and \fourval{dasheng/meanclass}\%.
-
-\paragraph{Which answers survive?}
-Retention concerns an average. In a descriptive check matching fit seeds, \arm{Fixed} keeps \fourval{qwen/tracked/retained}\% and \fourval{dasheng/tracked/retained}\% of the original pairs that \arm{Matched} got right. Across \fourval{qwen/tracked/total} trials per model including repeated fits and layouts, Qwen gains \fourval{qwen/tracked/gained} and loses \fourval{qwen/tracked/lost}. MiDashengLM gains \fourval{dasheng/tracked/gained} and loses \fourval{dasheng/tracked/lost}.
+\paragraph{Two earlier questions, one answer.}
+In discovery quartet 10 (zero-based), laughter precedes knocks or applause. We always ask \emph{Can you hear knocking on a door?} Here are the answers for fit 17 with yes first.
+\begin{center}
+\sformat
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Stem at writing & Qwen & MiDashengLM\\
+\midrule
+Breathing (absent) & \no,\no & \yes,\yes\\
+Laughing (present) & \no,\no & \yes,\yes\\
+Knocking (target) & \good{\yes,\no} & \good{\yes,\no}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The earlier cues have opposite labels, but switching between them never changes either answer. Giving the writer the target lets each reader distinguish the two sounds. This pattern holds in 8 and 10 of 12 fit-layout combinations. We chose this illustration after scoring all 640 target pairs, maximizing the smaller count across readers.
 
 \input{effects}
-\paragraph{Does the current question matter?}
-Within the same \arm{Cued} fit, switching only the selector's cue to the current question raises $P$ by \fourval{qwen/fresh/cue_vs_earlier} and \fourval{dasheng/fresh/cue_vs_earlier} pp. Under the same training recipe, the separately fitted \arm{Fixed} exceeds current-cue \arm{Cued} by \fourval{qwen/fresh/vs_current} pp on Qwen and \fourval{dasheng/fresh/vs_current} pp on MiDashengLM. The latter interval includes zero (Fig.~\ref{fig:effects}).
+\paragraph{Testing the distinction.}
+On 40 further quartets a separate process reads one serialized record and the current question. Both readers pass the primary cue test for \arm{Cued}.
 
-\paragraph{One request at a time.}
-We repeat every pilot-fit request outside the batch with only the saved record, stem and layout. This changes \fourval{qwen/isolated} and \fourval{dasheng/isolated} of \fourval{qwen/isolated_n} choices per model. Paired scores are \fourval{qwen/pilot}\% and \fourval{dasheng/pilot}\%.
+Outside complete F and R patterns the gains are $\rv{qwen/new/cued/outside}$ \rv{qwen/new/cued/outside/ci} and $\rv{dasheng/new/cued/outside}$ \rv{dasheng/new/cued/outside/ci} pp.
+
+Excluding fit 17, used for development, lowers the MiDashengLM interval's left endpoint to $\rv{dasheng/new/cued/nonpilot/outside/lower}$ pp.
+
+The stronger claim fails (Fig.~\ref{fig:effects}). In $\mathcal I$ the two earlier cues elicit the same reply on each file. These trials contribute $\rv{qwen/new/cued/gain_I}$ pp on Qwen. On MiDashengLM they cover \rv{dasheng/new/cued/rate_I}\% of trials yet contribute $\rv{dasheng/new/cued/gain_I}$ pp. Here $\mathcal B$ contributes $\rv{dasheng/new/cued/gain_B}$ pp. The earlier cue changes some answers without producing an F or R grid.
+
+\paragraph{Matching training exposure.}
+Matched$+$ gets \rv{qwen/new/equal/M}\% and \rv{dasheng/new/equal/M}\% on original pairs, just \rv{qwen/new/equal/P}\% and \rv{dasheng/new/equal/P}\% after a change. \arm{Fixed} reaches \rv{qwen/new/fixed/P}\% and \rv{dasheng/new/fixed/P}\% on either (Table~\ref{tab:fixed}). Qwen gains \rv{qwen/new/equal/fixed_minus_P} pp on follow-ups. Its original change is $\rv{qwen/new/equal/fixed_minus_M}$ \rv{qwen/new/equal/fixed_minus_M/ci} pp. The lower limit misses $-5$. MiDashengLM passes all three criteria.
+
+\paragraph{Independent selection.}
+Giving each writer eight choices raises $M$ over the original \arm{Matched} by $\rv{qwen/new/selected/change_M}$ and $\rv{dasheng/new/selected/change_M}$ pp for Matched$^\star$. Both intervals for $\Delta P$ relative to \arm{Matched} include zero. Again \arm{Fixed} misses Qwen retention. Against either early \arm{Cued} recipe \arm{Fixed} passes on both readers. Independent fit draws give the same decisions. Only the within-row contrast $G$ isolates the writing question.
 
 \input{transfer_table}
 \subsection{Names held out of writer training}
-On 64 previously tested quartets \arm{Fixed} scored \fourval{qwen/unseen/P}\% and \fourval{dasheng/unseen/P}\%, against $M$ of \fourval{qwen/unseen/matched_M}\% and \fourval{dasheng/unseen/matched_M}\%. Qwen lost more than five points. Restoring only the values gave \fourval{qwen/width/unseen/values_P}\%, compared with \fourval{qwen/width/unseen/keys_P}\% for keys alone. This motivated a new test.
+On the 64 earlier quartets \arm{Fixed} scored \fourval{qwen/unseen/P}\% and \fourval{dasheng/unseen/P}\% against $M$ of \fourval{qwen/unseen/matched_M}\% and \fourval{dasheng/unseen/matched_M}\%. Qwen missed the margin. Restoring only the values gave \fourval{qwen/width/unseen/values_P}\%, compared with \fourval{qwen/width/unseen/keys_P}\% for keys alone. This motivated a new test.
 
-\paragraph{Independent test.}
-Both models pass with \arm{Wide} on \fourval{transfer/groups} new quartets (Table~\ref{tab:transfer}). With fit resampling, lower limits on $\Delta M$ are $\fourval{qwen/retake/delta_M/lower}$ and $\fourval{dasheng/retake/delta_M/lower}$ pp. A post hoc check of \arm{Fixed} on the same Qwen pairs gives a lower limit of $\fourval{qwen/transfer/fixed/crossed/lower}$ pp, missing the margin. Even \arm{Wide} answers only \fourval{qwen/transfer/P}\% of Qwen pairs correctly.
-
-All three planned Qwen contrasts pass. Relative to \arm{Fixed}, \arm{Wide} adds \fourval{qwen/transfer/vs_frame} pp \fourval{qwen/transfer/vs_frame/ci} and Values adds \fourval{qwen/transfer/values_only} pp \fourval{qwen/transfer/values_only/ci}. Values beats Keys by \fourval{qwen/transfer/values_minus_keys} pp \fourval{qwen/transfer/values_minus_keys/ci}. All lower limits stay positive when resampling fits. The corresponding effects on MiDashengLM are \fourval{dasheng/transfer/vs_frame}, \fourval{dasheng/transfer/values_only} and \fourval{dasheng/transfer/values_minus_keys} pp.
+\paragraph{Independent recordings.}
+Both pass with \arm{Wide} (Table~\ref{tab:transfer}). With fit resampling, lower limits on $\Delta M$ are $\fourval{qwen/retake/delta_M/lower}$ and $\fourval{dasheng/retake/delta_M/lower}$ pp. A post hoc check of \arm{Fixed} on the same Qwen pairs gives $\fourval{qwen/transfer/fixed/crossed/lower}$ pp. Even \arm{Wide} answers only \fourval{qwen/transfer/P}\% of Qwen pairs correctly and keeps \fourval{qwen/transfer/kept} of \fourval{qwen/transfer/pre} original successes when we match seeds.
 
 \paragraph{Which features matter?}
-With \arm{Fixed} attention let $v$ be the pooled encoder output and $y$ its four-bit reconstruction. Before the affine map, correcting only in the basis gives $s=\mu+BB^\top(v-\mu)$. Adding back only the residual gives $y+(v-s)$. These yield \fourval{qwen/transfer/in_span_P}\% and \fourval{qwen/transfer/outside_P}\% on Qwen. The residual recovers nearly all the net gain with this scorer. Appendix~\ref{app:resources} tracks which original pairs survive. A post hoc check requiring correct answers in both layouts gives gains over \arm{Fixed} of \fourval{qwen/check/both_orders} pp \fourval{qwen/check/both_orders/ci} and \fourval{dasheng/check/both_orders} pp \fourval{dasheng/check/both_orders/ci} resampling groups and fits.
+All three planned Qwen contrasts pass. Against \arm{Fixed}, \arm{Wide} gains \fourval{qwen/transfer/vs_frame} pp and Values gains \fourval{qwen/transfer/values_only} pp. Values beats Keys by \fourval{qwen/transfer/values_minus_keys} pp. All lower limits stay positive with fit resampling.
 
-In Qwen group 79, \arm{Wide} distinguishes a telephone from a drum. \arm{Fixed} denies hearing a telephone on both. In group 75, \arm{Wide} misses clinking cutlery that \arm{Fixed} identifies. These examples were chosen after scoring. Both patterns repeat across six fits and both layouts.
-
-\paragraph{Other recordings.}
-On two earlier tests with 128 and 64 quartets (Appendix~\ref{app:recovery}), \arm{Wide} beats \arm{Fixed} by \fourval{qwen/width/repeat/vs_frame} and \fourval{qwen/width/novel/vs_frame} pp on Qwen, \fourval{dasheng/width/repeat/vs_frame} and \fourval{dasheng/width/novel/vs_frame} pp on MiDashengLM.
+With \arm{Fixed} attention let $v$ be the pooled features, $y$ its four-bit reconstruction and $s=\mu+BB^\top(v-\mu)$. Before the affine map, using $s$ gives \fourval{qwen/transfer/in_span_P}\% on Qwen. Restoring only the residual, $y+(v-s)$, gives \fourval{qwen/transfer/outside_P}\%. For this scorer most of the gain comes from directions outside the fitted basis.
 
 \subsection{Human questions on natural recordings}
-With \arm{Wide}, only MiDashengLM passes all five tests on the 80 Clotho-AQA development files. This recurs on 100 new recordings (Table~\ref{tab:transfer}).
+Here we require both answers on one recording, one positive and one negative. $M$ permits two writes. $P$ uses one record written for a third question.
 
 \paragraph{Can the raw reader teach the writer?}
-On 472 training files, we exchange recordings while holding the question fixed. Diff, selected on development, emphasizes the change in the raw reader's score. Its gains over \arm{Wide} are \fourval{qwen/natural/teacher/gain} and \fourval{dasheng/natural/teacher/gain} pp with fit resampling. Only MiDashengLM passes the primary test. Its gain over Spread is uncertain (Table~\ref{tab:naturallearning}).
+We train on 472 recordings with 7,552 reader calls, exchanging audio while keeping questions fixed. Diff, selected on development, emphasizes changes in reader scores. Its gains over \arm{Wide} are \fourval{qwen/natural/teacher/gain} and \fourval{dasheng/natural/teacher/gain} pp. Only MiDashengLM passes. The joint primary hypothesis fails.
 
-\paragraph{Learning from answers.}
-In a secondary test, Lab uses 1,888 human answers. Both readers pass all five criteria, with lower limits on $\Delta M$ of $\fourval{qwen/natural/labels-matched/match_pair/crossed/lower}$ and $\fourval{dasheng/natural/labels-matched/match_pair/crossed/lower}$ pp. Gains over \arm{Wide} are $\fourval{qwen/natural/labels-wide/redirect_pair}$ \fourval{qwen/natural/labels-wide/redirect_pair/crossed} and $\fourval{dasheng/natural/labels-wide/redirect_pair}$ \fourval{dasheng/natural/labels-wide/redirect_pair/crossed} pp. Adding the teacher signal improves how closely the scores track a recording change. Its accuracy gains remain uncertain (Appendix~\ref{app:people}).
+\paragraph{Does retention replicate?}
+Lab uses 1,888 human answers. Both readers pass all five tests in the original six-fit analysis (Table~\ref{tab:people}). On Qwen, using the full bootstrap distribution, the lower limit against Matched $M$ moves from $\rv{qwen/law/paired}$ to $\rv{qwen/law/independent}$ pp when we sample fits independently. Only MiDashengLM passes with ten fresh fits per side. For Qwen, resampling the 50 exchanges gives \rv{qwen/ten/original/exchange} pp. Adding fit uncertainty lowers the left endpoint to $\rv{qwen/ten/original/lower}$ pp.
+
+\paragraph{An unstable fit.}
+Qwen seed \rv{failure/seed} reached \rv{failure/train}\% in epoch two and \rv{failure/lab}\% on Lab pairs, versus \rv{failure/lower}--\rv{failure/upper}\% for the other nine. We retain all ten. Neither reader passes on 20 unbalanced files. After seeing these results we fixed 30 further fits per side for Qwen. One fails similarly. With all 30, Qwen passes on both sets (Appendix~\ref{app:people}).
+
+\paragraph{What does supervision add?}
+In ten fits Lab gains $\rv{qwen/ten/adapt}$ \rv{qwen/ten/adapt/ci} and $\rv{dasheng/ten/adapt}$ \rv{dasheng/ten/adapt/ci} pp over \arm{Wide}. In six fits its gains over Spread, which adjusts vector dispersion, were $\fourval{qwen/natural/labels-simple/redirect_pair}$ \fourval{qwen/natural/labels-simple/redirect_pair/crossed} and $\fourval{dasheng/natural/labels-simple/redirect_pair}$ \fourval{dasheng/natural/labels-simple/redirect_pair/crossed} pp.

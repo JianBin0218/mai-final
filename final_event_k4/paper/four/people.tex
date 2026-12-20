@@ -1,49 +1,56 @@
-\apppage{Human questions, recording exchanges and reader supervision}{people}{%
+\apppage{Natural recordings and independent training runs}{people}{%
 \begin{panel}
 \sformat
-\caption{\textbf{Do longer reads use the right recording?} Differences in pp on earlier Clotho-AQA samples. Binary pairs on 80 files use selective \arm{Adaptive}. Short answers on 164 files use full \arm{Adaptive}. Intervals resample exchange pairs and fits. Only the short-answer test here requires a five-point margin against Raw.}
-\label{tab:controls}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcccc@{}}
+\caption{\textbf{Does retention survive independent fits?} Compare Lab and Matched on 100 files or 20 unbalanced files ($\dagger$). Sixteen pools six and ten. Thirty uses only later Qwen fits. Share swaps, draw fits independently across families and jointly within the Wide--Lab lineage.}
+\label{tab:replication}
+\setlength{\tabcolsep}{1.75pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrcccc@{}}
 \toprule
-Task & Model & vs.\ Matched & vs.\ Text & vs.\ Swap & vs.\ Raw\\
+Reader & Fits & Lab & $M$ & $P$ & Lab $-M$ & Lab $-P$ & Lab $-$ Wide & Lab $-$ Raw\\
 \midrule
-\rows{controls_rows}
+\rows{review_sensitivity}
 \bottomrule
 \end{tabular*}
 \end{panel}
 \medskip
 \begin{panel}
 \sformat
-\caption{\textbf{Can a teacher improve four stored vectors?} Paired accuracy on the 100 new recordings (\%). Cal shifts \arm{Wide}'s yes margin. Spread changes the dispersion of its slots. Fit and Diff learn from a frozen reader. Lab uses human answers. Lab+$\Delta$ adds the teacher's signed change when exchanging recordings. Paired differences in pp include 95\% intervals resampling exchanges and fits.}
-\label{tab:naturallearning}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrcc@{}}
+\caption{\textbf{Change the reference.} Compare ten Lab fits against six of each Matched variant. Within each variant, switch the cue ($M-P$). $G_{\mathcal I}$ requires both replies unchanged across opposite earlier cues, available only on balanced files.}
+\label{tab:naturalreference}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrllrccc@{}}
 \toprule
-Model & Wide & Cal & Spread & Fit & Diff & Lab & Lab+$\Delta$ & Diff $-$ Fit & Lab+$\Delta$ vs.\ Lab\\
+Reader & Files & Writer & $M$ & $P$ & $M-P$ & Lab $-M$ & $G_{\mathcal I}$\\
 \midrule
-\rows{training_rows}
+\rows{review_extend}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Lab minus Matched $M$ (pp), ten fits.} Both requires both layouts correct. Novel excludes support and development stems (251 pairs weighted equally on 88 files). Strict keeps 24 swaps outside earlier uploader inventories.}
+\label{tab:naturalrobust}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Reader & Original metric & Both & Novel & Strict\\
+\midrule
+\rows{review_strict}
 \bottomrule
 \end{tabular*}
 \end{panel}}
-
 \begin{twoparts}
-\paragraph{Earlier samples.}
-We previously kept 198 balanced test files, 131 seen earlier. A separate study used 80 balanced training files from new uploaders (Table~\ref{tab:controls}). These 80 now serve as development data.
-
-\paragraph{Short answers.}
-Each of those 80 and 84 further files contributed two other prompts. We ask for one word or number, decode greedily for up to eight tokens and require an exact match to any normalized reference. We apply NFKC, case folding, punctuation and whitespace normalization, and map zero through twenty to digits. On \rnum{ref/ties} of 328 prompts the three references differ. Choosing the least favorable reference for each tie moves the lower limits against Raw to $\rnum{ref/qwen/low}$ and $\rnum{ref/dasheng/low}$ pp. MiDashengLM then misses the margin. Fractional credit by vote preserves both decisions.
-
-\paragraph{New sample.}
-We excluded earlier filenames and source IDs and checked 6,620 waveform fingerprints. From 112 eligible files a hash order selected one per uploader, omitting the last of 101. We evaluated on 80 public train and 20 validation files, disjoint by uploader from adaptation and development. Of 400 stems, 89 occur in those sets. Earlier inventories contain other files by 51 test uploaders.
+\paragraph{Sampling.}
+Adaptation (472), development (80) and test (100) have disjoint uploaders. Test includes 80 train and 20 validation files. Of 400 prompts, 89 recur and 192 have split votes. Other inventories share 51 uploaders. Only one further balanced file was available. From 21 mixed-label uploaders we take 20 in hash order for swaps, all from validation. Seventeen have three positives, three have one. The official test stays unused.
 
 \paragraph{Scoring.}
-Each file has two positive and two negative majority answers. Choose an initial stem and two others with opposite answers. Ask both separately in the same layout. Average eight triples and both layouts. $M$ uses the two original writes, $P$ the shared initial write. For Swap keep questions and labels fixed. Resample 50 duration-matched exchanges. Among 24 intact pairs with both uploaders absent from earlier inventories, Lab gains \fourval{qwen/natural/intact/gain} and \fourval{dasheng/natural/intact/gain} pp over \arm{Wide}, also resampling fits.
+Average opposite-label pairs within files, both layouts and both remaining cues. $M$ allows separate writes. Swap keeps labels fixed.
 
-\paragraph{Learning from changes.}
-Earlier work matches logits~\cite{ba2014logits} or relations across examples~\cite{park2019relations,huang2022dist}. We fix the question and change only the recording. On 472 other files we ask each stem in both layouts on its own and an exchanged recording, costing 7,552 raw calls per reader. Let $e_i=s_i-t_i$ be the stored minus raw yes--no logit margin on the original ($i=1$) or exchanged recording ($i=2$). Write $d=(e_1-e_2)/2$ and $c=(e_1+e_2)/2$. Fit minimizes $d^2+c^2$, the mean of the two squared errors. Diff minimizes $d^2+c^2/4$. The primary comparison selects one objective across readers by development accuracy and tests for gains over \arm{Wide} and the quarter prior alongside the five task criteria.
+\paragraph{Learning.}
+Both updates start from \arm{Wide}. Let $e_i$ be the stored minus raw yes--no margin on own and swapped audio. Following score and relation matching~\cite{ba2014logits,park2019relations,huang2022dist}, Diff minimizes \mbox{$(e_1-e_2)^2/4+(e_1+e_2)^2/16$}. Lab fits class-balanced logistic loss for four epochs on Qwen and one on MiDashengLM. Reads span 256 or 51 positions regardless of duration.
 
-\paragraph{Human labels.}
-After observing Qwen development errors we added Lab, class-balanced logistic loss on 1,888 original questions. Lab+$\Delta$ adds $d^2/4$. A common teacher bias cancels in $d$. We assume no label for the exchange. Relative to Lab, mean $d^2$ changes by $\fourval{qwen/natural/error/labels_delta-labels}$ \fourval{qwen/natural/error/labels_delta-labels/interval} and $\fourval{dasheng/natural/error/labels_delta-labels}$ \fourval{dasheng/natural/error/labels_delta-labels/interval} in squared logit units, resampling exchanges and fits.
+\paragraph{Fit uncertainty.}
+Of 720 alignments of six fits, \rv{qwen/law/count} and \rv{dasheng/law/count} meet the margin. Mix over multinomial counts and convolve the exchange law 50 times. Replication uses 100,000 draws. Rereading the ten fits on A6000 instead of Blackwell preserves the decisions.
 
-\paragraph{Shared choices.}
-Start at \arm{Wide}. Select a shared epoch from 1, 2 and 4 for each comparison and model by mean development accuracy on fit 17. Retain it for six fits. Cal shifts the yes margin. Spread restores half the gap in temporal RMS dispersion between slots and frames. Among ten pilot settings, Qwen preferred half the shared position span, MiDashengLM the original span.
+\paragraph{Qwen stability.}
+In the 30 later fits, epoch-two training accuracy $\leq50\%$ flagged 0 Matched and 1 Fixed (seed \rv{thirty/flag}, Lab \rv{thirty/original/flag/lab}\%). The one-sided 95\% binomial upper limit for Fixed is \rv{thirty/upper}\%. On 100 files a single retry per flag shifts Lab by $\rv{thirty/original/shift}$ \rv{thirty/original/shift/ci} pp. Average ordered pairs of distinct attempts, resampling fits before pairing.
 \end{twoparts}

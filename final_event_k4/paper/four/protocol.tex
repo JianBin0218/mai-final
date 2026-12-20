@@ -12,19 +12,18 @@ FSD50K & First study & 256 & 64 & Test assignments, then select readers\\
 FSD50K & Familiar names & 320 & 80 & Test the full-size feature files\\
 FSD50K & Withheld names & 256 & 64 & Test transfer, then develop new code\\
 DESED & Domestic audio & 144 & -- & Compare 48 unmodified triads\\
-FSD50K & Repeated names & 512 & 128 & Test new code on other recordings\\
-FSD50K & New names & 256 & 64 & Test new code on further names\\
+FSD50K & Earlier follow-ups & 768 & 192 & Additional coding studies in the archive\\
 \midrule
-Clotho-AQA & Earlier human test & 198 & -- & Recheck the same questions and files\\
-Clotho-AQA & Binary & 80 & -- & Test fixed cutoffs on 320 questions\\
-Clotho-AQA & Short answers & 164 & -- & 80 files above plus 84 more\\
+Clotho-AQA & Earlier studies & -- & -- & Human prompts and short answers in archive\\
 \midrule
 ESC-50 & Additional training & 841 & 288 & Train four-input writers on 48 templates\\
 FSD50K & Four inputs & \fourval{clips} & \fourval{groups} & Test fixed pooling on familiar names\\
 FSD50K & Full width & \fourval{transfer/n} & \fourval{transfer/groups} & Test \arm{Wide} with withheld names\\
 Clotho-AQA & Development & 80 & -- & Select settings on earlier binary questions\\
 Clotho-AQA & Adaptation & 472 & -- & Fit writers with a frozen reader or labels\\
-Clotho-AQA & Four inputs & 100 & -- & Test on 400 questions from other files\\
+Clotho-AQA & Four inputs & 100 & -- & Test on 400 questions, then repeat fitting\\
+FSD50K & Further test & 160 & 40 & Compare exposure and distinguish cue losses\\
+Clotho-AQA & Stress test & 20 & -- & Test on files with unequal answer counts\\
 \bottomrule
 \end{tabular*}
 \end{panel}}
@@ -32,7 +31,7 @@ Clotho-AQA & Four inputs & 100 & -- & Test on 400 questions from other files\\
 \paragraph{Original writers.}
 Use seeds 17, 23, 41, 53, 67 and 79. Initialize all assignments identically per model and seed. Draw zero-mean Gaussian queries with the embedding table's standard deviation. Set bias to zero. Set scale to embedding RMS divided by query-state RMS on 16 fixed training files without a stem. Apply the affine map in FP32, then read BF16 embeddings.
 
-Peak-normalize training clips to 0.9 and insert a quarter second of silence. Visit all 192 mixtures twice with opposite option orders. Use 384 AdamW updates with learning rate $10^{-3}$, zero weight decay, norm clipping at one and four targets per update in Eq.~\eqref{eq:loss}.
+Peak-normalize to 0.9. Visit all 192 mixtures twice with opposite option orders. Use 384 AdamW updates with rate $10^{-3}$, zero weight decay, norm clipping at one and four targets per update in Eq.~\eqref{eq:loss}.
 
 \paragraph{What is controlled?}
 Each cross-slot text pair has four truth combinations. Each intervention uses it twice per layout. Of 1,536 targets, \arm{Agree} has 768 yes--yes and 768 no--no assignments, \arm{Oppose} 768 of each mismatch and \arm{Balanced} 384 of each combination. Only these three share text counts.
@@ -40,9 +39,11 @@ Each cross-slot text pair has four truth combinations. Each intervention uses it
 \paragraph{Selecting sources.}
 Use both FSD50K partitions. Require clips of 0.30--5 seconds, a known uploader and one mapped name in the relevant inventory. Other tags can occur. Exclude familiar tags from the withheld pool. Require supporting tags for narrow mappings, such as a door tag for a knock. For the first 576 sources and 768 subsequent ones, check earlier IDs, uploader names and decoded audio against ESC-50, FSD50K, UrbanSound8K~\cite{urban} and Clotho~\cite{clotho} where available. Modified duplicates can evade these checks.
 
-The four-input test excludes all earlier parent IDs and known uploaders from ESC, our FSD50K cohorts and human-question studies. A wider ban covering unrelated projects leaves only six classes. Allowing those uploaders gives 1,104 candidates from 393 uploaders. Select distinct uploaders throughout. Of the 320 proposed files, 69 also meet the wider ban. We report the \fourval{strict} intact quartets that meet it.
+The first four-input test excludes all earlier parent IDs and known uploaders from ESC, our FSD50K cohorts and human-question studies. Of 320 distinct uploaders, 69 are absent from a broader inventory including unrelated projects. We report the \fourval{strict} intact quartets that meet it.
 
-The subsequent \arm{Wide} test enforces the wider uploader ban and excludes all earlier sources. Among 508 candidates by 388 uploaders, sample in rounds across labels with distinct families per quartet. No selected waveform duplicated any of 6,300 earlier decoded signals. The \fourval{transfer/names} stems all occur in earlier evaluations. They are absent from fitting. This does not exclude related concepts or pretraining exposure.
+The \arm{Wide} test enforces the broader ban and excludes earlier sources. We sample in rounds across labels. No selected waveform duplicated any of 6,300 earlier decoded signals. The \fourval{transfer/names} stems all occur in earlier evaluations. They are absent from fitting. This does not exclude related concepts or pretraining exposure.
+
+The 40 new quartets exclude training, development, both preceding 80-quartet tests of four inputs and the human sets. Each of 160 sources has a distinct uploader. Other earlier inventories include \rv{overlap} of these uploaders. None of the 160 decoded source signals duplicate an excluded fingerprint.
 
 \paragraph{Changing one sound.}
 Center sources in five-second slots and normalize to unit RMS including padding. For maximum absolute samples $a,b$ across the two choices per slot, apply gain $0.94/(a+b)$ throughout. Quantize at 16 bits, 44.1\,kHz. Sequential substitutions leave the entire retained slot unchanged.

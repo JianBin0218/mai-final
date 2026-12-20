@@ -8,7 +8,7 @@
  \node[font=\sffamily\bfseries\footnotesize,text=navy] at (\x,145) {\title};}
 \draw[gridcolor] (0,134)--(483,134);
 \foreach \y in {106,29}{\draw[gridcolor,dashed] (0,\y)--(483,\y);}
-\foreach \y/\name/\hue/\cost in {120/Matched/orange/4,93/Rebind/teal/T+4,68/Direct/teal/T,43/Cued/teal/4,15/Fixed/teal/4}{
+\foreach \y/\name/\hue/\cost in {120/Matched/orange/4,93/Rebind/teal/T+4,68/Direct/teal/T,43/Cued $(q)$/teal/4,15/Fixed/teal/4}{
  \node[text=\hue,font=\sffamily\bfseries\footnotesize,anchor=west] at (2,\y) {\name};
  \draw[arr] (144,\y)--(164,\y);
  \node[nodebox,fill=navy,text=white,minimum width=56pt] at (395,\y) {Reader $(q)$};
@@ -31,6 +31,6 @@
 \draw[arr] (355,43)--(366,43);
 \end{tikzpicture}}
 \caption{\textbf{What survives between questions?} Only the shaded column persists per recording.
-Positions count acoustic inputs to the language model at retrieval. $T=256$ or $51$. \arm{Cued} scans the whole file per request. \arm{Fixed} and its variant \arm{Wide} finish pooling at ingestion. All three use four positions in one call. Only the top row stores a record that depends on the first question $q_0$.}
+Positions count acoustic inputs at retrieval ($T=256$ or $51$). With the current cue $q$, \arm{Cued} scans the whole file per request. With the earlier cue $q_0$ it pools at ingestion and stores four vectors as in the top row. \arm{Fixed} and \arm{Wide} finish pooling before either question arrives.}
 \label{fig:paths}
 \end{figure*}

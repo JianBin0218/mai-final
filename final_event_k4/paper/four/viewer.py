@@ -1,4 +1,4 @@
-"""Prepare a bilingual offline replay. The payload is limited to question text and native decisions."""
+"""Prepare a bilingual offline replay. Audio is linked only in the optional local build."""
 import argparse
 import os
 import json
@@ -65,37 +65,165 @@ def payload(groups,build_data,seeds=SEEDS):
     return data
 
 
-def render(info,out):
+def cue_payload(table,name,raw,record=None):
+    from review_cues import grids,gain
+    from review_region import interval
+    assert name in ("matched","equal","selected","cued","tuned","fixed")
+    if name in ("cued","tuned"):
+        raw=raw[:,:,:,:,:3]
+    v=gain(grids(raw,name))
+    if record:
+        for key,z in v.items():
+            assert abs(100*z.mean()-record[key]["mean"])<1.e-8
+    fields=("gain","S","outside","gain_I","gain_B","gain_E","vs_oracle")
+    item=dict(n=raw.shape[1],letters=encode(raw),
+              m=v["M"].mean()*100,p=v["P"].mean()*100)
+    if name!="fixed":
+        item["diagnostic"]={k:v[k].mean()*100 for k in fields}
+        d=item["diagnostic"]
+        lo,hi=interval(item["m"],item["p"],d["S"],100)
+        assert lo<=0 and lo-1.e-8<=d["gain_I"]<=hi+1.e-8
+        item["limits"]=[lo,hi]
+        if record:
+            item["intervals"]={k:record[k]["crossed"] for k in ("gain","outside","gain_I")}
+    if name in table:
+        for k in ("letters","n","p","m"):
+            assert table[name][k]==item[k]
+    table[name]=item
+
+
+def add_discovery(data,root):
+    for m in MODELS:
+        raw,proof=get_scores(root/f"{m}-fresh.npz")
+        readers=data["models"][m]["readers"]
+        assert data["models"][m]["sha"]==proof["scores"]
+        cue_payload(readers,"matched",raw["matched"])
+        cue_payload(readers,"cued",raw["intervention"])
+        baseline=read(Q/"results.json")["models"][m]["fresh"]["all"]["source"]
+        data["models"][m]["ci"]["vs_cued"]=baseline["vs_earlier"]
+        assert abs(readers["cued"]["p"]-baseline["earlier_P"][0])<1.e-9
+        assert readers["cued"]["m"]==readers["current"]["p"]
+        assert abs(baseline["vs_earlier"][0]+readers["cued"]["p"]-readers["fixed"]["p"])<1.e-9
+        data["models"][m]["readers"]={k:readers[k] for k in
+                          ("matched","old4","full","cued","current","fixed")}
+
+
+def confirmation(groups,root):
+    from review_lock import check_scores
+    from review_report import reweight
+    cohort=read(root/"review/controlled.json")["splits"]["confirmation"]["models"]
+    data=dict(groups=groups,seeds=list(SEEDS),models={})
+    for m in MODELS:
+        raw,stamp=check_scores(m,"confirmation")
+        assert stamp==cohort[m]["scores"]
+        estimates=cohort[m]["all"]
+        def interval(v):
+            return [v["mean"],*v["crossed"]]
+        old=estimates["matched"]
+        ci=dict(delta_M=interval(old["fixed_minus_M"]),delta_P=interval(old["fixed_minus_P"]),
+                P=interval(estimates["fixed"]["P"]),single=interval(estimates["fixed"]["single"]))
+        table={}
+        for name in ("matched","equal","selected","cued","tuned","fixed"):
+            cue_payload(table,name,raw[name],estimates[name])
+            if name!="fixed":
+                ci["vs_"+name]=interval(estimates[name]["fixed_minus_P"])
+                ci["orig_"+name]=interval(estimates[name]["fixed_minus_M"])
+        data["models"][m]=dict(readers=table,sha=stamp,ci=ci,mix=reweight(cohort[m],m))
+    return data
+
+
+def stability_summary(root,earlier):
+    """Keep the 30 further Qwen runs separate from all original intervals."""
+    directory=root/"review/stability"
+    doc=read(directory/"results.json")
+    assert doc["lock"]==sha(directory/"lock.json")
+    for split in ("original","stress"):
+        assert doc["samples"]["thirty"][split]["scores"]==sha(directory/f"{split}.npz")
+    old=doc["samples"]["ten"]
+    new=doc["samples"]["thirty"]
+    assert old["original"]["per_fit"]["lab"]==[x["lab"] for x in earlier]
+    assert old["original"]["per_fit"]["wide"]==[x["wide"] for x in earlier]
+    assert [v["seed"] for v in new["training"]["wide"]]==list(range(4101,4131))
+    fits=[]
+    rates=new["original"]["per_fit"]
+    for j,t in enumerate(new["training"]["wide"]):
+        fits.append(dict(seed=t["seed"],train=t["train"],dev=t["development"],wide=rates["wide"][j],lab=rates["lab"][j]))
+    assert [r["seed"] for r in fits if r["train"]<=50]==new["timing"]["wide"]["flags"]==[4124]
+    assert not new["timing"]["reference"]["flags"]
+    result=dict(fits=fits,upper=100*new["timing"]["wide"]["upper95"],attempts=new["timing"]["wide"]["attempts"])
+    for split in ("original","stress"):
+        c=new[split]["contrasts"]["original"]
+        result[split]={k:[v["mean"],*v["independent"]] for k,v in c.items()}
+        result[split]["onlyExchanges"]=[c["first"]["mean"],*c["first"]["exchanges"]]
+    return result
+
+
+def natural_summary(root,body):
+    """A separate endpoint. No heard labels or repeated fits are treated as extra files."""
+    from review_numbers import ten_trajectories
+    legacy=read(root/"natural/results.json")
+    result={}
+    for m in MODELS:
+        old=legacy["models"][m]["evaluation"]["full"]
+        law=read(root/f"review/{m}-six-law.json")
+        assert law["prior"]==sha(root/"natural/results.json")
+        before=old["contrasts"]["labels-matched"]["match_pair"]
+        def ci(val,mode="independent"):
+            return [val["mean"],*val[mode]]
+        def test(record):
+            return {k:ci(c["contrasts"]["original"]) for k,c in record.items()}
+        d=body[m]
+        v={k:test(d[k]) for k in ("six","ten","sixteen","stress")}
+        current=d["ten"]["standard"]
+        wide=ci(current["contrasts"]["adapt"])
+        raw=ci(current["contrasts"]["raw"])
+        lower=[r["limits"][0] for r in law["by_alignment"]]
+        assert len(lower)==720 and sum(x>=-5 for x in lower)==law["passing"]
+        assert abs(before["mean"]-law["mean"])<1.e-7
+        assert abs(before["mean"]-v["six"]["standard"][0])<1.e-7
+        result[m]=dict(original=ci(before,"crossed"),paired=[law["mean"],*law["paired"]],
+                    independent=[law["mean"],*law["independent"]],limits=lower,
+                    tests=v,wide=wide,raw=raw,fits=ten_trajectories(root.parent,m),
+                    onlyExchanges=ci(current["contrasts"]["original"],"exchanges"),
+                    extra={k:ci(z["Lab_minus_M"]) for k,z in d.get("expanded",{}).get("original",{}).items()})
+    result["qwen"]["stability"]=stability_summary(root,result["qwen"]["fits"])
+    return result
+
+
+def render(info,out,field=None):
     tpl = (HERE/"viewer.tpl").read_text()
     assert tpl.count("@@PAYLOAD@@")==1
     raw = json.dumps(info,ensure_ascii=False,separators=(",",":"),allow_nan=False).replace("<",r"\u003c")
     if "audio" in info["fresh"]["groups"][0]:
         tpl = tpl.replace("default-src 'none';", "default-src 'none'; media-src file:;")
-    out.write_text(tpl.replace("@@PAYLOAD@@",raw))
+    assert tpl.count("@@NATURAL@@")==1
+    scores=json.dumps(field or {},ensure_ascii=False,separators=(",",":"),allow_nan=False)
+    assert "<" not in scores
+    out.write_text(tpl.replace("@@PAYLOAD@@",raw).replace("@@NATURAL@@",scores))
     print("Offline pairs",out,sum(len(v["groups"]) for v in info.values()),"quartets",len(SEEDS),"fits",sha(out))
 
 
-def script(study,held,out):
+def script(held,out):
     from decimal import Decimal, ROUND_HALF_UP
-    def number(v,signed=False):
-        z = Decimal(str(v)).quantize(Decimal(".1"),rounding=ROUND_HALF_UP)
+    def number(value,signed=False,places=1):
+        z=Decimal(str(value)).quantize(Decimal(1).scaleb(-places),rounding=ROUND_HALF_UP)
+        if z==0:
+            z=abs(z)
         return (("+" if signed and z>0 else "")+str(z)).replace("-","−")
-    data = {"groups":str(study["sources"]["groups"])}
-    agreement = read(Q/"prediction_check.json")["models"]
-    natural = read(Q/"evidence/natural/results.json")["models"]
+    study=read(Q/"evidence/review/controlled.json")["splits"]["confirmation"]["models"]
+    natural=read(Q/"evidence/review/human.json")["models"]
+    agreement=read(Q/"prediction_check.json")["models"]
+    data=dict(groups=str(study["qwen"]["groups"]),names=str(len(held["sources"]["labels"])))
     for m,code in (("qwen","q"),("dasheng","d")):
-        row = study["models"][m]
-        data[code+"_same"] = number(agreement[m]["first"]["oppose"]["agreement"]["mean"])
-        data[code+"_lab"] = number(natural[m]["evaluation"]["full"]["summary"]["labels"]["redirect_pair"]["mean"])
-        values = row["fresh"]["all"]["source"]
-        for key,field in (("p","P"),("old","matched_P"),("dm","delta_M")):
-            data[code+"_"+key] = number(values[field][0],field=="delta_M")
-        data[code+"_un"] = number(held["models"][m]["estimates"]["source"]["P"][0])
-        data[code+"_frame"] = number(held["models"][m]["estimates"]["source"]["frame_P"][0])
-    for short,key in (("q_keys","keys_P"),("q_values","values_P")):
-        data[short] = number(held["models"]["qwen"]["estimates"]["source"][key][0])
-    data["held"] = str(held["sources"]["groups"])
-    data["names"] = str(len(held["sources"]["labels"]))
+        assert study[m]["groups"]==40
+        row=study[m]["all"]
+        data[code+"_same"]=number(agreement[m]["first"]["oppose"]["agreement"]["mean"])
+        data[code+"_gain"]=number(row["cued"]["gain"]["mean"],True)
+        data[code+"_inv"]=number(row["cued"]["gain_I"]["mean"],True)
+        data[code+"_dm"]=number(row["equal"]["fixed_minus_M"]["mean"],True)
+        data[code+"_lb"]=number(natural[m]["ten"]["standard"]["contrasts"]["original"]["independent"][0],True,2)
+    for key,field in (("q_un","P"),("q_frame","frame_P")):
+        data[key]=number(held["models"]["qwen"]["estimates"]["source"][field][0])
     text = (HERE/"speaker.tpl").read_text()
     for k,v in data.items():
         assert text.count("@@"+k+"@@")==2
@@ -108,7 +236,8 @@ def listening(groups,data,split):
     """A private page next to the cached test recordings, with relative URLs and no server."""
     folder = HERE/"build"
     folder.mkdir(exist_ok=True)
-    recordings = (Q/"build"/split/"mixtures").resolve()
+    folder_key="review/confirmation" if split=="confirmation" else split
+    recordings = (Q/"build"/folder_key/"mixtures").resolve()
     for g,row in zip(groups,data["groups"],strict=True):
         clips = []
         for c in g["clips"]:
@@ -122,8 +251,9 @@ def listening(groups,data,split):
 
 
 def main():
+    os.chdir(HERE.parents[2])
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--listen",action="store_true",help="Link local recordings for both studies in build/listen.html")
+    parser.add_argument("--listen",action="store_true",help="Link local recordings for all studies in build/listen.html")
     args = parser.parse_args()
     root = Q/"evidence"
     studies,lists = {},{}
@@ -137,12 +267,20 @@ def main():
             assert all(c["stems"]==[r["stem"] for r in raw] for c in g["clips"])
             names.append(dict(index=g["index"],stems=[r["stem"] for r in raw]))
         studies[split] = payload(names,lambda m:make(m,root))
-    render(studies,HERE/"four.html")
-    script(read(Q/"results.json"),read(Q/"transfer.json"),HERE/"speaker.html")
+    add_discovery(studies["fresh"],root)
+    groups=read(root/"review/waves.json")["groups"]
+    names=[dict(index=g["index"],stems=g["clips"][0]["stems"]) for g in groups]
+    assert len(names)==40 and [r["index"] for r in names]==list(range(40))
+    lists["confirmation"]=groups
+    studies["confirmation"]=confirmation(names,root)
+    human=natural_summary(root,read(root/"review/human.json")["models"])
+    assert all("ten" in item["tests"] and "stress" in item["tests"] for item in human.values())
+    render(studies,HERE/"four.html",human)
+    script(read(Q/"transfer.json"),HERE/"speaker.html")
     if args.listen:
         for split,data in studies.items():
             listening(lists[split],data,split)
-        render(studies,HERE/"build/listen.html")
+        render(studies,HERE/"build/listen.html",human)
 
 
 if __name__=="__main__":

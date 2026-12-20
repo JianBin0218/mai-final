@@ -54,7 +54,7 @@ def payload(folder):
 def pack(out,content):
     with zipfile.ZipFile(out,"w") as z:
         for path,data in sorted(content.items()):
-            item = zipfile.ZipInfo(NAME+"/"+path,(2026,12,19,0,0,0))
+            item = zipfile.ZipInfo(NAME+"/"+path,(2026,12,20,0,0,0))
             item.create_system = 3
             item.external_attr = (0o100755 if path.endswith(".sh") else 0o100644)<<16
             z.writestr(item,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
@@ -113,6 +113,23 @@ def check(out,content,folder):
                  [sys.executable,"-B",q/"natural_lock.py","check"],
                  [sys.executable,"-B",q/"natural_replay.py"],
                  [sys.executable,"-B",q/"natural_verify.py"],
+                 [sys.executable,"-B",q/"review_lock.py","check","controlled"],
+                 [sys.executable,"-B",q/"review_lock.py","check","natural"],
+                 [sys.executable,"-B",q/"review_budget.py","complete"],
+                 [sys.executable,"-B",q/"review_witness.py"],
+                 [sys.executable,"-B",q/"review_cues.py","complete"],
+                 [sys.executable,"-B",q/"review_cue_test.py","--complete"],
+                 [sys.executable,"-B",q/"review_region.py","--complete"],
+                 [sys.executable,"-B",q/"review_human.py","complete"],
+                 [sys.executable,"-B",q/"review_scope.py","complete"],
+                 [sys.executable,"-B",q/"review_device.py","complete"],
+                 [sys.executable,"-B",q/"review_human_test.py","--complete"],
+                 [sys.executable,"-B",q/"review_exact.py","complete"],
+                 [sys.executable,"-B",q/"review_report.py","check"],
+                 [sys.executable,"-B",q/"review_stability.py","check"],
+                 [sys.executable,"-B",q/"stability_scores.py","complete"],
+                 [sys.executable,"-B",q/"stability_scores.py","audit"],
+                 [sys.executable,"-B",q/"stability_report.py","check"],
                  ["bash",v/"build.sh","strict"],[sys.executable,"-B",v/"viewer.py"] ]
     for command in commands:
         print(" ".join(map(str,command)),flush=True)
@@ -161,7 +178,11 @@ def main():
                     width=digest(Q/"width.json"),transfer=digest(Q/"transfer.json"),
                     human=digest(Q/"human.json"),merging=digest(Q/"merging.json"),
                     post_hoc=digest(Q/"prediction_check.json"),
-                    lock=digest(Q/"evidence/natural/lock.json"),natural=digest(Q/"evidence/natural/results.json"))
+                    lock=digest(Q/"evidence/natural/lock.json"),natural=digest(Q/"evidence/natural/results.json"),
+                    followup={n:digest(Q/"evidence/review"/(n+".json")) for n in
+                              ("lock-controlled","lock-natural","controlled","human","natural_cues","retrieval","budget",
+                               "qwen-six-law","dasheng-six-law","witness","stability/design","stability/lock",
+                               "stability/results","stability/original","stability/stress")})
         if not args.release:
             assert all(prior[k]==v for k,v in info.items())
         if args.check or args.release:
