@@ -171,6 +171,14 @@ def make(samples):
              if failures else
              "No first attempt in either new family triggered a second. A zero shift on this sample gives no new evidence "
              "about whether a retry helps when training fails. An empirical bootstrap cannot produce a failure it has never seen.")
+    flagset=[(i,t) for i,t in enumerate(new["training"]["wide"]) if t["flag"]]
+    (index,failed),=flagset
+    assert failed["seed"]==4124 and not ref["flags"]
+    assert all(task(new[k])=="Met all five" for k in SPLITS)
+    main=new["original"]
+    rate=main["per_fit"]
+    other=[v for j,v in enumerate(rate["lab"]) if j!=index]
+    missing=(1-wide["fraction"])**wide["n"]
     sections=[
         "# How often did the Qwen training failure recur?",
         "[Plan](stability.md) · [Training identity](evidence/review/stability/design.json) · "
@@ -184,12 +192,21 @@ def make(samples):
         formatted(new["original"]["contrasts"]["original"]["first"])+" pp on the same 100 files. "
         "The new sample addresses variability across training runs on fixed data. It cannot add independent recordings "
         "or change the original two-model decision.",
+        "The unfiltered Qwen sample passes all five criteria on each set. The 100-file lower limit passes −5 pp "
+        "but misses −3 pp. Its 99% Monte Carlo rank bracket is "+ci(main["standard"]["precision"]["mc99_lower"],3)+
+        " pp, so the −3 decision is close even at 100,000 draws. The bracket quantifies simulation error only. "
+        "We compare with the 192-mixture Matched reference throughout. This sample does not retest Matched+ or MiDashengLM.",
         "## Detecting a problem during training",
         "A flag requires at most 50% online single-question accuracy across the entire second epoch of balanced mixture training. "
         "For Matched we count 768 responses. For Fixed we count 5,376. The flag precedes the conversion to Wide and the "
         "four epochs of Lab fitting on 1,888 human answers. No run was filtered. We kept the same epoch choices and "
         "trained every Lab descendant. At a 10% failure rate the chance of at least one recurrence in 30 attempts is 95.8%.",
         flags(samples),
+        "Seed "+str(failed["seed"])+" reached "+number(failed["train"])+"% during the second epoch and "+
+        number(failed["development"])+"% on development pairs. On 100 files the compiled Wide writer obtained "+
+        number(rate["wide"][index],3)+"%, then Lab obtained "+number(rate["lab"][index],3)+
+        "%. Every other Lab fit scored between "+number(min(other),3)+"% and "+number(max(other),3)+
+        "%. Supervision left this run far below its peers.",
         "The upper limit inverts the binomial lower tail at 0.05, separately in each family, assuming independent draws "
         "from one training procedure with a common flag probability. The earlier ten suggested the rule. A flag is "
         "a training statistic and can miss other forms of poor performance.",
@@ -224,6 +241,10 @@ def make(samples):
         "only to describe the motivation for the new test.",
         retry_table(samples),
         comment,
+        "The new estimate of the Lab gain on 100 files is "+formatted(main["retry_effects"]["lab"]["shift"])+
+        " pp. Its interval includes zero. With only one flagged run, a bootstrap sample of 30 runs omits it with "
+        "probability (29/30)³⁰ = "+number(100*missing)+"%. When it is absent the estimated gain is exactly zero. "
+        "A positive interval for Lab minus Matched after a retry addresses a different question from whether retrying improves Lab.",
         "## Per-fit audit",
         "All entries except seed identifiers are percentages. † marks a training flag. Dev is the parent's paired score on "
         "32 development quartets. Rows align the two lists for display only. Inference keeps the two families independent. "
