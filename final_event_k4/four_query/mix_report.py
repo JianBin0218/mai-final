@@ -233,6 +233,7 @@ def report(a,natural,lock,parents,cost,law):
          '## What changed in training',
          'Only the stem supplied to the early writer changes. Cross-slot quartets cover all four truth combinations equally. Both backbones use the same index sequence. '
          'Within each backbone and seed, initial tensors, recordings, answer orders, reader prompts, targets, optimization and the number of updates are held fixed. Zero is the archived Matched+ fit. Fixed differs in architecture and optimization.',
+         'The [finer development grid](mix_between_results.md) checks three intermediate fractions after the first five Qwen pilot results. Its selection, costs and outcomes are separate from this seven-recipe test.',
          'The development rule maximizes P on 32 quartets at seed 17 subject to M within five points of zero or better. The separate compromise maximizes min(M, P). Both choices break ties by M and then by smaller fraction. '
          'Primary results average fits 23, 41, 53, 67 and 79. No votes are combined at inference.',
          f'The test uses 192 new source IDs with 192 distinct uploaders and {cohort["names"]} names. The five most frequent names account for {n}/192 sources. '

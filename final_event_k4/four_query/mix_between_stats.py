@@ -100,6 +100,11 @@ def compute(files=False):
             if files:
                 extra_proof(m,k,locks,files=True)
             chosen=extra_scores(m,k,locks)
+            if files:
+                for i,s in enumerate(SEEDS):
+                    saved,part=get_scores(LOCAL/m/"read"/(tag(k,s)+".npz"))
+                    assert part["input"]==score_input(m,k,s,locks)
+                    assert np.array_equal(saved["logits"],chosen[:,i].reshape(saved["logits"].shape))
             source=archive(m)
         else:
             assert k==choice["primary"]
@@ -159,6 +164,17 @@ def sections(report):
            "between families. The last column requires ΔM ≥ −5, ΔP > 0 and single follow-up accuracy above 50% at the lower "
            "limits under both quartet-only and crossed resampling. This analysis checks how the development choice changes. "
            "It gives no independent test replication or bound for an untested fraction.")
+    rows=[]
+    for m,label in MODELS.items():
+        fits=[read(path) for path in sorted((DEST/m).glob("early*.json"))]
+        assert len(fits)==(8 if label in changed else 3)
+        assert all(x["steps"]==448 and x["questions"]==10752 for x in fits)
+        rows.append([label,len(fits),sum(x["questions"] for x in fits),sum(x["steps"] for x in fits),
+                     p(sum(x["train_seconds"] for x in fits)/3600)])
+    yield "## Additional training cost"
+    yield table(["Reader","Fits","Read examples","Updates","Training hours"],rows)
+    yield ("These counts are additional to the 36 new fits per reader in the main grid. "
+           "Training hours exclude model loading, development and test evaluation.")
     yield ("The [numerical record](evidence/mix/between/results.json) includes per-fit levels and alternative fit coupling. "
            "The [lock](evidence/mix/between/lock.json) binds the choices and any additional weights to the primary experiment.")
 
