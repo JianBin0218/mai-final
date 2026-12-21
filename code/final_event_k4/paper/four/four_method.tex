@@ -1,0 +1,21 @@
+\paragraph{Can we store just four embeddings?}
+The byte limit still permits a long sequence at retrieval.
+For a stricter test we learn to pool the evidence into four acoustic inputs.
+Let $z_t$ be a restored frame in standardized transform coordinates.
+For slot $j$, give frames in the $j$th quarter a bonus $b_{jt}=4$, zero elsewhere. Compute
+\begin{align*}
+ a_{jt}&=\operatorname{softmax}_t(c_j^\top z_t+b_{jt}),\\
+ h_j&=g_j\odot\left(\mu+B\sum_t a_{jt}(\sigma\odot z_t)\right)+d_j .
+\end{align*}
+Here $\mu,B,\sigma$ are the shared center, basis and scales of \arm{Frame}.
+The gain $g_j$ and offset $d_j$ are shared across recordings.
+
+In \arm{Cued}, a question stem determines the four scorers $c_j$. We can supply the first stem at ingestion or the current stem at retrieval. A control replaces the question input to the scorer with a constant throughout training. The key projection and constant queries can then be multiplied together once. We call this writer \arm{Fixed}. It saves the four $h_j$ as BF16 and discards the frame file. It needs no language model at ingestion.
+
+\paragraph{Do the values need compression?}
+The byte limit allows vectors outside the trained subspace. Write $X_t$ for a projected encoder frame. Without quantization, the key score is $w_j^\top(X_t-\mu)$, where $w_j=B(c_j\oslash\sigma)$ and $\oslash$ divides elementwise. The constant $-w_j^\top\mu$ cancels in the softmax. Our follow-up \arm{Wide} therefore scores $X_t$ directly with $w_j$, adds the same bonus, and pools $X_t$ itself before the same affine map. No refitting is needed. Even on full features, the fitted scorer is blind to directions orthogonal to $B$. Only the pooled values can use them. The write needs only $12D$ shared floats and $8TD$ matrix multiply-accumulates after encoding.
+
+\paragraph{What reaches the reader?}
+For an early writer we evaluate each possible writing stem separately. A new process retrieves only the addressed record. It sees neither the earlier stem nor its answer. Current \arm{Cued} instead needs the compressed frame sequence to survive until the prompt arrives.
+
+All three selectors use four acoustic inputs per call with the midpoint rotary indices of the quarters. Proportional attention~\cite{tome} weights their keys by the represented lengths (Appendix~\ref{app:resources}). No extra frames enter the language model. We keep its weights frozen.

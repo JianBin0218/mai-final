@@ -1,12 +1,12 @@
 <!doctype html>
-<!-- site-source: 8c78de94c3a0eda84a93b4bc1fd37184ec5e092f -->
+<!-- site-source: 1fc8c796fedbadca089951f61eb511815012f3fd -->
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>音訊 Latent 瓶頸</title>
+<title>音訊記憶能回答下一題嗎？ · Multimodal AI</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="MAI 期末專題：音訊問答中的 latent 瓶頸。A、B、C 三條研究線的成果與下一步。">
+<meta name="description" content="聽完錄音只存四個向量，換題後還能答對嗎？研究結果、論文、直式 A0 海報與中英五分鐘講稿。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Noto+Serif+TC:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -135,8 +135,8 @@ h2 { font-size: clamp(26px, 2.2vw + 16px, 36px); line-height: 1.45; letter-spaci
 /* ---------- hero ---------- */
 .hero { padding-block: 104px 96px; }
 .hero .eyebrow { font: 400 13px/1.6 var(--sans); letter-spacing: .22em; color: var(--ink-3); }
-.hero h1 { margin-top: 34px; font-size: clamp(34px, 4.4vw + 14px, 64px); line-height: 1.38; letter-spacing: .04em; font-weight: 600; }
-.hero h1 em { font-family: var(--serif); font-style: italic; font-weight: 500; color: var(--a); padding: 0 .06em; letter-spacing: 0; }
+.hero h1, .hero h2 { margin-top: 34px; font-size: clamp(34px, 4.4vw + 14px, 64px); line-height: 1.38; letter-spacing: .04em; font-weight: 600; }
+.hero h1 em, .hero h2 em { font-family: var(--serif); font-style: italic; font-weight: 500; color: var(--a); padding: 0 .06em; letter-spacing: 0; }
 .hero .sub { margin-top: 36px; font-size: 18px; line-height: 2.05; color: var(--ink-2); }
 .byline { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 10px 32px; font: 400 13.5px/1.7 var(--sans); color: var(--ink-3); }
 .byline span { display: inline-flex; align-items: center; gap: 9px; }
@@ -457,15 +457,33 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
 footer .colophon b { font: italic 500 17px/1 var(--serif); color: var(--ink-2); margin-right: 10px; }
 footer .links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
 @media (max-width: 640px) { footer .wrap { grid-template-columns: 1fr; } }
+/* Final study and presentation */
+#overview { padding-block: clamp(40px, 5vw, 68px) 54px; }
+#overview h1 { margin: 16px 0 22px; font-size: clamp(30px, 5.1vw, 58px); }
+#overview :is(.eyebrow, strong) { color: var(--a); }
+#overview .intro { max-width: 52em; font-size: 17px; color: var(--ink-2); line-height: 1.9; }
+#overview .downloads { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-block: 24px 32px; font: 500 15px/1.6 var(--sans); }
+#overview .downloads a:first-child { background: var(--ink); color: var(--paper); padding: 10px 18px; text-decoration: none; }
+#overview figure { margin: 0; }
+#overview figure img { width: 100%; display: block; }
+#overview figcaption { font: 400 13px/1.85 var(--sans); margin-top: 11px; color: var(--ink-2); }
+#overview .limit { margin-top: 24px; color: var(--ink-2); }
+#early { border-top: 1px solid var(--rule); padding-top: 64px; }
+#early h2 { font-size: clamp(26px, 3.5vw, 42px); }
+@media (max-width: 640px) {
+  #overview h1 span { display: block; }
+  #overview .downloads { gap: 14px 20px; }
+}
 </style>
 </head>
 <body>
 
 <header class="mast" id="mast">
   <div class="wrap">
-    <a class="mark" href="#overview"><b>音訊 Latent 瓶頸</b><span>MAI Final Project</span></a>
+    <a class="mark" href="#overview"><b>音訊記憶</b><span>MAI Final Project</span></a>
     <nav class="nav" aria-label="頁面章節">
-      <a href="#architecture">架構</a>
+      <a href="#overview">成果</a>
+      <a href="#architecture">前期架構</a>
       <a href="#tracks">研究線</a>
       <a href="#results">結果</a>
       <a href="#roadmap">規劃</a>
@@ -477,9 +495,36 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
 <main>
 <section class="hero" id="overview">
   <div class="wrap">
+    <p class="eyebrow" lang="en">WHEN TO BIND A QUESTION TO AUDIO MEMORY</p>
+    <h1>聽完只存四個向量，<span>換題還能答對嗎？</span></h1>
+    <p class="intro">兩段錄音裡都有笑聲，只有第一段接著敲門。如果一開始只問有沒有笑聲，後來還能分辨哪段有敲門嗎？我們讓 Fixed 在問題出現前先存好四個向量，每次都讀同一份記憶。兩段都答對才算成功。</p>
+    <div class="downloads">
+      <a data-source="poster.pdf" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/poster.pdf">A0 直式海報 ↗</a>
+      <a href="talk-zh.pdf">中文講稿</a>
+      <a href="talk-en.pdf" lang="en">English talk</a>
+      <a data-source="report.pdf" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/report.pdf">論文</a>
+      <a href="https://github.com/JianBin0218/mai-final#readme">程式與可編輯檔</a>
+    </div>
+    <figure>
+      <a data-source="poster.pdf" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/poster.pdf"><img src="knock.png" width="1440" height="460" style="height:auto" alt="同一個 Qwen 寫入器先看到笑聲題或呼吸題時，都漏掉了敲門聲。看到敲門題時才答對整對。"></a>
+      <figcaption>上圖是事後挑出的單一例子，使用同一個 Cued 寫入器。敲門聲來自 <a href="https://freesound.org/s/413742/">Paul Sinnett</a>（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>），笑聲與拍手聲採用 CC0。</figcaption>
+    </figure>
+    <p class="limit">在另一批 48 組受控音訊上，每種方法各訓練五次。相較於開發集選出的首題寫入器，Fixed 的換題成對正確率在 Qwen2-Audio 從 8.96% 提升到 <strong>72.24%</strong>，在 MiDashengLM 從 6.58% 提升到 <strong>72.86%</strong>。若與只訓練原題的寫入器比較，Qwen 能否將原題退步控制在五個百分點內仍有不確定性。<a data-source="README.md" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/README.md">研究設計與限制</a></p>
+  </div>
+</section>
+<script>
+if (location.protocol === "file:") {
+  for (const a of document.querySelectorAll("#overview [data-source]")) {
+    if (a.dataset.source.endsWith(".pdf")) a.href = "../code/final_event_k4/paper/four/" + a.dataset.source;
+  }
+}
+</script>
+
+<section class="hero" id="early">
+  <div class="wrap">
     <div class="read">
-      <p class="eyebrow">MAI 期末專題　·　CLOTHO-AQA　·　QWEN2-AUDIO-7B</p>
-      <h1>只用 <em>K</em> 個向量聽一段錄音，<br>模型還答得對嗎？</h1>
+      <p class="eyebrow">前期研究紀錄　·　以下進度與規劃保留當時狀態</p>
+      <h2>只用 <em>K</em> 個向量聽一段錄音，<br>模型還答得對嗎？</h2>
       <p class="sub">我們把一段錄音壓成 K 個向量，再交給 Qwen2-Audio 回答問題。三條線分別研究聲音證據能保留多少、能不能依題目挑選，以及留下的證據能不能用來作答。</p>
       <div class="byline">
         <span><i class="swatch a"></i>A 線　瓶頸容量　<b>健賓</b></span>
@@ -596,7 +641,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
         <p class="pull">514 題中，K = 4 答對 69.0%，K = 16 答對 79.6%，提升 <b>10.6</b> 個百分點（95% 區間 8.0 至 13.4）。完整音訊為 82.5%。</p>
         <p>聲源／事件題提升 12.4 個百分點，占整體淨增答對約 84%。完整音訊領先 K = 16 的估計為 3.6 點，仍未通過事前設定的 5 點非劣性門檻。</p>
         <p>數量／關係題在開發集觀察到的 14.5 點落差，未在官方 test 的主要選項順序重現。時間規律與聲學屬性題仍有較大的區間，需按各自條件判讀。</p>
-        <p class="src"><a href="https://github.com/JianBin0218/mai-final/tree/main/phase2/a-final-v1" target="_blank" rel="noopener">官方 test 方案、案例與逐題結果</a></p>
+        <p class="src"><a href="https://github.com/JianBin0218/mai-final/tree/1fc8c796fedbadca089951f61eb511815012f3fd/phase2/a-final-v1" target="_blank" rel="noopener">官方 test 方案、案例與逐題結果</a></p>
         <h3>讀得到的線索，回答端用得上嗎？</h3>
         <p>探索實驗中，簡單分類器能從壓縮向量讀出相對音量，但兩個作答版本都接近猜測。下一步用只改變音量的錄音配對，檢查聲音線索的保留與使用。</p>
       </div>
@@ -663,7 +708,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
         <p>兩種選項順序結果相近。換成其他錄音的 latent 時，答案有 64–71% 跟著 donor 的正解，表示收益跟著實際給的聲音走。</p>
         <p>完整音訊、平均池化和 K = 16 都改善，彼此的差異無法判定（K = 16 減平均池化 +2 點，區間 −15 至 +18）。依事前規則，這輪支持轉接層教會解碼器這項任務，而不是讀出壓縮後才難用的證據。</p>
         <p>只用段數題訓練的轉接層會傷害自然題：K = 16 在 340 題由 82.1% 降到 59.7%。這輪為探索性，使用單一 checkpoint 和 A 線已用過的開發聲源。</p>
-        <p class="src">重算　<code>python analyze_c_readout.py</code>　·　<a href="https://github.com/JianBin0218/mai-final/tree/main/phase2/c-readout-v1" target="_blank" rel="noopener">方案與逐題分數</a></p>
+        <p class="src">重算　<code>python analyze_c_readout.py</code>　·　<a href="https://github.com/JianBin0218/mai-final/tree/1fc8c796fedbadca089951f61eb511815012f3fd/phase2/c-readout-v1" target="_blank" rel="noopener">方案與逐題分數</a></p>
       </div>
     </div>
   </div>
@@ -749,7 +794,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
     <p class="links">
       <a href="https://github.com/JianBin0218/mai-final" target="_blank" rel="noopener">GitHub</a>
       <a href="https://github.com/JianBin0218/mai-final/pull/1" target="_blank" rel="noopener">PR #1</a>
-      <a href="https://github.com/JianBin0218/mai-final/blob/main/PROJECT_HANDOFF.md" target="_blank" rel="noopener">研究進度文件</a>
+      <a href="https://github.com/JianBin0218/mai-final/blob/1fc8c796fedbadca089951f61eb511815012f3fd/PROJECT_HANDOFF.md" target="_blank" rel="noopener">研究進度文件</a>
     </p>
   </div>
 </footer>
@@ -1024,7 +1069,7 @@ const Scope = (() => {
   }
   function frame(ts) {
     if (!running) return;
-    const dt = Math.min(0.05, (ts - last) / 1000 || 0);
+    const dt = Math.max(0, Math.min(0.05, (ts - last) / 1000 || 0));
     last = ts;
     off = (off + dt * 8) % TOTAL;
     spawn(dt); update(dt); draw();
@@ -1195,19 +1240,19 @@ const SHARED = [
 ];
 const TRACKS = [
   { code: "A", name: "瓶頸容量與證據保留", owner: "負責　健賓", q: "壓成幾個向量後，還保有足夠的作答證據？", ms: [
-    { s: "done", t: "比較容量與壓縮方式", r: "比較學習式壓縮與固定平均池化，再用自然錄音測試增加容量的效果。", url: "https://github.com/JianBin0218/mai-final/blob/main/PROJECT_HANDOFF.md" },
-    { s: "done", t: "官方測試重現容量增益", r: "514 題上，K = 4 為 69.0%，K = 16 為 79.6%，完整音訊為 82.5%。", url: "https://github.com/JianBin0218/mai-final/tree/main/phase2/a-final-v1" },
-    { s: "done", t: "從向量讀出聲音線索", r: "交換向量成分能改變聲源題的答案。音量探索中，獨立讀出器也能辨認相對音量。", url: "https://github.com/JianBin0218/mai-final/blob/main/PROJECT_HANDOFF.md#已知相反正解的配對與音量讀出" },
-    { s: "next", t: "研究相對音量", r: "用配對錄音分辨音量線索能否保留、以及回答端怎麼使用。", url: "https://github.com/JianBin0218/mai-final/tree/main/phase2/a-level-contrast-v1" },
+    { s: "done", t: "比較容量與壓縮方式", r: "比較學習式壓縮與固定平均池化，再用自然錄音測試增加容量的效果。", url: "https://github.com/JianBin0218/mai-final/blob/1fc8c796fedbadca089951f61eb511815012f3fd/PROJECT_HANDOFF.md" },
+    { s: "done", t: "官方測試重現容量增益", r: "514 題上，K = 4 為 69.0%，K = 16 為 79.6%，完整音訊為 82.5%。", url: "https://github.com/JianBin0218/mai-final/tree/1fc8c796fedbadca089951f61eb511815012f3fd/phase2/a-final-v1" },
+    { s: "done", t: "從向量讀出聲音線索", r: "交換向量成分能改變聲源題的答案。音量探索中，獨立讀出器也能辨認相對音量。", url: "https://github.com/JianBin0218/mai-final/blob/1fc8c796fedbadca089951f61eb511815012f3fd/PROJECT_HANDOFF.md#已知相反正解的配對與音量讀出" },
+    { s: "next", t: "研究相對音量", r: "用配對錄音分辨音量線索能否保留、以及回答端怎麼使用。", url: "https://github.com/JianBin0218/mai-final/tree/1fc8c796fedbadca089951f61eb511815012f3fd/phase2/a-level-contrast-v1" },
   ] },
   { code: "B", name: "題幹導引", owner: "負責　cshsieh", q: "壓縮器先看題目，能不能挑對聲音證據？", ms: [
-    { s: "done", t: "測試題幹偏移", r: "直接加題幹會拉低表現。限制強度後，干擾減少，正確題幹相較錯置題幹仍沒有穩定增益。", url: "https://github.com/JianBin0218/mai-final/tree/main/phase2/guidance-v1" },
+    { s: "done", t: "測試題幹偏移", r: "直接加題幹會拉低表現。限制強度後，干擾減少，正確題幹相較錯置題幹仍沒有穩定增益。", url: "https://github.com/JianBin0218/mai-final/tree/1fc8c796fedbadca089951f61eb511815012f3fd/phase2/guidance-v1" },
     { s: "done", t: "測試逐槽路由與多事件錄音", r: "第二輪以合成錄音和 Clotho 多題訓練測試。兩種導引方式都未達預定成功標準。", url: "https://github.com/JianBin0218/mai-final/tree/931f3fa7361d46cf69944b3aedcc5275f50a15ca/phase2/b2-v2" },
     { s: "next", t: "聚焦同一錄音中的不同事件", r: "把多事件錄音上的初步訊號當作假說，用新聲源重測正確與錯置題幹的差距。", url: "https://github.com/JianBin0218/mai-final/blob/931f3fa7361d46cf69944b3aedcc5275f50a15ca/PROJECT_HANDOFF.md#對-b-線的建議" },
   ] },
   { code: "C", name: "回答端讀取證據", owner: "負責　pqweraddy", q: "固定壓縮後的向量，改變讀法能不能答得更好？", ms: [
     { s: "done", t: "訂出讀取證據的研究設計", r: "共用 A 線的 K = 16 向量，將變因放在回答端。先選擇事件數量作為可控制的聲音線索。", url: "https://github.com/JianBin0218/mai-final/blob/67425e739d4d5889c7047ea5525f800ad580da12/PROJECT_HANDOFF.md#c-線讓回答端讀取壓縮證據" },
-    { s: "done", t: "段數題轉接層探索", r: "固定 K = 16 時，受控段數題兩段皆對率從 0% 到 56%，自然開發題表現下降。", url: "https://github.com/JianBin0218/mai-final/tree/main/phase2/c-readout-v1" },
+    { s: "done", t: "段數題轉接層探索", r: "固定 K = 16 時，受控段數題兩段皆對率從 0% 到 56%，自然開發題表現下降。", url: "https://github.com/JianBin0218/mai-final/tree/1fc8c796fedbadca089951f61eb511815012f3fd/phase2/c-readout-v1" },
     { s: "next", t: "比較相對音量的讀取方式", r: "沿用同一組壓縮向量，比較答案門檻校準與小型轉接層，同時檢查自然題表現。" },
   ] },
 ];
@@ -1468,7 +1513,7 @@ const navLinks = $$(".nav a");
 const secObs = new IntersectionObserver((es) => {
   es.forEach((e) => { if (e.isIntersecting) navLinks.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); });
 }, { rootMargin: "-40% 0px -55% 0px" });
-["architecture", "tracks", "results", "roadmap", "faq"].forEach((id) => secObs.observe(document.getElementById(id)));
+["overview", "architecture", "tracks", "results", "roadmap", "faq"].forEach((id) => secObs.observe(document.getElementById(id)));
 
 /* ---------- roadmap ---------- */
 const STATUSES = [["idea", "想法", "Ideas"], ["planned", "計畫中", "Planned"], ["active", "進行中", "In progress"], ["done", "已完成", "Done"]];

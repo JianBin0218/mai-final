@@ -1,0 +1,98 @@
+{
+  "archived": false,
+  "checkpoint": "6373ba77d8a9a3cde32dbccc69cece2d7c8f3d56ea736e2492bdf95350b7bb60",
+  "corpus": "varied",
+  "development": {
+    "rank": 94.14,
+    "redirect": 88.28,
+    "redirect_pair": 77.54,
+    "yes": 50.2
+  },
+  "device": "NVIDIA RTX A6000",
+  "epoch": 2,
+  "identity": {
+    "inputs": {
+      "final_event_k4/coupling/pairing.py": "3ac7ece6d29e22213773e0287b55d9e92b0109ac605663691439167ac39c2fba",
+      "final_event_k4/coupling/train.py": "5b674cab4303979e2f1ec0918e358cb257d24a4da207fcfa0d48dd7af74ba8e0",
+      "final_event_k4/coupling/training.json": "2e07875ece0317fe3db041017367342c6218a4bd1215b444e73556a0c538c05a",
+      "final_event_k4/four_query/budget_design.py": "8e027ced575d297264a90c67d33ac05d763adcb84b0b59b7ba0481560e232232",
+      "final_event_k4/four_query/budget_train.py": "ebcd76a90cd899da190de8116ee9a783529494c235ae5e24ef0c5e5cc582e178",
+      "final_event_k4/four_query/evidence/natural/lock.json": "a3aba36307d2a5aa03cf729eab13f293c1d81689f9c403458842f33da7a9fd66",
+      "final_event_k4/four_query/evidence/natural/support_labels.json": "11ea4c5e4e0ab2fef1d89f90c03e0206b707960e1d974940ada8f46cd3e65d13",
+      "final_event_k4/four_query/evidence/review/qwen-encoder.json": "12944c89ee2cd755722aee6b5ebb3bcd1c3cfd84fe7442c3f905fa8528630c1a",
+      "final_event_k4/four_query/fixed.py": "0c9ee84aed72b001207550ab7081a641aa62afc455d37c93738b6eacbbf245ad",
+      "final_event_k4/four_query/four.py": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "final_event_k4/four_query/full_width.py": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "final_event_k4/four_query/natural_fit.py": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "final_event_k4/four_query/natural_label.py": "a3b95b3df3e6b235eb34c4f79c1af04bcb22a516762b241c464de90f7bda3210",
+      "final_event_k4/four_query/natural_supervised.py": "0dfeca3a5c794a747f2d041ca19aa06e2cf21c816768251940a01c69411b33f3",
+      "final_event_k4/four_query/natural_teach.py": "4f564b1cfeb7322b4723d470760f10a8134cfc9e8feb1e3103361b7ecf5afc9d",
+      "final_event_k4/four_query/natural_train.py": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "final_event_k4/four_query/review_fits.py": "092e0bc113451d606dc26dfd9c85c17a38a9f210cf9fbe6f852c625be68a7e75",
+      "final_event_k4/four_query/screen.py": "aea613d1008285f937715c466b2f9e37804d5581629053dd9cc581c57d87e632",
+      "final_event_k4/reuse/qwen/frame_pca.npz": "f6412d0c5f5b6b22c3d70854ae00f76e8675447147cdcd6bf6ebf7d4bd948c40"
+    },
+    "model": "qwen",
+    "protocol": "13b79337009b4dbba964664aa52a574083b19b50f682a908a35d65946fed1722",
+    "role": "wide",
+    "seed": 4123
+  },
+  "peak_MiB": 22311,
+  "questions": 10752,
+  "scores": "63d73dc2b3cccf3641da09da0d27eb3c44989e8e8162c0dd793762e62aba0e27",
+  "torch": "2.11.0+cu130",
+  "trace": {
+    "blind": true,
+    "device": "NVIDIA RTX A6000",
+    "records": [
+      {
+        "ce": 0.0,
+        "elapsed": 0.01,
+        "epoch": 0,
+        "peak_MiB": 22311,
+        "train": 0.0
+      },
+      {
+        "ce": 0.4588,
+        "elapsed": 124.93,
+        "epoch": 1,
+        "peak_MiB": 22311,
+        "train": 81.53
+      },
+      {
+        "ce": 0.1998,
+        "checkpoint": "6373ba77d8a9a3cde32dbccc69cece2d7c8f3d56ea736e2492bdf95350b7bb60",
+        "development": {
+          "rank": 94.14,
+          "redirect": 88.28,
+          "redirect_pair": 77.54,
+          "yes": 50.2
+        },
+        "elapsed": 260.28,
+        "epoch": 2,
+        "peak_MiB": 22311,
+        "pred": "111c6f72bd5c4023983f1845bbcf9cd24c73cfd13ff40a9caf65b28dd391d7d1",
+        "train": 93.49
+      }
+    ],
+    "settings": {
+      "batch": 24,
+      "bias_lr": 0.004,
+      "comparison": "wide",
+      "dense": false,
+      "epochs": 6,
+      "eval_batch": 16,
+      "extra": true,
+      "locality": 4.0,
+      "lr": 0.0004,
+      "model": "qwen",
+      "name": "review_wide_4123",
+      "prior_only": false,
+      "seed": 4123,
+      "stop_epoch": 2,
+      "varied": true
+    },
+    "torch": "2.11.0+cu130"
+  },
+  "updates": 448
+}

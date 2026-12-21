@@ -1,0 +1,734 @@
+{
+  "labels": "11ea4c5e4e0ab2fef1d89f90c03e0206b707960e1d974940ada8f46cd3e65d13",
+  "models": {
+    "dasheng": {
+      "fitted": {
+        "labels": {
+          "fits": [
+            {
+              "checkpoint": "3b00dc9fc038e0d04d0372ce4036005fc5d2cb243399bbc63aded2168cadb91b",
+              "development": {
+                "fp": 14.6875,
+                "hit": 86.875,
+                "pair": 74.21875
+              },
+              "epoch": 1,
+              "objectives": [
+                0.5017333030700684,
+                0.5017333030700684,
+                5.995034217834473,
+                0.30111223459243774
+              ],
+              "scores": "d6c883148ddec8c09c6d1fd0357909bcdec229d4fa90c4ec34e6d4a6e46237f8",
+              "seed": 17,
+              "steps": 236
+            },
+            {
+              "checkpoint": "c60203d66a3be8d29351007490af7ceb9ae01a8b19d2ec074b804b732fe17da4",
+              "development": {
+                "fp": 14.6875,
+                "hit": 86.875,
+                "pair": 74.84375
+              },
+              "epoch": 1,
+              "objectives": [
+                0.5259478688240051,
+                0.5259478688240051,
+                5.5142927169799805,
+                0.318904846906662
+              ],
+              "scores": "dd5fa4e049a506da6b007da45853d5cf84e71fdeb05381600908e8374473c0e3",
+              "seed": 23,
+              "steps": 236
+            },
+            {
+              "checkpoint": "3ee1462b0ae65c982d74ff9f9f40b0e3395b94d4eeff0f8cebe7a9fefe030e53",
+              "development": {
+                "fp": 12.1875,
+                "hit": 87.1875,
+                "pair": 77.8125
+              },
+              "epoch": 1,
+              "objectives": [
+                0.5176400542259216,
+                0.5176400542259216,
+                5.39597749710083,
+                0.318732887506485
+              ],
+              "scores": "28217610b377b766b46b87e2e4c82dc314fc68a5c0bc550ec742b8cb8ca55d00",
+              "seed": 41,
+              "steps": 236
+            },
+            {
+              "checkpoint": "f999b11685f94906a91d01af4587164f1baa02cc8c1f4a70bf161c559083ec3d",
+              "development": {
+                "fp": 19.375,
+                "hit": 86.25,
+                "pair": 71.71875
+              },
+              "epoch": 1,
+              "objectives": [
+                0.5168266892433167,
+                0.5168266892433167,
+                6.159783840179443,
+                0.34355565905570984
+              ],
+              "scores": "91d525cdd0889f73d5e41dbd60912764171f5cd873ab40a266dbee8e8e9e7580",
+              "seed": 53,
+              "steps": 236
+            },
+            {
+              "checkpoint": "36f5be60bade8860bb8299d672234b6d0a6935936e5427ef531d7c887d472b12",
+              "development": {
+                "fp": 16.875,
+                "hit": 89.6875,
+                "pair": 75.3125
+              },
+              "epoch": 1,
+              "objectives": [
+                0.5042482018470764,
+                0.5042482018470764,
+                5.906158924102783,
+                0.30740174651145935
+              ],
+              "scores": "8e5f26aa7fdc599d515c94660d96bf864238337ef20513eb5bf4294214c563c1",
+              "seed": 67,
+              "steps": 236
+            },
+            {
+              "checkpoint": "790f91709e906a94b75e246c19459d2f4fb3a01b1d72620217c4747bfa127c92",
+              "development": {
+                "fp": 14.374999999999998,
+                "hit": 88.75,
+                "pair": 76.09375
+              },
+              "epoch": 1,
+              "objectives": [
+                0.5054793953895569,
+                0.5054793953895569,
+                6.018989086151123,
+                0.31246867775917053
+              ],
+              "scores": "bc8638b481b03c5b1526e14ebdb643c865ea94fd0693bddc12de951fc950e864",
+              "seed": 79,
+              "steps": 236
+            }
+          ],
+          "summary": {
+            "fp": 15.364583333333334,
+            "hit": 87.60416666666667,
+            "pair": 75.0
+          }
+        },
+        "labels_delta": {
+          "fits": [
+            {
+              "checkpoint": "0298dc99fc4089659fa47bbe1faa2847d21c94d1194689cd7eb5f14dc9296c3c",
+              "development": {
+                "fp": 11.25,
+                "hit": 85.0,
+                "pair": 75.9375
+              },
+              "epoch": 1,
+              "objectives": [
+                1.5933544635772705,
+                0.6052886843681335,
+                3.9522621631622314,
+                0.8817487359046936
+              ],
+              "scores": "1c7a6e519e0830c52659efd9723985cf2a40bbf16c1e9ad13f16803028728694",
+              "seed": 17,
+              "steps": 236
+            },
+            {
+              "checkpoint": "05828e983dbb168d9433d5c0b446c09b0a44a9819df4dc54b2e564fda7096b23",
+              "development": {
+                "fp": 12.812499999999998,
+                "hit": 87.8125,
+                "pair": 76.25
+              },
+              "epoch": 1,
+              "objectives": [
+                1.4823287725448608,
+                0.6391541957855225,
+                3.3726978302001953,
+                1.5847855806350708
+              ],
+              "scores": "bfc4296549a4ee2519646919b0929aa7c3923d9ccbc86dc72986ba659a60e7d0",
+              "seed": 23,
+              "steps": 236
+            },
+            {
+              "checkpoint": "b95e39fe6d181e7b09e596e5d420f1e392cbb023067256cef40bfd15b0e4df55",
+              "development": {
+                "fp": 10.9375,
+                "hit": 85.9375,
+                "pair": 76.71875
+              },
+              "epoch": 1,
+              "objectives": [
+                1.4410943984985352,
+                0.6187535524368286,
+                3.2893645763397217,
+                1.2692068815231323
+              ],
+              "scores": "6b5c461150f827e26af657c66b086cd0970bcbb22a758a8b5dade724154ff806",
+              "seed": 41,
+              "steps": 236
+            },
+            {
+              "checkpoint": "a4b4f9d82893f400732fca0911b5d84112b93cf7740baee26f674628caeb5dc6",
+              "development": {
+                "fp": 10.9375,
+                "hit": 83.75,
+                "pair": 75.0
+              },
+              "epoch": 1,
+              "objectives": [
+                1.4730838537216187,
+                0.6216601729393005,
+                3.405691385269165,
+                1.4653457403182983
+              ],
+              "scores": "36d8c0dde2a6045b3a5a144a0e413c18e55d9f401537035fb19f799681c884be",
+              "seed": 53,
+              "steps": 236
+            },
+            {
+              "checkpoint": "8aed68bd89c90668a20d162986b0f8ff04ccb00ed24f0808682628097e37bc84",
+              "development": {
+                "fp": 13.4375,
+                "hit": 86.25,
+                "pair": 74.53125
+              },
+              "epoch": 1,
+              "objectives": [
+                1.421233892440796,
+                0.6372929811477661,
+                3.135762929916382,
+                1.4685090780258179
+              ],
+              "scores": "72e6a538af2c1e7ac970cc040342cfd09429222026fe3c1c8619d8c82a506e11",
+              "seed": 67,
+              "steps": 236
+            },
+            {
+              "checkpoint": "59d4c21ebcd436ba7a96cbb82efcff3efbf9331fb59d183f0035762e2629eed5",
+              "development": {
+                "fp": 12.5,
+                "hit": 87.5,
+                "pair": 76.09375
+              },
+              "epoch": 1,
+              "objectives": [
+                1.5729948282241821,
+                0.6409468650817871,
+                3.7281908988952637,
+                1.4428411722183228
+              ],
+              "scores": "4a6603bb41d58f2b0d4af27bda6d2b64d3760846b705b023d0f5444122044dab",
+              "seed": 79,
+              "steps": 236
+            }
+          ],
+          "summary": {
+            "fp": 11.979166666666666,
+            "hit": 86.04166666666667,
+            "pair": 75.75520833333333
+          }
+        }
+      },
+      "stop": {
+        "curve": [
+          {
+            "epoch": 1,
+            "fits": {
+              "labels": {
+                "checkpoint": "3b00dc9fc038e0d04d0372ce4036005fc5d2cb243399bbc63aded2168cadb91b",
+                "development": {
+                  "fp": 14.6875,
+                  "hit": 86.875,
+                  "pair": 74.21875
+                },
+                "epoch": 1,
+                "objectives": [
+                  0.5017333030700684,
+                  0.5017333030700684,
+                  5.995034217834473,
+                  0.30111223459243774
+                ],
+                "scores": "d6c883148ddec8c09c6d1fd0357909bcdec229d4fa90c4ec34e6d4a6e46237f8",
+                "steps": 236
+              },
+              "labels_delta": {
+                "checkpoint": "0298dc99fc4089659fa47bbe1faa2847d21c94d1194689cd7eb5f14dc9296c3c",
+                "development": {
+                  "fp": 11.25,
+                  "hit": 85.0,
+                  "pair": 75.9375
+                },
+                "epoch": 1,
+                "objectives": [
+                  1.5933544635772705,
+                  0.6052886843681335,
+                  3.9522621631622314,
+                  0.8817487359046936
+                ],
+                "scores": "1c7a6e519e0830c52659efd9723985cf2a40bbf16c1e9ad13f16803028728694",
+                "steps": 236
+              }
+            },
+            "pair": 75.078125
+          },
+          {
+            "epoch": 2,
+            "fits": {
+              "labels": {
+                "checkpoint": "ec6234aff314f7037cb5c114b8fb685495f0e002283df209371c5da1764f9fc9",
+                "development": {
+                  "fp": 16.875,
+                  "hit": 87.8125,
+                  "pair": 73.28125
+                },
+                "epoch": 2,
+                "objectives": [
+                  0.36513325572013855,
+                  0.36513325572013855,
+                  5.949817180633545,
+                  0.22663341462612152
+                ],
+                "scores": "3ad1d1aaeb490fb834ce929f32ae5eaf0206c85de118dd75973670bec9d6dc3a",
+                "steps": 236
+              },
+              "labels_delta": {
+                "checkpoint": "661e49dba84b8788d6726b2d62cbbb77fad836b467bc2b23fafed4a9c42b1a6c",
+                "development": {
+                  "fp": 12.1875,
+                  "hit": 86.25,
+                  "pair": 76.09375
+                },
+                "epoch": 2,
+                "objectives": [
+                  1.1238839626312256,
+                  0.5297613143920898,
+                  2.3764901161193848,
+                  0.6860588192939758
+                ],
+                "scores": "1883c1ea5ffb2f11946e5bbcc7c3a1285bcbeaf00034172debed159a83f67654",
+                "steps": 236
+              }
+            },
+            "pair": 74.6875
+          },
+          {
+            "epoch": 4,
+            "fits": {
+              "labels": {
+                "checkpoint": "6e6296aa95098ede758266a01a09b9b86ec424800b4e43daa3815c3d272dcf56",
+                "development": {
+                  "fp": 18.125,
+                  "hit": 89.0625,
+                  "pair": 72.34375
+                },
+                "epoch": 4,
+                "objectives": [
+                  0.2455461174249649,
+                  0.2455461174249649,
+                  5.919448375701904,
+                  0.1883944272994995
+                ],
+                "scores": "f2606cbe8b4c777b023145a386edd230ba9ff858479ad74e1c9b80bcd4dd4e37",
+                "steps": 236
+              },
+              "labels_delta": {
+                "checkpoint": "5ae881c2a6bfc820948d559f6b757320d4fb67f281ee364ea1c639c204a3ffac",
+                "development": {
+                  "fp": 11.25,
+                  "hit": 85.3125,
+                  "pair": 75.9375
+                },
+                "epoch": 4,
+                "objectives": [
+                  0.7863974571228027,
+                  0.41350996494293213,
+                  1.4915508031845093,
+                  0.6949601173400879
+                ],
+                "scores": "4642885efa82256a6ad1322cc45c75244320e8db4d2997397404b00b77c2fe6b",
+                "steps": 236
+              }
+            },
+            "pair": 74.140625
+          }
+        ],
+        "epoch": 1,
+        "seed": 17
+      }
+    },
+    "qwen": {
+      "fitted": {
+        "labels": {
+          "fits": [
+            {
+              "checkpoint": "1b69e769c9fa8568b543a561ce7c6eac5ebd41d93a048905247586d4ee623d0a",
+              "development": {
+                "fp": 20.0,
+                "hit": 85.625,
+                "pair": 67.96875
+              },
+              "epoch": 4,
+              "objectives": [
+                0.32176029682159424,
+                0.32176029682159424,
+                1.0346767902374268,
+                0.3211205005645752
+              ],
+              "scores": "9b39f0a4d47cae0a356dc7b6d604d3b38f81790b7d8517aa619491fb9b8a425b",
+              "seed": 17,
+              "steps": 236
+            },
+            {
+              "checkpoint": "8710715b91634101d8710fb031f8debd217b346b53384ae20624777a757c0160",
+              "development": {
+                "fp": 19.375,
+                "hit": 83.75,
+                "pair": 68.59375
+              },
+              "epoch": 4,
+              "objectives": [
+                0.30877411365509033,
+                0.30877411365509033,
+                0.8797203898429871,
+                0.2709285616874695
+              ],
+              "scores": "e79d52466294c50652e855c757e076ec7b46754563f1a4eb83c07ccf7984c6a5",
+              "seed": 23,
+              "steps": 236
+            },
+            {
+              "checkpoint": "ebadd3bfa1c974dcf60c57341f1b78ce2231349713e358d185fa241152cc37c2",
+              "development": {
+                "fp": 23.125,
+                "hit": 85.3125,
+                "pair": 65.625
+              },
+              "epoch": 4,
+              "objectives": [
+                0.3061924874782562,
+                0.3061924874782562,
+                1.0293521881103516,
+                0.32033711671829224
+              ],
+              "scores": "f1a0be9a2bc4f542e4380e0562f4a3aa72a2d813beede310672574f2e7c0c1a7",
+              "seed": 41,
+              "steps": 236
+            },
+            {
+              "checkpoint": "e5cf3e89e41d6b390ee001ce797f5230b01b9dceb32d82cf5e32e3b04602503d",
+              "development": {
+                "fp": 18.75,
+                "hit": 85.3125,
+                "pair": 70.625
+              },
+              "epoch": 4,
+              "objectives": [
+                0.3375628888607025,
+                0.3375628888607025,
+                0.85788893699646,
+                0.2774348258972168
+              ],
+              "scores": "86b55187684d133251abf97e8c70b3cf91393ae5d2ea64f783c01f269d760f0f",
+              "seed": 53,
+              "steps": 236
+            },
+            {
+              "checkpoint": "4a5be8c0f9ff3d388052cd4a6b962d3c40a2445937d01a293d8b81d97aa8d254",
+              "development": {
+                "fp": 20.3125,
+                "hit": 84.6875,
+                "pair": 67.34375
+              },
+              "epoch": 4,
+              "objectives": [
+                0.2844037413597107,
+                0.2844037413597107,
+                1.0283948183059692,
+                0.315614253282547
+              ],
+              "scores": "dc0a994781c76029c8240acc23c3159277505f5e4acf67403c11dda404fbc78c",
+              "seed": 67,
+              "steps": 236
+            },
+            {
+              "checkpoint": "c2d9744409a72983ef7cc1d6fcbb93af16b8de31834995fefdd3ad8b57897ca7",
+              "development": {
+                "fp": 19.6875,
+                "hit": 86.5625,
+                "pair": 69.6875
+              },
+              "epoch": 4,
+              "objectives": [
+                0.3322833776473999,
+                0.3322833776473999,
+                0.8398810029029846,
+                0.29244446754455566
+              ],
+              "scores": "86a0c9febddad7a27e297a8c13946c855e4ce0191c2f6802735b2e30f85f991b",
+              "seed": 79,
+              "steps": 236
+            }
+          ],
+          "summary": {
+            "fp": 20.208333333333332,
+            "hit": 85.20833333333333,
+            "pair": 68.30729166666667
+          }
+        },
+        "labels_delta": {
+          "fits": [
+            {
+              "checkpoint": "dd1a9739b4bbbbaef440757c6fa92bdc2c49be63c6f349e0e871128158fbee96",
+              "development": {
+                "fp": 17.5,
+                "hit": 87.8125,
+                "pair": 72.8125
+              },
+              "epoch": 4,
+              "objectives": [
+                0.4771116375923157,
+                0.3641592860221863,
+                0.4518091380596161,
+                0.35085996985435486
+              ],
+              "scores": "71db22eac024f80a7d41265c1f754c36bfd2296e6b94251bb3a9b164d9f414d1",
+              "seed": 17,
+              "steps": 236
+            },
+            {
+              "checkpoint": "458014c2713650c42ad25ed0c4320b27f7afa96e87d65a59034a7e10718efba7",
+              "development": {
+                "fp": 18.4375,
+                "hit": 83.75,
+                "pair": 70.15625
+              },
+              "epoch": 4,
+              "objectives": [
+                0.4727262854576111,
+                0.35707154870033264,
+                0.4626190662384033,
+                0.29754337668418884
+              ],
+              "scores": "ebd25ad4d66b6ee1ba1da7ef0744c683f0df84e149deade840c90d802fe43550",
+              "seed": 23,
+              "steps": 236
+            },
+            {
+              "checkpoint": "a4199101976ac31e9f53376656f654faf1ba7d5947d004205a4e3fe2038d89b3",
+              "development": {
+                "fp": 16.875,
+                "hit": 86.25,
+                "pair": 72.96875
+              },
+              "epoch": 4,
+              "objectives": [
+                0.4672718942165375,
+                0.35775721073150635,
+                0.43805915117263794,
+                0.3363010287284851
+              ],
+              "scores": "5e9f138d3f8a109aef43dde4053a225ecf6a8cf9e33fc29af151061c76625e5a",
+              "seed": 41,
+              "steps": 236
+            },
+            {
+              "checkpoint": "3f296b411aceadccb459844a521b4bdc0ebe49e8ff68951ab7699ddc90aa0bff",
+              "development": {
+                "fp": 19.375,
+                "hit": 86.5625,
+                "pair": 70.78125
+              },
+              "epoch": 4,
+              "objectives": [
+                0.4440078139305115,
+                0.3398909270763397,
+                0.41646769642829895,
+                0.2941277325153351
+              ],
+              "scores": "6fac0187edec2acba8b0596cfc4e7073cfeb0094a8c4548fd9d08141833a91ad",
+              "seed": 53,
+              "steps": 236
+            },
+            {
+              "checkpoint": "b3676578cf3cec516841a1de63d66b8ae458a0795edb021427c13a66ca27d90b",
+              "development": {
+                "fp": 16.5625,
+                "hit": 87.8125,
+                "pair": 73.59375
+              },
+              "epoch": 4,
+              "objectives": [
+                0.43919557332992554,
+                0.3383795917034149,
+                0.4032639265060425,
+                0.2964962124824524
+              ],
+              "scores": "30af24efa0db5ab69dd8c9b79bfa008093c13d442c6521c9f1ae90a3313b3b30",
+              "seed": 67,
+              "steps": 236
+            },
+            {
+              "checkpoint": "0768f0326128cfd5f784b9d9ed56a37281fafd0250001e526ec0ab163ade9d67",
+              "development": {
+                "fp": 21.25,
+                "hit": 88.75,
+                "pair": 71.25
+              },
+              "epoch": 4,
+              "objectives": [
+                0.4655875861644745,
+                0.3562086820602417,
+                0.4375160336494446,
+                0.324215829372406
+              ],
+              "scores": "62b9486840c54e97c94e312bf44c7a149017fc43e523db769251ede73b5d6fd9",
+              "seed": 79,
+              "steps": 236
+            }
+          ],
+          "summary": {
+            "fp": 18.333333333333332,
+            "hit": 86.82291666666667,
+            "pair": 71.92708333333333
+          }
+        }
+      },
+      "stop": {
+        "curve": [
+          {
+            "epoch": 1,
+            "fits": {
+              "labels": {
+                "checkpoint": "84d446dac2132733efc3f2a9cc7849388cbfa114fa2841f4f9ff96375d276597",
+                "development": {
+                  "fp": 17.5,
+                  "hit": 83.125,
+                  "pair": 68.75
+                },
+                "epoch": 1,
+                "objectives": [
+                  0.5963789224624634,
+                  0.5963789224624634,
+                  1.186034083366394,
+                  0.588362455368042
+                ],
+                "scores": "16ceed2907d42ff4e70c372c581bc1f140fd7013b0362453826e2b62ab606bac",
+                "steps": 236
+              },
+              "labels_delta": {
+                "checkpoint": "6ebfa1358480c3b25de5ac6d4c4c3608f5c80a0c78671951a61f3f84e27a4183",
+                "development": {
+                  "fp": 19.6875,
+                  "hit": 84.375,
+                  "pair": 67.8125
+                },
+                "epoch": 1,
+                "objectives": [
+                  0.7644243240356445,
+                  0.549416184425354,
+                  0.8600319027900696,
+                  0.6694613695144653
+                ],
+                "scores": "f291a2610318a095828c28587394c3842361164b15f6ae0b78d2ed87c031a7be",
+                "steps": 236
+              }
+            },
+            "pair": 68.28125
+          },
+          {
+            "epoch": 2,
+            "fits": {
+              "labels": {
+                "checkpoint": "383a7c07152bdb9a4a07d260746fba168993331a1a3e65e8e6982b6979a6b4cc",
+                "development": {
+                  "fp": 16.875,
+                  "hit": 82.8125,
+                  "pair": 68.28125
+                },
+                "epoch": 2,
+                "objectives": [
+                  0.4664623439311981,
+                  0.4664623439311981,
+                  0.9467721581459045,
+                  0.4222364127635956
+                ],
+                "scores": "2bf3ad14ab719d8983c981b5874016cc87f4f605d1327d05d47477aa6da568f0",
+                "steps": 236
+              },
+              "labels_delta": {
+                "checkpoint": "a1c7e4b7009ce2bfb29d5863505e1c1ce84b945eb51e402c082a4423459b9420",
+                "development": {
+                  "fp": 17.8125,
+                  "hit": 85.625,
+                  "pair": 70.625
+                },
+                "epoch": 2,
+                "objectives": [
+                  0.6402841210365295,
+                  0.47794732451438904,
+                  0.6493478417396545,
+                  0.488186240196228
+                ],
+                "scores": "d0b0bdb5d11e0554010db24052a10e2ac85659d3a6922f2721a215f8175c52e1",
+                "steps": 236
+              }
+            },
+            "pair": 69.453125
+          },
+          {
+            "epoch": 4,
+            "fits": {
+              "labels": {
+                "checkpoint": "1b69e769c9fa8568b543a561ce7c6eac5ebd41d93a048905247586d4ee623d0a",
+                "development": {
+                  "fp": 20.0,
+                  "hit": 85.625,
+                  "pair": 67.96875
+                },
+                "epoch": 4,
+                "objectives": [
+                  0.32176029682159424,
+                  0.32176029682159424,
+                  1.0346767902374268,
+                  0.3211205005645752
+                ],
+                "scores": "9b39f0a4d47cae0a356dc7b6d604d3b38f81790b7d8517aa619491fb9b8a425b",
+                "steps": 236
+              },
+              "labels_delta": {
+                "checkpoint": "dd1a9739b4bbbbaef440757c6fa92bdc2c49be63c6f349e0e871128158fbee96",
+                "development": {
+                  "fp": 17.5,
+                  "hit": 87.8125,
+                  "pair": 72.8125
+                },
+                "epoch": 4,
+                "objectives": [
+                  0.4771116375923157,
+                  0.3641592860221863,
+                  0.4518091380596161,
+                  0.35085996985435486
+                ],
+                "scores": "71db22eac024f80a7d41265c1f754c36bfd2296e6b94251bb3a9b164d9f414d1",
+                "steps": 236
+              }
+            },
+            "pair": 70.390625
+          }
+        ],
+        "epoch": 4,
+        "seed": 17
+      }
+    }
+  },
+  "penalty": 0.25
+}

@@ -1,0 +1,52 @@
+\apppage{Four acoustic inputs at retrieval}{resources}{%
+\begin{panel}
+\sformat
+\caption{\textbf{What can we remove?} Paired accuracy on the \fourval{groups} discovery quartets in Table~\ref{tab:partition}. Intervals resample quartets. We fix the epoch using \arm{Fixed}. The shorter read uses 128 then four positions on Qwen and eight on MiDashengLM. Earlier cue changes only the question entering the selector. Centroids use no language model.}
+\label{tab:ablation}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Qwen2-Audio}&\multicolumn{2}{c}{MiDashengLM}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Condition & $P$ (\%) & 95\% interval & $P$ (\%) & 95\% interval\\
+\midrule
+\rows{ablation_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Four inputs without training.} From the same encoder pass, average quarters or merge locally or globally before projection~\cite{ltbm}. Read each file with either position rule. The final column reruns \arm{Fixed} for familiar names and \arm{Wide} for withheld names. Repeating encoding flips \fourval{qwen/benchmark/fresh/changed} and \fourval{dasheng/benchmark/fresh/changed} of 15,360 familiar-name decisions. $P$ shifts by less than 0.2 pp.}
+\label{tab:merging}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Consecutive positions}&\multicolumn{3}{c}{Quarter geometry}&\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Model & Names & Avg & Local & Global & Avg & Local & Global & Learned\\
+\midrule
+\rows{benchmark_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Training.}
+Use 48 templates six times with new sources. Center the highest-energy crop of random length 0.30--5.00\,s with 10\,ms fades. Include the 192 originals. The exposure control repeats those seven times. Alternate layouts by epoch. Use 24 questions per batch, AdamW, unit norm clipping and a six-epoch cosine schedule starting at 0.0004 for attention and 0.004 for gains and offsets.
+
+Rank epochs 1, 2, 4 and 6 by seed 17 paired accuracy on 32 development quartets. Break ties by earlier epoch then full duration. Both models selected crops at epoch two for \arm{Fixed}. Collection required one model within five points of its reference across fits.
+
+\paragraph{Selector.}
+Use 64-dimensional keys. Add a gated linear stem projection to each learned query. Sum frozen suffix embeddings without options, center over 49 stems and normalize to $\sqrt D$. For \arm{Fixed} feed ones, then fold each query into the key matrix and divide by eight for $c_j$. With gains and offsets this costs 132 or 128.5\,KiB in FP32 at ingestion only.
+
+\paragraph{Positions.}
+Use each quarter's earlier midpoint between boundaries $\lfloor jT/4\rfloor$ and keep text positions. Add log visible length to acoustic attention scores. Four consecutive positions with ordinary attention give \fourval{qwen/dev/pilot_dense_P}\% and \fourval{dasheng/dev/pilot_dense_P}\% on development for seed 17 without refitting.
+
+\paragraph{Controls.}
+Calibrate maximum half-file centroid cosine on training data. Time interleaved reads of 128 clips with cached prompts, host bytes, reconstruction, all calls and GPU synchronization.
+
+\paragraph{Merging.}
+Match odd to even tokens by cosine within eight parity indices for Local. Average into destinations and iterate in time order. Group five frames first on MiDashengLM. The original study kept 25--75\%~\cite{ltbm}.
+
+\paragraph{Withheld names.}
+With equal weights per name \arm{Wide} scores \fourval{qwen/transfer/equal}\% and \fourval{dasheng/transfer/equal}\%. Omitting the pilot gives \fourval{qwen/transfer/without}\% and \fourval{dasheng/transfer/without}\%. With matched seeds it keeps \fourval{qwen/transfer/kept} of \fourval{qwen/transfer/pre} and \fourval{dasheng/transfer/kept} of \fourval{dasheng/transfer/pre} successful \arm{Matched} original trials.
+\end{twoparts}

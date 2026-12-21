@@ -1,0 +1,86 @@
+{
+  "choices": {
+    "dasheng": {
+      "design": "34cffea009a0d89955f190c593cceb1dd806d798f74458e19bad75e322b821c9",
+      "extra": [
+        {
+          "M": 68.75,
+          "P": 4.00390625,
+          "S": 65.0390625,
+          "k": 5,
+          "single": 49.267578125
+        },
+        {
+          "M": 57.8125,
+          "P": 7.32421875,
+          "S": 46.484375,
+          "k": 6,
+          "single": 49.853515625
+        },
+        {
+          "M": 73.2421875,
+          "P": 4.6875,
+          "S": 67.3828125,
+          "k": 7,
+          "single": 50.146484375
+        }
+      ],
+      "model": "dasheng",
+      "primary": 0,
+      "selected": 0
+    },
+    "qwen": {
+      "design": "34cffea009a0d89955f190c593cceb1dd806d798f74458e19bad75e322b821c9",
+      "extra": [
+        {
+          "M": 76.7578125,
+          "P": 7.32421875,
+          "S": 65.625,
+          "k": 5,
+          "single": 50.78125
+        },
+        {
+          "M": 54.296875,
+          "P": 30.95703125,
+          "S": 8.59375,
+          "k": 6,
+          "single": 64.013671875
+        },
+        {
+          "M": 55.859375,
+          "P": 50.78125,
+          "S": 4.1015625,
+          "k": 7,
+          "single": 74.755859375
+        }
+      ],
+      "model": "qwen",
+      "primary": 4,
+      "selected": 4
+    }
+  },
+  "design": "34cffea009a0d89955f190c593cceb1dd806d798f74458e19bad75e322b821c9",
+  "files": {
+    "final_event_k4/four_query/evidence/mix/between/dasheng-choice.json": "3cdb78a8988042acb8f48a808ed44ea69f6da227c2df8f76e8966464a9d4bf49",
+    "final_event_k4/four_query/evidence/mix/between/dasheng/early05-17.json": "807455b1cb759287745e38d14c090f19d1779b4ddb55f5d499a3bdb732003332",
+    "final_event_k4/four_query/evidence/mix/between/dasheng/early05-17.npz": "055b2cddefb7269d1069d9638902e87e3e2acae21c117a10a3164f01675dab56",
+    "final_event_k4/four_query/evidence/mix/between/dasheng/early06-17.json": "fd90578457d28e611a73d9b5738080d3c0172a6222610318175b59991414a4e6",
+    "final_event_k4/four_query/evidence/mix/between/dasheng/early06-17.npz": "551727ad3ff0d2ea81c881d887994d57ecf07e051a9b31896a414c2942b56eac",
+    "final_event_k4/four_query/evidence/mix/between/dasheng/early07-17.json": "7d377bca0131a98270deba65ddf3a84e6ce01b0e3a91a3447300211a38def9a3",
+    "final_event_k4/four_query/evidence/mix/between/dasheng/early07-17.npz": "4b1797ec17de2d7f707022b85f972984aee9b8f760e9ec29e687650ba555a794",
+    "final_event_k4/four_query/evidence/mix/between/design.json": "34cffea009a0d89955f190c593cceb1dd806d798f74458e19bad75e322b821c9",
+    "final_event_k4/four_query/evidence/mix/between/qwen-choice.json": "98e530c33320cccd11b36c2f42b472f05ca4879f6d45e8f6418fbc424d87ec38",
+    "final_event_k4/four_query/evidence/mix/between/qwen/early05-17.json": "e5e3d05e650f958b7a59bc63635e43e6387b1081b2423ade15ef51cc6afdf077",
+    "final_event_k4/four_query/evidence/mix/between/qwen/early05-17.npz": "6a8410e0174da9c7a4094b4b661c0d7220e8f17f3afd24d9491744711e80dc88",
+    "final_event_k4/four_query/evidence/mix/between/qwen/early06-17.json": "386f29fc7bff3e42557a03cebe7441a08e7d754ee4e95bbf3f1c618e27597449",
+    "final_event_k4/four_query/evidence/mix/between/qwen/early06-17.npz": "a03ba46b65f47c08b0af78891c9e6fa1643547d1a0347d4a4beac0920d356a92",
+    "final_event_k4/four_query/evidence/mix/between/qwen/early07-17.json": "3bf9330f9eebde45eaab31dd5fe79b6437795338f3bcccc6f95f7ee001e917a8",
+    "final_event_k4/four_query/evidence/mix/between/qwen/early07-17.npz": "ff04286791edb0bf68f489b36b76ec4b106ce4f3653f0318fc4ce8be78054832",
+    "final_event_k4/four_query/evidence/mix/dasheng-choice.json": "36f8944a3ec32fd1e3c452d4bd2bc614b73b141d86af377f9a7cd2b0666061ea",
+    "final_event_k4/four_query/evidence/mix/qwen-choice.json": "1d8c191890d139dd58e3dda597aeb03fe56ba87602942d91a6e5f06a7fc00d90",
+    "final_event_k4/four_query/mix_between.md": "864e03ac8096013fcfd4ec4427a5a4e3e046e5c1a4287b4a358770bc1c0ff892",
+    "final_event_k4/four_query/mix_between_infer.py": "22177ce820ddcc20acd7fe04fe63d18cb0406ffb21bbb52ec8e3e9dc201333c9",
+    "final_event_k4/four_query/mix_between_stats.py": "4d7228fe14589fa6ffc5f00364de75dc1a4d6ee4b5cff3e6eafc296b885c1749"
+  },
+  "primary": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da"
+}

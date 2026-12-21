@@ -1,0 +1,54 @@
+\apppage{Which recordings informed each decision?}{protocol}{%
+\begin{panel}
+\tformat
+\caption{\textbf{Order of the studies.} Each source quartet supplies four mixtures per timing. Changing the timing adds no independent group. The expanded training set reuses some parents across groups. A dash marks a task using unmodified recordings.}
+\label{tab:chronology}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrl@{}}
+\toprule
+Source & Purpose & Parents & Quartets & What was chosen or measured\\
+\midrule
+ESC-50 & Training & 192 & 48 & Five assignments per seed and model\\
+FSD50K & First study & 256 & 64 & Test assignments, then select readers\\
+FSD50K & Familiar names & 320 & 80 & Test the full-size feature files\\
+FSD50K & Withheld names & 256 & 64 & Test transfer, then develop new code\\
+DESED & Domestic audio & 144 & -- & Compare 48 unmodified triads\\
+FSD50K & Earlier follow-ups & 768 & 192 & Additional coding studies in the archive\\
+\midrule
+Clotho-AQA & Earlier studies & -- & -- & Human prompts and short answers in archive\\
+\midrule
+ESC-50 & Additional training & 841 & 288 & Train four-input writers on 48 templates\\
+FSD50K & Four inputs & \fourval{clips} & \fourval{groups} & Test fixed pooling on familiar names\\
+FSD50K & Full width & \fourval{transfer/n} & \fourval{transfer/groups} & Test \arm{Wide} with withheld names\\
+Clotho-AQA & Development & 80 & -- & Select settings on earlier binary questions\\
+Clotho-AQA & Adaptation & 472 & -- & Fit writers with a frozen reader or labels\\
+Clotho-AQA & Four inputs & 100 & -- & Test on 400 questions, then repeat fitting\\
+FSD50K & Further test & 160 & 40 & Compare exposure and distinguish cue losses\\
+Clotho-AQA & Stress test & 20 & -- & Test on files with unequal answer counts\\
+FSD50K & Mixed training test & 192 & 48 & Test joint training and replicate the cue comparison\\
+\bottomrule
+\end{tabular*}
+\end{panel}}
+\begin{twoparts}
+\paragraph{Original writers.}
+Use seeds 17, 23, 41, 53, 67 and 79, with identical starts per seed across assignments. Initialize queries as zero-mean Gaussians with embedding-table standard deviation. Set bias to zero and scale to the ratio of embedding and query-state RMS on 16 fixed training files without a stem. Transform in FP32 and read BF16.
+
+Visit each of 192 peak-normalized (0.9) mixtures twice in opposite layouts. Use four targets per AdamW step, 384 steps, rate $10^{-3}$, no decay and unit clipping.
+
+\paragraph{Counts.}
+Each cross-slot intervention uses each text pair twice per layout. For 1,536 targets, \arm{Agree} has 768 of each truth match, \arm{Oppose} 768 of each mismatch and \arm{Balanced} 384 of each combination.
+
+\paragraph{Selecting sources.}
+From both FSD50K partitions require 0.30--5 seconds, known uploader and one mapped name. Other tags can occur. Withheld sets exclude familiar tags. Narrow mappings require supporting tags, e.g., door for knock. For the first 576 sources and next 768, check earlier IDs, uploader names and decoded audio against ESC-50, FSD50K, UrbanSound8K~\cite{urban} and Clotho~\cite{clotho} where available. Modified duplicates can evade these checks.
+
+The first four-input test excludes earlier IDs and known ESC, FSD and human-study uploaders. Of 320 uploaders, 69 are absent from a wider project inventory (\fourval{strict} intact quartets). The \arm{Wide} test enforces this wider exclusion. None of its sources duplicate 6,300 earlier decoded signals. All \fourval{transfer/names} withheld stems occur in earlier evaluations. Related concepts may occur in pretraining.
+
+The 40 quartets exclude training, development, both 80-quartet four-input tests and the human sets. Among 160 distinct uploaders, \rv{overlap} occur in wider inventories.
+
+A further 48 quartets use 24 familiar names and 192 new sources, each from a distinct uploader. We exclude known ESC, FSD development and human-set uploaders. Other test contributors can recur. The first 32 quartets also exclude the prior 40 groups' uploaders. Of the remaining 64 sources, 43 have that overlap. Only three uploaders in the 48 are absent from wider inventories. Neither sample repeated an excluded decoded waveform.
+
+\paragraph{Changing one sound.}
+Center sources in five-second slots and normalize to unit RMS including padding. For maximum absolute samples $a,b$ across the two choices per slot, apply gain $0.94/(a+b)$ throughout. Quantize at 16 bits, 44.1\,kHz. Sequential substitutions leave the entire retained slot unchanged.
+
+\paragraph{Domestic recordings.}
+Within each triad of distinct videos, ask about an event on its own recording and another. The third event gives an initial question negative on both. Resample all six choices together. Other content changes preclude the grid analysis.
+\end{twoparts}

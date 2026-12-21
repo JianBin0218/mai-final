@@ -1,0 +1,96 @@
+# When to Bind a Question to Audio Memory
+
+**Multimodal AI Final Project**
+
+[Course paper](code/final_event_k4/paper/four/report.pdf) · [A0 portrait poster](code/final_event_k4/paper/four/poster.pdf) · [Interactive decisions](code/final_event_k4/paper/four/four.html) · [Five-minute poster talk](code/final_event_k4/paper/four/speaker.html)
+
+Open `code/final_event_k4/paper/four/speaker.html` beside the two PDFs and `four.html` for the offline demonstration. Print the portrait A0 poster at actual size (841 × 1189 mm). The group has five minutes. Choose English or Traditional Chinese, then start the timer. Aim to finish by 4:40. The script, cue card and Q&A each print on one A4 page. To examine the main result, follow its link to the knocking example. Run through the two earlier questions and the current question. The target question, the audio pair and the reader stay fixed. The display uses archived A/B decisions. The example was chosen after scoring.
+
+The 80 familiar-name groups motivated a test on 40 additional groups. The two new views use the same 48 later groups. “Mixed training” compares seven training fractions on five held-out fits. Select Omit to remove the writing question from Matched+ or Blind+ to omit it during training as well. “Cue test” compares three writing cues on the six frozen Cued fits. Expand the three criteria to see the lower interval endpoints with and without fit resampling. Open the slider under “Mixed training” for a post hoc comparison at different rates of question changes in use. It compares Fixed against all seven recipes for paired and single success. The 40-group slider compares one named writer with Fixed using paired success. The 80 withheld-name groups answer a separate question. The natural-recording panel shows why the same average difference can lead to different conclusions when training fits are paired or resampled independently. Set the margin to −3, −5 or −10 points. The prespecified value is −5. Select seed 2015 below the chart to inspect the low-scoring Qwen fit. The panel keeps every run. The separate Qwen stability sample reuses those recordings and leaves both original decisions intact.
+
+| Research question | Evidence |
+|---|---|
+| How can changing the memory read during training reverse a shortcut? | Figures 1–2 and Section 3 |
+| Do follow-ups contradict the model’s own prediction? | [First-question audit](code/final_event_k4/four_query/prediction_check.json) |
+| What do the two accuracies and signed score fail to identify? | Section 4, Appendix B and [counterexample and exact enumeration](code/final_event_k4/four_query/mix_theory.py) |
+| Does changing the writer’s question matter on identical stored features? | Figures 3–4 and Table 1 |
+| What happens when writers see the same 10,752 question exposures? | Tables 7 and 10 and the [training ledger](code/final_event_k4/four_query/evidence/review/budget.json) |
+| Does learning to answer both questions help? | Table 2, Figure 6 and the [mixed training study](code/final_event_k4/four_query/mix_study.md) |
+| How far can a different training fraction go? | [Bound over all seven recipes and their mixtures](code/final_event_k4/four_query/mix_frontier.md) and [finer development grid](code/final_event_k4/four_query/mix_between_results.md) |
+| Can the same architecture work without the question? | Table 2 and the [omission and retraining control](code/final_event_k4/four_query/mix_blind_results.md) |
+| How often must the question change? | [Post hoc comparison across seven recipes, for pairs and single answers](code/final_event_k4/four_query/mix_use.md) |
+| What can an oracle choosing between two earlier answers recover? | Figure 5, Appendix E and [cue analysis](code/final_event_k4/four_query/review_scope.md) |
+| What if questions use names held out of fitting? | Table 3 and [31-name study](code/final_event_k4/four_query/transfer.json) |
+| How much do learned weights add to training-free pooling? | [Equal-length comparisons](code/final_event_k4/four_query/merging.json) |
+| Can the frozen reader teach the writer? | Table 4 and [original natural study](code/final_event_k4/four_query/natural_study.md) |
+| What survives independent refitting and an expanded reference? | Appendix G and [complete follow-up](code/final_event_k4/four_query/review_study.md) |
+| Did the Qwen training flag recur? | [Separate plan](code/final_event_k4/four_query/stability.md) and [all 30 additional fits per family](code/final_event_k4/four_query/stability_results.md) |
+| Does retrieval hardware matter? | [Reading the same records on the original hardware](code/final_event_k4/four_query/evidence/review/retrieval.json) |
+
+## Run from the extracted folder
+
+Verify the checksums from this directory with `sha256sum -c SHA256SUMS`. The commands below run on CPU. The Python replay commands require Python 3.10 and NumPy 2.2.6. They audit the four-vector experiment from saved option scores and reproduce every estimate and interval, including the negative results. No model, GPU, network connection or waveform is needed.
+
+```sh
+cd code
+python3 -B restore_scores.py
+export CUDA_VISIBLE_DEVICES='' OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+taskset -c 0-3 python3 -B final_event_k4/four_query/test_cpu.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/replay.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/width_replay.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/transfer_replay.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/human.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/merging.py
+taskset -c 0-3 python3 -B final_event_k4/four_query/prediction_check.py
+q=final_event_k4/four_query
+taskset -c 0-3 python3 -B "$q/natural_sources.py" check
+taskset -c 0-3 python3 -B "$q/natural_score_test.py"
+taskset -c 0-3 python3 -B "$q/natural_dev.py" check
+taskset -c 0-3 python3 -B "$q/natural_label.py" check
+taskset -c 0-3 python3 -B "$q/natural_lock.py" check
+taskset -c 0-3 python3 -B "$q/natural_replay.py"
+taskset -c 0-3 python3 -B "$q/natural_verify.py"
+taskset -c 0-3 python3 -B "$q/review_lock.py" check controlled
+taskset -c 0-3 python3 -B "$q/review_lock.py" check natural
+taskset -c 0-3 python3 -B "$q/review_witness.py"
+for stage in review_budget review_cues review_human review_scope review_device review_exact
+do
+    taskset -c 0-3 python3 -B "$q/$stage.py" complete || exit 1
+done
+for stage in review_cue_test review_region review_human_test
+do
+    taskset -c 0-3 python3 -B "$q/$stage.py" --complete || exit 1
+done
+taskset -c 0-3 python3 -B "$q/review_report.py" check
+taskset -c 0-3 python3 -B "$q/review_stability.py" check
+taskset -c 0-3 python3 -B "$q/stability_scores.py" complete
+taskset -c 0-3 python3 -B "$q/stability_scores.py" audit
+taskset -c 0-3 python3 -B "$q/stability_report.py" check
+taskset -c 0-3 python3 -B "$q/mix_privacy.py" check
+taskset -c 0-3 python3 -B "$q/mix_lock.py" complete
+taskset -c 0-3 python3 -B "$q/mix_theory.py" check
+taskset -c 0-3 python3 -B "$q/mix_stats.py" check
+taskset -c 0-3 python3 -B "$q/mix_natural.py" check
+taskset -c 0-3 python3 -B "$q/mix_law.py" check
+taskset -c 0-3 python3 -B "$q/mix_test.py" --complete
+taskset -c 0-3 python3 -B "$q/mix_report.py" check
+taskset -c 0-3 python3 -B "$q/mix_between.py" check
+taskset -c 0-3 python3 -B "$q/mix_between_stats.py" check
+taskset -c 0-3 python3 -B "$q/mix_blind.py" check
+taskset -c 0-3 python3 -B "$q/mix_blind_stats.py" check
+taskset -c 0-3 python3 -B "$q/mix_use.py" check
+taskset -c 0-3 python3 -B final_event_k4/paper/four/viewer.py
+bash final_event_k4/paper/four/build.sh strict
+```
+
+The independent checks include all 4,096 response patterns, a constructive proof checked on 9,929 feasible points, both answer orders, all 14 nonconstant four-label patterns, and the recorded exchanges. The complete six-fit bootstrap distribution in `review_exact.py` takes several minutes. The other commands can use its archived results. The last line requires TeX Live with pdfLaTeX, BibTeX, XeLaTeX, TikZ, the Lato fonts and PyMuPDF. The four rebuilt files appear in `code/final_event_k4/paper/four/`. Use a separate copy of the extracted folder for rebuilding so you can compare the results with the original checksums.
+
+- [Mixed training design](code/final_event_k4/four_query/mix_protocol.md), [test lock](code/final_event_k4/four_query/evidence/mix/lock.json) and [no-question control lock](code/final_event_k4/four_query/evidence/mix/blind/lock.json)
+- [Follow-up design](code/final_event_k4/four_query/review_protocol.md), [controlled lock](code/final_event_k4/four_query/evidence/review/lock-controlled.json) and [natural lock](code/final_event_k4/four_query/evidence/review/lock-natural.json)
+- [Experimental design and decision criteria](code/final_event_k4/four_query/PLAN.md)
+- [Method, file format, inference interface and training](code/final_event_k4/four_query/README.md)
+- [Individual-record interface](code/final_event_k4/four_query/record.py)
+- [Source-level check and independent enumerator](code/final_event_k4/four_query/integrity.py)
+- [Earlier study inputs and measurements](code/final_event_k4/reuse/DATA.md)
+
+The top-level checksum list covers the documents, research code and frozen evidence. The four score packs are verified during extraction. Restoring them leaves existing scores intact and stops if any local file differs. The public package contains no audio, full feature records or foundation-model weights. Source manifests identify the original datasets. Repeating training or waveform inference requires the corresponding models and datasets.

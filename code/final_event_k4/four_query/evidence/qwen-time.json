@@ -1,0 +1,7364 @@
+{
+  "arms": [
+    "matched_read",
+    "full",
+    "uniform_time_128",
+    "optimal_time_4",
+    "current",
+    "fixed"
+  ],
+  "bytes": 32768,
+  "checkpoint": "2628bd7a60189a5eb05fa03663bc5e23b77518255fb69737319168748abab111",
+  "conversion_quartiles": [
+    3.20109575,
+    3.285824,
+    3.4023227499999997
+  ],
+  "conversions_ms": [
+    4.756622,
+    3.052368,
+    2.829738,
+    2.847387,
+    3.193165,
+    4.555358,
+    3.3526,
+    3.143538,
+    3.294133,
+    3.381983,
+    3.012005,
+    3.4568079999999997,
+    3.247112,
+    3.1826429999999997,
+    4.4670369999999995,
+    3.838749,
+    3.1449119999999997,
+    3.362522,
+    3.369147,
+    3.3625089999999997,
+    3.597534,
+    3.2863189999999998,
+    3.138409,
+    3.22146,
+    3.494458,
+    3.3174219999999996,
+    4.880345999999999,
+    4.567696,
+    3.274822,
+    3.398586,
+    4.63859,
+    3.223292,
+    3.269647,
+    3.195134,
+    3.305922,
+    3.14242,
+    3.49445,
+    3.4135329999999997,
+    3.225335,
+    3.2341569999999997,
+    3.325046,
+    3.269548,
+    3.3203,
+    3.323393,
+    3.35778,
+    3.267368,
+    4.435385,
+    3.255724,
+    2.984343,
+    3.900394,
+    3.7952299999999997,
+    3.390246,
+    3.1018459999999997,
+    3.058116,
+    5.315998,
+    3.086388,
+    3.0862339999999997,
+    3.2935779999999997,
+    3.203083,
+    3.331975,
+    3.3275449999999998,
+    3.111726,
+    3.300613,
+    3.168619,
+    3.130788,
+    3.248723,
+    3.0899389999999998,
+    3.320579,
+    3.277044,
+    3.312493,
+    3.9243609999999998,
+    3.779816,
+    3.319471,
+    3.2692569999999996,
+    3.27175,
+    3.1404389999999998,
+    3.118673,
+    3.219617,
+    3.145848,
+    3.2140519999999997,
+    3.246063,
+    3.2089209999999997,
+    3.277231,
+    3.1922539999999997,
+    3.185088,
+    3.142916,
+    3.2514939999999997,
+    3.254771,
+    3.129165,
+    3.292538,
+    3.0632479999999997,
+    3.1155969999999997,
+    3.177542,
+    3.8874619999999998,
+    4.403227,
+    3.8300389999999997,
+    3.855282,
+    3.578751,
+    3.2898069999999997,
+    3.2760719999999997,
+    3.285329,
+    3.279295,
+    3.241468,
+    3.491415,
+    3.2316629999999997,
+    3.304712,
+    3.319397,
+    3.130194,
+    3.553555,
+    3.325688,
+    3.2738229999999997,
+    3.8376289999999997,
+    3.333561,
+    3.789881,
+    3.336438,
+    3.274304,
+    3.160713,
+    3.423419,
+    3.205753,
+    3.549708,
+    3.417646,
+    3.5253099999999997,
+    3.511021,
+    3.354195,
+    3.346249,
+    3.234193,
+    3.248558,
+    3.358905
+  ],
+  "decoder_positions": 4,
+  "device": "NVIDIA RTX 6000 Ada Generation",
+  "epoch": 2,
+  "file": "cf0a83fbd206f5e7e437640b6652635b50f4a3d6ff79203a906df6614c8f6e0b",
+  "fixed_checkpoint": "790401bceab5f753c55e9223d57c6c0eefe296cdc384173c8f746b84f124065f",
+  "frame_positions": 256,
+  "job": "varied",
+  "measurements": [
+    {
+      "decision_order": 0,
+      "index": 0,
+      "ms": {
+        "current": 32.250141,
+        "fixed": 31.785148,
+        "full": 61.452966999999994,
+        "matched_read": 30.126973999999997,
+        "optimal_time_4": 66.815975,
+        "uniform_time_128": 63.261171
+      },
+      "packet": "7356825eca158a83172df55e2f85fd013ed8d06e7d79e74d866529c5e06fcc9e",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.5,
+          12.3125
+        ],
+        "fixed": [
+          21.0,
+          14.0
+        ],
+        "full": [
+          19.625,
+          14.0625
+        ],
+        "matched_read": [
+          13.25,
+          18.875
+        ],
+        "optimal_time_4": [
+          16.875,
+          16.125
+        ],
+        "uniform_time_128": [
+          19.5,
+          14.1875
+        ]
+      },
+      "sequence": [
+        "current",
+        "matched_read",
+        "optimal_time_4",
+        "fixed",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 1,
+      "ms": {
+        "current": 33.624791,
+        "fixed": 32.549132,
+        "full": 63.65511,
+        "matched_read": 31.187072999999998,
+        "optimal_time_4": 68.494647,
+        "uniform_time_128": 65.797011
+      },
+      "packet": "64896a233903836dffbdcbab8cf6b64042786fd90ae82d5ceec5195739453eee",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          17.125,
+          18.75
+        ],
+        "fixed": [
+          19.0,
+          16.375
+        ],
+        "full": [
+          19.25,
+          15.4375
+        ],
+        "matched_read": [
+          14.5625,
+          18.625
+        ],
+        "optimal_time_4": [
+          15.9375,
+          17.75
+        ],
+        "uniform_time_128": [
+          18.5,
+          15.875
+        ]
+      },
+      "sequence": [
+        "full",
+        "optimal_time_4",
+        "current",
+        "matched_read",
+        "uniform_time_128",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 2,
+      "ms": {
+        "current": 33.387606999999996,
+        "fixed": 33.276717999999995,
+        "full": 62.598715999999996,
+        "matched_read": 30.869999,
+        "optimal_time_4": 66.062963,
+        "uniform_time_128": 65.755157
+      },
+      "packet": "0c75dea3288256237e8d13fe2d4a4bc73a89a26a090836cfe051991b010ba55f",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.5,
+          18.625
+        ],
+        "fixed": [
+          14.25,
+          19.75
+        ],
+        "full": [
+          11.1875,
+          19.375
+        ],
+        "matched_read": [
+          18.875,
+          13.5625
+        ],
+        "optimal_time_4": [
+          11.8125,
+          19.375
+        ],
+        "uniform_time_128": [
+          11.125,
+          19.375
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "full",
+        "optimal_time_4",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 3,
+      "ms": {
+        "current": 32.172722,
+        "fixed": 31.561037,
+        "full": 63.713777,
+        "matched_read": 30.424256999999997,
+        "optimal_time_4": 64.527618,
+        "uniform_time_128": 62.987277999999996
+      },
+      "packet": "be14b3a968caeb94d546f893f968d3b68fbcb0425b5b841f4536e00956386b97",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          21.125,
+          15.6875
+        ],
+        "fixed": [
+          21.0,
+          14.3125
+        ],
+        "full": [
+          19.75,
+          13.5
+        ],
+        "matched_read": [
+          14.1875,
+          17.375
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.25
+        ],
+        "uniform_time_128": [
+          19.625,
+          13.5625
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "current",
+        "fixed",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 4,
+      "ms": {
+        "current": 32.774024,
+        "fixed": 32.022963,
+        "full": 60.626360999999996,
+        "matched_read": 30.016807,
+        "optimal_time_4": 66.462637,
+        "uniform_time_128": 63.252157999999994
+      },
+      "packet": "29b94cb0299a8a8fa1d60576006b746219bbd04e23ea5055ebd85812754322f0",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.3125,
+          19.875
+        ],
+        "fixed": [
+          14.8125,
+          20.75
+        ],
+        "full": [
+          12.5625,
+          18.625
+        ],
+        "matched_read": [
+          13.25,
+          17.75
+        ],
+        "optimal_time_4": [
+          17.25,
+          12.4375
+        ],
+        "uniform_time_128": [
+          12.4375,
+          18.5
+        ]
+      },
+      "sequence": [
+        "current",
+        "optimal_time_4",
+        "fixed",
+        "uniform_time_128",
+        "full",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 5,
+      "ms": {
+        "current": 32.416316,
+        "fixed": 31.921159999999997,
+        "full": 61.167296,
+        "matched_read": 30.584972999999998,
+        "optimal_time_4": 65.392934,
+        "uniform_time_128": 64.610278
+      },
+      "packet": "349150bb019642472bc641951d8edbe4f86b628bd16e0bc31a936cc0fc9c8146",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          17.5,
+          18.125
+        ],
+        "fixed": [
+          15.5,
+          19.625
+        ],
+        "full": [
+          12.6875,
+          20.0
+        ],
+        "matched_read": [
+          17.5,
+          14.3125
+        ],
+        "optimal_time_4": [
+          12.9375,
+          19.625
+        ],
+        "uniform_time_128": [
+          12.5,
+          19.75
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "current",
+        "matched_read",
+        "fixed",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 6,
+      "ms": {
+        "current": 32.052316999999995,
+        "fixed": 31.942974999999997,
+        "full": 61.267644999999995,
+        "matched_read": 30.966379,
+        "optimal_time_4": 64.44622799999999,
+        "uniform_time_128": 63.643451
+      },
+      "packet": "04cbda542bd79c7d0b96210238501c34e5c71f3b25808e5d3ec6f69c1a16e693",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          16.25,
+          18.625
+        ],
+        "fixed": [
+          18.125,
+          16.625
+        ],
+        "full": [
+          18.375,
+          11.5625
+        ],
+        "matched_read": [
+          13.75,
+          18.375
+        ],
+        "optimal_time_4": [
+          16.75,
+          12.1875
+        ],
+        "uniform_time_128": [
+          18.375,
+          11.625
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128",
+        "fixed",
+        "full",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 7,
+      "ms": {
+        "current": 33.75922,
+        "fixed": 31.671249,
+        "full": 62.053647999999995,
+        "matched_read": 30.473474999999997,
+        "optimal_time_4": 65.97513099999999,
+        "uniform_time_128": 63.781841
+      },
+      "packet": "31e4c59d5c6b4ddf6669ef89928f01e2d48303549e1c8ebed901de0cf2bedb9f",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          15.125,
+          20.375
+        ],
+        "fixed": [
+          15.25,
+          20.25
+        ],
+        "full": [
+          13.875,
+          19.5
+        ],
+        "matched_read": [
+          14.0625,
+          19.25
+        ],
+        "optimal_time_4": [
+          14.5,
+          19.25
+        ],
+        "uniform_time_128": [
+          14.0,
+          19.5
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "matched_read",
+        "current",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 8,
+      "ms": {
+        "current": 35.499516,
+        "fixed": 32.236745,
+        "full": 60.830047,
+        "matched_read": 30.172873,
+        "optimal_time_4": 66.095392,
+        "uniform_time_128": 63.051294999999996
+      },
+      "packet": "a721b308907ed4be15b7a9567c455a4773bfaaf850f9fd04e53df56683c5eeac",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.25,
+          15.5
+        ],
+        "fixed": [
+          16.875,
+          16.25
+        ],
+        "full": [
+          19.125,
+          14.0
+        ],
+        "matched_read": [
+          19.375,
+          13.9375
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.5
+        ],
+        "uniform_time_128": [
+          18.625,
+          14.5625
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "uniform_time_128",
+        "full",
+        "matched_read",
+        "current",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 9,
+      "ms": {
+        "current": 32.854532999999996,
+        "fixed": 31.630328,
+        "full": 61.789432,
+        "matched_read": 30.858914,
+        "optimal_time_4": 66.188585,
+        "uniform_time_128": 64.208091
+      },
+      "packet": "42b4944435e769451caa2ff3d263b57a8b4ca1f0d2f4d0aca254877fd23cd232",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          18.5,
+          14.75
+        ],
+        "fixed": [
+          19.0,
+          15.75
+        ],
+        "full": [
+          18.25,
+          13.1875
+        ],
+        "matched_read": [
+          10.375,
+          19.25
+        ],
+        "optimal_time_4": [
+          12.0,
+          18.125
+        ],
+        "uniform_time_128": [
+          18.25,
+          13.25
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "current",
+        "matched_read",
+        "uniform_time_128",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 10,
+      "ms": {
+        "current": 32.776016,
+        "fixed": 31.802789999999998,
+        "full": 61.744163,
+        "matched_read": 30.666441,
+        "optimal_time_4": 65.583844,
+        "uniform_time_128": 64.35754
+      },
+      "packet": "a7cd54538cd0261ad119c81d5e8ef36a618e89f320b7873745524f51bee1e8e8",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          19.0,
+          14.875
+        ],
+        "fixed": [
+          16.375,
+          18.25
+        ],
+        "full": [
+          12.5625,
+          19.0
+        ],
+        "matched_read": [
+          18.375,
+          12.6875
+        ],
+        "optimal_time_4": [
+          16.375,
+          16.125
+        ],
+        "uniform_time_128": [
+          12.0,
+          19.25
+        ]
+      },
+      "sequence": [
+        "current",
+        "matched_read",
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 11,
+      "ms": {
+        "current": 32.364011,
+        "fixed": 31.562383999999998,
+        "full": 60.845746999999996,
+        "matched_read": 30.501255999999998,
+        "optimal_time_4": 65.40567399999999,
+        "uniform_time_128": 63.342928
+      },
+      "packet": "937750339d3112425f31a4a1cbf5322cefdc1568da1d408c2f9ad8d26619c4eb",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          18.75,
+          17.625
+        ],
+        "fixed": [
+          15.25,
+          18.625
+        ],
+        "full": [
+          17.875,
+          16.125
+        ],
+        "matched_read": [
+          20.0,
+          15.0
+        ],
+        "optimal_time_4": [
+          15.75,
+          17.125
+        ],
+        "uniform_time_128": [
+          13.9375,
+          18.5
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "matched_read",
+        "fixed",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 12,
+      "ms": {
+        "current": 32.750876999999996,
+        "fixed": 31.690904999999997,
+        "full": 65.868892,
+        "matched_read": 30.002489999999998,
+        "optimal_time_4": 65.06443,
+        "uniform_time_128": 63.017827
+      },
+      "packet": "5d2351e5ec10d7ca349ea3e43e59f3e1c6c4427ab329ce134b7ad344673105bd",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          16.375,
+          20.25
+        ],
+        "fixed": [
+          14.8125,
+          20.875
+        ],
+        "full": [
+          13.75,
+          20.5
+        ],
+        "matched_read": [
+          15.1875,
+          18.375
+        ],
+        "optimal_time_4": [
+          14.1875,
+          19.125
+        ],
+        "uniform_time_128": [
+          13.6875,
+          20.25
+        ]
+      },
+      "sequence": [
+        "full",
+        "matched_read",
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 13,
+      "ms": {
+        "current": 32.474177,
+        "fixed": 32.12655,
+        "full": 61.499232,
+        "matched_read": 31.062099,
+        "optimal_time_4": 66.855526,
+        "uniform_time_128": 65.600619
+      },
+      "packet": "275b08586403115da9cd1c888a8c5243538e26af60112a6f461ebf840f16a23a",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          14.6875,
+          19.125
+        ],
+        "fixed": [
+          13.75,
+          20.75
+        ],
+        "full": [
+          13.4375,
+          18.75
+        ],
+        "matched_read": [
+          18.625,
+          12.5
+        ],
+        "optimal_time_4": [
+          13.8125,
+          18.625
+        ],
+        "uniform_time_128": [
+          13.5,
+          18.875
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "fixed",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 14,
+      "ms": {
+        "current": 32.776923,
+        "fixed": 31.60275,
+        "full": 61.507763999999995,
+        "matched_read": 30.161673999999998,
+        "optimal_time_4": 66.82533699999999,
+        "uniform_time_128": 62.541979999999995
+      },
+      "packet": "a22efc1b3a4259508574527407b9ff56c60926f5ad49551be5a4de290cb8a94c",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.625,
+          16.25
+        ],
+        "fixed": [
+          19.25,
+          16.5
+        ],
+        "full": [
+          17.625,
+          13.125
+        ],
+        "matched_read": [
+          13.5,
+          19.625
+        ],
+        "optimal_time_4": [
+          16.625,
+          14.5625
+        ],
+        "uniform_time_128": [
+          17.625,
+          13.0625
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "current",
+        "fixed",
+        "matched_read",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 15,
+      "ms": {
+        "current": 32.304026,
+        "fixed": 31.394671,
+        "full": 60.864155999999994,
+        "matched_read": 30.699434,
+        "optimal_time_4": 65.925129,
+        "uniform_time_128": 63.622746
+      },
+      "packet": "36b8867d7aa243b2b3d9da610c8dc6522c2b70133babfab2145e3fe069f8db89",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          13.9375,
+          19.5
+        ],
+        "fixed": [
+          14.3125,
+          18.875
+        ],
+        "full": [
+          13.0,
+          19.0
+        ],
+        "matched_read": [
+          13.3125,
+          17.875
+        ],
+        "optimal_time_4": [
+          14.8125,
+          15.3125
+        ],
+        "uniform_time_128": [
+          13.0625,
+          19.0
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "fixed",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 16,
+      "ms": {
+        "current": 32.866108,
+        "fixed": 31.879856,
+        "full": 61.344556,
+        "matched_read": 30.162404,
+        "optimal_time_4": 66.995918,
+        "uniform_time_128": 63.603559999999995
+      },
+      "packet": "e1359d08e79773e5e0b83a6dc52efbf405819c387c8d16923b07188d1adabc4b",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          20.25,
+          14.4375
+        ],
+        "fixed": [
+          19.0,
+          15.5625
+        ],
+        "full": [
+          19.125,
+          13.9375
+        ],
+        "matched_read": [
+          15.625,
+          17.0
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.3125
+        ],
+        "uniform_time_128": [
+          19.125,
+          13.875
+        ]
+      },
+      "sequence": [
+        "current",
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "matched_read",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 17,
+      "ms": {
+        "current": 33.447803,
+        "fixed": 32.565992,
+        "full": 61.899978,
+        "matched_read": 31.506069999999998,
+        "optimal_time_4": 67.49081699999999,
+        "uniform_time_128": 63.642163
+      },
+      "packet": "4722866eddc12b754a50396b45f50944ce16233d99c377d397ba4959c30d9ef4",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.75,
+          16.375
+        ],
+        "fixed": [
+          19.875,
+          16.25
+        ],
+        "full": [
+          19.875,
+          15.0
+        ],
+        "matched_read": [
+          11.0625,
+          20.0
+        ],
+        "optimal_time_4": [
+          18.0,
+          15.625
+        ],
+        "uniform_time_128": [
+          19.75,
+          15.0625
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "matched_read",
+        "fixed",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 18,
+      "ms": {
+        "current": 33.440484,
+        "fixed": 31.948919,
+        "full": 66.07806599999999,
+        "matched_read": 31.124087,
+        "optimal_time_4": 84.547257,
+        "uniform_time_128": 66.278111
+      },
+      "packet": "7cb1a1f54aac8aa018482877f9e19ef6d599df4fb5ac2ab1df1365c88ce16a4e",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          15.25,
+          17.5
+        ],
+        "fixed": [
+          14.5625,
+          18.125
+        ],
+        "full": [
+          12.625,
+          18.875
+        ],
+        "matched_read": [
+          18.875,
+          12.875
+        ],
+        "optimal_time_4": [
+          13.125,
+          18.625
+        ],
+        "uniform_time_128": [
+          12.6875,
+          19.0
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "matched_read",
+        "current",
+        "optimal_time_4",
+        "full",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 19,
+      "ms": {
+        "current": 32.288804999999996,
+        "fixed": 48.653802999999996,
+        "full": 61.907936,
+        "matched_read": 30.624336999999997,
+        "optimal_time_4": 66.874025,
+        "uniform_time_128": 63.601150999999994
+      },
+      "packet": "86832c821175530c53eac59751a631dda263f4dee35ebfdc22b601eeef59aec1",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          19.5,
+          14.8125
+        ],
+        "fixed": [
+          19.0,
+          15.1875
+        ],
+        "full": [
+          19.375,
+          13.0
+        ],
+        "matched_read": [
+          19.375,
+          14.125
+        ],
+        "optimal_time_4": [
+          18.375,
+          13.5625
+        ],
+        "uniform_time_128": [
+          19.375,
+          12.875
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "full",
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 20,
+      "ms": {
+        "current": 33.09833,
+        "fixed": 32.864005999999996,
+        "full": 61.50338,
+        "matched_read": 30.119842,
+        "optimal_time_4": 66.668392,
+        "uniform_time_128": 63.578818
+      },
+      "packet": "dbf310eef93e334dfe2cc9cfc0e2e4d8e5dd7035f53837a93de982df3315ac3d",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.8125,
+          20.375
+        ],
+        "fixed": [
+          14.875,
+          20.375
+        ],
+        "full": [
+          14.3125,
+          18.875
+        ],
+        "matched_read": [
+          13.5625,
+          19.0
+        ],
+        "optimal_time_4": [
+          15.0,
+          18.375
+        ],
+        "uniform_time_128": [
+          14.25,
+          18.875
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "current",
+        "full",
+        "fixed",
+        "matched_read",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 21,
+      "ms": {
+        "current": 32.837779999999995,
+        "fixed": 32.101614999999995,
+        "full": 61.000971,
+        "matched_read": 30.486909999999998,
+        "optimal_time_4": 65.427008,
+        "uniform_time_128": 63.844777
+      },
+      "packet": "ae59cb88289df2ccd790d73cdb95656f418ac361965be37444fe165692091059",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          13.375,
+          20.0
+        ],
+        "fixed": [
+          13.3125,
+          21.0
+        ],
+        "full": [
+          12.3125,
+          19.375
+        ],
+        "matched_read": [
+          13.6875,
+          17.5
+        ],
+        "optimal_time_4": [
+          13.1875,
+          18.625
+        ],
+        "uniform_time_128": [
+          12.375,
+          19.25
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "current",
+        "fixed",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 22,
+      "ms": {
+        "current": 32.428342,
+        "fixed": 31.576839,
+        "full": 60.555229,
+        "matched_read": 29.923351999999998,
+        "optimal_time_4": 64.41579,
+        "uniform_time_128": 63.168721999999995
+      },
+      "packet": "b1eb219e55104301485d979a02acdfbfd37649f7ab08908903d75fe49eda7bae",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.375,
+          14.0625
+        ],
+        "fixed": [
+          18.375,
+          15.0625
+        ],
+        "full": [
+          18.125,
+          12.125
+        ],
+        "matched_read": [
+          13.125,
+          18.625
+        ],
+        "optimal_time_4": [
+          17.875,
+          12.5625
+        ],
+        "uniform_time_128": [
+          18.125,
+          12.125
+        ]
+      },
+      "sequence": [
+        "current",
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "uniform_time_128",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 23,
+      "ms": {
+        "current": 32.811294,
+        "fixed": 32.201872,
+        "full": 61.876123,
+        "matched_read": 32.570389999999996,
+        "optimal_time_4": 66.412607,
+        "uniform_time_128": 62.589690999999995
+      },
+      "packet": "0981644515ff0e9b4c5e17d64a667834e1927c1dd509deafd5dc3c12a657ada1",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.0,
+          19.625
+        ],
+        "fixed": [
+          15.25,
+          20.625
+        ],
+        "full": [
+          13.0625,
+          19.375
+        ],
+        "matched_read": [
+          13.3125,
+          19.0
+        ],
+        "optimal_time_4": [
+          13.5625,
+          18.75
+        ],
+        "uniform_time_128": [
+          13.0625,
+          19.375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "full",
+        "optimal_time_4",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 24,
+      "ms": {
+        "current": 32.53089,
+        "fixed": 32.433237999999996,
+        "full": 63.536899,
+        "matched_read": 31.620872,
+        "optimal_time_4": 66.217843,
+        "uniform_time_128": 65.516092
+      },
+      "packet": "e2c8f89f29adb85e8d1e1bbc5cb2df1efcfc4a2946c59556fba0822b65e93bff",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.375,
+          16.875
+        ],
+        "fixed": [
+          15.125,
+          18.5
+        ],
+        "full": [
+          11.1875,
+          18.75
+        ],
+        "matched_read": [
+          19.25,
+          13.5625
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.125
+        ],
+        "uniform_time_128": [
+          11.25,
+          18.75
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "fixed",
+        "matched_read",
+        "full",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 25,
+      "ms": {
+        "current": 32.951074,
+        "fixed": 31.507295,
+        "full": 63.31144,
+        "matched_read": 30.427339,
+        "optimal_time_4": 66.35539299999999,
+        "uniform_time_128": 63.806143
+      },
+      "packet": "ce0e222302ddd542bb0e2e5e9e75eafd61bd5f76bfa3f163b085edb707885296",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.625,
+          15.875
+        ],
+        "fixed": [
+          20.0,
+          16.125
+        ],
+        "full": [
+          18.5,
+          13.0625
+        ],
+        "matched_read": [
+          11.75,
+          18.125
+        ],
+        "optimal_time_4": [
+          10.9375,
+          18.125
+        ],
+        "uniform_time_128": [
+          18.375,
+          13.0625
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4",
+        "matched_read",
+        "full",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 26,
+      "ms": {
+        "current": 33.732427,
+        "fixed": 32.858104,
+        "full": 64.310987,
+        "matched_read": 31.368059,
+        "optimal_time_4": 67.672321,
+        "uniform_time_128": 63.978283
+      },
+      "packet": "27b2941c5a2955ec492731a9e6cfd5d207950b5a6840873bdd9ef7876863bfbb",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          19.75,
+          14.5
+        ],
+        "fixed": [
+          17.125,
+          18.375
+        ],
+        "full": [
+          19.25,
+          14.0625
+        ],
+        "matched_read": [
+          12.75,
+          18.0
+        ],
+        "optimal_time_4": [
+          18.5,
+          14.6875
+        ],
+        "uniform_time_128": [
+          19.125,
+          14.0
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "fixed",
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 27,
+      "ms": {
+        "current": 32.40471,
+        "fixed": 32.337531,
+        "full": 63.018027,
+        "matched_read": 31.395277,
+        "optimal_time_4": 66.588898,
+        "uniform_time_128": 62.854993
+      },
+      "packet": "ae7bc5eaecacc6db602b96352e289d571cceb6e5ca54d7b0b715c6da4c0c3e43",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.875,
+          14.5
+        ],
+        "fixed": [
+          20.0,
+          14.1875
+        ],
+        "full": [
+          19.25,
+          13.5
+        ],
+        "matched_read": [
+          18.75,
+          13.75
+        ],
+        "optimal_time_4": [
+          18.875,
+          13.5625
+        ],
+        "uniform_time_128": [
+          19.125,
+          13.6875
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4",
+        "fixed",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 28,
+      "ms": {
+        "current": 33.055658,
+        "fixed": 33.456587999999996,
+        "full": 62.698386,
+        "matched_read": 31.184374,
+        "optimal_time_4": 66.927699,
+        "uniform_time_128": 65.665701
+      },
+      "packet": "ad4e1fb5627bddbfdb4e7cb94e37163f974d8200e6c7b43b7d4c7887b4930621",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          15.9375,
+          20.375
+        ],
+        "fixed": [
+          16.5,
+          20.25
+        ],
+        "full": [
+          15.625,
+          19.625
+        ],
+        "matched_read": [
+          14.8125,
+          19.625
+        ],
+        "optimal_time_4": [
+          15.9375,
+          19.0
+        ],
+        "uniform_time_128": [
+          15.75,
+          19.5
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "full",
+        "optimal_time_4",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 29,
+      "ms": {
+        "current": 32.926201999999996,
+        "fixed": 32.406042,
+        "full": 62.838739999999994,
+        "matched_read": 30.627423999999998,
+        "optimal_time_4": 65.507804,
+        "uniform_time_128": 64.25026199999999
+      },
+      "packet": "220aede89112d21101cabe6fbb605f04b0981ca28eb426edb30ce1bab92996f0",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          14.3125,
+          19.875
+        ],
+        "fixed": [
+          15.1875,
+          20.25
+        ],
+        "full": [
+          14.1875,
+          19.875
+        ],
+        "matched_read": [
+          16.625,
+          16.75
+        ],
+        "optimal_time_4": [
+          14.8125,
+          19.25
+        ],
+        "uniform_time_128": [
+          14.1875,
+          19.75
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "full",
+        "fixed",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 30,
+      "ms": {
+        "current": 33.05762,
+        "fixed": 31.811324,
+        "full": 65.55013,
+        "matched_read": 30.565817,
+        "optimal_time_4": 67.45702399999999,
+        "uniform_time_128": 63.663098999999995
+      },
+      "packet": "1df7b153e0a6100f9e466fda0c40f608427364fed41c2f3b210c9158995abe7e",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.875,
+          17.0
+        ],
+        "fixed": [
+          19.875,
+          17.0
+        ],
+        "full": [
+          19.5,
+          12.25
+        ],
+        "matched_read": [
+          14.25,
+          19.25
+        ],
+        "optimal_time_4": [
+          13.125,
+          19.75
+        ],
+        "uniform_time_128": [
+          19.25,
+          12.375
+        ]
+      },
+      "sequence": [
+        "full",
+        "fixed",
+        "optimal_time_4",
+        "matched_read",
+        "current",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 31,
+      "ms": {
+        "current": 33.348178,
+        "fixed": 32.929781,
+        "full": 61.481415,
+        "matched_read": 30.933132999999998,
+        "optimal_time_4": 65.351491,
+        "uniform_time_128": 63.402165999999994
+      },
+      "packet": "b0f11c68ee1e2b9eeb57210e38fdd3cc3f6f8ed6fde8eeb0bee4f487c35aad0c",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          15.5,
+          19.375
+        ],
+        "fixed": [
+          17.25,
+          19.875
+        ],
+        "full": [
+          17.75,
+          13.625
+        ],
+        "matched_read": [
+          14.0625,
+          19.625
+        ],
+        "optimal_time_4": [
+          14.25,
+          19.375
+        ],
+        "uniform_time_128": [
+          18.0,
+          13.375
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "fixed",
+        "full",
+        "optimal_time_4",
+        "current",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 32,
+      "ms": {
+        "current": 32.411113,
+        "fixed": 32.351315,
+        "full": 61.83712,
+        "matched_read": 30.313546,
+        "optimal_time_4": 65.164175,
+        "uniform_time_128": 63.935855999999994
+      },
+      "packet": "b5de015bb9db951c0d5b3b19795a911e28cff4b905465d9aefd0d678a1dfc89f",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          16.875,
+          18.75
+        ],
+        "fixed": [
+          18.125,
+          17.5
+        ],
+        "full": [
+          18.375,
+          15.4375
+        ],
+        "matched_read": [
+          14.5625,
+          18.125
+        ],
+        "optimal_time_4": [
+          17.625,
+          16.375
+        ],
+        "uniform_time_128": [
+          17.75,
+          16.375
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "full",
+        "uniform_time_128",
+        "matched_read",
+        "optimal_time_4",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 33,
+      "ms": {
+        "current": 33.931087,
+        "fixed": 32.12359,
+        "full": 62.056269,
+        "matched_read": 30.427484999999997,
+        "optimal_time_4": 66.54228499999999,
+        "uniform_time_128": 63.956942
+      },
+      "packet": "31815aacf84b152fcaddf2df8039085eb12b43e821980eef5b0c97ddbc45e89d",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.25,
+          14.3125
+        ],
+        "fixed": [
+          19.25,
+          15.875
+        ],
+        "full": [
+          19.0,
+          12.75
+        ],
+        "matched_read": [
+          13.3125,
+          18.0
+        ],
+        "optimal_time_4": [
+          18.25,
+          13.1875
+        ],
+        "uniform_time_128": [
+          18.875,
+          12.9375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "matched_read",
+        "optimal_time_4",
+        "full",
+        "fixed",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 34,
+      "ms": {
+        "current": 33.825576,
+        "fixed": 32.315463,
+        "full": 65.40679899999999,
+        "matched_read": 31.310993,
+        "optimal_time_4": 67.905208,
+        "uniform_time_128": 66.52947499999999
+      },
+      "packet": "f10aee3af214410c4d1a82ce17a47cf18e1e5c2d32338b40f113f7e0f8add3cd",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          15.75,
+          17.375
+        ],
+        "fixed": [
+          11.875,
+          19.375
+        ],
+        "full": [
+          10.625,
+          18.75
+        ],
+        "matched_read": [
+          11.625,
+          18.375
+        ],
+        "optimal_time_4": [
+          15.6875,
+          14.5625
+        ],
+        "uniform_time_128": [
+          10.8125,
+          18.875
+        ]
+      },
+      "sequence": [
+        "full",
+        "uniform_time_128",
+        "matched_read",
+        "optimal_time_4",
+        "current",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 35,
+      "ms": {
+        "current": 33.219097999999995,
+        "fixed": 32.258728,
+        "full": 62.455672,
+        "matched_read": 30.980574999999998,
+        "optimal_time_4": 69.596239,
+        "uniform_time_128": 65.280209
+      },
+      "packet": "4650a74217308cf4ec1abdbd356b562a3c9eb3ea5582d283568ca05645ad20ef",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.5,
+          13.25
+        ],
+        "fixed": [
+          20.125,
+          13.5625
+        ],
+        "full": [
+          19.125,
+          12.9375
+        ],
+        "matched_read": [
+          11.25,
+          19.375
+        ],
+        "optimal_time_4": [
+          18.25,
+          13.75
+        ],
+        "uniform_time_128": [
+          19.25,
+          12.9375
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "optimal_time_4",
+        "fixed",
+        "matched_read",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 36,
+      "ms": {
+        "current": 33.72043,
+        "fixed": 32.6778,
+        "full": 63.257247,
+        "matched_read": 31.110788999999997,
+        "optimal_time_4": 66.35391299999999,
+        "uniform_time_128": 65.390207
+      },
+      "packet": "d3cbdb2f4fb49e73df8c593304cfad08d1c0ece82ea3d17459fd62800492c1e7",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          16.75,
+          20.875
+        ],
+        "fixed": [
+          13.625,
+          20.875
+        ],
+        "full": [
+          14.0,
+          19.375
+        ],
+        "matched_read": [
+          14.6875,
+          19.375
+        ],
+        "optimal_time_4": [
+          15.4375,
+          17.5
+        ],
+        "uniform_time_128": [
+          13.875,
+          19.25
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "fixed",
+        "current",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 37,
+      "ms": {
+        "current": 34.00195,
+        "fixed": 32.699435,
+        "full": 63.446977,
+        "matched_read": 31.604989999999997,
+        "optimal_time_4": 67.832515,
+        "uniform_time_128": 64.862489
+      },
+      "packet": "ca179f23803fee1a54bacd5aea1b2f110ea856a474ab26c883cf63d482debe0a",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          15.25,
+          20.5
+        ],
+        "fixed": [
+          15.6875,
+          20.0
+        ],
+        "full": [
+          13.625,
+          19.375
+        ],
+        "matched_read": [
+          14.125,
+          17.875
+        ],
+        "optimal_time_4": [
+          14.25,
+          19.0
+        ],
+        "uniform_time_128": [
+          13.625,
+          19.375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "matched_read",
+        "fixed",
+        "full",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 38,
+      "ms": {
+        "current": 33.140189,
+        "fixed": 32.63469,
+        "full": 62.359569,
+        "matched_read": 31.417870999999998,
+        "optimal_time_4": 67.708708,
+        "uniform_time_128": 65.895096
+      },
+      "packet": "b1a6dca70ea115d24da31f6dc46f1c5aa1e357a33d7a20be8997f7c15740407e",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          19.5,
+          15.75
+        ],
+        "fixed": [
+          19.375,
+          16.125
+        ],
+        "full": [
+          18.75,
+          12.3125
+        ],
+        "matched_read": [
+          15.4375,
+          17.875
+        ],
+        "optimal_time_4": [
+          17.5,
+          13.25
+        ],
+        "uniform_time_128": [
+          18.75,
+          12.625
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "full",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 39,
+      "ms": {
+        "current": 33.619315,
+        "fixed": 32.831828,
+        "full": 65.783046,
+        "matched_read": 30.512393999999997,
+        "optimal_time_4": 67.35911899999999,
+        "uniform_time_128": 66.868043
+      },
+      "packet": "fc488f32bde1073d974f0239b547827df0926611c35bf1e82e611f926807022a",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          13.5,
+          20.25
+        ],
+        "fixed": [
+          15.8125,
+          20.625
+        ],
+        "full": [
+          12.1875,
+          19.125
+        ],
+        "matched_read": [
+          14.125,
+          17.125
+        ],
+        "optimal_time_4": [
+          12.625,
+          18.875
+        ],
+        "uniform_time_128": [
+          12.375,
+          19.0
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "fixed",
+        "optimal_time_4",
+        "matched_read",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 40,
+      "ms": {
+        "current": 33.929501,
+        "fixed": 32.852801,
+        "full": 63.623247,
+        "matched_read": 30.711529,
+        "optimal_time_4": 67.656705,
+        "uniform_time_128": 65.176802
+      },
+      "packet": "f3225b559d566e29bf8c72ca341066e81900bccd1327737b5d7aa669016d77cb",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.5,
+          12.875
+        ],
+        "fixed": [
+          20.125,
+          15.8125
+        ],
+        "full": [
+          19.25,
+          14.0
+        ],
+        "matched_read": [
+          15.0625,
+          17.0
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.0625
+        ],
+        "uniform_time_128": [
+          19.375,
+          14.0625
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "optimal_time_4",
+        "matched_read",
+        "fixed",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 41,
+      "ms": {
+        "current": 33.177532,
+        "fixed": 32.246086999999996,
+        "full": 62.305899,
+        "matched_read": 30.980266999999998,
+        "optimal_time_4": 65.496714,
+        "uniform_time_128": 65.477784
+      },
+      "packet": "cd9e9092294c0683057dd4d7dcce57dd3a5391362ee6f7844ad3bd443082b4db",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          21.125,
+          16.625
+        ],
+        "fixed": [
+          21.0,
+          16.75
+        ],
+        "full": [
+          19.75,
+          15.0
+        ],
+        "matched_read": [
+          14.875,
+          18.75
+        ],
+        "optimal_time_4": [
+          18.875,
+          15.375
+        ],
+        "uniform_time_128": [
+          19.75,
+          14.9375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "matched_read",
+        "fixed",
+        "full",
+        "optimal_time_4",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 42,
+      "ms": {
+        "current": 33.363782,
+        "fixed": 33.17899,
+        "full": 64.00535599999999,
+        "matched_read": 31.720259,
+        "optimal_time_4": 67.33721299999999,
+        "uniform_time_128": 65.452669
+      },
+      "packet": "6ab3f7aad7a78035cd9799e7677a464416e86521ac404ab8b822d050f040fee2",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          14.9375,
+          18.375
+        ],
+        "fixed": [
+          13.875,
+          18.625
+        ],
+        "full": [
+          10.875,
+          18.75
+        ],
+        "matched_read": [
+          19.0,
+          14.5625
+        ],
+        "optimal_time_4": [
+          18.875,
+          14.625
+        ],
+        "uniform_time_128": [
+          11.0,
+          19.0
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "full",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 43,
+      "ms": {
+        "current": 32.707919,
+        "fixed": 32.165898999999996,
+        "full": 60.895812,
+        "matched_read": 30.469666,
+        "optimal_time_4": 65.60601,
+        "uniform_time_128": 63.289203
+      },
+      "packet": "ae202aa2caa8de998767b6393bcd301c75969ffa5ba26e680418c1e48fa5b963",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.25,
+          15.4375
+        ],
+        "fixed": [
+          20.75,
+          14.875
+        ],
+        "full": [
+          19.5,
+          14.0625
+        ],
+        "matched_read": [
+          19.25,
+          14.4375
+        ],
+        "optimal_time_4": [
+          19.125,
+          14.3125
+        ],
+        "uniform_time_128": [
+          19.5,
+          14.0
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "full",
+        "matched_read",
+        "current",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 44,
+      "ms": {
+        "current": 32.53009,
+        "fixed": 31.654383,
+        "full": 60.748765999999996,
+        "matched_read": 30.016479,
+        "optimal_time_4": 63.613329,
+        "uniform_time_128": 63.955999999999996
+      },
+      "packet": "034e27080cce2b890f92005ef4b7560ce8b334bc57f804207ae42dec07fbba90",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          18.5,
+          16.75
+        ],
+        "fixed": [
+          15.25,
+          20.75
+        ],
+        "full": [
+          14.75,
+          19.375
+        ],
+        "matched_read": [
+          14.625,
+          19.875
+        ],
+        "optimal_time_4": [
+          14.125,
+          19.25
+        ],
+        "uniform_time_128": [
+          14.375,
+          19.875
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "uniform_time_128",
+        "matched_read",
+        "full",
+        "current",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 45,
+      "ms": {
+        "current": 32.736278999999996,
+        "fixed": 31.767622,
+        "full": 60.557665,
+        "matched_read": 30.493693999999998,
+        "optimal_time_4": 65.151321,
+        "uniform_time_128": 63.189552
+      },
+      "packet": "251104cd2aea70c64a28795d0dd1d7fa7de046b5e6f17f4cf98ac3992de2f85d",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          17.375,
+          19.875
+        ],
+        "fixed": [
+          16.0,
+          20.25
+        ],
+        "full": [
+          15.4375,
+          19.25
+        ],
+        "matched_read": [
+          15.75,
+          19.0
+        ],
+        "optimal_time_4": [
+          15.5625,
+          17.125
+        ],
+        "uniform_time_128": [
+          15.3125,
+          19.0
+        ]
+      },
+      "sequence": [
+        "current",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 46,
+      "ms": {
+        "current": 32.66041,
+        "fixed": 32.144766,
+        "full": 61.539401999999995,
+        "matched_read": 30.389995,
+        "optimal_time_4": 66.38654199999999,
+        "uniform_time_128": 65.670479
+      },
+      "packet": "0d62ee22cc10f2c6116e921ed4abf202b971e16a632e75297e7fbb032289e2d5",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.0,
+          16.25
+        ],
+        "fixed": [
+          16.25,
+          18.75
+        ],
+        "full": [
+          14.0625,
+          19.125
+        ],
+        "matched_read": [
+          14.25,
+          18.5
+        ],
+        "optimal_time_4": [
+          14.5,
+          16.125
+        ],
+        "uniform_time_128": [
+          14.0,
+          18.875
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4",
+        "current",
+        "matched_read",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 47,
+      "ms": {
+        "current": 33.091321,
+        "fixed": 31.478032,
+        "full": 60.825052,
+        "matched_read": 30.104885999999997,
+        "optimal_time_4": 65.093424,
+        "uniform_time_128": 63.318244
+      },
+      "packet": "c34921a5671672c9d3bfb772c25ce04254d3542e7c9947544a4da87549110c62",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          13.25,
+          18.625
+        ],
+        "fixed": [
+          13.8125,
+          18.875
+        ],
+        "full": [
+          12.875,
+          19.125
+        ],
+        "matched_read": [
+          14.0,
+          18.25
+        ],
+        "optimal_time_4": [
+          15.75,
+          13.8125
+        ],
+        "uniform_time_128": [
+          12.6875,
+          19.125
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "full",
+        "matched_read",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 48,
+      "ms": {
+        "current": 32.150613,
+        "fixed": 31.153399999999998,
+        "full": 61.401933,
+        "matched_read": 29.507137999999998,
+        "optimal_time_4": 66.559358,
+        "uniform_time_128": 63.654748
+      },
+      "packet": "c57d187ab5faa53c0cd8c94303e1c8567a640c7c374ac4b7f0a7cf09bb7d1a25",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          20.125,
+          13.6875
+        ],
+        "fixed": [
+          19.875,
+          16.5
+        ],
+        "full": [
+          19.375,
+          13.8125
+        ],
+        "matched_read": [
+          19.25,
+          14.3125
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.375
+        ],
+        "uniform_time_128": [
+          19.25,
+          13.9375
+        ]
+      },
+      "sequence": [
+        "current",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 49,
+      "ms": {
+        "current": 33.311412,
+        "fixed": 31.609022,
+        "full": 61.129633999999996,
+        "matched_read": 29.993335,
+        "optimal_time_4": 66.032545,
+        "uniform_time_128": 63.144532999999996
+      },
+      "packet": "cbd0ff598467a02ad2ca2a43d28ff601cd33cd363adc8ef5ca0c881d80bee626",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          18.75,
+          17.75
+        ],
+        "fixed": [
+          13.25,
+          18.75
+        ],
+        "full": [
+          11.0625,
+          18.75
+        ],
+        "matched_read": [
+          11.375,
+          19.125
+        ],
+        "optimal_time_4": [
+          17.25,
+          14.75
+        ],
+        "uniform_time_128": [
+          11.125,
+          18.625
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "uniform_time_128",
+        "current",
+        "full",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 50,
+      "ms": {
+        "current": 32.492975,
+        "fixed": 31.723948999999998,
+        "full": 61.218042,
+        "matched_read": 29.958485999999997,
+        "optimal_time_4": 65.625104,
+        "uniform_time_128": 62.914455
+      },
+      "packet": "9c6951caed8dbfd58a456495ef1541a98873d33a41f5175bd22eb33c29ae862b",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.375,
+          17.0
+        ],
+        "fixed": [
+          17.0,
+          18.625
+        ],
+        "full": [
+          12.0625,
+          19.625
+        ],
+        "matched_read": [
+          18.875,
+          12.9375
+        ],
+        "optimal_time_4": [
+          14.6875,
+          17.875
+        ],
+        "uniform_time_128": [
+          12.25,
+          19.5
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "full",
+        "uniform_time_128",
+        "optimal_time_4",
+        "matched_read",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 51,
+      "ms": {
+        "current": 32.242686,
+        "fixed": 31.478106999999998,
+        "full": 60.985966,
+        "matched_read": 30.628365,
+        "optimal_time_4": 64.91774699999999,
+        "uniform_time_128": 62.811251999999996
+      },
+      "packet": "c9a2eba36e244f696b802a5d0985675ac560650054b61c9ced7635b85abe4f4f",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          19.0,
+          18.375
+        ],
+        "fixed": [
+          20.75,
+          15.0
+        ],
+        "full": [
+          20.25,
+          13.1875
+        ],
+        "matched_read": [
+          12.125,
+          18.875
+        ],
+        "optimal_time_4": [
+          19.75,
+          13.5625
+        ],
+        "uniform_time_128": [
+          20.125,
+          13.125
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "full",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 52,
+      "ms": {
+        "current": 32.210533999999996,
+        "fixed": 31.498306999999997,
+        "full": 60.817991,
+        "matched_read": 29.872408999999998,
+        "optimal_time_4": 64.384817,
+        "uniform_time_128": 62.558066999999994
+      },
+      "packet": "13b3e78bb38ec988730f3de669565f343b2ed20cecbdf8621565885d04ffec72",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.875,
+          18.0
+        ],
+        "fixed": [
+          14.875,
+          17.625
+        ],
+        "full": [
+          13.9375,
+          17.375
+        ],
+        "matched_read": [
+          12.125,
+          18.75
+        ],
+        "optimal_time_4": [
+          13.625,
+          17.625
+        ],
+        "uniform_time_128": [
+          15.8125,
+          14.875
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "optimal_time_4",
+        "fixed",
+        "full",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 53,
+      "ms": {
+        "current": 32.548026,
+        "fixed": 31.759164,
+        "full": 60.759570999999994,
+        "matched_read": 30.005084999999998,
+        "optimal_time_4": 64.754763,
+        "uniform_time_128": 63.901579999999996
+      },
+      "packet": "9406faa4833e1b702387a02f470b72caccbd7a61937b6c900bfda2a1121bb8f2",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          13.0625,
+          19.75
+        ],
+        "fixed": [
+          14.0625,
+          20.75
+        ],
+        "full": [
+          14.0625,
+          19.75
+        ],
+        "matched_read": [
+          15.125,
+          17.25
+        ],
+        "optimal_time_4": [
+          14.375,
+          19.75
+        ],
+        "uniform_time_128": [
+          14.0625,
+          19.75
+        ]
+      },
+      "sequence": [
+        "current",
+        "matched_read",
+        "optimal_time_4",
+        "fixed",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 54,
+      "ms": {
+        "current": 33.128163,
+        "fixed": 31.260704999999998,
+        "full": 60.066517,
+        "matched_read": 30.0078,
+        "optimal_time_4": 63.994519999999994,
+        "uniform_time_128": 62.397883
+      },
+      "packet": "91ded1d4157527cf92cc14a272277e0dd46fc63c2af8928d3bb296026ba272e7",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.5,
+          15.3125
+        ],
+        "fixed": [
+          18.125,
+          15.4375
+        ],
+        "full": [
+          18.375,
+          12.0625
+        ],
+        "matched_read": [
+          18.0,
+          12.9375
+        ],
+        "optimal_time_4": [
+          15.25,
+          17.625
+        ],
+        "uniform_time_128": [
+          18.375,
+          12.125
+        ]
+      },
+      "sequence": [
+        "current",
+        "fixed",
+        "matched_read",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 55,
+      "ms": {
+        "current": 32.288790999999996,
+        "fixed": 31.174671999999997,
+        "full": 59.983169999999994,
+        "matched_read": 29.781050999999998,
+        "optimal_time_4": 65.179249,
+        "uniform_time_128": 61.82328
+      },
+      "packet": "037cb21417f11df15021051cdcac216ee9c88c3bc98c5d42a24acdef145853fa",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          15.125,
+          18.5
+        ],
+        "fixed": [
+          15.5625,
+          19.75
+        ],
+        "full": [
+          13.1875,
+          19.125
+        ],
+        "matched_read": [
+          13.1875,
+          19.0
+        ],
+        "optimal_time_4": [
+          13.5625,
+          18.75
+        ],
+        "uniform_time_128": [
+          13.0625,
+          19.125
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "current",
+        "full",
+        "fixed",
+        "uniform_time_128",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 56,
+      "ms": {
+        "current": 31.946778,
+        "fixed": 31.230234,
+        "full": 60.727802999999994,
+        "matched_read": 29.605038999999998,
+        "optimal_time_4": 65.596969,
+        "uniform_time_128": 62.260355999999994
+      },
+      "packet": "f87507f2bfdeb99d02bdab092355f1b756a87c245278c34b706ec5b44520766d",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          20.625,
+          14.75
+        ],
+        "fixed": [
+          19.375,
+          16.75
+        ],
+        "full": [
+          19.125,
+          14.0625
+        ],
+        "matched_read": [
+          19.125,
+          14.125
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.0625
+        ],
+        "uniform_time_128": [
+          19.0,
+          14.0
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "matched_read",
+        "uniform_time_128",
+        "current",
+        "full",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 57,
+      "ms": {
+        "current": 32.292902,
+        "fixed": 31.397313999999998,
+        "full": 60.53292,
+        "matched_read": 29.929513999999998,
+        "optimal_time_4": 65.381543,
+        "uniform_time_128": 63.477013
+      },
+      "packet": "c87e0f3675ac945ba9de375bbcfd1b669217e29e64b4809f1d437ef7d15add25",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.875,
+          15.625
+        ],
+        "fixed": [
+          20.25,
+          15.875
+        ],
+        "full": [
+          18.625,
+          13.375
+        ],
+        "matched_read": [
+          11.625,
+          19.375
+        ],
+        "optimal_time_4": [
+          17.75,
+          14.0625
+        ],
+        "uniform_time_128": [
+          18.25,
+          13.5625
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "full",
+        "matched_read",
+        "optimal_time_4",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 58,
+      "ms": {
+        "current": 32.345723,
+        "fixed": 31.87565,
+        "full": 61.642609,
+        "matched_read": 30.333111,
+        "optimal_time_4": 66.365207,
+        "uniform_time_128": 63.647558
+      },
+      "packet": "7bca72ae6be4825ba6c3545d14e7843e661c34ad8aa78662a72221fcbb64da21",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          13.625,
+          18.875
+        ],
+        "fixed": [
+          13.3125,
+          19.125
+        ],
+        "full": [
+          10.875,
+          20.0
+        ],
+        "matched_read": [
+          19.25,
+          15.0
+        ],
+        "optimal_time_4": [
+          12.0625,
+          18.375
+        ],
+        "uniform_time_128": [
+          10.9375,
+          20.0
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "matched_read",
+        "fixed",
+        "current",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 59,
+      "ms": {
+        "current": 32.374033,
+        "fixed": 31.517139,
+        "full": 60.885669,
+        "matched_read": 30.230010999999998,
+        "optimal_time_4": 65.699299,
+        "uniform_time_128": 63.348509
+      },
+      "packet": "30a984a182c8cc8b63e908bcc1d4522acd8e141b6afc482b5e27f7750eb41a54",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.375,
+          14.25
+        ],
+        "fixed": [
+          21.25,
+          14.0625
+        ],
+        "full": [
+          19.375,
+          13.8125
+        ],
+        "matched_read": [
+          19.0,
+          14.25
+        ],
+        "optimal_time_4": [
+          19.125,
+          14.25
+        ],
+        "uniform_time_128": [
+          19.375,
+          13.875
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "current",
+        "fixed",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 60,
+      "ms": {
+        "current": 32.72461,
+        "fixed": 31.491559,
+        "full": 64.416628,
+        "matched_read": 30.058013,
+        "optimal_time_4": 64.634373,
+        "uniform_time_128": 63.397763
+      },
+      "packet": "ced4721b50fb47d121f9c7c54b99f2dbe2cb352c0dad147439d2a7d93c2acb31",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          16.25,
+          17.75
+        ],
+        "fixed": [
+          15.625,
+          19.75
+        ],
+        "full": [
+          14.3125,
+          19.125
+        ],
+        "matched_read": [
+          15.3125,
+          18.625
+        ],
+        "optimal_time_4": [
+          15.3125,
+          17.25
+        ],
+        "uniform_time_128": [
+          14.4375,
+          18.875
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "fixed",
+        "uniform_time_128",
+        "optimal_time_4",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 61,
+      "ms": {
+        "current": 32.340832999999996,
+        "fixed": 31.338434999999997,
+        "full": 62.132771999999996,
+        "matched_read": 29.922694999999997,
+        "optimal_time_4": 63.847195,
+        "uniform_time_128": 65.21932199999999
+      },
+      "packet": "a4c4f18072d970e2b4830ac52bf9b92162a0f4180f32f47caae27fae1c476c93",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          15.125,
+          20.375
+        ],
+        "fixed": [
+          14.625,
+          20.375
+        ],
+        "full": [
+          13.625,
+          20.5
+        ],
+        "matched_read": [
+          18.75,
+          10.9375
+        ],
+        "optimal_time_4": [
+          14.125,
+          19.625
+        ],
+        "uniform_time_128": [
+          13.5625,
+          20.25
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "current",
+        "matched_read",
+        "fixed",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 62,
+      "ms": {
+        "current": 33.13856,
+        "fixed": 32.10015,
+        "full": 62.200179999999996,
+        "matched_read": 30.385202999999997,
+        "optimal_time_4": 66.455365,
+        "uniform_time_128": 64.700186
+      },
+      "packet": "caec6e70d19f9f3c0e5b62ba7a2e1ff8ee2e6e9ea17b04a1f416e23515606f52",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          19.75,
+          16.375
+        ],
+        "fixed": [
+          19.375,
+          16.625
+        ],
+        "full": [
+          19.125,
+          13.3125
+        ],
+        "matched_read": [
+          17.25,
+          15.625
+        ],
+        "optimal_time_4": [
+          16.375,
+          18.125
+        ],
+        "uniform_time_128": [
+          19.125,
+          13.5
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "matched_read",
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 63,
+      "ms": {
+        "current": 32.671127999999996,
+        "fixed": 31.881662,
+        "full": 67.34949499999999,
+        "matched_read": 30.308640999999998,
+        "optimal_time_4": 65.632547,
+        "uniform_time_128": 62.722739
+      },
+      "packet": "07b033b201d250f03267fe6a3d06b98b9b5d7b7d40f91b86b86d8133005bf041",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.125,
+          20.0
+        ],
+        "fixed": [
+          15.125,
+          20.125
+        ],
+        "full": [
+          13.1875,
+          19.25
+        ],
+        "matched_read": [
+          13.3125,
+          19.0
+        ],
+        "optimal_time_4": [
+          13.5,
+          18.875
+        ],
+        "uniform_time_128": [
+          13.125,
+          19.125
+        ]
+      },
+      "sequence": [
+        "full",
+        "uniform_time_128",
+        "current",
+        "matched_read",
+        "optimal_time_4",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 64,
+      "ms": {
+        "current": 33.063977,
+        "fixed": 31.799132,
+        "full": 61.699521,
+        "matched_read": 30.616024,
+        "optimal_time_4": 66.223773,
+        "uniform_time_128": 63.974301
+      },
+      "packet": "92442854b389912fda8705132328b113e2de0cfe4f02aae55805468c4790a41f",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          20.125,
+          14.8125
+        ],
+        "fixed": [
+          20.5,
+          15.8125
+        ],
+        "full": [
+          19.125,
+          13.5
+        ],
+        "matched_read": [
+          19.5,
+          13.5
+        ],
+        "optimal_time_4": [
+          18.375,
+          13.8125
+        ],
+        "uniform_time_128": [
+          19.0,
+          13.4375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "full",
+        "fixed",
+        "current",
+        "matched_read",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 65,
+      "ms": {
+        "current": 32.392713,
+        "fixed": 31.432494,
+        "full": 60.981893,
+        "matched_read": 30.684303999999997,
+        "optimal_time_4": 65.46385,
+        "uniform_time_128": 62.836034999999995
+      },
+      "packet": "40353fcd3e0756cc44f057f9d2c7958b17b2f4fa87074fa52662b8e1b30212d4",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          18.875,
+          15.625
+        ],
+        "fixed": [
+          19.125,
+          17.0
+        ],
+        "full": [
+          18.375,
+          13.375
+        ],
+        "matched_read": [
+          10.3125,
+          18.25
+        ],
+        "optimal_time_4": [
+          16.875,
+          13.5
+        ],
+        "uniform_time_128": [
+          18.375,
+          13.375
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "fixed",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 66,
+      "ms": {
+        "current": 32.488876,
+        "fixed": 32.075638,
+        "full": 61.64254,
+        "matched_read": 30.297196,
+        "optimal_time_4": 65.93907999999999,
+        "uniform_time_128": 64.008099
+      },
+      "packet": "dfdde91c33aee38f4fcbf2b5831057a7cba4eaccf9982fa44e93369235bdefc7",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          16.125,
+          18.75
+        ],
+        "fixed": [
+          14.625,
+          18.75
+        ],
+        "full": [
+          11.3125,
+          20.125
+        ],
+        "matched_read": [
+          19.375,
+          15.6875
+        ],
+        "optimal_time_4": [
+          17.25,
+          16.125
+        ],
+        "uniform_time_128": [
+          11.1875,
+          20.25
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128",
+        "fixed",
+        "current",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 67,
+      "ms": {
+        "current": 32.673804,
+        "fixed": 31.651255,
+        "full": 61.41267,
+        "matched_read": 30.942038999999998,
+        "optimal_time_4": 65.148025,
+        "uniform_time_128": 64.29280899999999
+      },
+      "packet": "90e8e1bc5bc61fad65db6216af53caf132f821792b718dfefa29fc5bc8a4795e",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          12.5625,
+          18.875
+        ],
+        "fixed": [
+          12.6875,
+          18.625
+        ],
+        "full": [
+          10.9375,
+          18.125
+        ],
+        "matched_read": [
+          19.25,
+          14.0
+        ],
+        "optimal_time_4": [
+          18.0,
+          14.1875
+        ],
+        "uniform_time_128": [
+          10.875,
+          18.375
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 68,
+      "ms": {
+        "current": 32.937827999999996,
+        "fixed": 31.697923999999997,
+        "full": 66.76482399999999,
+        "matched_read": 30.457677,
+        "optimal_time_4": 66.244569,
+        "uniform_time_128": 63.710001
+      },
+      "packet": "47aaa38fd4dd3b0ffda0d6b34b5aeee84976e07894ec9970ee1a550a3e98a26e",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.0,
+          20.625
+        ],
+        "fixed": [
+          13.8125,
+          20.375
+        ],
+        "full": [
+          12.0625,
+          18.625
+        ],
+        "matched_read": [
+          17.375,
+          12.625
+        ],
+        "optimal_time_4": [
+          13.8125,
+          17.5
+        ],
+        "uniform_time_128": [
+          11.9375,
+          18.5
+        ]
+      },
+      "sequence": [
+        "full",
+        "optimal_time_4",
+        "matched_read",
+        "current",
+        "fixed",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 69,
+      "ms": {
+        "current": 32.829812,
+        "fixed": 31.902956999999997,
+        "full": 61.713811,
+        "matched_read": 30.510354999999997,
+        "optimal_time_4": 66.82383999999999,
+        "uniform_time_128": 64.142073
+      },
+      "packet": "642b63491073bd5880a75f319dcec01cc9d401a44cc1331821e24cb9442a408b",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          15.3125,
+          20.375
+        ],
+        "fixed": [
+          16.25,
+          19.5
+        ],
+        "full": [
+          13.625,
+          19.5
+        ],
+        "matched_read": [
+          17.125,
+          14.375
+        ],
+        "optimal_time_4": [
+          14.25,
+          19.0
+        ],
+        "uniform_time_128": [
+          13.5625,
+          19.5
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "matched_read",
+        "fixed",
+        "full",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 70,
+      "ms": {
+        "current": 32.564412,
+        "fixed": 31.643310999999997,
+        "full": 65.884091,
+        "matched_read": 30.685713999999997,
+        "optimal_time_4": 65.541225,
+        "uniform_time_128": 64.198826
+      },
+      "packet": "0d11f768fd9c41b18ab48b082b2330157550097b00dea7870104d0474de86aa4",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.375,
+          15.4375
+        ],
+        "fixed": [
+          17.375,
+          16.125
+        ],
+        "full": [
+          17.875,
+          11.5
+        ],
+        "matched_read": [
+          12.5625,
+          18.5
+        ],
+        "optimal_time_4": [
+          16.25,
+          13.0625
+        ],
+        "uniform_time_128": [
+          17.875,
+          11.75
+        ]
+      },
+      "sequence": [
+        "full",
+        "optimal_time_4",
+        "fixed",
+        "uniform_time_128",
+        "matched_read",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 71,
+      "ms": {
+        "current": 32.631516,
+        "fixed": 32.013864999999996,
+        "full": 61.011717,
+        "matched_read": 30.24778,
+        "optimal_time_4": 65.677916,
+        "uniform_time_128": 63.827619
+      },
+      "packet": "f4a8cac4e5c976a3c31ebe92e4f9e6c6d23df5c3085a11a01dfbb2d26d69e418",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.1875,
+          20.25
+        ],
+        "fixed": [
+          15.0625,
+          20.625
+        ],
+        "full": [
+          14.125,
+          18.75
+        ],
+        "matched_read": [
+          15.0,
+          18.25
+        ],
+        "optimal_time_4": [
+          14.8125,
+          18.375
+        ],
+        "uniform_time_128": [
+          14.125,
+          18.75
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "matched_read",
+        "current",
+        "uniform_time_128",
+        "full",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 72,
+      "ms": {
+        "current": 32.870588999999995,
+        "fixed": 31.752291999999997,
+        "full": 61.004017,
+        "matched_read": 30.000261,
+        "optimal_time_4": 65.67609,
+        "uniform_time_128": 63.732141
+      },
+      "packet": "53e0d542b2c9a08b2e40d0ceeb55cc687f3fde210dafa19019b642ec50a02e54",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.5625,
+          19.5
+        ],
+        "fixed": [
+          19.125,
+          18.0
+        ],
+        "full": [
+          20.125,
+          13.125
+        ],
+        "matched_read": [
+          19.875,
+          12.875
+        ],
+        "optimal_time_4": [
+          19.75,
+          13.3125
+        ],
+        "uniform_time_128": [
+          20.0,
+          13.1875
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "matched_read",
+        "full",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 73,
+      "ms": {
+        "current": 32.504343999999996,
+        "fixed": 32.022273,
+        "full": 64.839157,
+        "matched_read": 30.554346,
+        "optimal_time_4": 66.001729,
+        "uniform_time_128": 64.713019
+      },
+      "packet": "6a939b3e16f0836c1e45cc73849a4e43196988458f402669f4e706742ac10983",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.5,
+          13.9375
+        ],
+        "fixed": [
+          17.625,
+          13.5625
+        ],
+        "full": [
+          18.5,
+          13.3125
+        ],
+        "matched_read": [
+          11.0,
+          18.875
+        ],
+        "optimal_time_4": [
+          14.125,
+          16.375
+        ],
+        "uniform_time_128": [
+          18.5,
+          13.3125
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "optimal_time_4",
+        "matched_read",
+        "fixed",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 74,
+      "ms": {
+        "current": 33.232063,
+        "fixed": 31.900927999999997,
+        "full": 61.268874999999994,
+        "matched_read": 31.055396,
+        "optimal_time_4": 66.618532,
+        "uniform_time_128": 63.798278999999994
+      },
+      "packet": "d59ec3205d421261d2c9bb9dcf87354509ae98806bb87fd32780ca3b06e7db1c",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          15.0625,
+          19.875
+        ],
+        "fixed": [
+          15.9375,
+          18.75
+        ],
+        "full": [
+          11.5,
+          19.875
+        ],
+        "matched_read": [
+          20.125,
+          13.75
+        ],
+        "optimal_time_4": [
+          15.875,
+          16.75
+        ],
+        "uniform_time_128": [
+          11.375,
+          19.875
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "full",
+        "fixed",
+        "current",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 75,
+      "ms": {
+        "current": 33.371752,
+        "fixed": 31.522312999999997,
+        "full": 61.682835999999995,
+        "matched_read": 30.266997,
+        "optimal_time_4": 65.59383,
+        "uniform_time_128": 65.074952
+      },
+      "packet": "08d2f866d9534729465e7e2f0dab38fadc1713b424a4977088b0823fde105a35",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          19.25,
+          16.5
+        ],
+        "fixed": [
+          19.25,
+          15.125
+        ],
+        "full": [
+          18.75,
+          14.1875
+        ],
+        "matched_read": [
+          18.5,
+          13.6875
+        ],
+        "optimal_time_4": [
+          18.875,
+          13.4375
+        ],
+        "uniform_time_128": [
+          18.5,
+          14.5625
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "fixed",
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 76,
+      "ms": {
+        "current": 32.842625999999996,
+        "fixed": 32.142579,
+        "full": 61.949875,
+        "matched_read": 30.820103,
+        "optimal_time_4": 66.585561,
+        "uniform_time_128": 63.8124
+      },
+      "packet": "b44666726daa9585d12ee6f82b3908e23943b90713913144a191ff98c60def75",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          18.625,
+          16.0
+        ],
+        "fixed": [
+          18.0,
+          17.625
+        ],
+        "full": [
+          18.75,
+          13.0
+        ],
+        "matched_read": [
+          13.0625,
+          20.0
+        ],
+        "optimal_time_4": [
+          13.5,
+          19.625
+        ],
+        "uniform_time_128": [
+          18.5,
+          13.1875
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "optimal_time_4",
+        "fixed",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 77,
+      "ms": {
+        "current": 33.428954,
+        "fixed": 32.133911999999995,
+        "full": 62.600668999999996,
+        "matched_read": 30.304665999999997,
+        "optimal_time_4": 65.923996,
+        "uniform_time_128": 65.45621
+      },
+      "packet": "13992c3fba1944fe42bc13dae5628b9474ba4315fcd962d58e4f951466c36529",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          15.875,
+          21.25
+        ],
+        "fixed": [
+          16.375,
+          21.25
+        ],
+        "full": [
+          15.3125,
+          19.625
+        ],
+        "matched_read": [
+          19.0,
+          13.75
+        ],
+        "optimal_time_4": [
+          15.6875,
+          19.0
+        ],
+        "uniform_time_128": [
+          15.5,
+          19.375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "optimal_time_4",
+        "current",
+        "fixed",
+        "matched_read",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 78,
+      "ms": {
+        "current": 32.549588,
+        "fixed": 31.413999999999998,
+        "full": 61.40839,
+        "matched_read": 30.132301,
+        "optimal_time_4": 65.245661,
+        "uniform_time_128": 63.895545
+      },
+      "packet": "eaada3384f34dc98e7e68360f5c0700c310b891f9cd7f56d44c96cbc4f33a022",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.875,
+          15.875
+        ],
+        "fixed": [
+          15.125,
+          20.875
+        ],
+        "full": [
+          13.8125,
+          20.5
+        ],
+        "matched_read": [
+          14.0,
+          20.125
+        ],
+        "optimal_time_4": [
+          14.5,
+          18.625
+        ],
+        "uniform_time_128": [
+          13.6875,
+          20.125
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "uniform_time_128",
+        "current",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 79,
+      "ms": {
+        "current": 32.503046999999995,
+        "fixed": 31.375018999999998,
+        "full": 60.628135,
+        "matched_read": 30.650532,
+        "optimal_time_4": 64.886071,
+        "uniform_time_128": 63.152902999999995
+      },
+      "packet": "54724e3752a93cfa2a1f57bb82f5ef636116326f2e45683652f634789c04072a",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          17.375,
+          16.75
+        ],
+        "fixed": [
+          18.5,
+          14.375
+        ],
+        "full": [
+          18.0,
+          12.25
+        ],
+        "matched_read": [
+          13.3125,
+          18.0
+        ],
+        "optimal_time_4": [
+          14.1875,
+          16.75
+        ],
+        "uniform_time_128": [
+          17.875,
+          12.3125
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "fixed",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 80,
+      "ms": {
+        "current": 32.689813,
+        "fixed": 31.786966,
+        "full": 61.302602,
+        "matched_read": 30.699395,
+        "optimal_time_4": 65.797313,
+        "uniform_time_128": 63.412721999999995
+      },
+      "packet": "8c8e6544651f8f52ccf9c273db0394a97cf82462847eb9940376d2e74f88e877",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.1875,
+          18.5
+        ],
+        "fixed": [
+          17.25,
+          16.125
+        ],
+        "full": [
+          11.0,
+          18.0
+        ],
+        "matched_read": [
+          18.625,
+          13.375
+        ],
+        "optimal_time_4": [
+          16.75,
+          14.0
+        ],
+        "uniform_time_128": [
+          11.75,
+          17.5
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "uniform_time_128",
+        "full",
+        "current",
+        "matched_read",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 81,
+      "ms": {
+        "current": 32.718334999999996,
+        "fixed": 31.953554999999998,
+        "full": 61.411694999999995,
+        "matched_read": 30.191633999999997,
+        "optimal_time_4": 65.843777,
+        "uniform_time_128": 63.981953999999995
+      },
+      "packet": "407e7ad55bb5c6c0ef96401d09eb85d4f64c24e6d60c6feeab5aff23909c80ec",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.625,
+          15.125
+        ],
+        "fixed": [
+          19.5,
+          15.25
+        ],
+        "full": [
+          19.25,
+          13.875
+        ],
+        "matched_read": [
+          12.75,
+          18.625
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.1875
+        ],
+        "uniform_time_128": [
+          19.25,
+          14.0
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "full",
+        "matched_read",
+        "uniform_time_128",
+        "current",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 82,
+      "ms": {
+        "current": 33.021191,
+        "fixed": 31.810782999999997,
+        "full": 61.887024999999994,
+        "matched_read": 30.353475,
+        "optimal_time_4": 66.271101,
+        "uniform_time_128": 63.767745
+      },
+      "packet": "91f6f0e0baf1bd0a90e6599ed85dd80349c13dfbea91e838c2d56e5c85c5826b",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          15.4375,
+          18.25
+        ],
+        "fixed": [
+          14.5,
+          18.5
+        ],
+        "full": [
+          14.375,
+          17.75
+        ],
+        "matched_read": [
+          19.125,
+          14.125
+        ],
+        "optimal_time_4": [
+          18.625,
+          14.625
+        ],
+        "uniform_time_128": [
+          15.9375,
+          16.625
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "full",
+        "matched_read",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 83,
+      "ms": {
+        "current": 53.494366,
+        "fixed": 31.830621999999998,
+        "full": 61.355014999999995,
+        "matched_read": 38.682866,
+        "optimal_time_4": 97.69495599999999,
+        "uniform_time_128": 68.045588
+      },
+      "packet": "d6f5fd2475c1e611afe11f508a43ea1ddb366e1d71ae8502ca0a8b75aafe2505",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.5,
+          15.5
+        ],
+        "fixed": [
+          20.25,
+          14.5625
+        ],
+        "full": [
+          19.625,
+          13.5625
+        ],
+        "matched_read": [
+          19.375,
+          13.5
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.1875
+        ],
+        "uniform_time_128": [
+          19.5,
+          13.625
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "matched_read",
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 84,
+      "ms": {
+        "current": 32.118604,
+        "fixed": 31.593487,
+        "full": 60.500372,
+        "matched_read": 30.054177,
+        "optimal_time_4": 64.573787,
+        "uniform_time_128": 62.151821
+      },
+      "packet": "acd0f995b3dce1205788bf5b8a96eeaf87c8ffbb5fd76f193d56da1250eaf78f",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          15.125,
+          20.125
+        ],
+        "fixed": [
+          14.5,
+          19.125
+        ],
+        "full": [
+          13.6875,
+          18.75
+        ],
+        "matched_read": [
+          13.5625,
+          19.125
+        ],
+        "optimal_time_4": [
+          13.6875,
+          18.625
+        ],
+        "uniform_time_128": [
+          13.625,
+          18.75
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "current",
+        "matched_read",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 85,
+      "ms": {
+        "current": 32.459376,
+        "fixed": 32.923777,
+        "full": 64.92757399999999,
+        "matched_read": 30.703840999999997,
+        "optimal_time_4": 65.51875,
+        "uniform_time_128": 63.083002
+      },
+      "packet": "c8a1d21693a3817164dd748e2b34088c24fbbf381d3bc9bdd28fa0bde34fa81d",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          17.375,
+          17.25
+        ],
+        "fixed": [
+          16.125,
+          21.125
+        ],
+        "full": [
+          14.25,
+          19.25
+        ],
+        "matched_read": [
+          17.375,
+          12.75
+        ],
+        "optimal_time_4": [
+          14.5625,
+          19.125
+        ],
+        "uniform_time_128": [
+          14.25,
+          19.25
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "matched_read",
+        "optimal_time_4",
+        "fixed",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 86,
+      "ms": {
+        "current": 33.610752999999995,
+        "fixed": 31.976557999999997,
+        "full": 61.489742,
+        "matched_read": 30.401069999999997,
+        "optimal_time_4": 66.950008,
+        "uniform_time_128": 63.464167999999994
+      },
+      "packet": "d769a1a979657e581b12472bf7f47100e0fbc9c811507cd87c6b2131ec488cad",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.75,
+          17.5
+        ],
+        "fixed": [
+          18.875,
+          16.75
+        ],
+        "full": [
+          15.1875,
+          19.25
+        ],
+        "matched_read": [
+          13.9375,
+          19.75
+        ],
+        "optimal_time_4": [
+          15.8125,
+          17.625
+        ],
+        "uniform_time_128": [
+          14.6875,
+          19.375
+        ]
+      },
+      "sequence": [
+        "current",
+        "matched_read",
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 87,
+      "ms": {
+        "current": 32.255648,
+        "fixed": 31.215431,
+        "full": 61.423770999999995,
+        "matched_read": 30.440313999999997,
+        "optimal_time_4": 64.832235,
+        "uniform_time_128": 63.998084999999996
+      },
+      "packet": "d13446961f9e43837363a96b288cf096fab7ddcc3bcdd319b23064be5bc9b58f",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          15.0,
+          19.875
+        ],
+        "fixed": [
+          15.0625,
+          20.0
+        ],
+        "full": [
+          13.0625,
+          18.875
+        ],
+        "matched_read": [
+          13.4375,
+          18.375
+        ],
+        "optimal_time_4": [
+          13.625,
+          18.25
+        ],
+        "uniform_time_128": [
+          13.3125,
+          18.5
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "matched_read",
+        "optimal_time_4",
+        "fixed",
+        "current",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 88,
+      "ms": {
+        "current": 32.610938,
+        "fixed": 31.889235,
+        "full": 61.417915,
+        "matched_read": 30.734272999999998,
+        "optimal_time_4": 66.45947199999999,
+        "uniform_time_128": 63.542021999999996
+      },
+      "packet": "b0bb4506044590562cf8adc9b5ab1b3531b864b4ff9dbb31105db4e0e53ca6f3",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.25,
+          14.25
+        ],
+        "fixed": [
+          19.625,
+          15.4375
+        ],
+        "full": [
+          19.125,
+          12.8125
+        ],
+        "matched_read": [
+          18.625,
+          12.6875
+        ],
+        "optimal_time_4": [
+          15.6875,
+          16.75
+        ],
+        "uniform_time_128": [
+          19.0,
+          12.75
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "current",
+        "full",
+        "uniform_time_128",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 89,
+      "ms": {
+        "current": 33.186726,
+        "fixed": 31.934115,
+        "full": 61.401348999999996,
+        "matched_read": 30.595844,
+        "optimal_time_4": 66.301976,
+        "uniform_time_128": 64.074732
+      },
+      "packet": "26b87d9b50be35e0df65b2f160f79796b431a2cf91bf4c71c5056bf9453b0c59",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.625,
+          15.5
+        ],
+        "fixed": [
+          18.875,
+          14.375
+        ],
+        "full": [
+          13.5,
+          16.75
+        ],
+        "matched_read": [
+          11.4375,
+          18.75
+        ],
+        "optimal_time_4": [
+          18.375,
+          13.875
+        ],
+        "uniform_time_128": [
+          12.875,
+          17.0
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "full",
+        "matched_read",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 90,
+      "ms": {
+        "current": 32.861641999999996,
+        "fixed": 31.766436,
+        "full": 62.05526,
+        "matched_read": 30.622816999999998,
+        "optimal_time_4": 66.08014299999999,
+        "uniform_time_128": 63.662048999999996
+      },
+      "packet": "765df2650d7c15fa7007850978ea431f0238f076d7c693dfeafdf4e6db053d8a",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.125,
+          19.125
+        ],
+        "fixed": [
+          14.75,
+          20.875
+        ],
+        "full": [
+          11.5,
+          19.75
+        ],
+        "matched_read": [
+          19.5,
+          13.6875
+        ],
+        "optimal_time_4": [
+          16.625,
+          16.25
+        ],
+        "uniform_time_128": [
+          11.5625,
+          19.875
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "current",
+        "matched_read",
+        "full",
+        "uniform_time_128",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 91,
+      "ms": {
+        "current": 32.796504,
+        "fixed": 32.071452,
+        "full": 61.802730999999994,
+        "matched_read": 30.934666,
+        "optimal_time_4": 65.99383399999999,
+        "uniform_time_128": 63.803349999999995
+      },
+      "packet": "fe974a082c04f274b44b424d050c5619bce85c0e2f2b0a4aea2162b737b88496",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.875,
+          15.5625
+        ],
+        "fixed": [
+          21.125,
+          16.5
+        ],
+        "full": [
+          19.375,
+          13.8125
+        ],
+        "matched_read": [
+          18.25,
+          13.5
+        ],
+        "optimal_time_4": [
+          19.0,
+          13.6875
+        ],
+        "uniform_time_128": [
+          19.25,
+          13.75
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "matched_read",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 92,
+      "ms": {
+        "current": 33.418725,
+        "fixed": 32.698316999999996,
+        "full": 62.440785,
+        "matched_read": 31.241549,
+        "optimal_time_4": 66.97425,
+        "uniform_time_128": 63.146482999999996
+      },
+      "packet": "bac4e00e974565dfa3aa2db2354a5213304852d5c6fed2de8e9d1732840ea2e9",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.1875,
+          20.75
+        ],
+        "fixed": [
+          13.8125,
+          21.25
+        ],
+        "full": [
+          11.875,
+          18.625
+        ],
+        "matched_read": [
+          13.125,
+          18.125
+        ],
+        "optimal_time_4": [
+          13.5625,
+          17.625
+        ],
+        "uniform_time_128": [
+          12.0625,
+          18.375
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "matched_read",
+        "current",
+        "full",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 93,
+      "ms": {
+        "current": 33.351006999999996,
+        "fixed": 31.859222,
+        "full": 64.756918,
+        "matched_read": 30.617655,
+        "optimal_time_4": 65.189711,
+        "uniform_time_128": 66.04462
+      },
+      "packet": "6a160759364c00c402110bb349df8fb8fe9fd0c9929aad985ff107191a6d0365",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          18.125,
+          18.375
+        ],
+        "fixed": [
+          16.5,
+          19.625
+        ],
+        "full": [
+          14.5,
+          19.25
+        ],
+        "matched_read": [
+          17.875,
+          12.9375
+        ],
+        "optimal_time_4": [
+          15.0625,
+          18.25
+        ],
+        "uniform_time_128": [
+          14.375,
+          19.125
+        ]
+      },
+      "sequence": [
+        "full",
+        "uniform_time_128",
+        "fixed",
+        "matched_read",
+        "optimal_time_4",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 94,
+      "ms": {
+        "current": 33.199836,
+        "fixed": 31.772142,
+        "full": 61.221363,
+        "matched_read": 30.722153,
+        "optimal_time_4": 67.392847,
+        "uniform_time_128": 63.236542
+      },
+      "packet": "d831ce659a596329b11a3eac4557b569d0cb65e866f073a3d460ca6c130d9d94",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.375,
+          18.375
+        ],
+        "fixed": [
+          17.75,
+          16.375
+        ],
+        "full": [
+          17.25,
+          12.9375
+        ],
+        "matched_read": [
+          14.0,
+          19.125
+        ],
+        "optimal_time_4": [
+          15.5625,
+          17.125
+        ],
+        "uniform_time_128": [
+          17.375,
+          12.75
+        ]
+      },
+      "sequence": [
+        "current",
+        "fixed",
+        "full",
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 95,
+      "ms": {
+        "current": 33.007846,
+        "fixed": 31.824143,
+        "full": 61.64096,
+        "matched_read": 30.63216,
+        "optimal_time_4": 67.200777,
+        "uniform_time_128": 63.251262999999994
+      },
+      "packet": "6b6331560affeb05ade94e93b4249d2f3e6400b19a594591293e99f5617c4bac",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.6875,
+          19.875
+        ],
+        "fixed": [
+          15.0,
+          19.375
+        ],
+        "full": [
+          14.3125,
+          19.0
+        ],
+        "matched_read": [
+          16.25,
+          17.0
+        ],
+        "optimal_time_4": [
+          14.6875,
+          18.5
+        ],
+        "uniform_time_128": [
+          14.3125,
+          19.0
+        ]
+      },
+      "sequence": [
+        "current",
+        "matched_read",
+        "fixed",
+        "optimal_time_4",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 96,
+      "ms": {
+        "current": 32.423111999999996,
+        "fixed": 32.038365,
+        "full": 61.97313,
+        "matched_read": 30.488063,
+        "optimal_time_4": 68.226409,
+        "uniform_time_128": 65.748386
+      },
+      "packet": "06480fab9f25a3d53e36af4caa64d1e16cc5b8a4e61be94701c0f6dd9b307ee6",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          21.5,
+          15.5
+        ],
+        "fixed": [
+          21.125,
+          16.625
+        ],
+        "full": [
+          20.0,
+          13.375
+        ],
+        "matched_read": [
+          19.875,
+          12.875
+        ],
+        "optimal_time_4": [
+          18.25,
+          14.5625
+        ],
+        "uniform_time_128": [
+          19.875,
+          13.375
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "matched_read",
+        "current",
+        "full",
+        "optimal_time_4",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 97,
+      "ms": {
+        "current": 32.706356,
+        "fixed": 31.955569999999998,
+        "full": 61.852253,
+        "matched_read": 31.38645,
+        "optimal_time_4": 66.961051,
+        "uniform_time_128": 63.620383
+      },
+      "packet": "20478556e7f06094599ca55e3c012ac67c70bbaf9809df99964ac1cc4a205e8c",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.375,
+          15.875
+        ],
+        "fixed": [
+          19.75,
+          15.25
+        ],
+        "full": [
+          18.875,
+          13.75
+        ],
+        "matched_read": [
+          11.625,
+          19.0
+        ],
+        "optimal_time_4": [
+          17.75,
+          14.3125
+        ],
+        "uniform_time_128": [
+          18.875,
+          13.6875
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "fixed",
+        "uniform_time_128",
+        "full",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 98,
+      "ms": {
+        "current": 33.154475,
+        "fixed": 31.866684999999997,
+        "full": 65.536885,
+        "matched_read": 30.995331,
+        "optimal_time_4": 67.107018,
+        "uniform_time_128": 64.906972
+      },
+      "packet": "83ed0f9100807c6b45d8e11161faf942fd77ac92b94b9b2cd7eed583ed51fc30",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          15.375,
+          20.25
+        ],
+        "fixed": [
+          15.3125,
+          18.625
+        ],
+        "full": [
+          13.0,
+          19.125
+        ],
+        "matched_read": [
+          19.5,
+          14.4375
+        ],
+        "optimal_time_4": [
+          19.125,
+          14.375
+        ],
+        "uniform_time_128": [
+          12.875,
+          18.875
+        ]
+      },
+      "sequence": [
+        "full",
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128",
+        "current",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 99,
+      "ms": {
+        "current": 33.116614999999996,
+        "fixed": 32.512935999999996,
+        "full": 61.912147999999995,
+        "matched_read": 30.601342,
+        "optimal_time_4": 66.125547,
+        "uniform_time_128": 64.77004099999999
+      },
+      "packet": "6d4e7599a98abe50a55ba16ff78728f0ceae1c8df8999478defa0cd7c7af6e20",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          20.75,
+          16.375
+        ],
+        "fixed": [
+          21.25,
+          17.875
+        ],
+        "full": [
+          20.625,
+          14.375
+        ],
+        "matched_read": [
+          20.25,
+          13.9375
+        ],
+        "optimal_time_4": [
+          15.375,
+          18.25
+        ],
+        "uniform_time_128": [
+          20.625,
+          14.5
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "optimal_time_4",
+        "current",
+        "uniform_time_128",
+        "matched_read",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 100,
+      "ms": {
+        "current": 33.306357,
+        "fixed": 31.946578,
+        "full": 67.294057,
+        "matched_read": 30.56929,
+        "optimal_time_4": 67.512912,
+        "uniform_time_128": 64.852329
+      },
+      "packet": "bdf42bca51d6cb88f7f7e59d84fe1ff9c707364b8f537b3ba9efa9883b7f804a",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          14.5,
+          19.0
+        ],
+        "fixed": [
+          15.6875,
+          19.625
+        ],
+        "full": [
+          15.0,
+          18.75
+        ],
+        "matched_read": [
+          18.75,
+          12.3125
+        ],
+        "optimal_time_4": [
+          15.75,
+          18.5
+        ],
+        "uniform_time_128": [
+          15.0,
+          18.75
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "fixed",
+        "uniform_time_128",
+        "matched_read",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 101,
+      "ms": {
+        "current": 34.307449,
+        "fixed": 33.001383,
+        "full": 63.013245,
+        "matched_read": 30.764428,
+        "optimal_time_4": 68.175933,
+        "uniform_time_128": 67.115881
+      },
+      "packet": "93538f1d07798f235c93781d50d0f1941f0cd508cc03bcad3379d52f56b1438f",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          16.25,
+          20.875
+        ],
+        "fixed": [
+          16.5,
+          20.75
+        ],
+        "full": [
+          15.375,
+          19.375
+        ],
+        "matched_read": [
+          19.125,
+          13.375
+        ],
+        "optimal_time_4": [
+          16.375,
+          18.0
+        ],
+        "uniform_time_128": [
+          15.4375,
+          19.375
+        ]
+      },
+      "sequence": [
+        "current",
+        "optimal_time_4",
+        "fixed",
+        "full",
+        "uniform_time_128",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 102,
+      "ms": {
+        "current": 33.212133,
+        "fixed": 32.552025,
+        "full": 61.869011,
+        "matched_read": 31.470966999999998,
+        "optimal_time_4": 66.94224799999999,
+        "uniform_time_128": 64.684103
+      },
+      "packet": "93d4c473b8acb350a850e77cf34bc0be66ba8362f858dfdb9d9321094160e3e7",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.875,
+          15.0
+        ],
+        "fixed": [
+          18.5,
+          14.9375
+        ],
+        "full": [
+          18.75,
+          12.375
+        ],
+        "matched_read": [
+          13.125,
+          19.125
+        ],
+        "optimal_time_4": [
+          13.25,
+          19.0
+        ],
+        "uniform_time_128": [
+          18.75,
+          12.5625
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "uniform_time_128",
+        "current",
+        "fixed",
+        "full",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 103,
+      "ms": {
+        "current": 33.557621999999995,
+        "fixed": 32.232594999999996,
+        "full": 62.631052999999994,
+        "matched_read": 32.324901,
+        "optimal_time_4": 67.624027,
+        "uniform_time_128": 64.19242799999999
+      },
+      "packet": "0968c978fbc7b27efec741d74a84825866caa0ffc29ae66f199d5969b2aa32c7",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.5,
+          20.75
+        ],
+        "fixed": [
+          15.0,
+          21.5
+        ],
+        "full": [
+          13.375,
+          19.875
+        ],
+        "matched_read": [
+          18.75,
+          13.4375
+        ],
+        "optimal_time_4": [
+          15.375,
+          18.0
+        ],
+        "uniform_time_128": [
+          13.5,
+          19.75
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "fixed",
+        "current",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 104,
+      "ms": {
+        "current": 33.939797,
+        "fixed": 32.475708,
+        "full": 62.05216,
+        "matched_read": 31.050003999999998,
+        "optimal_time_4": 66.84173,
+        "uniform_time_128": 65.783931
+      },
+      "packet": "ae3817765b4d53775a4ad114c6ddb7a25a54bd890aaaf9e3508c92963b0afa4e",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.875,
+          14.4375
+        ],
+        "fixed": [
+          20.75,
+          14.5625
+        ],
+        "full": [
+          19.5,
+          14.125
+        ],
+        "matched_read": [
+          11.875,
+          18.375
+        ],
+        "optimal_time_4": [
+          19.0,
+          14.75
+        ],
+        "uniform_time_128": [
+          19.5,
+          14.125
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "full",
+        "current",
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 105,
+      "ms": {
+        "current": 32.335331,
+        "fixed": 32.42617,
+        "full": 65.82559499999999,
+        "matched_read": 30.256974999999997,
+        "optimal_time_4": 65.8674,
+        "uniform_time_128": 63.109556999999995
+      },
+      "packet": "96f0a6d71304b64dbf0266b6193f71e51938b3dc975548df0cd9771231e23630",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.625,
+          15.6875
+        ],
+        "fixed": [
+          20.375,
+          15.25
+        ],
+        "full": [
+          18.875,
+          13.875
+        ],
+        "matched_read": [
+          10.8125,
+          19.375
+        ],
+        "optimal_time_4": [
+          18.75,
+          14.125
+        ],
+        "uniform_time_128": [
+          18.75,
+          14.0
+        ]
+      },
+      "sequence": [
+        "full",
+        "uniform_time_128",
+        "fixed",
+        "optimal_time_4",
+        "matched_read",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 106,
+      "ms": {
+        "current": 33.046797999999995,
+        "fixed": 31.751796,
+        "full": 62.130793999999995,
+        "matched_read": 30.193869999999997,
+        "optimal_time_4": 67.018473,
+        "uniform_time_128": 64.116748
+      },
+      "packet": "9cd0cfcf1f7ad6e958054f454174d0cd68baf3eda20e10380ff5038ccc550013",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          14.0625,
+          19.125
+        ],
+        "fixed": [
+          12.125,
+          19.5
+        ],
+        "full": [
+          11.0,
+          18.25
+        ],
+        "matched_read": [
+          19.125,
+          14.1875
+        ],
+        "optimal_time_4": [
+          18.125,
+          14.25
+        ],
+        "uniform_time_128": [
+          11.0,
+          18.5
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "fixed",
+        "uniform_time_128",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 107,
+      "ms": {
+        "current": 33.678115999999996,
+        "fixed": 32.22659,
+        "full": 62.208369,
+        "matched_read": 38.107003999999996,
+        "optimal_time_4": 77.55565,
+        "uniform_time_128": 64.262577
+      },
+      "packet": "d3ccc8201548e60bf579e7a12574af838ec4c7bc7b3c0c1f901dd30b990d92ed",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          19.25,
+          14.875
+        ],
+        "fixed": [
+          19.5,
+          15.8125
+        ],
+        "full": [
+          18.875,
+          13.0
+        ],
+        "matched_read": [
+          17.75,
+          12.875
+        ],
+        "optimal_time_4": [
+          13.5625,
+          16.375
+        ],
+        "uniform_time_128": [
+          18.625,
+          13.25
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "uniform_time_128",
+        "current",
+        "matched_read",
+        "optimal_time_4",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 108,
+      "ms": {
+        "current": 35.982248,
+        "fixed": 32.426401999999996,
+        "full": 80.537857,
+        "matched_read": 39.679286999999995,
+        "optimal_time_4": 70.425094,
+        "uniform_time_128": 63.975445
+      },
+      "packet": "bb5b80576667f184f9b129b461895d0ff86fcd4b53a8af04f4170c9d712d8f44",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          13.75,
+          19.375
+        ],
+        "fixed": [
+          14.625,
+          20.0
+        ],
+        "full": [
+          14.0625,
+          18.875
+        ],
+        "matched_read": [
+          14.4375,
+          18.875
+        ],
+        "optimal_time_4": [
+          15.0,
+          18.25
+        ],
+        "uniform_time_128": [
+          14.125,
+          18.875
+        ]
+      },
+      "sequence": [
+        "full",
+        "fixed",
+        "current",
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 109,
+      "ms": {
+        "current": 33.588556,
+        "fixed": 31.917683,
+        "full": 62.295179,
+        "matched_read": 30.525854,
+        "optimal_time_4": 66.29368699999999,
+        "uniform_time_128": 63.951136
+      },
+      "packet": "0680284ac1e720639dc86d4a726dea81f7ea17504fb899cd9ab7f54ce28bd306",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.625,
+          18.25
+        ],
+        "fixed": [
+          15.4375,
+          21.125
+        ],
+        "full": [
+          13.0625,
+          19.5
+        ],
+        "matched_read": [
+          18.375,
+          11.6875
+        ],
+        "optimal_time_4": [
+          14.5625,
+          18.75
+        ],
+        "uniform_time_128": [
+          13.0,
+          19.5
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 110,
+      "ms": {
+        "current": 33.102078,
+        "fixed": 32.199591,
+        "full": 61.649957,
+        "matched_read": 30.698694,
+        "optimal_time_4": 66.27055899999999,
+        "uniform_time_128": 65.89623999999999
+      },
+      "packet": "a207447da8d4041aaba86b6ca17173982512aa491cd6a1c05f0be2770d6782db",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.5,
+          16.125
+        ],
+        "fixed": [
+          18.0,
+          14.5
+        ],
+        "full": [
+          18.0,
+          12.5625
+        ],
+        "matched_read": [
+          13.8125,
+          19.0
+        ],
+        "optimal_time_4": [
+          14.875,
+          18.625
+        ],
+        "uniform_time_128": [
+          17.875,
+          12.8125
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "matched_read",
+        "fixed",
+        "current",
+        "full",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 111,
+      "ms": {
+        "current": 33.113652,
+        "fixed": 32.680626,
+        "full": 62.76893,
+        "matched_read": 30.36215,
+        "optimal_time_4": 66.896345,
+        "uniform_time_128": 64.498041
+      },
+      "packet": "103f2a7cc0da22f3b1e208a97da5a0fb49c907eda7879a379d2ac0ad9b2e7a54",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          12.6875,
+          19.125
+        ],
+        "fixed": [
+          13.25,
+          19.25
+        ],
+        "full": [
+          12.875,
+          19.375
+        ],
+        "matched_read": [
+          13.4375,
+          19.75
+        ],
+        "optimal_time_4": [
+          14.0,
+          18.125
+        ],
+        "uniform_time_128": [
+          12.8125,
+          19.375
+        ]
+      },
+      "sequence": [
+        "fixed",
+        "optimal_time_4",
+        "matched_read",
+        "uniform_time_128",
+        "full",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 112,
+      "ms": {
+        "current": 33.091263,
+        "fixed": 32.239944,
+        "full": 62.749375,
+        "matched_read": 31.050880999999997,
+        "optimal_time_4": 67.10667,
+        "uniform_time_128": 64.32354
+      },
+      "packet": "0ae3d177db7e470b6a488e06bfe740be13be1874f43a1f377dfee3822885ff4e",
+      "peak_increment": {
+        "current": 5820928,
+        "fixed": 5509632,
+        "full": 41397760,
+        "matched_read": 5947392,
+        "optimal_time_4": 6045696,
+        "uniform_time_128": 18081792
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          20.125,
+          14.625
+        ],
+        "fixed": [
+          19.625,
+          15.375
+        ],
+        "full": [
+          18.875,
+          13.75
+        ],
+        "matched_read": [
+          19.0,
+          13.8125
+        ],
+        "optimal_time_4": [
+          18.5,
+          14.25
+        ],
+        "uniform_time_128": [
+          18.75,
+          13.75
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "full",
+        "matched_read",
+        "optimal_time_4",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 113,
+      "ms": {
+        "current": 33.290403999999995,
+        "fixed": 32.257166999999995,
+        "full": 62.133278999999995,
+        "matched_read": 30.838980999999997,
+        "optimal_time_4": 67.671133,
+        "uniform_time_128": 64.57458
+      },
+      "packet": "e888b9b214bc2f2a1aa1930ce2d39a32a93f0e2a65090df51aa33d946fb270cb",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          19.0,
+          13.375
+        ],
+        "fixed": [
+          15.0625,
+          18.25
+        ],
+        "full": [
+          18.125,
+          13.5
+        ],
+        "matched_read": [
+          10.5625,
+          18.125
+        ],
+        "optimal_time_4": [
+          14.9375,
+          15.5625
+        ],
+        "uniform_time_128": [
+          18.125,
+          13.5
+        ]
+      },
+      "sequence": [
+        "optimal_time_4",
+        "fixed",
+        "current",
+        "matched_read",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 114,
+      "ms": {
+        "current": 33.115963,
+        "fixed": 31.958761,
+        "full": 62.389275,
+        "matched_read": 30.884379,
+        "optimal_time_4": 67.354959,
+        "uniform_time_128": 64.3017
+      },
+      "packet": "1065cc1e1d93a581eb292282b50277a22e61de8b002c27e022a6ddbeb3ad3f53",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          16.0,
+          18.125
+        ],
+        "fixed": [
+          18.75,
+          17.375
+        ],
+        "full": [
+          12.0,
+          18.625
+        ],
+        "matched_read": [
+          19.25,
+          15.375
+        ],
+        "optimal_time_4": [
+          14.1875,
+          17.5
+        ],
+        "uniform_time_128": [
+          17.375,
+          15.9375
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "current",
+        "fixed",
+        "uniform_time_128",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 115,
+      "ms": {
+        "current": 32.753938999999995,
+        "fixed": 32.308766999999996,
+        "full": 62.503752999999996,
+        "matched_read": 31.020442,
+        "optimal_time_4": 66.557485,
+        "uniform_time_128": 64.456232
+      },
+      "packet": "1f43db77cbedbcab921b714c48535c826634900f6380d6daadda202dfb669ff5",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          18.5,
+          18.125
+        ],
+        "fixed": [
+          18.875,
+          16.125
+        ],
+        "full": [
+          17.75,
+          15.5
+        ],
+        "matched_read": [
+          19.375,
+          14.75
+        ],
+        "optimal_time_4": [
+          17.875,
+          14.1875
+        ],
+        "uniform_time_128": [
+          17.625,
+          15.6875
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "matched_read",
+        "full",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 116,
+      "ms": {
+        "current": 33.123962999999996,
+        "fixed": 31.723111,
+        "full": 61.465261999999996,
+        "matched_read": 31.027013,
+        "optimal_time_4": 66.558047,
+        "uniform_time_128": 64.304502
+      },
+      "packet": "c97db7cff4f2ecf797fd76a88dee32f74c95763228d3201ee966ebf187a6caa1",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          15.375,
+          21.125
+        ],
+        "fixed": [
+          16.5,
+          21.25
+        ],
+        "full": [
+          15.3125,
+          19.5
+        ],
+        "matched_read": [
+          18.75,
+          13.5
+        ],
+        "optimal_time_4": [
+          16.0,
+          18.75
+        ],
+        "uniform_time_128": [
+          15.3125,
+          19.5
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "current",
+        "uniform_time_128",
+        "optimal_time_4",
+        "fixed",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 117,
+      "ms": {
+        "current": 32.95073,
+        "fixed": 32.220262,
+        "full": 68.27279,
+        "matched_read": 30.728119999999997,
+        "optimal_time_4": 66.82763899999999,
+        "uniform_time_128": 64.33855
+      },
+      "packet": "21097058cbe46449f2aaafdceb081c9a42220c6772ab5b3fec95481531441892",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          15.625,
+          20.25
+        ],
+        "fixed": [
+          17.25,
+          18.625
+        ],
+        "full": [
+          16.25,
+          14.3125
+        ],
+        "matched_read": [
+          17.5,
+          12.25
+        ],
+        "optimal_time_4": [
+          13.5,
+          18.125
+        ],
+        "uniform_time_128": [
+          15.9375,
+          15.1875
+        ]
+      },
+      "sequence": [
+        "full",
+        "matched_read",
+        "current",
+        "fixed",
+        "optimal_time_4",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 118,
+      "ms": {
+        "current": 33.57673,
+        "fixed": 31.647375,
+        "full": 65.329621,
+        "matched_read": 30.351979999999998,
+        "optimal_time_4": 66.228736,
+        "uniform_time_128": 64.512484
+      },
+      "packet": "01bb0de000b019547b4fbc76fbb551474c880b011f5e60993a925b370749ec20",
+      "peak_increment": {
+        "current": 5521408,
+        "fixed": 5210112,
+        "full": 40994304,
+        "matched_read": 5624320,
+        "optimal_time_4": 5722624,
+        "uniform_time_128": 17878528
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          18.375,
+          16.75
+        ],
+        "fixed": [
+          19.375,
+          16.5
+        ],
+        "full": [
+          18.25,
+          12.8125
+        ],
+        "matched_read": [
+          15.4375,
+          17.0
+        ],
+        "optimal_time_4": [
+          16.625,
+          14.5625
+        ],
+        "uniform_time_128": [
+          18.125,
+          12.9375
+        ]
+      },
+      "sequence": [
+        "full",
+        "current",
+        "uniform_time_128",
+        "optimal_time_4",
+        "fixed",
+        "matched_read"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 119,
+      "ms": {
+        "current": 34.146917,
+        "fixed": 33.462852999999996,
+        "full": 62.795939,
+        "matched_read": 31.206809,
+        "optimal_time_4": 68.41833,
+        "uniform_time_128": 64.83865
+      },
+      "packet": "23cfeb45c3f7d65d7abf93dd1573004e7dd030f6c3dae466cbda0d3b7d083551",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.8125,
+          20.375
+        ],
+        "fixed": [
+          15.125,
+          20.625
+        ],
+        "full": [
+          13.625,
+          19.375
+        ],
+        "matched_read": [
+          17.625,
+          12.75
+        ],
+        "optimal_time_4": [
+          14.625,
+          19.125
+        ],
+        "uniform_time_128": [
+          13.6875,
+          19.5
+        ]
+      },
+      "sequence": [
+        "current",
+        "fixed",
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 120,
+      "ms": {
+        "current": 33.721695,
+        "fixed": 32.045516,
+        "full": 61.880283999999996,
+        "matched_read": 30.242065999999998,
+        "optimal_time_4": 66.825524,
+        "uniform_time_128": 64.725832
+      },
+      "packet": "8590232b17ff1bf4a9c059e1cdd377ea43593ee0cc45ea686194272ce64b31b4",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          19.75,
+          13.5625
+        ],
+        "fixed": [
+          20.75,
+          15.375
+        ],
+        "full": [
+          19.25,
+          14.1875
+        ],
+        "matched_read": [
+          19.5,
+          13.4375
+        ],
+        "optimal_time_4": [
+          14.0625,
+          17.625
+        ],
+        "uniform_time_128": [
+          19.125,
+          14.25
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "full",
+        "matched_read",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 121,
+      "ms": {
+        "current": 33.640307,
+        "fixed": 31.8765,
+        "full": 62.559912999999995,
+        "matched_read": 30.740092999999998,
+        "optimal_time_4": 65.244503,
+        "uniform_time_128": 65.21678299999999
+      },
+      "packet": "a34486aa7f118b7ddf7e840c044e945eaefa331edc8e1ee9d154de11a3333977",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          17.75,
+          17.625
+        ],
+        "fixed": [
+          14.625,
+          16.625
+        ],
+        "full": [
+          13.5,
+          17.75
+        ],
+        "matched_read": [
+          10.75,
+          18.875
+        ],
+        "optimal_time_4": [
+          17.5,
+          14.75
+        ],
+        "uniform_time_128": [
+          13.0,
+          17.875
+        ]
+      },
+      "sequence": [
+        "current",
+        "fixed",
+        "optimal_time_4",
+        "full",
+        "matched_read",
+        "uniform_time_128"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 122,
+      "ms": {
+        "current": 33.56447,
+        "fixed": 32.946228999999995,
+        "full": 62.621916999999996,
+        "matched_read": 31.190717999999997,
+        "optimal_time_4": 66.560913,
+        "uniform_time_128": 64.36826599999999
+      },
+      "packet": "b4ba24319ff6db86676e1d9bb76c3c27e3655ee11757e75431e0c697de928f85",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          19.125,
+          17.75
+        ],
+        "fixed": [
+          20.75,
+          17.0
+        ],
+        "full": [
+          18.375,
+          16.75
+        ],
+        "matched_read": [
+          19.75,
+          14.875
+        ],
+        "optimal_time_4": [
+          19.5,
+          14.25
+        ],
+        "uniform_time_128": [
+          17.0,
+          17.625
+        ]
+      },
+      "sequence": [
+        "current",
+        "uniform_time_128",
+        "full",
+        "matched_read",
+        "fixed",
+        "optimal_time_4"
+      ]
+    },
+    {
+      "decision_order": 0,
+      "index": 123,
+      "ms": {
+        "current": 33.116754,
+        "fixed": 32.380252,
+        "full": 61.772870999999995,
+        "matched_read": 31.556734,
+        "optimal_time_4": 66.320465,
+        "uniform_time_128": 64.905824
+      },
+      "packet": "d4c403595205f04b1f690f3101324fc739ad37df6588de0969b4d9c2bc725cf6",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          16.875,
+          18.625
+        ],
+        "fixed": [
+          20.25,
+          15.9375
+        ],
+        "full": [
+          20.5,
+          13.5
+        ],
+        "matched_read": [
+          14.375,
+          18.375
+        ],
+        "optimal_time_4": [
+          19.625,
+          13.4375
+        ],
+        "uniform_time_128": [
+          20.375,
+          13.5
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "uniform_time_128",
+        "current",
+        "optimal_time_4",
+        "fixed",
+        "full"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 124,
+      "ms": {
+        "current": 33.047215,
+        "fixed": 31.570031999999998,
+        "full": 61.760802,
+        "matched_read": 30.648035,
+        "optimal_time_4": 65.72829399999999,
+        "uniform_time_128": 63.101524999999995
+      },
+      "packet": "97af36d290e09209645429a0d3203927278d2f698536cd4fa2461e21d84c5e2b",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 2,
+      "scores": {
+        "current": [
+          13.5625,
+          21.0
+        ],
+        "fixed": [
+          15.25,
+          20.875
+        ],
+        "full": [
+          13.75,
+          19.375
+        ],
+        "matched_read": [
+          13.625,
+          19.375
+        ],
+        "optimal_time_4": [
+          14.75,
+          19.0
+        ],
+        "uniform_time_128": [
+          13.8125,
+          19.375
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "full",
+        "fixed",
+        "optimal_time_4",
+        "uniform_time_128",
+        "current"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 125,
+      "ms": {
+        "current": 33.337149,
+        "fixed": 32.763432,
+        "full": 65.423805,
+        "matched_read": 31.00508,
+        "optimal_time_4": 66.029487,
+        "uniform_time_128": 65.673703
+      },
+      "packet": "24ce16ce9a134c4cfad61a3e6ea0c5909690298ddeb61c01d9f249845ebfbdea",
+      "peak_increment": {
+        "current": 5621248,
+        "fixed": 5309952,
+        "full": 41117696,
+        "matched_read": 5732352,
+        "optimal_time_4": 5830656,
+        "uniform_time_128": 17945600
+      },
+      "q": 3,
+      "scores": {
+        "current": [
+          14.1875,
+          21.375
+        ],
+        "fixed": [
+          14.9375,
+          22.25
+        ],
+        "full": [
+          12.8125,
+          20.25
+        ],
+        "matched_read": [
+          19.125,
+          12.375
+        ],
+        "optimal_time_4": [
+          13.125,
+          19.75
+        ],
+        "uniform_time_128": [
+          12.875,
+          20.0
+        ]
+      },
+      "sequence": [
+        "full",
+        "optimal_time_4",
+        "matched_read",
+        "current",
+        "uniform_time_128",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 126,
+      "ms": {
+        "current": 33.556934999999996,
+        "fixed": 32.382495999999996,
+        "full": 62.588728999999994,
+        "matched_read": 31.692121,
+        "optimal_time_4": 67.483299,
+        "uniform_time_128": 65.24854599999999
+      },
+      "packet": "183b6668d4e2260a787716cc33e4c203be9375b5c9f5f693b7fd79bfa81d6631",
+      "peak_increment": {
+        "current": 5422592,
+        "fixed": 5111296,
+        "full": 40869376,
+        "matched_read": 5517312,
+        "optimal_time_4": 5615616,
+        "uniform_time_128": 17810432
+      },
+      "q": 0,
+      "scores": {
+        "current": [
+          17.625,
+          15.1875
+        ],
+        "fixed": [
+          19.375,
+          15.125
+        ],
+        "full": [
+          18.25,
+          11.3125
+        ],
+        "matched_read": [
+          13.25,
+          18.875
+        ],
+        "optimal_time_4": [
+          14.0,
+          17.75
+        ],
+        "uniform_time_128": [
+          18.25,
+          11.5625
+        ]
+      },
+      "sequence": [
+        "matched_read",
+        "optimal_time_4",
+        "uniform_time_128",
+        "current",
+        "full",
+        "fixed"
+      ]
+    },
+    {
+      "decision_order": 1,
+      "index": 127,
+      "ms": {
+        "current": 32.914789999999996,
+        "fixed": 32.408065,
+        "full": 61.827459999999995,
+        "matched_read": 30.912235,
+        "optimal_time_4": 66.92995599999999,
+        "uniform_time_128": 65.088308
+      },
+      "packet": "5e46785f92e1d64129e41239e7e02b960d12d4bc2fda7c5a1829002203631a1e",
+      "peak_increment": {
+        "current": 5721088,
+        "fixed": 5409792,
+        "full": 41258496,
+        "matched_read": 5839360,
+        "optimal_time_4": 5937664,
+        "uniform_time_128": 18013696
+      },
+      "q": 1,
+      "scores": {
+        "current": [
+          14.875,
+          20.25
+        ],
+        "fixed": [
+          15.375,
+          20.0
+        ],
+        "full": [
+          14.375,
+          19.0
+        ],
+        "matched_read": [
+          14.125,
+          19.0
+        ],
+        "optimal_time_4": [
+          14.6875,
+          18.5
+        ],
+        "uniform_time_128": [
+          14.3125,
+          19.0
+        ]
+      },
+      "sequence": [
+        "uniform_time_128",
+        "current",
+        "full",
+        "optimal_time_4",
+        "fixed",
+        "matched_read"
+      ]
+    }
+  ],
+  "model": "qwen",
+  "parameters": 311808,
+  "policy": "rebind",
+  "quartiles": {
+    "current": [
+      32.543742,
+      32.950902,
+      33.348885249999995
+    ],
+    "fixed": [
+      31.696169249999997,
+      31.951237,
+      32.340976999999995
+    ],
+    "full": [
+      61.389765499999996,
+      61.8782035,
+      62.775682249999996
+    ],
+    "matched_read": [
+      30.302798499999998,
+      30.620236,
+      30.984264
+    ],
+    "optimal_time_4": [
+      65.57318925,
+      66.282394,
+      66.944188
+    ],
+    "uniform_time_128": [
+      63.401065249999995,
+      63.9656215,
+      64.84206975000001
+    ]
+  },
+  "rank": 256,
+  "seed": 2026121518,
+  "selector_matrix_macs": 8978432,
+  "single_write_changed": 0,
+  "torch": "2.11.0+cu130"
+}

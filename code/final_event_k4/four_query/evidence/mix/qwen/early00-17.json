@@ -1,0 +1,39 @@
+{
+  "dev": {
+    "M": 78.125,
+    "P": 5.078125,
+    "S": 76.7578125,
+    "single": 50.09765625
+  },
+  "devices": [
+    {
+      "device": "NVIDIA RTX A6000",
+      "device_sha256": "849341d85f3a37f340205aba47a13a37fbe99459cd03a221e1a493ce3d0b025e",
+      "first": 1,
+      "torch": "2.11.0+cu130"
+    }
+  ],
+  "input": {
+    "assignment": "754dfb36578da238ab9ef56e94224b505cc2e81e6bafda722a1bac3159eb9f07",
+    "cross": 0,
+    "design": "2e281ee06a95b8e9f38ea59caebdb1b20ac2d1af192f9dda6c60a571697bb65e",
+    "initial": {
+      "bias": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "scale": "0b90dc80e069d2873c195ee57d578516b9c90b95f1704f286906469b893de68d",
+      "tokens": "5c492eef3cd4fdc5a1f8e4e1b46a599eb527438af67bbd0e20c197db360b3828"
+    },
+    "model": "qwen",
+    "numerator": 0,
+    "order": "70d91b741eebc916c54c3e570c8af2933b42f758ef936f2a5851665db26eba0a",
+    "original": 10752,
+    "reference": "b4b4206ff6968b245b964819bd8de7e3e4719ea57a042049a8b9b408d2771ae9",
+    "seed": 17
+  },
+  "peak_MiB": 20057,
+  "questions": 0,
+  "scores": "db2705377eab8cc0cda638934f29913387a05344d874c1a046dc0f5c3983e01c",
+  "seconds": 55.823859865777194,
+  "steps": 0,
+  "trace": [],
+  "train_seconds": 0.0029471279121935368
+}

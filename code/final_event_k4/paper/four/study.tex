@@ -1,0 +1,26 @@
+\section{Tests of reuse}
+\label{sec:design}
+
+\paragraph{Separate source sets.}
+We tested \arm{Frame} on 80 FSD50K quartets and the four-input writers on another 80. Each slot lasts five seconds including padding. A 250\,ms gap separates the slots. Gain is shared within a quartet. We exclude training combinations of cross-slot names and keep every eligible group, even if the original writer fails.
+
+\paragraph{What qualifies as a repair?}
+Relative to a specified reference, three lower endpoints of two-sided 95\% intervals must pass. The change $\Delta P$ must exceed zero, $\Delta M$ must reach $-5$ percentage points (pp) and follow-up single accuracy must exceed 50\%. The margin allows one net loss per twenty pairs. We require both readers for joint statements.
+
+Four recording pairs, two targets and two layouts yield 16 original trials per quartet and fit. Two earlier prompts double this for follow-ups. We average within quartets and draw 20,000 paired bootstrap samples of whole quartets. We require a second interval that also resamples fits. Intervals are pointwise. All cue substitutions share fit indices across conditions.
+
+\paragraph{Testing the cue hypothesis.}
+The 80 four-input quartets suggested Eq.~\eqref{eq:pieces}. We froze the six two-epoch \arm{Cued} fits. On 40 further quartets we required positive lower limits on $G$ and $G_{\mathcal B}+G_{\mathcal I}$. A stronger claim requires $G$ and $G_{\mathcal I}$. We repeat these tests on 48 more quartets with 24 familiar names. All 192 sources are new, though some uploaders recur (Appendix~\ref{app:protocol}).
+
+\paragraph{Matching training exposure.}
+The original \arm{Matched} sees 192 mixtures. Matched$+$ refits it on the 1,344 mixtures used by \arm{Fixed} and \arm{Cued}, matching batch size, updates and label exposure. We also give each writer eight ways to maximize $M$ on 32 development quartets at seed 17 (Appendix~\ref{app:records}).
+
+\paragraph{Training for both questions.}
+For a fraction of Matched$+$ training quartets the writer gets a stem from the other slot. For those quartets each read sees both earlier alternatives over two epochs. All four combinations of earlier and target truth occur equally often in these examples. We hold the initialization, read questions, targets, layouts and batch order fixed within seed.
+
+On development data at seed 17 we maximize $P$ over seven fractions subject to $M\ge M_0-5$ pp, with zero mixing as reference. Break ties by $M$ then smaller fraction. We freeze the choice per reader and evaluate the other five fits on the 48 quartets. We pair early fits across fractions and draw \arm{Fixed} fits independently. To match \arm{Fixed} while retaining $M$, require lower limits of $-5$ pp or better for both $P-P_{\rm Fixed}$ and $M-M_0$.
+
+\paragraph{Generalization.}
+After 64 quartets with withheld names we developed \arm{Wide} and reserved \fourval{transfer/groups} more with \fourval{transfer/names} withheld names. On Qwen we specified positive lower limits for \arm{Wide} and Values over \arm{Fixed}, and Values over Keys. Controls include simultaneous mixtures and 48 DESED triads~\cite{desed}.
+
+On Clotho-AQA~\cite{clothoaqa} we additionally require positive gains over text alone and over exchanged recordings. We resample intact exchanges (Appendix~\ref{app:people}).

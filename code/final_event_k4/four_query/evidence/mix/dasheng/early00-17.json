@@ -1,0 +1,39 @@
+{
+  "dev": {
+    "M": 77.734375,
+    "P": 6.25,
+    "S": 68.75,
+    "single": 50.09765625
+  },
+  "devices": [
+    {
+      "device": "NVIDIA RTX A6000",
+      "device_sha256": "849341d85f3a37f340205aba47a13a37fbe99459cd03a221e1a493ce3d0b025e",
+      "first": 1,
+      "torch": "2.11.0+cu130"
+    }
+  ],
+  "input": {
+    "assignment": "754dfb36578da238ab9ef56e94224b505cc2e81e6bafda722a1bac3159eb9f07",
+    "cross": 0,
+    "design": "2e281ee06a95b8e9f38ea59caebdb1b20ac2d1af192f9dda6c60a571697bb65e",
+    "initial": {
+      "bias": "90b446c6472fde83a94e15bcef5e4b2ea20522db2c242448f6a825bb2a3f42b1",
+      "scale": "09d13b62289c174c47cfff9758262306f721e2c17af85c5d445cd312ef7b1bf8",
+      "tokens": "566f7a396526340b528b1f4a64a0b2d7acac36a9b644ab38fffa9055a37b1b33"
+    },
+    "model": "dasheng",
+    "numerator": 0,
+    "order": "70d91b741eebc916c54c3e570c8af2933b42f758ef936f2a5851665db26eba0a",
+    "original": 10752,
+    "reference": "4b5b18444f6f4a842cd0f0f27ba75428f5d674b57f88aeefdb4b09fe181d24bd",
+    "seed": 17
+  },
+  "peak_MiB": 17876,
+  "questions": 0,
+  "scores": "ba6dd372dc06292d37ac64b7ff4ade39dfff7412b134379d1e6917b5e0e52385",
+  "seconds": 53.12861120281741,
+  "steps": 0,
+  "trace": [],
+  "train_seconds": 0.00184308597818017
+}

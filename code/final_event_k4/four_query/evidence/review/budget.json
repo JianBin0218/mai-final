@@ -1,0 +1,1579 @@
+{
+  "lock": "8fa7ac18597b00660fd4f76edf7ef3c22bbb5659ba8090e805fd2c2a54c075ce",
+  "models": {
+    "dasheng": {
+      "observations": [
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 120.35335617512465,
+          "seed": 17,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 27692,
+          "seconds": 536.69,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 27692,
+          "seconds": 1053.47,
+          "seed": 17,
+          "updates": 896
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 25092,
+          "seconds": 176.86,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 25092,
+          "seconds": 176.14,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 25092,
+          "seconds": 176.14,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 98.13126091007143,
+          "seed": 23,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 517.6,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 1033.91,
+          "seed": 23,
+          "updates": 896
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 25369,
+          "seconds": 165.55,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 168.91,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 168.91,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 99.1230346399825,
+          "seed": 41,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 517.45,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 1033.7,
+          "seed": 41,
+          "updates": 896
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 25369,
+          "seconds": 164.07,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.64,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.64,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 120.71072216983885,
+          "seed": 53,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 517.47,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 1033.78,
+          "seed": 53,
+          "updates": 896
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 25369,
+          "seconds": 164.41,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.67,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.67,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 105.2706513311714,
+          "seed": 67,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 517.56,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 1033.92,
+          "seed": 67,
+          "updates": 896
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 25369,
+          "seconds": 164.58,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.53,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.53,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 96.27906344202347,
+          "seed": 79,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 517.43,
+          "seed": 79,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 27710,
+          "seconds": 1033.73,
+          "seed": 79,
+          "updates": 896
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 25369,
+          "seconds": 164.39,
+          "seed": 79,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.74,
+          "seed": 79,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 25924,
+          "seconds": 164.74,
+          "seed": 79,
+          "updates": 448
+        }
+      ],
+      "recipes": {
+        "cued": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 164.70499999999998,
+          "mixtures": 1344,
+          "own_pilot_options": 0,
+          "updates": 448
+        },
+        "equal": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 517.515,
+          "mixtures": 1344,
+          "own_pilot_options": 0,
+          "updates": 448
+        },
+        "fixed": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 164.495,
+          "mixtures": 1344,
+          "own_pilot_options": 8,
+          "updates": 448
+        },
+        "matched": {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "median_seconds": 102.19684298557695,
+          "mixtures": 192,
+          "own_pilot_options": 0,
+          "updates": 384
+        },
+        "selected": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "median_seconds": 1033.845,
+          "mixtures": 1344,
+          "own_pilot_options": 8,
+          "updates": 896
+        },
+        "tuned": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 164.70499999999998,
+          "mixtures": 1344,
+          "own_pilot_options": 8,
+          "updates": 448
+        }
+      },
+      "selection": {
+        "blind": {
+          "candidates": [
+            {
+              "M": 78.125,
+              "corpus": "wider",
+              "epoch": 1,
+              "hash": "e69c9b37fac8b75d36455d79763e48b2df7b80e5a245ccb36de5c9b1b155573a"
+            },
+            {
+              "M": 77.734375,
+              "corpus": "wider",
+              "epoch": 2,
+              "hash": "e7854c25e7719a575d9aef500905e1428f38a4ea1e64302e7190ad65f0156f20"
+            },
+            {
+              "M": 81.25,
+              "corpus": "wider",
+              "epoch": 4,
+              "hash": "d75d77fc544544dd279e3fe5d159bc178a199d3b83b13fb3bf6796caaed437b4"
+            },
+            {
+              "M": 81.640625,
+              "corpus": "wider",
+              "epoch": 6,
+              "hash": "7ad01200312cf07b769e3979c8646021f561093a5116a7a18e994b210b7e74a9"
+            },
+            {
+              "M": 73.6328125,
+              "corpus": "varied",
+              "epoch": 1,
+              "hash": "eae50fbf3bde82d6f22fbeba8cbc8c152c77d5f3026371017c8b24cbeb172696"
+            },
+            {
+              "M": 82.2265625,
+              "corpus": "varied",
+              "epoch": 2,
+              "hash": "2a490aee644c1b703cc3c81896b594bf3d7c867b0907d080162615bbc30ef9bf"
+            },
+            {
+              "M": 81.640625,
+              "corpus": "varied",
+              "epoch": 4,
+              "hash": "10f285a6904069e3594b0e3e26c240cafc7371e1724e0aebe79eacae1e158967"
+            },
+            {
+              "M": 81.640625,
+              "corpus": "varied",
+              "epoch": 6,
+              "hash": "769026069386a28f78575f26afef93ab710d10d4def9ca19f9d6c81ebb8b1e60"
+            }
+          ],
+          "selected": [
+            "varied",
+            2
+          ]
+        },
+        "current": {
+          "candidates": [
+            {
+              "M": 74.4140625,
+              "corpus": "wider",
+              "epoch": 1,
+              "hash": "207715af838a2a2f350d115fdc547c482da54e33cc9e2efe8745dded4fbdbe64"
+            },
+            {
+              "M": 78.515625,
+              "corpus": "wider",
+              "epoch": 2,
+              "hash": "69ddde73dbde8d20c4ab2ebf53ec11b719982544e0f7cbc15fbb74389ed69d5b"
+            },
+            {
+              "M": 77.734375,
+              "corpus": "wider",
+              "epoch": 4,
+              "hash": "4b6ed9adcb08abcc5e7639bbea7e9287aa0527a575de2352be3aa14ebe0bd40b"
+            },
+            {
+              "M": 76.5625,
+              "corpus": "wider",
+              "epoch": 6,
+              "hash": "1f2c4db3bd7caa49b46f620b7ab6399b14ceb980c5b6f45094f1713600c0328c"
+            },
+            {
+              "M": 79.1015625,
+              "corpus": "varied",
+              "epoch": 1,
+              "hash": "89ea5d159a1d54e7d15eac3d52dea6ab7ddd2570dae4da1c8752e48c21b9ccca"
+            },
+            {
+              "M": 82.6171875,
+              "corpus": "varied",
+              "epoch": 2,
+              "hash": "b1460ce817d9054ad7c91e3c87a906ce1e74d6843b3199d5978249bb0844c640"
+            },
+            {
+              "M": 80.2734375,
+              "corpus": "varied",
+              "epoch": 4,
+              "hash": "c95f6c30ed76ec1a916437462d168f3035e3d75ae775681599515db0a3752d4a"
+            },
+            {
+              "M": 79.6875,
+              "corpus": "varied",
+              "epoch": 6,
+              "hash": "6129c0827a941a5a0bd2a8675fc464808e127a3677a6dacead7914e69aed27ec"
+            }
+          ],
+          "selected": [
+            "varied",
+            2
+          ]
+        },
+        "matched": {
+          "candidates": [
+            {
+              "M": 72.65625,
+              "corpus": "wider",
+              "epoch": 1,
+              "hash": "d96e2e41cf2c0585b850c22834538958d63c77b197f6699ec8949d6adadc20cd"
+            },
+            {
+              "M": 76.5625,
+              "corpus": "wider",
+              "epoch": 2,
+              "hash": "fbf90979b020d924dd45995c48d208d96c0d5778db44c3b52285862b7344f418"
+            },
+            {
+              "M": 74.4140625,
+              "corpus": "wider",
+              "epoch": 4,
+              "hash": "f7c4203b5cba02f42f2f39f55882ef96f63aaefd9096e5528ceeec1756148bc7"
+            },
+            {
+              "M": 78.3203125,
+              "corpus": "wider",
+              "epoch": 6,
+              "hash": "15f6b12186bb42e1b5e0333dcb456cca187debcde789ba447a626341a2eae9c0"
+            },
+            {
+              "M": 72.8515625,
+              "corpus": "varied",
+              "epoch": 1,
+              "hash": "3571c04f0a7f5c9f6f0e7390879a5ae22a569db86b603e01f6709b911e3a7062"
+            },
+            {
+              "M": 77.734375,
+              "corpus": "varied",
+              "epoch": 2,
+              "hash": "4b5b18444f6f4a842cd0f0f27ba75428f5d674b57f88aeefdb4b09fe181d24bd"
+            },
+            {
+              "M": 81.0546875,
+              "corpus": "varied",
+              "epoch": 4,
+              "hash": "8ccacdd2f066bde95e41f186e56f5c4556b9ef6ee56860202505a33a338a4512"
+            },
+            {
+              "M": 80.2734375,
+              "corpus": "varied",
+              "epoch": 6,
+              "hash": "cca47d022b1a49d96cb5ace2d56765d05b2d6b71ddc13da1369177d2137d60d0"
+            }
+          ],
+          "selected": [
+            "varied",
+            4
+          ]
+        }
+      },
+      "waves": {
+        "dev": 128,
+        "original": 192,
+        "varied": 1152,
+        "wider": 1152
+      }
+    },
+    "qwen": {
+      "observations": [
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 172.41120966314338,
+          "seed": 17,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 26836,
+          "seconds": 824.44,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 26836,
+          "seconds": 2402.36,
+          "seed": 17,
+          "updates": 1344
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 21974,
+          "seconds": 127.89,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 21974,
+          "seconds": 127.12,
+          "seed": 17,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 21974,
+          "seconds": 244.72,
+          "seed": 17,
+          "updates": 896
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 99.55933345714584,
+          "seed": 23,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 791.88,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 2337.85,
+          "seed": 23,
+          "updates": 1344
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 22311,
+          "seconds": 117.89,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 22987,
+          "seconds": 118.42,
+          "seed": 23,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 22311,
+          "seconds": 446.91,
+          "seed": 23,
+          "updates": 896
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 119.62551563000306,
+          "seed": 41,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 791.64,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 2337.82,
+          "seed": 41,
+          "updates": 1344
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 22313,
+          "seconds": 117.55,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 22988,
+          "seconds": 117.57,
+          "seed": 41,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 22311,
+          "seconds": 446.9,
+          "seed": 41,
+          "updates": 896
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 173.64007004210725,
+          "seed": 53,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 791.89,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 2337.35,
+          "seed": 53,
+          "updates": 1344
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 22313,
+          "seconds": 117.3,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 22988,
+          "seconds": 117.96,
+          "seed": 53,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 22311,
+          "seconds": 446.83,
+          "seed": 53,
+          "updates": 896
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 127.77644226700068,
+          "seed": 67,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 791.43,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 2337.24,
+          "seed": 67,
+          "updates": 1344
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 22313,
+          "seconds": 117.38,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 22988,
+          "seconds": 117.99,
+          "seed": 67,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 22311,
+          "seconds": 447.01,
+          "seed": 67,
+          "updates": 896
+        },
+        {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "method": "matched",
+          "mixtures": 192,
+          "peak_MiB": null,
+          "seconds": 127.24105348694138,
+          "seed": 79,
+          "updates": 384
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "equal",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 791.91,
+          "seed": 79,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "method": "selected",
+          "mixtures": 1344,
+          "peak_MiB": 26837,
+          "seconds": 2336.34,
+          "seed": 79,
+          "updates": 1344
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "fixed",
+          "mixtures": 1344,
+          "peak_MiB": 22313,
+          "seconds": 117.31,
+          "seed": 79,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "method": "cued",
+          "mixtures": 1344,
+          "peak_MiB": 22988,
+          "seconds": 117.85,
+          "seed": 79,
+          "updates": 448
+        },
+        {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "method": "tuned",
+          "mixtures": 1344,
+          "peak_MiB": 22311,
+          "seconds": 447.08,
+          "seed": 79,
+          "updates": 896
+        }
+      ],
+      "recipes": {
+        "cued": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 117.975,
+          "mixtures": 1344,
+          "own_pilot_options": 0,
+          "updates": 448
+        },
+        "equal": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 791.885,
+          "mixtures": 1344,
+          "own_pilot_options": 0,
+          "updates": 448
+        },
+        "fixed": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 2,
+          "exposures": 10752,
+          "median_seconds": 117.465,
+          "mixtures": 1344,
+          "own_pilot_options": 8,
+          "updates": 448
+        },
+        "matched": {
+          "batch": 4,
+          "corpus": "original",
+          "devices": [],
+          "epoch": 2,
+          "exposures": 1536,
+          "median_seconds": 127.50874787697103,
+          "mixtures": 192,
+          "own_pilot_options": 0,
+          "updates": 384
+        },
+        "selected": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000"
+          ],
+          "epoch": 6,
+          "exposures": 32256,
+          "median_seconds": 2337.585,
+          "mixtures": 1344,
+          "own_pilot_options": 8,
+          "updates": 1344
+        },
+        "tuned": {
+          "batch": 24,
+          "corpus": "varied",
+          "devices": [
+            "NVIDIA RTX A6000",
+            "NVIDIA RTX PRO 5000 Blackwell"
+          ],
+          "epoch": 4,
+          "exposures": 21504,
+          "median_seconds": 446.905,
+          "mixtures": 1344,
+          "own_pilot_options": 8,
+          "updates": 896
+        }
+      },
+      "selection": {
+        "blind": {
+          "candidates": [
+            {
+              "M": 76.7578125,
+              "corpus": "wider",
+              "epoch": 1,
+              "hash": "a9234568f568503342fc65e0681edd4b51bc45b3e7cc2670db5556dc92b8c999"
+            },
+            {
+              "M": 75.0,
+              "corpus": "wider",
+              "epoch": 2,
+              "hash": "08cbbad7cfd3cee9b6f5f7bc5b776661af0ec74b60cef01b2572184aac435153"
+            },
+            {
+              "M": 78.125,
+              "corpus": "wider",
+              "epoch": 4,
+              "hash": "ad63b045e64d52f674dfcb0eee99a045cec2cdc323f53567fca304901482ff46"
+            },
+            {
+              "M": 75.9765625,
+              "corpus": "wider",
+              "epoch": 6,
+              "hash": "31a3e3ee3596d60146d3ed5d31a102e11be909dc8e3648f48c5966af721e32d5"
+            },
+            {
+              "M": 77.1484375,
+              "corpus": "varied",
+              "epoch": 1,
+              "hash": "7a509ffb594dcd1351561621d8141e96d04bd91050ce575f90caea89b49fd05f"
+            },
+            {
+              "M": 79.6875,
+              "corpus": "varied",
+              "epoch": 2,
+              "hash": "cd82af2f1b128275411fc7eda55ee595f22e78a1d9588113dbee739379e456e8"
+            },
+            {
+              "M": 77.34375,
+              "corpus": "varied",
+              "epoch": 4,
+              "hash": "31ba28eb068897cad2c4b566548d7db3c8c773cc14a52f9cde4d7f6c726c1dee"
+            },
+            {
+              "M": 79.296875,
+              "corpus": "varied",
+              "epoch": 6,
+              "hash": "6294081a28972003bdfc6631826abd5fffd60b0ebb141c44491ffdce3524320d"
+            }
+          ],
+          "selected": [
+            "varied",
+            2
+          ]
+        },
+        "current": {
+          "candidates": [
+            {
+              "M": 62.5,
+              "corpus": "wider",
+              "epoch": 1,
+              "hash": "96a22b1fd1391e1ee2bcb7ae21a227d1044c66a33b39fdc56c297fba59a0322b"
+            },
+            {
+              "M": 67.7734375,
+              "corpus": "wider",
+              "epoch": 2,
+              "hash": "21918ba9993c47d871c6ea29a434ff711fe5eb262bf0c3015b791db41449ca5e"
+            },
+            {
+              "M": 68.5546875,
+              "corpus": "wider",
+              "epoch": 4,
+              "hash": "16a752a8ec8d70151357488b4a98bf7c7bdffd079d591c389d7f5bda056673f5"
+            },
+            {
+              "M": 68.359375,
+              "corpus": "wider",
+              "epoch": 6,
+              "hash": "ba2497c9569a1c4d85b621daee5bb5a2d548589cbcc8b0c46b77217cc554899c"
+            },
+            {
+              "M": 62.5,
+              "corpus": "varied",
+              "epoch": 1,
+              "hash": "3037ab116208418add92813b06b7722922bf00649f1bbb78ff057c4b11c92332"
+            },
+            {
+              "M": 67.1875,
+              "corpus": "varied",
+              "epoch": 2,
+              "hash": "44d25f196775d24d3823a8d41e24599a499d9267fd577d178d598be0eccc607e"
+            },
+            {
+              "M": 70.8984375,
+              "corpus": "varied",
+              "epoch": 4,
+              "hash": "87b0325c4c3e79cdde77155184d3774e73cab8079fb0bcd0cba1634cf2931e3f"
+            },
+            {
+              "M": 69.7265625,
+              "corpus": "varied",
+              "epoch": 6,
+              "hash": "61a2cee13c078f81e125a2449cecd49b38e71decccf19b2f93f3179437ca298d"
+            }
+          ],
+          "selected": [
+            "varied",
+            4
+          ]
+        },
+        "matched": {
+          "candidates": [
+            {
+              "M": 75.5859375,
+              "corpus": "wider",
+              "epoch": 1,
+              "hash": "6386f88a81ee514e87b0216e4a5512c1ea33158d4352da2f2daad49d2a57ff1f"
+            },
+            {
+              "M": 78.3203125,
+              "corpus": "wider",
+              "epoch": 2,
+              "hash": "102b37a3b2f7a9b34c09b7cb55546e96ad7d88a2d3a6b1fa01bc0f16fea9ab59"
+            },
+            {
+              "M": 77.5390625,
+              "corpus": "wider",
+              "epoch": 4,
+              "hash": "7bcefd561591d4385a5e18e141fdff3603c638e0d5ca003653563ce48cc9a945"
+            },
+            {
+              "M": 76.7578125,
+              "corpus": "wider",
+              "epoch": 6,
+              "hash": "bae55d77bce5fd730f6085ec560ae562449123d55c6d2e34f4c1b5093e999a64"
+            },
+            {
+              "M": 77.9296875,
+              "corpus": "varied",
+              "epoch": 1,
+              "hash": "26e36f4c09b0077609562ae6bff945c85eb53451a459b0e79391a3a8e12cbcb8"
+            },
+            {
+              "M": 78.125,
+              "corpus": "varied",
+              "epoch": 2,
+              "hash": "b4b4206ff6968b245b964819bd8de7e3e4719ea57a042049a8b9b408d2771ae9"
+            },
+            {
+              "M": 77.34375,
+              "corpus": "varied",
+              "epoch": 4,
+              "hash": "209ad342105f2371e11c80e07dedd3a5b725a4a9d026aacd6e26f51790414a13"
+            },
+            {
+              "M": 79.4921875,
+              "corpus": "varied",
+              "epoch": 6,
+              "hash": "749e418aea050680fb725ae2018066b337c8b09e4341cd61ee7d18c6aca2155a"
+            }
+          ],
+          "selected": [
+            "varied",
+            6
+          ]
+        }
+      },
+      "waves": {
+        "dev": 128,
+        "original": 192,
+        "varied": 1152,
+        "wider": 1152
+      }
+    }
+  },
+  "protocol": "d9f06324dc72218c938b7f564629b1715d4ab6e0afdd664fc95f0e7bbb90186a"
+}

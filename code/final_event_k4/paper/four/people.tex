@@ -1,0 +1,56 @@
+\apppage{Natural recordings and independent training runs}{people}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Does retention survive independent fits?} On 100 files or 20 unbalanced files ($\dagger$), $M,P$ use Matched (192 mixtures). Lab gives paired accuracy. Bal.\ gives Lab single accuracy with positives and negatives weighted equally per file. Sixteen combines six and ten. Thirty uses later Qwen fits. Intervals share swaps and draw fits independently across families.}
+\label{tab:replication}
+\setlength{\tabcolsep}{1.75pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrcccc@{}}
+\toprule
+Reader & Fits & Lab & Bal. & $M$ & Lab $-M$ & Lab $-P$ & Lab $-$ Text & Lab $-$ Wide\\
+\midrule
+\rows{review_sensitivity}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Change the reference.} Compare ten Lab fits against six of each Matched variant. Within each variant, switch the cue ($M-P$). $G_{\mathcal I}$ requires both replies unchanged across opposite earlier cues, available only on balanced files.}
+\label{tab:naturalreference}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrllrccc@{}}
+\toprule
+Reader & Files & Writer & $M$ & $P$ & $M-P$ & Lab $-M$ & $G_{\mathcal I}$\\
+\midrule
+\rows{review_extend}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\begin{panel}
+\sformat
+\caption{\textbf{Lab minus Matched $M$ (pp), ten fits.} \emph{Both} requires success in both layouts. Novel excludes support and development stems (251 pairs weighted equally on 88 files). Strict keeps 24 swaps outside earlier uploader inventories.}
+\label{tab:naturalrobust}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Reader & Original metric & Both & Novel & Strict\\
+\midrule
+\rows{review_strict}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+\begin{twoparts}
+\paragraph{Sampling.}
+Adaptation (472), development (80) and test (100) have disjoint uploaders. Test includes 80 train and 20 validation files. Of 400 prompts, 89 recur and 192 have split votes. Other inventories share 51 uploaders. Only one further balanced file was available. From 21 mixed-label uploaders we take 20 in hash order for swaps, all from validation. With 54 positives in 80 questions, always answering yes gives 67.5\% single accuracy and zero pairs. The official test stays unused.
+
+\paragraph{Scoring.}
+Average opposite-label pairs within files, both layouts and both remaining cues. $M$ allows separate writes. Swap keeps labels fixed.
+
+\paragraph{Learning.}
+Both updates start from \arm{Wide}. Let $e_i$ be the stored minus raw yes--no margin on own and swapped audio. Following score and relation matching~\cite{ba2014logits,park2019relations,huang2022dist}, Diff minimizes \mbox{$(e_1-e_2)^2/4+(e_1+e_2)^2/16$}. Lab fits class-balanced logistic loss for four epochs on Qwen and one on MiDashengLM. Reads span 256 or 51 positions regardless of duration.
+
+\paragraph{Fit uncertainty.}
+Of 720 alignments of six fits, \rv{qwen/law/count} and \rv{dasheng/law/count} meet the margin. Mix over multinomial counts and convolve the exchange law 50 times. Replication uses 100,000 draws. Rereading the ten fits on A6000 instead of Blackwell preserves the decisions.
+
+\paragraph{Qwen stability.}
+In the 30 later fits, epoch-two training accuracy $\leq50\%$ flagged 0 Matched and 1 Fixed (seed \rv{thirty/flag}, Lab \rv{thirty/original/flag/lab}\%). The one-sided 95\% binomial upper limit for Fixed is \rv{thirty/upper}\%. On 100 files a single retry per flag shifts Lab by $\rv{thirty/original/shift}$ \rv{thirty/original/shift/ci} pp. Average ordered pairs of distinct attempts, resampling fits before pairing.
+\end{twoparts}

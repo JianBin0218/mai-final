@@ -1,0 +1,101 @@
+{
+  "amplitude": 0.5800805262430756,
+  "completed": 4,
+  "device": "NVIDIA RTX A6000",
+  "epochs": [
+    {
+      "checkpoint": "4606a03d801b454e0fd31585db38e0ff02fc474c600b6757c8dd6f6d17a2513a",
+      "development": {
+        "fp": 32.5,
+        "hit": 85.625,
+        "pair": 58.75
+      },
+      "epoch": 1,
+      "objectives": [
+        1.1991580724716187,
+        0.8952652215957642,
+        1.2155715227127075,
+        1.5273455381393433
+      ],
+      "scores": "20eeecf9dc2c755d91ee2140c53569eba0d87df726ab8dd2ab7e75a46e221a10",
+      "steps": 236
+    },
+    {
+      "checkpoint": "b7339c84ac6a9bcc9f37102b21c53a5e020fab56a78afcf2f0bde3a0d89e4322",
+      "development": {
+        "fp": 29.375,
+        "hit": 85.625,
+        "pair": 60.9375
+      },
+      "epoch": 2,
+      "objectives": [
+        0.6287641525268555,
+        0.46251872181892395,
+        0.6649816632270813,
+        0.9037905931472778
+      ],
+      "scores": "bdd2fa589b67f421e49bb822d1dfc8bdfdf02af9df9136d57dbef0e7db269e96",
+      "steps": 236
+    },
+    {
+      "epoch": 3,
+      "objectives": [
+        0.40830036997795105,
+        0.2795058488845825,
+        0.5151780843734741,
+        0.6487358808517456
+      ],
+      "steps": 236
+    },
+    {
+      "checkpoint": "3217ec3049661169453b2526e77f39dc12c4216d96c2bb7032ed72a12ade5f0e",
+      "development": {
+        "fp": 30.625000000000004,
+        "hit": 86.5625,
+        "pair": 60.0
+      },
+      "epoch": 4,
+      "objectives": [
+        0.33151373267173767,
+        0.22544628381729126,
+        0.4242698550224304,
+        0.5642321109771729
+      ],
+      "scores": "51a6c52a2e38793483e340fc36bcec53651e3f021125b5289a097494dac2cddc",
+      "steps": 236
+    }
+  ],
+  "identity": {
+    "arm": "difference",
+    "bank": "f6412d0c5f5b6b22c3d70854ae00f76e8675447147cdcd6bf6ebf7d4bd948c40",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "geometry": 256,
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_pilot": "39037e438ffe2bb719829ccbe44fef7e5b3dff320ca487ebb5634981c84b11b6",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "model": "qwen",
+    "seed": 17,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "770591b2a0e000a191dc96c75fd4107b7596f849be19eb363ab10ac6e5a72b8c",
+    "weight": 0.25,
+    "wide": "9175dfbaff05e9b28659501695bedcf6ecd661e2fc64274751ce46373485c2bb"
+  },
+  "peak_MiB": 21943,
+  "seconds": 665.73,
+  "torch": "2.11.0+cu130"
+}

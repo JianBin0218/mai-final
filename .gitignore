@@ -1,15 +1,23 @@
-.venv
+# Local environments, data and checkpoints
+.venv/
 __pycache__/
-model/
-cache/
-/data/
-tools/
+.ruff_cache/
+.pytest_cache/
+*.py[cod]
 *.log
-
 .env
 .env.*
+model/
 runs/
-*.pt
-
-# Locally expanded score packs
-/final_event_k4/reuse/**/*.json.gz
+data/
+build/
+dist/
+.DS_Store
+~$*
+/code/final_event_k4/cache/*
+!/code/final_event_k4/cache/repair_fresh/
+/code/final_event_k4/cache/repair_fresh/*
+!/code/final_event_k4/cache/repair_fresh/public.tsv
+/code/final_event_k4/reuse/**/*.json.gz
+!/code/final_event_k4/reuse/qwen/encode/familiar-00.json.gz
+!/code/final_event_k4/reuse/qwen/decode/familiar-00.json.gz

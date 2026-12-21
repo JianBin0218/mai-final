@@ -1,0 +1,46 @@
+\apppage{Training exposure and the choice of writing question}{records}{%
+\begin{panel}
+\sformat
+\caption{\textbf{Which budgets match?} Per fit, including pilot. Crop adds 1,152 mixtures to the original 192. Questions count exposures, options count candidates, Dev gives seed-17 $M$ (\%). Minutes give medians over six runs to the retained epoch. They exclude loading. Devices, caches and development scoring differ.}
+\label{tab:budget}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+Reader & Writer & Data & Epoch & Updates & Questions & Batch & Options & Dev & Minutes\\
+\midrule
+\rows{review_budgets}
+\bottomrule
+\end{tabular*}
+\end{panel}
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\centering
+\captionsetup{type=figure}
+\begin{tikzpicture}[x=1pt,y=1pt,font=\sffamily\scriptsize,text=navy]
+\input{mix_development}
+\end{tikzpicture}
+\caption{\textbf{Selecting the cross-slot fraction.} Paired accuracy (\%) on 32 development quartets (seed 17) against the percentage of cross-slot training. Select the best $P$ (squares) with $M$ (circles) inside the shading. Rings mark the choice. Three later checks at 31.25, 37.5 and 43.75\% (open symbols), prompted by Qwen's drop, changed neither choice.}
+\label{fig:development}
+\end{minipage}}
+
+\begin{twoparts}
+\paragraph{Exposure and selection.}
+Matched$+$, \arm{Cued} and \arm{Fixed} see 5,376 questions in both layouts, one per epoch. Matched$+$ uses $6D$ parameters, AdamW at $10^{-3}$, zero decay, unit clipping and consecutive positions. Selector costs differ (Appendix~\ref{app:resources}). Stars in Table~\ref{tab:confirmation} maximize $M$ on 32 development quartets from the earlier 64-quartet intervention test, breaking ties by earlier epoch then full duration.
+
+\paragraph{Mixing.}
+Shuffle the 48 templates in each of seven versions per seed. Take nested prefixes of 0, 3, 6, 12, 24, 36 or 48. For each chosen quartet, pair stems bijectively across slots, then swap in epoch two. Per reader this adds 36 main fits plus three pilot checks and six Blind$+$ fits. Omit reuses Matched$+$ weights.
+
+\paragraph{Could another recipe help?}
+Set $A_k=M_k-M_0+5$ in pp. A lottery with $\sum w_k A_k\ge0$ satisfies for $\lambda\ge0$
+\[
+ \sum w_k P_k\le\max_k(P_k+\lambda A_k).
+\]
+Choose the smallest minimizing $\lambda$ on development data. On test data use the minimum lower limit for $P_{\rm Fixed}-P_k-\lambda A_k$. If it exceeds the true minimum, the limit for a true minimizer also exceeds its target. This uses marginal interval calibration. The choice stays fixed across paired requests.
+
+\paragraph{Four-bit intermediate.}
+For \arm{Frame}, fit a mean, principal axes and coefficient RMS on 32 frames per original training mixture. Keep $k=\min(1056,\lfloor16D/T\rfloor)$ axes. Encode each standardized coefficient $a$ as
+\[
+  7+\operatorname{sgn}(a)\min(7,\operatorname{round}(3.4\sqrt{|a|})).
+\]
+Pack two codes per byte. Store $T$ in the last two bytes, zeroing overwritten coefficients. For code $c$, let $b=c-7$. Decode as $\operatorname{sgn}(b)(b/3.4)^2$ and undo the scaling and projection.
+
+\end{twoparts}

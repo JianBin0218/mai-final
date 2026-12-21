@@ -1,7 +1,0 @@
-\paragraph{The direction reverses.}
-Figure~\ref{fig:main} shows the primary result. For Qwen, $100S$ moves from \stat{Q/agree/S} under \arm{Agree} to \stat{Q/oppose/S} under \arm{Oppose}. For MiDashengLM the corresponding scores are \stat{M/agree/S} and \stat{M/oppose/S}. All four intervals exclude zero in the predicted direction (Table~\ref{tab:tests}). All six seeds of each model have the predicted signs, with substantial variation in magnitude. Even with seed resampling the upper bound for \arm{Oppose} stays below zero in both.
-
-\arm{Balanced} falls between the two extremes in both models. Both successive contrasts have positive lower bounds. The small net score here reflects infrequent $F$ and $R$ events. The reduction occurs alongside a large change in assignment accuracy on the training data (Table~\ref{tab:fit}).
-
-\paragraph{The ordinary matched writer.}
-The \arm{Matched} writer also produces a strongly positive score, \stat{Q/matched/S} and \stat{M/matched/S} respectively, despite never training on opposite-slot reads. Thus the dependence also arises when training always pairs a question with itself. The question-independent control gives exactly zero by construction.

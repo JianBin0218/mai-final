@@ -1,0 +1,18 @@
+\section{Delay the question until retrieval}
+\label{sec:method}
+
+\paragraph{Store evidence once.}
+Each file in Fig.~\ref{fig:paths} uses $8D$ bytes including headers and padding, equal to four BF16 vectors (32\,KiB on Qwen, 28\,KiB on MiDashengLM). Our first design compresses all $T$ projected frames $A(x)$. A new process recovers $\hat A$ without the waveform.
+
+\paragraph{Two ways to read.}
+\arm{Rebind} runs $R(W(\hat A,q),q)$ using $T$ acoustic inputs in the writer and four in the reader. \arm{Direct} runs $R(\hat A,q)$ in one pass. Our 10.25-second mixtures give $T=256$ on Qwen and $51$ on MiDashengLM.
+
+\paragraph{Isolating the question.}
+Early 4-bit gets the initial stem $q_0$ for free and runs $R(W(\hat A,q_0),q)$. Bytes, weights, calls, acoustic lengths and reader question match \arm{Rebind}. Writer stems have the same marginal distribution but their token counts can differ per request. Outputs coincide for $q=q_0$.
+
+\input{comparison}
+\paragraph{A shared code.}
+\arm{Frame} projects each frame onto principal components fitted to 6,144 training frames, standardizes and quantizes to four bits (Appendix~\ref{app:records}). On 32 earlier FSD50K quartets \arm{Rebind} and \arm{Direct} score 73.9\% and 46.9\% on Qwen, 68.7\% and 80.1\% on MiDashengLM. We fix each winner for full-length reads of restored frames.
+
+\input{four_method}
+\input{cue_table}

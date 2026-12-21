@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\sformat
+\caption{\textbf{Withheld names.} Answer one question on two recordings. Paired accuracy on \fourval{transfer/groups} new quartets with \fourval{transfer/names} names absent from training. Raw uses all encoder frames. Keys and Values restore one path of \arm{Fixed}, \arm{Wide} restores both. Changes in pp resample quartets.}
+\label{tab:transfer}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrcc@{}}
+\toprule
+ &\multicolumn{2}{c}{Matched}&\multicolumn{6}{c}{Paired and individual accuracy (\%)}&\multicolumn{2}{c}{Wide vs.\ Matched (pp)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-9}\cmidrule(l){10-11}
+Reader & $M$ & $P$ & Raw & Fixed & Keys & Values & Wide & Single & $\Delta M$ & $\Delta P$\\
+\midrule
+\rows{transfer_rows}
+\bottomrule
+\end{tabular*}
+\end{table*}
+\begin{table*}[t]
+\sformat
+\caption{\textbf{Natural recordings.} Answer two human questions on one recording. Both samples use the same 100 files and the 192-mixture Matched reference. Intervals resample 50 exchanges and draw Lab and Matched fits independently, including in the six-fit sensitivity analysis. Diff learns from reader scores. Only Lab uses 1,888 human training answers.}
+\label{tab:people}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrcc@{}}
+\toprule
+ & &\multicolumn{2}{c}{Matched}&\multicolumn{5}{c}{Paired accuracy (\%)}&\multicolumn{2}{c}{Difference in pp, 95\% interval}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-9}\cmidrule(l){10-11}
+Reader & Fits & $M$ & $P$ & Raw & Text & Wide & Diff & Lab & Lab $-$ Matched $M$ & Lab $-$ Raw\\
+\midrule
+\rows{review_natural}
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\sformat
+\setlength{\tabcolsep}{1.65pt}
+\caption{\textbf{Can an early writer learn to handle a change of question?} At 10,752 examples per fit, vary the share of cross-slot training. Choose the highest development $P$ with $M$ at most five points below Matched$+$ (0\%). \textbf{Bold} gives the selected test rates on 48 new quartets and five other fits. Omit drops the question at writing with Matched$+$ weights. Blind$+$ also omits it during training. $M,P$ are percentages. Differences in points compare with 0\%, except for the last row. The 95\% intervals resample quartets and fits, paired across language-model writers and independent for \arm{Fixed}.}
+\label{tab:fixed}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrccrrcc@{}}
+\toprule
+& \multicolumn{4}{c}{Qwen2-Audio} & \multicolumn{4}{c}{MiDashengLM}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Cross-slot & $M$ & $P$ & $\Delta M$ & $\Delta P$ & $M$ & $P$ & $\Delta M$ & $\Delta P$\\
+\midrule
+\rows{mix_grid}
+\bottomrule
+\end{tabular*}
+\end{table*}

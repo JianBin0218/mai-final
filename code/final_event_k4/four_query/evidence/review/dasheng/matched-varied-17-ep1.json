@@ -1,0 +1,56 @@
+{
+  "M": 72.8515625,
+  "corpus": "varied",
+  "devices": [
+    {
+      "device": "NVIDIA RTX A6000",
+      "first_update": 1,
+      "micro": 24,
+      "torch": "2.11.0+cu130"
+    }
+  ],
+  "elapsed": 268.78,
+  "epoch": 1,
+  "initial": {
+    "bias": "90b446c6472fde83a94e15bcef5e4b2ea20522db2c242448f6a825bb2a3f42b1",
+    "scale": "09d13b62289c174c47cfff9758262306f721e2c17af85c5d445cd312ef7b1bf8",
+    "tokens": "566f7a396526340b528b1f4a64a0b2d7acac36a9b644ab38fffa9055a37b1b33"
+  },
+  "input": {
+    "batch": 24,
+    "files": {
+      "final_event_k4/coupling/fit_design.json": "0755342673686eab1f557cac783d6fceab8062cd44d43b8cd911337eaeb680e1",
+      "final_event_k4/coupling/train.py": "5b674cab4303979e2f1ec0918e358cb257d24a4da207fcfa0d48dd7af74ba8e0",
+      "final_event_k4/coupling/training.json": "2e07875ece0317fe3db041017367342c6218a4bd1215b444e73556a0c538c05a",
+      "final_event_k4/four_query/budget_audio.py": "32eb7acd4554afc96fd17b487e5051e32b1075a1f4d086aa2b0198a6f9d5ea6c",
+      "final_event_k4/four_query/budget_design.py": "8e027ced575d297264a90c67d33ac05d763adcb84b0b59b7ba0481560e232232",
+      "final_event_k4/four_query/budget_train.py": "ebcd76a90cd899da190de8116ee9a783529494c235ae5e24ef0c5e5cc582e178",
+      "final_event_k4/four_query/evidence/review/dasheng-encoder.json": "b248e8294ff9d88216653f940ddc5ed9f36866047a18d69f93f9989f043d6180",
+      "final_event_k4/four_query/screen.py": "aea613d1008285f937715c466b2f9e37804d5581629053dd9cc581c57d87e632",
+      "final_event_k4/four_query/training_sources.json": "5cff1f060583d7443b41c3b8ff4d5f8e1b8cfa327b6d5e397ed387f433289aa1",
+      "final_event_k4/run.py": "4ee34567038fd918678d3077bad26f7791a4f6b9109863af05bd790f00c844c3"
+    },
+    "labels_per_epoch": 5376,
+    "learning_rate": 0.001,
+    "model": "dasheng",
+    "protocol": "d9f06324dc72218c938b7f564629b1715d4ab6e0afdd664fc95f0e7bbb90186a",
+    "seed_list": [
+      17,
+      23,
+      41,
+      53,
+      67,
+      79
+    ],
+    "steps": 224
+  },
+  "model": "dasheng",
+  "order": "70d91b741eebc916c54c3e570c8af2933b42f758ef936f2a5851665db26eba0a",
+  "peak_MiB": 27692,
+  "questions": 5376,
+  "scores": "3571c04f0a7f5c9f6f0e7390879a5ae22a569db86b603e01f6709b911e3a7062",
+  "seed": 17,
+  "train_accuracy": 72.8608630952381,
+  "train_ce": 0.5525258218403906,
+  "updates": 224
+}

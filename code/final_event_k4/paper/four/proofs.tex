@@ -1,0 +1,64 @@
+\apppage{Sharp bounds for paired accuracy and recovery}{bounds}{%
+\begin{panel}
+\tformat
+\caption{\textbf{How much of the failure is forced by the observed responses?} On the first 80 familiar-name quartets, Sign uses $1-|S|$, Grid uses the first bound in Eq.~\eqref{eq:bound}, and $C$ uses Eq.~\eqref{eq:row}. The last four percentages partition paired trials. Follows and Opposes indicate an unchanged answer equal or opposite to the initial truth. Wrong flip means both answers are wrong.}
+\label{tab:limits}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+Model & System & $100S$ & Sign & Grid & $C$ & $P$ & Follows & Opposes & Wrong flip\\
+\midrule
+\rows{limits_rows}
+\bottomrule
+\end{tabular*}
+\end{panel}}
+
+\begin{twoparts}
+\paragraph{Grid bound.}
+Fix two recordings, stems, layout and fit. Target truths flip and writing truths stay fixed. Call grids outside F and R U. Of four cells, FF and RR give no successes, FR gives two, FU and RU allow two, and UU allows four. Perfect U grids attain the maxima. With $N$ directional grids and $H$ indicating FR in either order, the minimum failure fraction is $(N-H)/2$, averaging $f+r-u/2$. Pair each minority grid with a majority one to attain $u=2\min(f,r)$. Given only $S$, use $f=\max(S,0)$ and $r=\max(-S,0)$.
+
+\paragraph{Row bound.}
+One constant row precludes a success. Two lose both columns if they persist and one if they flip. Correct answers elsewhere attain the bound. FF and RR persist, FR flips and FU and RU each have a grid of constant rows. This proves the improvement over the grid bound.
+
+\paragraph{An indistinguishable failure split.}
+The two target truths are YN on one recording and NY on the other. The current cue always succeeds. Each entry below gives both earlier answers, in target order.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+&\multicolumn{2}{c}{System A}&\multicolumn{2}{c}{System B}\\
+Earlier truth & File 1 & File 2 & File 1 & File 2\\
+\midrule
+Yes & YY & YN & YY & YN\\
+No  & YY & YN & NY & YY\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both have $M=1$, $P=S=f=r=u=0$, $C=1/2$ and failure rates $(1/4,1/4,1/2)$ in table order. Each scores 25\% on single follow-ups, says yes 75\% of the time and repeats a perfect first reply 50\% of the time. Both targets are invariant in A ($d=J=1$). Each changes on one recording in B ($d=J=0$).
+
+\paragraph{Sharp region.}
+Allow arbitrary mixtures of deterministic binary answers. For $0\le M\le1$, $P,d\ge0$ and $P+d+|S|\le1$, $J$ is feasible if and only if
+\begin{equation}
+\begin{aligned}
+\max(-P,M+d-1)&\le J,\\
+J&\le\min(d,M,1+M-2P-d).
+\end{aligned}
+\label{eq:region}
+\end{equation}
+Giving every invariant failure full credit preserves the grid bound since $\mathcal I$ occurs only on UU. Thus $P+d+|S|\le1$.
+
+\paragraph{Necessity.}
+Let $b=\Pr(\mathcal I,e=1)$. On $\mathcal I$, $e$ is binary. Off $\mathcal I$, $e\le1/2$ since one answer changes. Thus
+$\max(0,2P+d-1)\le b\le P$.
+The mass of current successes in $\mathcal I$ is $b+J$. It lies between $\max(0,M+b+d-1)$ and $\min(M,b+d)$. Eliminating $b$ gives Eq.~\eqref{eq:region}.
+
+\paragraph{Attainability.}
+Take $b=\max(0,2P+d-1,-J)$. Assign masses $d,b$ to invariant failures and successes using constant and perfect grids respectively. Put $2(P-b)$ on a perfect grid paired with F or R, and $1-d+b-2P$ on FF or RR. The last two types have $e=1/2,0$ respectively and no invariant targets. Mixing their signs attains any $|S|\le 1-P-d$. Allocate $b+J$ current successes inside $\mathcal I$ and $M-b-J$ outside. Eq.~\eqref{eq:region} ensures that both fit. These constructions work for either slot.
+
+\paragraph{If $b$ is also known.}
+The same construction with that $b$ gives the sharp range $[\max(-b,M+d-1),\min(d,M-b)]$. For MiDashengLM on 40 quartets it narrows the range in Table~\ref{tab:primary} to \mx{dasheng/40/MPSDq} pp.
+
+\paragraph{Without the extra count.}
+Eliminating $d$ yields the lower limit $\max(-P,M-1)$ and upper limit
+$\min(M,1-P-|S|,z,z/2)$ for $z=1+M-2P$.
+Enumerating $2^{12}$ assignments gives 56 summaries with $d$ (10 vertices), 48 without (9 vertices). The code checks all vertices with rational arithmetic.
+
+\end{twoparts}

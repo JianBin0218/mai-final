@@ -1,0 +1,10 @@
+*.sh text eol=lf
+
+# Keep the recorded evaluation hashes valid on Windows and Linux checkouts.
+/baseline.py text eol=crlf
+/b2_mixtures.py text eol=lf
+/b2_train.py text eol=lf
+/b3_latent.py text eol=lf
+/count_evidence.py text eol=lf
+/bottleneck.py text eol=crlf
+/prepare.py text eol=lf

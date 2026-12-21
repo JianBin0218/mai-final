@@ -1,0 +1,175 @@
+\RequirePackage{fix-cm}
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xfp}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[unicode,hidelinks]{hyperref}
+\setmainfont{Lato}
+\setsansfont{Lato}
+\newfontfamily\heavy{Lato Black}
+\newfontfamily\medium{Lato Semibold}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\input{identity}
+\input{session_numbers}
+\newcommand{\statval}[1]{\csname talk/#1\endcsname}
+\hypersetup{pdftitle={When to Bind a Question to Audio Memory},pdfauthor={\projectauthor},pdfsubject={Conference poster on answering follow-up questions from four acoustic vectors}}
+\definecolor{ink}{HTML}{102642}
+\definecolor{navy}{HTML}{0B2240}
+\definecolor{sea}{HTML}{006B63}
+\definecolor{red}{HTML}{AB4318}
+\definecolor{slate}{HTML}{425971}
+\definecolor{rust}{HTML}{C25924}
+\definecolor{blue}{HTML}{335CA1}
+\definecolor{mint}{HTML}{67EFCE}
+\definecolor{peach}{HTML}{FFAF77}
+\definecolor{frost}{HTML}{D4E5F2}
+\definecolor{wire}{HTML}{506683}
+\definecolor{fog}{HTML}{E6F6F1}
+\definecolor{grid}{HTML}{C0CED9}
+\definecolor{rail}{HTML}{E6EDF3}
+\newcommand{\sizeat}[1]{\fontsize{#1pt}{\fpeval{1.20*#1}pt}\selectfont}
+\newcommand{\leftat}[5]{\node[anchor=west,text=#3,font=\sizeat{#4}] at (#1,#2) {#5};}
+\newcommand{\midat}[5]{\node[anchor=center,text=#3,font=\sizeat{#4}] at (#1,#2) {#5};}
+\newcommand{\rightat}[5]{\node[anchor=east,text=#3,font=\sizeat{#4}] at (#1,#2) {#5};}
+\newcommand{\bodyat}[6]{\node[anchor=north west,text width=#3mm,text=#4,font=\sizeat{#5},align=left] at (#1,#2) {#6};}
+\newcommand{\arrowto}[4]{\draw[#4,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (#1,#3)--(#2,#3);}
+\newcommand{\markat}[4]{\begin{scope}[shift={(#1,#2)},scale=#3]
+  \foreach \a/\b in {0/2,4/5,8/8,12/3,16/6,20/3.7,24/1.7}{
+    \draw[#4,line width=2.1mm] (\a,-\b) -- (\a,\b);}
+\end{scope}}
+\newcommand{\correct}[2]{\draw[mint,line width=1.7mm,line join=round] (#1-4,#2)--++(3,3)--++(5.5,-7);}
+\newcommand{\wrong}[2]{\draw[peach,line width=1.7mm] (#1-3.2,#2-3.2)--++(6.4,6.4) (#1+3.2,#2-3.2)--++(-6.4,6.4);}
+\newcommand{\series}[6]{
+ \fill[#5] (#1,#2-6.7) rectangle ++({1.92*\statval{#3_#4}},13.4);
+ \rightat{#1+268}{#2}{#5}{#6}{\heavy\statval{#3_#4}\%}}
+\begin{document}
+\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,every node/.style={inner sep=0pt,outer sep=0pt},line cap=round]
+\begin{scope}[shift={(current page.north west)}]
+\fill[white] (0,0) rectangle (841,1189);
+
+% Title and principal finding, legible across a poster aisle.
+\markat{35}{28}{1}{sea}
+\leftat{68}{28}{sea}{30}{\heavy \projectauthor}
+\rightat{806}{28}{slate}{30}{\medium When to Bind a Question to Audio Memory}
+\leftat{32}{72}{navy}{103}{\heavy Can audio memory answer a new question?}
+\leftat{35}{113}{sea}{40}{\medium With four vectors stored before any question, the models averaged \heavy\statval{q_fixed}\% and \statval{d_fixed}\%\medium\ on controlled follow-up pairs.}
+
+% One observed pair. Both prompts, both traces and all three reads come from the same example.
+\fill[navy] (0,141) rectangle (841,413);
+\leftat{35}{174}{mint}{31}{\heavy 01}
+\leftat{63}{174}{white}{54}{\heavy Can you hear knocking on a door?}
+\rightat{806}{174}{frost}{31}{\medium Same Cued writer \enspace / \enspace Qwen2-Audio}
+\draw[wire,line width=.62mm] (428,204)--(428,352);
+\foreach \i/\y/\k/\name/\tone in {A/250/0/Four knocks/mint,B/329/1/One clap/peach}{
+  \leftat{35}{\y}{white}{53}{\heavy \i}
+  \midat{155}{\y-33}{frost}{32}{\medium Same laugh}
+  \midat{333}{\y-33}{\tone}{33}{\heavy \name}
+  \draw[wire,line width=.48mm] (62,\y)--(247,\y) (268,\y)--(402,\y);
+  \draw[wire,line width=.8mm] (254,\y+4)--++(3,-8) (259,\y+4)--++(3,-8);
+  \traceLaugh{63}{184}{\y}{frost}
+  \ifnum\k=0 \traceKnock{268}{134}{\y}{mint} \else \traceClap{268}{134}{\y}{peach}\fi
+}
+\leftat{452}{210}{frost}{28}{\medium Question used to store audio}
+\midat{679}{210}{frost}{28}{\medium Knocking in A?}
+\midat{770}{210}{frost}{28}{\medium Knocking in B?}
+\foreach \y in {225,268,311,354}{\draw[wire,line width=.65mm] (452,\y)--(806,\y);}
+\leftat{452}{246}{white}{36}{\heavy Laughing?}
+\leftat{522}{246}{frost}{27}{Yes in both}
+\leftat{452}{289}{white}{36}{\heavy Breathing?}
+\leftat{522}{289}{frost}{27}{No in both}
+\leftat{452}{332}{mint}{36}{\heavy Knocking?}
+\leftat{522}{332}{frost}{27}{Current question}
+\foreach \y in {246,289,332}{
+  \midat{760}{\y}{white}{40}{\heavy No}
+  \correct{782}{\y}}
+\foreach \y in {246,289}{
+  \midat{670}{\y}{peach}{40}{\heavy No}
+  \wrong{692}{\y}}
+\midat{670}{332}{mint}{40}{\heavy Yes}
+\correct{692}{332}
+\leftat{35}{375}{white}{32}{\heavy To score a pair, the model must say Yes for A and No for B.}
+\rightat{806}{375}{mint}{32}{\heavy Qwen misses the knock with either first question.}
+\leftat{35}{396}{frost}{25.5}{FSD50K, group 11, selected after scoring. The traces show excerpts. The same writer stores four vectors per clip. Only the writing question changes.}
+
+% Two different controlled studies.
+\leftat{35}{445}{sea}{31}{\heavy 02}
+\leftat{63}{445}{navy}{51}{\heavy How does the first question affect the next answer?}
+\draw[grid,line width=.6mm] (420.5,474)--(420.5,675);
+\leftat{35}{485}{blue}{39}{\heavy Training can reverse the bias}
+\leftat{440}{485}{sea}{39}{\heavy Qwen recovers pairs like the one above}
+\bodyat{35}{505}{365}{ink}{32}{We changed the training pairs for a language model (LM)\\writer. We kept all labels fixed and paired questions with\\the same (Agree) or opposite (Oppose) correct answers.}
+\bodyat{440}{505}{366}{ink}{32}{We changed only the question given to Cued at writing.\\If both earlier questions led to the same reply on each\\clip, did writing for the current question help?}
+\leftat{35}{562}{slate}{28}{\medium Direction score}
+\midat{235}{562}{blue}{28}{\heavy Agree}
+\midat{359}{562}{red}{28}{\heavy Oppose}
+\leftat{440}{562}{slate}{28}{\medium Net contribution}
+\midat{638}{562}{sea}{26}{\heavy Percentage points}
+\rightat{806}{562}{slate}{28}{\medium 95\% interval}
+\draw[grid,line width=.6mm] (35,575)--(400,575) (440,575)--(806,575);
+\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/594/sea,d/MiDashengLM/627/slate}{
+  \leftat{35}{\y}{ink}{34}{\heavy \name}
+  \midat{235}{\y}{blue}{44}{\heavy \statval{\m_agree}}
+  \arrowto{280}{313}{\y}{slate}
+  \midat{359}{\y}{red}{44}{\heavy \statval{\m_oppose}}
+  \leftat{440}{\y}{ink}{34}{\heavy \name}
+  \midat{638}{\y}{\tone}{42}{\heavy \statval{\m_inv}}
+  \rightat{806}{\y}{slate}{32}{\medium [\statval{\m_lo}, \statval{\m_hi}]}
+}
+\bodyat{35}{648}{365}{slate}{27}{Score = \% following the first label on all four replies − \% reversing all four.\\Six fits trained on ESC-50 mixes. Test on 64 FSD50K source groups.}
+\bodyat{440}{648}{366}{slate}{27}{Pairs recovered minus pairs lost, divided by all trials.\\We resampled 48 groups and six fits. Only Qwen’s interval excludes zero.}
+
+% Fixed stores only four acoustic inputs. Later requests need no access to the waveform.
+\fill[fog] (0,694) rectangle (841,827);
+\leftat{35}{723}{sea}{31}{\heavy 03}
+\leftat{63}{723}{navy}{51}{\heavy Fixed stores four vectors before the first question}
+\rightat{806}{723}{sea}{28}{\heavy 32 KiB for Qwen \enspace / \enspace 28 KiB for MiDashengLM}
+\markat{42}{771}{1.9}{sea}
+\arrowto{100}{137}{771}{sea}
+\leftat{149}{771}{ink}{35}{\heavy Learned pooling}
+\arrowto{253}{285}{771}{sea}
+\foreach \x/\top/\hue in {295/0/sea,311/3/sea,327/2/sea,343/1/sea}{
+  \fill[sea] (\x,752) rectangle ++(12,38);
+  \foreach \row in {0,...,3}{
+   \pgfmathtruncatemacro{\pct}{25+mod(29*\row+43*\top,63)}
+   \fill[mint!\pct!sea] (\x+2,754+9*\row) rectangle ++(8,7);}}
+\leftat{378}{771}{sea}{49}{\heavy +}
+\leftat{401}{771}{ink}{35}{\heavy Current question}
+\arrowto{508}{543}{771}{sea}
+\fill[navy,rounded corners=1.8mm] (554,753) rectangle (678,789);
+\midat{616}{771}{white}{35}{\heavy Frozen reader}
+\arrowto{690}{728}{771}{sea}
+\rightat{806}{771}{sea}{38}{\heavy Yes / No}
+\leftat{35}{807}{ink}{29}{\medium Fixed learns four weighted averages of audio features. One call per question. No replay or previous answer.}
+
+\leftat{35}{862}{sea}{31}{\heavy 04}
+\leftat{63}{862}{navy}{51}{\heavy Fixed improves follow-up accuracy on both models}
+\leftat{35}{894}{slate}{29}{\medium Follow-up pairs correct (\%)}
+\foreach \x/\name in {241/Qwen2-Audio,537/MiDashengLM}{
+ \leftat{\x}{894}{ink}{35}{\heavy \name}
+ \foreach \s in {0,50,100}{
+   \draw[grid,line width=.45mm] (\x+.01+1.92*\s,920)--++(0,102);\midat{\x+1.92*\s}{912}{slate}{25}{\medium \s}}
+ \foreach \y in {932,969,1006}{\fill[rail] (\x,\y-6.7) rectangle ++(192,13.4);}}
+\leftat{35}{932}{slate}{34}{\heavy Selected LM, first question}
+\leftat{35}{969}{blue}{34}{\heavy Cued, first question*}
+\leftat{35}{1006}{sea}{38}{\heavy Fixed, no question}
+\foreach \x/\m in {241/q,537/d}{
+ \series{\x}{932}{\m}{lm}{slate}{36}
+ \series{\x}{969}{\m}{early}{blue}{36}
+ \series{\x}{1006}{\m}{fixed}{sea}{45}}
+\leftat{35}{1039}{ink}{28}{Same 48 FSD50K groups, five fits per method, 10,752 training questions per fit including repeats. All methods store and read four vectors.}
+\leftat{35}{1059}{slate}{26}{We selected each LM writer from seven training mixes on development data. *Cued shares the Fixed readout. We added this comparison post hoc.}
+
+% Original-question retention and audio credits.
+\fill[navy] (0,1081) rectangle (841,1189);
+\leftat{35}{1105}{mint}{39}{\heavy What about the original question?}
+\leftat{35}{1127}{white}{34}{Fixed met the five-point retention margin against each model’s selected LM writer.}
+\leftat{35}{1146}{white}{34}{For Qwen, retention against a writer trained only on original questions remains uncertain.}
+\leftat{35}{1166}{frost}{26}{Traces from FSD50K mixes. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
+\end{scope}
+\end{tikzpicture}
+\end{document}

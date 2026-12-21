@@ -1,0 +1,87 @@
+{
+  "amplitude": 1.164603110343847,
+  "completed": 4,
+  "device": "NVIDIA RTX A6000",
+  "epochs": [
+    {
+      "epoch": 1,
+      "objectives": [
+        3.8437438011169434,
+        2.943523406982422,
+        3.6008822917938232,
+        5.474533557891846
+      ],
+      "steps": 236
+    },
+    {
+      "epoch": 2,
+      "objectives": [
+        2.014498472213745,
+        1.5277807712554932,
+        1.9468709230422974,
+        3.251880645751953
+      ],
+      "steps": 236
+    },
+    {
+      "epoch": 3,
+      "objectives": [
+        1.2262511253356934,
+        0.8877325654029846,
+        1.354074239730835,
+        2.3870327472686768
+      ],
+      "steps": 236
+    },
+    {
+      "checkpoint": "3497d2059dc605aff2fcdbe6c36541669029613d62aaff77e0342a3fa3629a27",
+      "development": {
+        "fp": 10.0,
+        "hit": 86.5625,
+        "pair": 78.125
+      },
+      "epoch": 4,
+      "objectives": [
+        0.9867979288101196,
+        0.6708389520645142,
+        1.2638357877731323,
+        1.9852447509765625
+      ],
+      "scores": "9d0f5263d5576f114e2bbd8d0e6f9060e3aa45fbfd4188152ba06e3a94f4f5a7",
+      "steps": 236
+    }
+  ],
+  "identity": {
+    "arm": "difference",
+    "bank": "a4962ab38973ebfb5363065bf5b4155d0a0607d4bca2e68ac694645c5f5349a5",
+    "config": {
+      "batch": 8,
+      "beta2": 0.98,
+      "clip": 1.0,
+      "decay": 0.001,
+      "end": 0.12,
+      "epochs": 4,
+      "lr": 0.003,
+      "score_lr": 0.012
+    },
+    "development": "ecaf8e7996f33a2a2515fed795c4e3bb7e715dfffabe6c12ec110e37eb596908",
+    "geometry": 51,
+    "inputs": {
+      "four": "e88ca484a26bae53a888a915329c1dd9ee1f04d3a07023622100ee8a2996f041",
+      "full_width": "99d26bf7de67e3001af79bf4c4264441448a7dfe19c5dbf18fc82560bf41823b",
+      "natural_fit": "9cb132cb21c9e5aa42fe91365d86f65248fa7e7b349b87bef8be26cee29b887a",
+      "natural_pilot": "39037e438ffe2bb719829ccbe44fef7e5b3dff320ca487ebb5634981c84b11b6",
+      "natural_train": "3648b1f964b7d377f0e301ec868052e38250831ead8ee684d2ae9904c302ab26",
+      "read_fixed": "fa85cf6d5f6ad33838745cc3e56be5cb6cbd028ce6925757c72503d4c2be2de8"
+    },
+    "model": "dasheng",
+    "seed": 23,
+    "support": "5345623d3d2a36b2c4e97aa46d0623fee8868cb126323a81a73cb953d1612966",
+    "teacher": "bbe62cb5ada2cf0d0aa1ab70646695b783a848956e3625992710a3743282809a",
+    "weight": 0.25,
+    "wide": "e92d1d9e9786200b021498804cb7d0b25b860a2d4ab3ebb8d52182e0b1fef291"
+  },
+  "peak_MiB": 23745,
+  "seconds": 696.12,
+  "torch": "2.11.0+cu130"
+}
