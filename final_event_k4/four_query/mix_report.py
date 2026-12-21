@@ -213,7 +213,27 @@ def resources():
         assert len(values)==36 and all(r["questions"]==10752 and r["steps"]==448 for r in values)
         rows.append([name,len(values),sum(r["questions"] for r in values),sum(r["steps"] for r in values),
                      p(sum(r["train_seconds"] for r in values)/3600),max(r["peak_MiB"] for r in values)])
-    return table(["Reader","New fits","Read examples","Updates","Fit hours","Peak allocated MiB"],rows)
+    cost=table(["Reader","New fits","Read examples","Updates","Fit hours","Peak allocated MiB"],rows)
+    traces=[]
+    for m,name in MODELS.items():
+        for k in GRID:
+            runs=[]
+            for seed in (23,41,53,67,79):
+                if not k:
+                    pth=ROOT.parent/"review"/m/f"matched-varied-{seed}-ep2.json"
+                    rate=json.loads(pth.read_bytes())["train_accuracy"]
+                else:
+                    fit=read(f"{m}/{arm(k)}-{seed}")
+                    assert len(fit["trace"])==448
+                    rate=sum(r[1] for r in fit["trace"][224:])*100/5376
+                runs.append(rate)
+            traces.append([name,ratio(k),*[p(r) for r in runs],p(sorted(runs)[2])])
+    return "\n\n".join([cost,"### What happened during training?",
+           "This descriptive check was added after inspecting the optimization traces. "
+           "It counts correct single prompts as each batch was encountered in epoch two, excluding the pilot. "
+           "These percentages describe the evolving model on the training data. They cannot replace an evaluation of the final checkpoint. "
+           "The unstable runs remain in all primary estimates.",
+           table(["Reader","Cross-slot","23","41","53","67","79","Median"],traces)])
 
 
 def report(a,natural,lock,parents,cost,law):
