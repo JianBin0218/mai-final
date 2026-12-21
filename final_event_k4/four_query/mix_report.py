@@ -214,6 +214,17 @@ def resources():
         rows.append([name,len(values),sum(r["questions"] for r in values),sum(r["steps"] for r in values),
                      p(sum(r["train_seconds"] for r in values)/3600),max(r["peak_MiB"] for r in values)])
     cost=table(["Reader","New fits","Read examples","Updates","Fit hours","Peak allocated MiB"],rows)
+    added=[read(f"{folder}/{m}/{tag}") for m in MODELS
+           for folder,tags in (("between",[arm(k)+"-17" for k in (5,6,7)]),
+                               ("blind",["blind-"+str(s) for s in (17,23,41,53,67,79)]))
+           for tag in tags]
+    assert len(added)==18 and all(v["questions"]==10752 and len(v["trace"])==448 for v in added)
+    assert sum(r[1] for r in rows)==72
+    combined=sum(read(f"{m}/{arm(k)}-{s}")["train_seconds"] for m in MODELS for k in GRID if k
+                 for s in (17,23,41,53,67,79))+sum(v["train_seconds"] for v in added)
+    cost+=("\n\nThe table covers only the main grid. Six further pilot fits for the finer grid and twelve for Blind+ "
+           f"bring the total to 90 new fits, 967,680 labelled exposures, 40,320 updates and {p(combined/3600)} recorded training hours. "
+           "The zero fraction, Fixed and Cued reuse archived weights. Omit has no fit of its own.")
     traces=[]
     for m,name in MODELS.items():
         for k in GRID:
@@ -250,6 +261,8 @@ def report(a,natural,lock,parents,cost,law):
          'Matching Fixed while retaining M requires the lower limit on selected P minus Fixed P to reach −5 and retention against zero. '
          'A missed criterion can reflect uncertainty. The last column does not require a gain over zero.',
          'The two-reader decisions are **'+passed(a["decisions"]["policy"])+'** for repair, **'+passed(a["decisions"]["match_and_retain"])+'** for matching and retaining, and **'+passed(a["decisions"]["fixed_selected"])+'** for replacing the selected writer with Fixed under the same three repair criteria.',
+         'To hold the writer architecture constant, see [omission versus retraining](mix_blind_results.md). '
+         'A [post hoc change-rate check](mix_use.md) separately asks how often users would need to change questions for Fixed to lead all seven recipes.',
          '## What changed in training',
          'Only the stem supplied to the early writer changes. Cross-slot quartets cover all four truth combinations equally. Both backbones use the same index sequence. '
          'Within each backbone and seed, initial tensors, recordings, answer orders, reader prompts, targets, optimization and the number of updates are held fixed. Zero is the archived Matched+ fit. Fixed differs in architecture and optimization.',
@@ -278,7 +291,7 @@ def report(a,natural,lock,parents,cost,law):
                 'Each new fit uses 10,752 labelled read examples and 448 updates. The grid incurs extra search cost. Elapsed training hours exclude development scoring, feature preparation, loading, interruptions between checkpoints, and test inference. Peak allocation is cumulative within a training process.',
                 '## Reproduction',
                 'From the repository root use the Python and NumPy versions in the release. These steps read archived option scores and fit metadata. They require no GPU, recordings or model downloads.',
-                '```sh\nq=final_event_k4/four_query\nexport PYTHONPATH="$q:final_event_k4/reuse:final_event_k4/coupling"\nexport OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1\npython3 "$q/mix_lock.py" complete\npython3 "$q/mix_theory.py" check\npython3 "$q/mix_stats.py" check\npython3 "$q/mix_natural.py" check\npython3 "$q/mix_law.py" check\npython3 "$q/mix_test.py" --complete\npython3 "$q/mix_report.py" check\n```',
+                '```sh\nq=final_event_k4/four_query\nexport PYTHONPATH="$q:final_event_k4/reuse:final_event_k4/coupling"\nexport OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1\npython3 "$q/mix_lock.py" complete\npython3 "$q/mix_theory.py" check\npython3 "$q/mix_stats.py" check\npython3 "$q/mix_natural.py" check\npython3 "$q/mix_law.py" check\npython3 "$q/mix_test.py" --complete\npython3 "$q/mix_report.py" check\npython3 "$q/mix_between.py" check\npython3 "$q/mix_between_stats.py" check\npython3 "$q/mix_blind.py" check\npython3 "$q/mix_blind_stats.py" check\npython3 "$q/mix_use.py" check\n```',
                 'The [earlier study](review_study.md) documents the previous samples, selector and natural supervision controls. The two controlled sets remain separate.'])
     return "\n\n".join(out)+"\n"
 

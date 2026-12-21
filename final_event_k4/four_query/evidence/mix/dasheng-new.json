@@ -1,0 +1,711 @@
+{
+  "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+  "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+  "model": "dasheng",
+  "parts": {
+    "cued-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "3678dcde3c8ccad14b65b7036bed659764c2a3c2a4370c17d43371e7c0a1619f",
+        "split": "new",
+        "tag": "cued-17"
+      },
+      "scores": "18e51c90b71e97497502d403dd0bee6451332a1054992c120303ac0ab9bd5bc2",
+      "torch": "2.11.0+cu130"
+    },
+    "cued-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "d0355ca2c201df69c28ba4910a8d8a1110974cf29c4a2ae300f892e2128e0b57",
+        "split": "new",
+        "tag": "cued-23"
+      },
+      "scores": "111680a62d4b212634f980ee023ef2e73e7a5838e997e220a000db861425104d",
+      "torch": "2.11.0+cu130"
+    },
+    "cued-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "497af986829d36bfc5cf3572b347b7733e44190d8ddb43f4908d9c41ada0a66f",
+        "split": "new",
+        "tag": "cued-41"
+      },
+      "scores": "fa5de28145091048f48e4c7f7068fb09f3b1da262e66d60b63a754af11a89b46",
+      "torch": "2.11.0+cu130"
+    },
+    "cued-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "a94b5090077821a187d13418c507ff2f5bbea7f3eb6fa6c6eeabbb7a91f158b4",
+        "split": "new",
+        "tag": "cued-53"
+      },
+      "scores": "605934c817a173f6f1a5147931cc8ed99d3ded3c3e0d58c4e352eb9b8bd3f6f2",
+      "torch": "2.11.0+cu130"
+    },
+    "cued-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "807fb066abda8d4ad5dfa22da26ed32a997e13f5b9072ba6ab735927c93d56bc",
+        "split": "new",
+        "tag": "cued-67"
+      },
+      "scores": "ff8bd41ef1ab718b97427de8ba9faf6a2eb72d74970a752eda81b5606d6e4bb9",
+      "torch": "2.11.0+cu130"
+    },
+    "cued-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "e4d7ece87cbb3e7937aecf72cb733033f7c47b47717f89152a1052cb115b3099",
+        "split": "new",
+        "tag": "cued-79"
+      },
+      "scores": "0b77c5129362bb3a5f129d3c1455d8910f5e5bf80cf2f8f0a5bbea3c491036be",
+      "torch": "2.11.0+cu130"
+    },
+    "early00-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "15747ecd6915a284d63b3e71f3976aea8401caf3812cf471a68ef7a849fb6278",
+        "split": "new",
+        "tag": "early00-17"
+      },
+      "scores": "3245a2b266737ea1b53a0e0632f69616c14e151512c8f1bf54eff46df740cbd5",
+      "torch": "2.11.0+cu130"
+    },
+    "early00-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "2b05fd06acc4f52f1a61bdb36a55d41b19c6217ce609c0a9d4b51f0105c77c3b",
+        "split": "new",
+        "tag": "early00-23"
+      },
+      "scores": "154d106cc7c9029f106b77b16379f70e0ab576a79843bd3b67f2df82bedd8c13",
+      "torch": "2.11.0+cu130"
+    },
+    "early00-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "1aa9d04f47ad3b8a1aade599594a727452b692ccfb168f402c4b5563dc114a7e",
+        "split": "new",
+        "tag": "early00-41"
+      },
+      "scores": "7bfcfd0b4bc33ae0d3ffe3e974d201e687b345c3f7808383c9a58757e8be3efc",
+      "torch": "2.11.0+cu130"
+    },
+    "early00-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "4115030e33c3568808f182aae2d9eedf27ca783e44df0e41afd1b45cf6851285",
+        "split": "new",
+        "tag": "early00-53"
+      },
+      "scores": "6ae6612b7a28f873a1497bccda5af3ab01ad706ad5e2d4201c87f8bd2c6f1f3b",
+      "torch": "2.11.0+cu130"
+    },
+    "early00-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "02ec8015ad0ed518ffababe7f84fdba3fd1d2f19d9275863950bed4584de2afb",
+        "split": "new",
+        "tag": "early00-67"
+      },
+      "scores": "82c615d3da6fb78ba1e71c930710f417515b37982b919a0012d92570702d506f",
+      "torch": "2.11.0+cu130"
+    },
+    "early00-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "b57b1a59a1bc254612fc4eb19f0769b9c3249a85ec94ca0120b19c300cbf757e",
+        "split": "new",
+        "tag": "early00-79"
+      },
+      "scores": "f1963eac618d461c3b5c07487fe2a546fb32201f562cd2fed5bf03624c38622c",
+      "torch": "2.11.0+cu130"
+    },
+    "early01-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "d7ea42a214990068cfa2435303be6601490fd956c4b3375a6da4a984e2013c4e",
+        "split": "new",
+        "tag": "early01-17"
+      },
+      "scores": "9ff198158cc6e6e6b7a3b29b8268607d15982a284a94e797c4009f9e74c38112",
+      "torch": "2.11.0+cu130"
+    },
+    "early01-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "39ec209431a0d87825943a6e47ca48a8e2c1b964e164c6b59b0b1d7079b4c160",
+        "split": "new",
+        "tag": "early01-23"
+      },
+      "scores": "bd42c7cb36342d54d2ba00614dab2fca4dc048c1352fcd2470882fc2fa3a0ded",
+      "torch": "2.11.0+cu130"
+    },
+    "early01-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "95242975f190e13b56ed4ce087792dbda49238cda3c0bb9389ba2c49c8a400cf",
+        "split": "new",
+        "tag": "early01-41"
+      },
+      "scores": "0e1f942507af51910c8284c021bfb9ec32727f63425471deb820ff6f5226ff40",
+      "torch": "2.11.0+cu130"
+    },
+    "early01-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "19cc7c0d2a62a47fb0c10143a56d9a8b128f75c89ae2366380148ed367e4028b",
+        "split": "new",
+        "tag": "early01-53"
+      },
+      "scores": "3c548adc3814561e524a1146cf4ad8655ea00ae703d6450344c8a92846e10376",
+      "torch": "2.11.0+cu130"
+    },
+    "early01-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "18d89a403f9a20d9dd90b8420f91742ed261563800ec264656fac6467bc0d861",
+        "split": "new",
+        "tag": "early01-67"
+      },
+      "scores": "3ee81025cff108a944b5917ce244692f8bce5d1dd631b1e7b901805c8a00ba9c",
+      "torch": "2.11.0+cu130"
+    },
+    "early01-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "91ffae5cdd179ed2b90b8fe48a34177bb825181f0e1297718ed700d05d7c6b36",
+        "split": "new",
+        "tag": "early01-79"
+      },
+      "scores": "cdbf20534f45a82e499dd2a22250e59aac4127da37c70d817cb1d7801e1db274",
+      "torch": "2.11.0+cu130"
+    },
+    "early02-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "bc5871169122aebe0e88e1172b94879db1e6b35b19707e0a97a718199f256dc1",
+        "split": "new",
+        "tag": "early02-17"
+      },
+      "scores": "68f2d65c55d712d3be4ff15fa248283edcca39ccd978335814926c2139173cce",
+      "torch": "2.11.0+cu130"
+    },
+    "early02-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "e9b8e9c185d84978a747a842b0b9e2c3da2048c36a1c5731e36f9b3d7cd69839",
+        "split": "new",
+        "tag": "early02-23"
+      },
+      "scores": "c398e8a1774095386b48badf3bbb3c29266c6ef31fd469d785e4215d26794f51",
+      "torch": "2.11.0+cu130"
+    },
+    "early02-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "6c04c83013735833ed3177d5ec086de9c2cd0c8266deb5e9b86ed77896160df5",
+        "split": "new",
+        "tag": "early02-41"
+      },
+      "scores": "3c7c43e138e5bb9e311e573f1f8b22d4ee0c46cc5cfbff3e1c3cd404a8093001",
+      "torch": "2.11.0+cu130"
+    },
+    "early02-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "f845acf7d8a78e768a07e3f9a006b0ac075ff9b70aee1faa0ce71b019e89c179",
+        "split": "new",
+        "tag": "early02-53"
+      },
+      "scores": "6af9e010054b03c0c187dfba3a94beba31e949998ce8c192b4e6228b7a97d312",
+      "torch": "2.11.0+cu130"
+    },
+    "early02-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "c536cc70dabe051ff331fd686c7adb535b9612b82df1bbb4649fcb3668c08eac",
+        "split": "new",
+        "tag": "early02-67"
+      },
+      "scores": "e05566727ba2b17f8245371c1b608308d27c71af0a720ec6cda5118bac035e02",
+      "torch": "2.11.0+cu130"
+    },
+    "early02-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "fa41def0b3f87e6d1b5520eeba7b86a6e0887cd8282a905312b5af0af14a45b8",
+        "split": "new",
+        "tag": "early02-79"
+      },
+      "scores": "f4dca484540545259364175a43786486a8d2c69a104c4443b9218b38002245fe",
+      "torch": "2.11.0+cu130"
+    },
+    "early04-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "47464cfd1eb5f8cfbec6f558bc361598c97a595a52d44e675feac52eba4c738b",
+        "split": "new",
+        "tag": "early04-17"
+      },
+      "scores": "a61724a0467bd642c1735f7775b6e3613704c3a279bf5f11e16525deda931514",
+      "torch": "2.11.0+cu130"
+    },
+    "early04-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "85086522c73c55a5d21bbc9db1465bbbdf19226b9f2331461b78a18886907b8b",
+        "split": "new",
+        "tag": "early04-23"
+      },
+      "scores": "40c6c22344af20b47daa6c2bd4c39b523496cd6053b3feaaa2d427fcaa3b29dd",
+      "torch": "2.11.0+cu130"
+    },
+    "early04-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "f2cfb3acec758e3b0439eba2ab2a85b86efc166632afd2d191344f7e125f94fd",
+        "split": "new",
+        "tag": "early04-41"
+      },
+      "scores": "4561be447b821bf48589eedbc72afb328f08e575fe36fc091ecdf7f26a3efa57",
+      "torch": "2.11.0+cu130"
+    },
+    "early04-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "b6adcaf1161c97ae964b5e6ea5f4cfe0670b33c7aa4233b05bbaa162dde1d685",
+        "split": "new",
+        "tag": "early04-53"
+      },
+      "scores": "3ec3c69b8b6d00357be042a1c7bc02b561d2542195a42e33efafc3774c005808",
+      "torch": "2.11.0+cu130"
+    },
+    "early04-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "f9263fd65554a85ac9778c650484bf54bdfaa0c81074aa38082dc94006251b85",
+        "split": "new",
+        "tag": "early04-67"
+      },
+      "scores": "172305a0633a10285285a6b1b14dff3a070de5c3507bfdb65817d5211f814c27",
+      "torch": "2.11.0+cu130"
+    },
+    "early04-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "b3d496f37b573f5991739804e99c5739f2a9e42430f3b45295f7c7616113e20c",
+        "split": "new",
+        "tag": "early04-79"
+      },
+      "scores": "efc36bf8f1a227a41315ac7cfbccaa26137040e6718694f6c5dd7e6530d34526",
+      "torch": "2.11.0+cu130"
+    },
+    "early08-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "0f018b2aeb49728b55d3a629eee244018ef1b30a0b21f749caebab634545f3cd",
+        "split": "new",
+        "tag": "early08-17"
+      },
+      "scores": "1e0732611a317299bc2a1d7d54195a1f52277370d71e8d7418b5ef7dd913beef",
+      "torch": "2.11.0+cu130"
+    },
+    "early08-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "163bb21285d081108e04a41f044d4f3cfc0f08254b26ba0f7b8a764555fb54bf",
+        "split": "new",
+        "tag": "early08-23"
+      },
+      "scores": "7d71823bc639a9aaf6f104ed7b7d7143f01e6bd900360f6b251ffebbc312b2ce",
+      "torch": "2.11.0+cu130"
+    },
+    "early08-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "d81f70f37d724374dd07f91288eded7c3ce37a47a05955843b3f2c2d6d43025d",
+        "split": "new",
+        "tag": "early08-41"
+      },
+      "scores": "d983038156310120e27907ad7dab4524bd869ad5df48058b9f7c87b4d20148c4",
+      "torch": "2.11.0+cu130"
+    },
+    "early08-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "6356d5dc61f45a0a0480992ad15f6f3b25e4f052a753b6eba64bde2186742b20",
+        "split": "new",
+        "tag": "early08-53"
+      },
+      "scores": "03d396ca4fca17dbe3f7d7ef69f2f67970d61966f750936703dd99867ac973c8",
+      "torch": "2.11.0+cu130"
+    },
+    "early08-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "bdf851ec62557d09bcf9192ba66160662c742cb9b9ad40c89ca9843bdb8ce3f4",
+        "split": "new",
+        "tag": "early08-67"
+      },
+      "scores": "eca46a5754fc6234be6fe435a662eae53ca77095c9d67b5e991671ea0a782ae5",
+      "torch": "2.11.0+cu130"
+    },
+    "early08-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "bc6074fab81919ac4c5d62ab56a3c1e9e0149120e3f95e07535c2dff5a898c77",
+        "split": "new",
+        "tag": "early08-79"
+      },
+      "scores": "80bd7d89f73f56f1d06d80a5bf94f71c220da876e1b35b27761f8b9f43f423d0",
+      "torch": "2.11.0+cu130"
+    },
+    "early12-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "5d862cc6e0f97f6e3127e7d62685ab57be3eb427685097dde11a4932cc824f03",
+        "split": "new",
+        "tag": "early12-17"
+      },
+      "scores": "86f026e71353e0a5a777de5819000956c7df78f26589bad59a4a424dd6da8395",
+      "torch": "2.11.0+cu130"
+    },
+    "early12-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "df019f605453d19f480f7c53b8dcd9acf23233867d941b1b15bd7c33d148d6ca",
+        "split": "new",
+        "tag": "early12-23"
+      },
+      "scores": "7a3438dfbe20f8bb8f21383cb77376f35d9dc3031def1d3c0229cb5f1f893eba",
+      "torch": "2.11.0+cu130"
+    },
+    "early12-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "24f58a54d3c428611edb8e6741a3f10395cde34d105e86d6f83c2f3534bef460",
+        "split": "new",
+        "tag": "early12-41"
+      },
+      "scores": "031ad83c483b1d685c73f5037a63c30a732075686e55cc55b10ed03521e76e23",
+      "torch": "2.11.0+cu130"
+    },
+    "early12-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "cac8d61c6f38f38880968b03065f0c4fc83355559b1e615ba3e0bb2c956b668d",
+        "split": "new",
+        "tag": "early12-53"
+      },
+      "scores": "259cfac261ee3caba1559a24754d9a53e0f14b8f463d2cd78316493c58f12ed1",
+      "torch": "2.11.0+cu130"
+    },
+    "early12-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "b119812ca3a246ee1937f5c82b93c14978812092f5b338e949ecf4c49e82da1f",
+        "split": "new",
+        "tag": "early12-67"
+      },
+      "scores": "69e99f0aedec07ef01ece8b5d5fdee0a626694694be2d7894cde9ba7973e6a1c",
+      "torch": "2.11.0+cu130"
+    },
+    "early12-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "d783f62c18915c83eb05d68196b6f353be22ec2526d6a2404a1a8f63494877e3",
+        "split": "new",
+        "tag": "early12-79"
+      },
+      "scores": "60a509a878792206926328ded98746c9b3c1422f068fef2c3a0f4ce9f9d19b3c",
+      "torch": "2.11.0+cu130"
+    },
+    "early16-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "56acf61b1ac80a95c526f552d3e50007dca4e3ec3f996ad4478f54a2d3ec8a44",
+        "split": "new",
+        "tag": "early16-17"
+      },
+      "scores": "39bdb1d7e2aa4e78a84a76c1c6f3f92d88d15ecf771c9a864d4fa9a00f1a9356",
+      "torch": "2.11.0+cu130"
+    },
+    "early16-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "60fe9f4d8867b71db2618c9665f6b84afe653df8c9202b96860c936053e93f11",
+        "split": "new",
+        "tag": "early16-23"
+      },
+      "scores": "1172ae516d6d2496cdfba17a3c35b8d130516e8da19d67d911d76ccc2385a1c8",
+      "torch": "2.11.0+cu130"
+    },
+    "early16-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "3f9790943527380f372f54120d60df1d6597f40a2a024b9dc7acb8796a111083",
+        "split": "new",
+        "tag": "early16-41"
+      },
+      "scores": "f147bfd5ba20577a94927d3d5db3cacc50218af733247cf4bc6f70622084015d",
+      "torch": "2.11.0+cu130"
+    },
+    "early16-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "f8f86e1776245ef98fd9efd448319a16b523b6755d64d756809f2c7fb82c33b4",
+        "split": "new",
+        "tag": "early16-53"
+      },
+      "scores": "bf98ecee7847f05352464f043a13b1aaa531246e5ab7d2dfd9a4eac9b417c232",
+      "torch": "2.11.0+cu130"
+    },
+    "early16-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "2ac3c77e3a2592bd4200add7586d6c4c22c62597ca4856def19ae2cedbf87f3d",
+        "split": "new",
+        "tag": "early16-67"
+      },
+      "scores": "875039b3879c0f939d87b7c166157e7ff819683756c400ada84996070cf60bfc",
+      "torch": "2.11.0+cu130"
+    },
+    "early16-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "d3acf3edade9ac8728c5252774858008b5e656ad22b1155f23423f3d0f6f5ce8",
+        "split": "new",
+        "tag": "early16-79"
+      },
+      "scores": "46195749b7e612884fc684af9ac6ceb63266ce50325bd9058da9f5b354c3c6d7",
+      "torch": "2.11.0+cu130"
+    },
+    "fixed-17": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "13a6f5df87b39eeff3391d818ea42982c5b1edf2179575670ab26d8c604d5369",
+        "split": "new",
+        "tag": "fixed-17"
+      },
+      "scores": "d83475cfee855f96a978498bc558518fdedb5a62288af6f2ceecb98bac9ee798",
+      "torch": "2.11.0+cu130"
+    },
+    "fixed-23": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "82d9f99afa72bf6b0870bf7e270b72484c3f3a2eb98e62430363f74a6219964d",
+        "split": "new",
+        "tag": "fixed-23"
+      },
+      "scores": "ad70861d9eabfa10539a1e7b79f3347b88f5a5e414215249442dc09977be7368",
+      "torch": "2.11.0+cu130"
+    },
+    "fixed-41": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "fc96bde258bd772ba8cdbc25555e2d682f3785496f73859bf5f5e932379ab5ef",
+        "split": "new",
+        "tag": "fixed-41"
+      },
+      "scores": "39253edbca8926019c924756403510ff7dd2379425262c06e334a623f0a9074a",
+      "torch": "2.11.0+cu130"
+    },
+    "fixed-53": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "e51479b414d5701b2474ab161e2f814d8d1b0963e91fe50aaae6c8cabcb7e151",
+        "split": "new",
+        "tag": "fixed-53"
+      },
+      "scores": "b435007ba29a18da452d6f1eb48c87cc3df5afeab2fc15f86954b1a7034bb4b4",
+      "torch": "2.11.0+cu130"
+    },
+    "fixed-67": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "5532ca08c76b5ab26d117a377a772f56f86c8f82d1b669abbfd262b5473a38d8",
+        "split": "new",
+        "tag": "fixed-67"
+      },
+      "scores": "3b562f594cf3f841ec5321ed25d116fa696542c87eaaf5f576a142086488bd5b",
+      "torch": "2.11.0+cu130"
+    },
+    "fixed-79": {
+      "device": "NVIDIA RTX A6000",
+      "input": {
+        "ingestion": "b8c861de00c31f177c2e543559e3839412616f8bb67cdfb37a71ea504f8ed7da",
+        "lock": "79668483e860fe5fa9235087626b8e93441b9f4136bd82f751f1650a05d841da",
+        "model": "dasheng",
+        "sha": "647d762eb8add3a1492d67051be57f1af6f159c7be352d2de75564a5892ee03a",
+        "split": "new",
+        "tag": "fixed-79"
+      },
+      "scores": "201315da7ca91dd136e0d8aa88f5eadc29613f845c66f4a38245a9ce66a01297",
+      "torch": "2.11.0+cu130"
+    }
+  },
+  "scores": "d9af42e7d21b54a33f3661c82cf89e648008768892fb13305b23693dd26a9abb",
+  "split": "new"
+}
