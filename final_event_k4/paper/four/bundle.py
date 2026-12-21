@@ -54,7 +54,7 @@ def payload(folder):
 def pack(out,content):
     with zipfile.ZipFile(out,"w") as z:
         for path,data in sorted(content.items()):
-            item = zipfile.ZipInfo(NAME+"/"+path,(2026,12,20,0,0,0))
+            item = zipfile.ZipInfo(NAME+"/"+path,(2026,12,22,0,0,0))
             item.create_system = 3
             item.external_attr = (0o100755 if path.endswith(".sh") else 0o100644)<<16
             z.writestr(item,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
@@ -130,6 +130,19 @@ def check(out,content,folder):
                  [sys.executable,"-B",q/"stability_scores.py","complete"],
                  [sys.executable,"-B",q/"stability_scores.py","audit"],
                  [sys.executable,"-B",q/"stability_report.py","check"],
+                 [sys.executable,"-B",q/"mix_privacy.py","check"],
+                 [sys.executable,"-B",q/"mix_lock.py","complete"],
+                 [sys.executable,"-B",q/"mix_theory.py","check"],
+                 [sys.executable,"-B",q/"mix_stats.py","check"],
+                 [sys.executable,"-B",q/"mix_natural.py","check"],
+                 [sys.executable,"-B",q/"mix_law.py","check"],
+                 [sys.executable,"-B",q/"mix_test.py","--complete"],
+                 [sys.executable,"-B",q/"mix_report.py","check"],
+                 [sys.executable,"-B",q/"mix_between.py","check"],
+                 [sys.executable,"-B",q/"mix_between_stats.py","check"],
+                 [sys.executable,"-B",q/"mix_blind.py","check"],
+                 [sys.executable,"-B",q/"mix_blind_stats.py","check"],
+                 [sys.executable,"-B",q/"mix_use.py","check"],
                  ["bash",v/"build.sh","strict"],[sys.executable,"-B",v/"viewer.py"] ]
     for command in commands:
         print(" ".join(map(str,command)),flush=True)
@@ -179,6 +192,12 @@ def main():
                     human=digest(Q/"human.json"),merging=digest(Q/"merging.json"),
                     post_hoc=digest(Q/"prediction_check.json"),
                     lock=digest(Q/"evidence/natural/lock.json"),natural=digest(Q/"evidence/natural/results.json"),
+                    mixed={n:digest(Q/"evidence/mix"/(n+".json")) for n in
+                           ("design","parents","waves","theory","qwen-choice","dasheng-choice",
+                            "lock","results","natural","law","use","qwen-new","dasheng-new","qwen-original",
+                            "dasheng-original","qwen-stress","dasheng-stress",
+                            "between/design","between/lock","between/results","blind/design","blind/lock",
+                            "blind/results","blind/qwen-new","blind/dasheng-new")},
                     followup={n:digest(Q/"evidence/review"/(n+".json")) for n in
                               ("lock-controlled","lock-natural","controlled","human","natural_cues","retrieval","budget",
                                "qwen-six-law","dasheng-six-law","witness","stability/design","stability/lock",

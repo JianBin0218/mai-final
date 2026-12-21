@@ -89,9 +89,9 @@ code{font-size:12px;overflow-wrap:anywhere}
 @media(max-width:545px){main{padding:12px 10px 22px}.panel{padding:14px}.brand{font-size:11px;letter-spacing:0;gap:7px}.eyebrow{font-size:11px}.fields{grid-template-columns:minmax(0,1fr);gap:6px;margin-top:10px}.fields.sub{grid-template-columns:1fr .6fr}.fields.sub label:last-child{grid-column:span 2}.sample{padding:8px 9px}.spaced{flex-wrap:wrap;gap:6px}.sound{font-size:14px}.pager{gap:5px}.panel h2{font-size:18px}td,th{font-size:12px;padding:6px 2px}td:first-child{max-width:100px}body{font-size:14px}.lead{font-size:14px}.rail{width:100%}.rail button{flex:1;padding:7px 6px}.actions button{font-size:12px;padding:7px}.note{font-size:13px}.tally{font-size:13px}.pairs{gap:6px}.legal{font-size:11px}.titlebar h1{font-size:26px}}
 #cuePanel{border:1px solid #c7d9d1;border-radius:9px;margin:16px 0 18px;padding:14px 15px;background:#f8fbf9}
 #cuePanel[hidden]{display:none}
-#mixture label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;font-weight:bold;margin-top:17px}
-#mixture input{accent-color:var(--teal);width:100%;margin:4px 0 14px;height:26px;cursor:pointer}
-#shareValue{font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal)}
+#mixture label,#usage label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;font-weight:bold;margin-top:17px}
+#mixture input,#usage input{accent-color:var(--teal);width:100%;margin:4px 0 14px;height:26px;cursor:pointer}
+#shareValue,#useValue{font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal)}
 #mixValue{color:var(--ink);font-size:14px;font-variant-numeric:tabular-nums;font-weight:650;line-height:1.4}
 #mixture .hint{margin-bottom:0}
 #cuePanel h3{font-size:16px;line-height:1.32;margin:0}
@@ -172,12 +172,81 @@ code{font-size:12px;overflow-wrap:anywhere}
 #humanGrid .scale{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);align-items:center}
 #humanGrid .foot{margin-top:12px;font-size:13px;color:var(--muted)}
 @media(max-width:545px){#humanGrid .fieldRow .spaced,#humanGrid .reading{font-size:13px}#humanGrid .scale{font-size:11px}#humanGrid .selections{gap:9px}}
+
+#trainPanel{margin:0 0 16px;padding:19px 22px;display:grid;gap:19px 28px;grid-template-columns:1.1fr 1fr}
+#trainPanel[hidden]{display:none}
+#usage,#criteria{grid-column:1/-1;min-width:0;margin:0;padding:13px 0 0}
+#criteriaCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,308px),1fr));gap:14px}
+#criteriaCards article{min-width:0}
+#criteriaCards caption{color:var(--teal);font-size:14px;font-weight:700;line-height:1.4;text-align:left;margin-bottom:6px}
+#criteriaCards td,#criteriaCards th{font-size:13px;padding:6px 2px}
+#criteriaCards td:not(:first-child){white-space:nowrap;font-weight:620}
+#criteriaCards .bad{background:#fff1e9}
+#criteria .hint{max-width:none;margin:12px 0}
+#criteriaCards td:first-child{max-width:none}
+#useRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+#useRows section{display:block;background:#eff5f3;border-radius:8px;padding:13px 15px;min-width:0}
+#useRows .tally{align-items:baseline;gap:2px 8px;flex-wrap:wrap;margin:5px 0}
+#useRows b{margin-left:auto}
+#useRows h3{font-size:15px;margin:0 0 9px;color:var(--teal)}
+#useRows .tally:last-child{border-top:1px solid #cadcd7;margin:9px 0 1px;padding-top:6px}
+#usage .hint{margin:11px 0 0;max-width:none}
+#trainPanel>div{min-width:0}
+#trainPanel .eyebrow{margin:0 0 6px}
+#trainPanel .reading{margin:5px 0 13px}
+#trainPanel h2{margin:0 0 4px}
+#recipeControls{display:flex;flex-wrap:wrap;gap:5px;align-items:stretch}
+#recipeControls button{font-variant-numeric:tabular-nums;padding:5px 9px;flex:1}
+#recipeControls button[data-control]{border-style:dashed;flex:1.8;white-space:nowrap}
+#recipeControls button.lock{border:2px solid var(--teal);color:var(--teal)}
+#recipeControls button.lock.on{background:var(--teal);color:white}
+#recipeMarker{margin:9px 0 0;color:var(--teal);font-size:13px;font-weight:600}
+#trainPanel .replica{padding:5px 0;border-bottom:1px solid var(--line)}
+#trainPanel .replica b{white-space:nowrap;text-align:right;font-size:14px}
+#trainPanel .tally>span{line-height:1.28}
+#trainPanel .duo{display:grid;align-items:center;grid-template-columns:minmax(76px,auto) 1fr 68px;gap:5px 11px;margin:8px 0;font-variant-numeric:tabular-nums}
+#trainPanel .duo b{text-align:right}
+#trainPanel .track{margin:0;height:12px}
+#trainPanel .track i{background:var(--ink);height:100%;display:block}
+#trainPanel .track i.new{background:var(--rust)}
+#trainPanel .track i.static{background:var(--teal)}
+#trainPanel .verdict{color:var(--ink);background:#ecf4f1;border-left:3px solid var(--teal);padding:10px 12px;margin:12px 0 0;font-size:14px}
+#identified .measure.plus i{background:var(--rust)}
+#identified .excess{padding:7px 9px;background:#f4f7f5;font-size:13px;color:var(--ink)}
+#identified .spaced{font-variant-numeric:tabular-nums}
+@media(max-width:920px){#trainPanel{grid-template-columns:1fr}#trainPanel .replica b{font-size:13px}}
+@media(max-width:545px){#trainPanel{padding:15px 13px;gap:13px}#trainPanel .replica{flex-wrap:wrap;gap:3px 8px}#trainPanel .replica b{flex:1 0 auto}#trainPanel .duo{grid-template-columns:auto 1fr 58px;gap:5px 6px}#recipeControls{display:grid;grid-template-columns:repeat(4,1fr)}#recipeControls button{padding:6px 4px;font-size:13px}#trainPanel .verdict{font-size:13px}}
 </style>
 <body>
 <main>
 <header><div class="brand"><span class="sig" aria-hidden="true"><b></b><b></b><b></b><b></b></span>When to Bind a Question to Audio Memory</div><button id="language">English</button></header>
 <div class="titlebar"><div><h1 id="title"></h1><p class="lead" id="lead"></p></div>
 <div class="controls"><select id="study"></select><div class="rail"><button id="qwen">Qwen2-Audio</button><button id="dasheng">MiDashengLM</button></div></div></div>
+<div id="trainPanel" class="panel" hidden>
+<div>
+<p class="eyebrow" id="trainKicker"></p>
+<h2 id="trainTitle"></h2>
+<p id="trainIntro" class="reading"></p>
+<div id="recipeControls" role="group" aria-labelledby="trainTitle"></div>
+<p id="recipeMarker"></p>
+<div id="trainBars" class="duo"></div>
+</div>
+<div aria-live="polite"><p class="eyebrow" id="testKicker"></p><h2 id="testTitle"></h2><div id="testDeltas"></div>
+<p class="hint" id="trainCI"></p><p class="verdict" id="testConclusion"></p></div>
+<details id="criteria" hidden>
+<summary id="criteriaTitle"></summary>
+<p class="hint" id="criteriaIntro"></p>
+<div id="criteriaCards"></div>
+</details>
+<details id="usage" hidden>
+<summary id="useTitle"></summary>
+<p class="hint" id="useIntro"></p>
+<label for="useRate"><span id="useLabel"></span><output for="useRate" id="useValue"></output></label>
+<input type="range" id="useRate" min="0" max="100" step="1" value="10">
+<div id="useRows" aria-live="polite"></div>
+<p class="hint" id="useNotes"></p>
+</details>
+</div>
 <div class="grid" id="humanGrid" hidden>
 <article class="panel">
 <p class="eyebrow" id="fieldKicker"></p><h2 id="fieldTitle"></h2>
@@ -281,6 +350,8 @@ const tag=(id,v)=>{$(id).textContent=v};
 let methods=Object.keys(data.models.qwen.readers);
 const held=()=>split==='transfer';
 const confirmed=()=>split==='confirmation';
+const newSet=()=>split==='mixed'||split==='replication';
+const adjustable=()=>confirmed()||newSet();
 let cueWriter='cued';
 const clips=(q,b)=>q<2?[b,b+2]:[b*2,b*2+1];
 const initial=(q,a)=>q<2?2+a:a;
@@ -289,7 +360,7 @@ const pairData=(k,group,target,first,held,seed,layout,own=false)=>{
   const r=data.models[model].readers[k],i=own?target:initial(target,first);
   return clips(target,held).map(c=>{
     let ix=(group*r.n+(r.n===1?0:seed))*4+c;
-    if(['matched','equal','selected'].includes(k))ix=ix*4+i;
+    if(k.startsWith('early')||['matched','equal','selected'].includes(k))ix=ix*4+i;
     ix=ix*4+target;
     if(k==='cued'||k==='tuned')ix=ix*3+(own?0:1+first);
     const code=r.letters[ix*2+layout];
@@ -310,7 +381,8 @@ function totals(k){
   return {n,hit,original};
 }
 function label(k){
-  return {matched:text('首題寫入','Matched'),equal:'Matched+',selected:'Matched★',cued:text('首題選取','Early Cued'),tuned:'Cued★',old4:text('四段平均','Four segments'),
+  if(k.startsWith('early'))return (k==='early00'?'Matched+ · ':text('訓練 ','Train '))+percentTrain(k);
+  return {omit:'Omit',blind:'Blind+',matched:text('首題寫入','Matched'),equal:'Matched+',selected:'Matched★',cued:text('首題選取','Early Cued'),tuned:'Cued★',old4:text('四段平均','Four segments'),
     full:text('完整讀取','Full record'),current:text('當前題選取','Current cue'),
     frame:text('固定四向量','Fixed four'),keys:text('只換打分','Keys only'),values:text('只換特徵','Values only'),
     fixed:held()?text('完整特徵','Wide'):text('固定四向量','Fixed four')}[k];
@@ -357,13 +429,13 @@ function cueTrial(k,u,t,keep,j,o){
  return {earlier,target,signs,e,now,g:now-e,S:(signs[0]+signs[1])/2,oracle,kind:E?'E':locks?'I':'B'};
 }
 function auditCues(k){
- const rec=data.models[model].readers[k], totals={gain:0,S:0,outside:0,gain_I:0,gain_B:0,gain_E:0,vs_oracle:0};
+ const rec=data.models[model].readers[k], totals={gain:0,S:0,outside:0,gain_I:0,gain_B:0,gain_E:0,vs_oracle:0,D:0};
  let n=0;
  for(let i=0;i<data.groups.length;i++)for(let t=0;t<4;t++)for(let b=0;b<2;b++)
  for(let j=0;j<rec.n;j++)for(let o=0;o<2;o++){
   const v=cueTrial(k,i,t,b,j,o);
   totals.gain+=v.g;totals.S+=v.S;totals.outside+=v.kind==='E'?0:v.g;
-  totals['gain_'+v.kind]+=v.g;totals.vs_oracle+=v.now-v.oracle;n++;
+  totals['gain_'+v.kind]+=v.g;totals.vs_oracle+=v.now-v.oracle;totals.D+=v.kind==='I'?1-v.e:0;n++;
  }
  for(const key of Object.keys(totals)){
    totals[key]*=100/n;
@@ -378,19 +450,158 @@ function withInterval(rec,key){
  return point(v)+'<br><span class="range">['+limits[0]+', '+limits[1]+']</span>';
 }
 function identification(rec){
- const m=rec.m,p=rec.p,s=rec.diagnostic.S,j=rec.diagnostic.gain_I;
- const bound=100+m-2*p;
+ const m=rec.m,p=rec.p,s=rec.diagnostic.S,j=rec.diagnostic.gain_I,d=rec.diagnostic.D;
+ const bound=100+m-2*p,margin=m+d-100;
  const lo=Math.max(-p,m-100),hi=Math.min(m,100-p-Math.abs(s),bound,bound/2);
- if(j<lo-1e-8||j>hi+1e-8||Math.abs(rec.limits[0]-lo)+Math.abs(rec.limits[1]-hi)>1e-7)
-   throw Error('Incompatible cue bounds');
+ const l2=Math.max(-p,margin),h2=Math.min(d,m,bound-d);
+ if(j<l2-1e-8||j>h2+1e-8||Math.abs(rec.limits[0]-lo)+Math.abs(rec.limits[1]-hi)>1e-7||
+    Math.abs(rec.limits_d[0]-l2)+Math.abs(rec.limits_d[1]-h2)>1e-7)throw Error('Incompatible cue bounds');
  const left=Math.min(lo,0),right=Math.max(hi,0),pad=Math.max(1,.055*(right-left));
  const x=t=>100*(t-left+pad)/(right-left+2*pad);
  const v=t=>point(t).replace('-','−');
+ const band=(lower,upper,caption,style)=>'<div class="measure '+style+'" aria-hidden="true"><em style="left:'+x(0)+'%"></em>'+
+   '<i style="left:'+x(lower)+'%;width:'+(x(upper)-x(lower))+'%"></i><b style="left:'+x(j)+'%"></b></div>'+
+   '<div class="spaced"><span>'+v(lower)+'</span><span>'+caption+'</span><span>'+v(upper)+'</span></div>';
  return '<div id="identified"><div class="spaced"><strong>'+text('首題同答的貢獻','Invariant contribution')+
-  '</strong><b>'+withInterval(rec,'gain_I')+'</b></div><div class="measure" aria-hidden="true"><em style="left:'+x(0)+'%"></em>'+
-  '<i style="left:'+x(lo)+'%;width:'+(x(hi)-x(lo))+'%"></i><b style="left:'+x(j)+'%"></b></div>'+
-  '<div class="spaced"><span>'+v(lo)+'</span><span>'+text('可行範圍（點）','Possible range (pp)')+'</span><span>'+v(hi)+'</span></div>'+
-  '<p class="hint">'+text('只知道原題、追問正確率和方向分數時，橫線上的每個值都可能成立。圓點來自逐題比對。這條線不表示抽樣誤差。','Every value on the line is compatible with the two accuracies and signed score. The dot uses the individual responses. This range concerns identification, separate from sampling error.')+'</p></div>';
+  '</strong><b>'+withInterval(rec,'gain_I')+'</b></div>'+
+  band(lo,hi,text('只知 M、P、S','Given M, P, S'),'')+band(l2,h2,text('再加上 d','Adding d'),'plus')+
+  '<p class="excess">'+text('兩個首題同答且失敗的比例 d 為 ','Invariant failures d account for ')+fmt(d)+
+  text('，當前題的失敗率為 ',' of all pairs. Current failures account for ')+fmt(100-m)+
+  text('。差值為 ',' with a difference of ')+v(margin)+text(' 點。',' pp. ')+
+  (margin>1e-8?text('這些摘要足以保證樣本內有正增益。','These summaries guarantee a positive contribution in this sample.'):
+    text('只憑這些摘要，仍無法保證正增益。','These summaries alone cannot guarantee a positive contribution.'))+'</p>'+
+  '<p class="hint">'+text('兩條線共用刻度，表示與樣本摘要相容的範圍（百分點）。圓點是逐題計算的結果。抽樣誤差另用信賴區間表示。','Both lines show compatible values on the same scale in points. Dots use joint answers. Sampling intervals address a separate uncertainty.')+'</p></div>';
+}
+function percentTrain(k){return (Number(k.slice(5))*6.25)+'%'}
+function trainingPanel(){
+ const visible=newSet()&&!humanMode;
+ $('trainPanel').hidden=!visible;
+ criteriaPanel();
+ usagePanel();
+ if(!visible)return;
+ const config=data.models[model],rec=config.readers;
+ const ci=(v,bounds)=>point(v)+' ['+bounds.map(point).join(', ')+']';
+ const line=(label,value)=>'<div class="tally replica"><span>'+label+'</span><b>'+value+'</b></div>';
+ const isTraining=split==='mixed';
+ $('recipeControls').hidden=!isTraining;
+ $('recipeControls').replaceChildren();
+ const level=(name,v,style='')=>'<span>'+name+'</span><div class="track"><i class="'+style+'" style="width:'+v+'%"></i></div><b>'+fmt(v)+'</b>';
+ if(!isTraining){
+  const z=rec.cued,d=config.sensitivity,summary=r=>ci(r.mean,r.paired);
+  tag('trainKicker',text('只改寫入提示 · 48 組 · 六個種子','Cue substitution · 48 quartets · six fits'));
+  tag('trainTitle',text('兩個首題都給相同答案時，還有多少能救回？','How much changes when both earlier answers agree?'));
+  tag('trainIntro',text('同一個 Cued 選取器看到當前題或兩種不同首題。下方可以逐題檢查。這裡保留全部六個種子，混合訓練比較另排除選模種子。','The same Cued selector sees the target or either earlier question. Inspect individual trials below. This comparison retains all six fits. The training comparison excludes the pilot.'));
+  tag('recipeMarker',text('Cued 成對正確率','Cued paired accuracy'));
+  $('trainBars').innerHTML=level(text('當前提示','Current cue'),z.m)+level(text('先前提示','Earlier cue'),z.p,'new');
+  tag('testKicker',text('敏感度分析 · 百分點','Sensitivity · Percentage points'));
+  tag('testTitle',text('排除完整追隨或反轉後的貢獻','Contribution outside full directional grids'));
+  $('testDeltas').innerHTML=line(text('全部 48 組','All 48 quartets'),ci(z.diagnostic.outside,z.intervals.outside))+
+   line(text('24 個名稱等權','Equal weight by name'),summary(d.weighted))+
+   line(text('拿掉種子 17','Omit fit 17'),summary(d.omit))+line(text('前 32 組','First 32 quartets'),summary(d.first));
+  tag('trainCI',text('95% 區間重抽聲源組與訓練種子。前 32 組另排除舊 40 組的上傳者。','95% intervals resample quartets and fits. The first 32 exclude uploaders of the previous 40 quartets.'));
+  tag('testConclusion',text('兩個首題同答部分的淨增益為 ','Net contribution on invariant pairs is ')+ci(z.diagnostic.gain_I,z.intervals.gain_I)+text(' 點。所有貢獻都除以全部試次。',' pp. All contributions use the full trial count.'));
+  return;
+ }
+ const spec=config.training,policy=spec.selected,control=Object.hasOwn(spec.controls,against);
+ const row=k=>spec.grid.find(z=>z.k===Number(k.slice(5)));
+ const value=row(against),threshold=spec.grid[0].M-5;
+ tag('trainKicker',text('訓練時的換題比例 · 每次 10,752 題次','Cross-slot share in training · 10,752 examples per fit'));
+ tag('trainTitle',text('讓寫入器練習換題，原題還能保住嗎？','Can the writer learn reuse and keep original accuracy?'));
+ tag('trainIntro',text('固定音訊、答案、讀取題及 448 次更新，只改寫入器讀到哪一題。切換比例會同步更新下方的逐題比較。','Keep the audio, answers, read prompts and 448 updates fixed. Change only the writing stem. Select a fraction to update the pair below.'));
+ for(const k of [...Object.keys(spec.changes).sort(),...Object.keys(spec.controls)]){
+   const aux=Object.hasOwn(spec.controls,k);
+   const button=document.createElement('button');
+   button.textContent=aux?label(k):percentTrain(k);button.dataset[aux?'control':'recipe']=k;
+   button.classList.toggle('lock',k===policy);button.classList.toggle('on',k===against);
+   button.setAttribute('aria-pressed',String(k===against));
+   button.setAttribute('aria-label',aux?label(k):text('換題訓練 ','Training fraction ')+percentTrain(k)+(k===policy?text('，開發集選定',', selected on development'):''));
+   button.onclick=()=>{against=k;if(!aux)cueWriter=k;$('miss').disabled=$('rescue').disabled=false;display();document.querySelector('#recipeControls .on').focus({preventScroll:true})};
+   $('recipeControls').append(button);
+ }
+ if(control){
+   tag('recipeMarker',text('Omit 只在使用時拿掉首題，沿用 Matched+ 權重。Blind+ 在訓練時也拿掉。兩者都只寫一份，原題與換題相等。','Omit removes the writing question using Matched+ weights. Blind+ also trains without it. Both write once, so original and follow-up accuracy coincide.'));
+ }else tag('recipeMarker',text('開發集保留原題至少 ','On development, require original accuracy ≥ ')+fmt(threshold)+
+    text('，再選換題最高的比例。選出 ',' and maximize follow-up accuracy. Selected ')+percentTrain(policy)+
+    text('。這一組的原題／換題為 ',' · This recipe, original / follow-up ')+fmt(value.M)+' / '+fmt(value.P)+
+    (value.M>=threshold?text('，原題達標。',' · Eligible.'):text('，原題未達標。',' · Below the threshold.')));
+ $('trainBars').innerHTML=level(text('測試原題','Original'),rec[against].m)+level(text('測試換題','Follow-up'),rec[against].p,'new')+
+    level('Fixed',rec.fixed.p,'static');
+ tag('testKicker',text('48 組新聲源 · 五個非選模種子','48 new quartets · five nonpilot fits'));
+ tag('testTitle',control?label(against)+text(' · 不給寫入問題',' · No writing question'):percentTrain(against)+(against===policy?text(' · 開發集選定',' · Development choice'):text(' · 探索比較',' · Descriptive comparison')));
+ const cmp=z=>ci(z[0],z.slice(1));
+ const values=control?spec.controls[against]:spec.changes[against];
+ $('testDeltas').innerHTML=line(text('相對 0% 的原題變化','Original vs. 0%'),cmp(values.M))+
+   line(text('相對 0% 的換題變化','Follow-up vs. 0%'),cmp(values.P))+
+   (control?line(text('Blind+ 減 Omit','Blind+ − Omit'),cmp(spec.refit))+line(text('Fixed 減此寫入器','Fixed − this writer'),cmp(config.ci['vs_'+against])):
+   line(text('Fixed 減此比例的原題','Fixed − this recipe, original'),cmp(config.ci['orig_'+against]))+
+   line(text('Fixed 減此比例的換題','Fixed − this recipe, follow-up'),cmp(config.ci['vs_'+against])));
+ tag('trainCI',text('單位為百分點。95% 區間重抽聲源組和訓練種子。首題寫入器之間配對抽取，與 Fixed 比較時獨立抽取。','Points and 95% intervals over quartets and fits. Fit draws are paired between early writers and independent for Fixed.'));
+ if(control){
+  tag('testConclusion',text('這是補充對照。Blind+ 減 Omit 固定使用方式，測重新訓練的效果。Fixed 也換了寫入架構與讀取位置。','Secondary control. Blind+ minus Omit measures retraining under identical readout. Fixed also changes the writer architecture and read positions.'));
+  return;
+ }
+ const passed=b=>b?text('達標','met'):text('未達標','unmet');
+ const outcome=policy==='early00'?
+    text('開發集保留原本的 0% 配方，與基準完全相同，換題增益為零。','Development kept the original 0% recipe, so the follow-up gain over baseline is zero.'):
+    text('開發集選定 ','Selected on development ')+percentTrain(policy)+text('。改善換題並保留原題的檢定','. Joint improvement and retention criterion ')+passed(spec.decisions.policy)+text('。','.');
+ const selection=text('Fixed 相對選定配方的三項檢驗',' Fixed vs. this choice · three criteria ')+passed(spec.decisions.fixed_selected)+text('。','.');
+ const zero=policy==='early00'?'':text('若對照改成只練原題的 Matched+，原題差異下限為 ',' Against original-only Matched+, the lower endpoint for original accuracy is ')+
+    point(config.ci.orig_early00[1])+text(' 點，保留判準',' pp. Retention criterion ')+passed(spec.retains_zero)+text('。','.');
+ tag('testConclusion',outcome+selection+zero);
+}
+
+function criteriaPanel(){
+ const show=split==='mixed'&&!humanMode;
+ $('criteria').hidden=!show;
+ if(!show)return;
+ const spec=data.models[model].training,selected=percentTrain(spec.selected);
+ tag('criteriaTitle',text('查看三項判準 · 哪個比較通過？','Which comparison passes all three criteria?'));
+ tag('criteriaIntro',text('每格是 95% 區間的下限。左欄只重抽聲源組，右欄再重抽訓練種子。兩者都必須保留原題、提高換題成對正確率，且換題單題優於猜測。選定比例由開發集決定。','Each value is the lower endpoint of a 95% interval. Resample quartets alone, then quartets and fits. Both must retain original pairs, improve follow-up pairs and beat chance on single follow-ups. The choice is fixed on development data.'));
+ const comparison=(key,title)=>{
+    const samples=spec.tests[key];
+    const row=(name,index,ok)=>{
+      const cell=values=>{
+        const v=values[index],pass=ok(v);
+        return '<td class="'+(pass?'good':'bad')+'">'+(pass?'✓ ':'✗ ')+(index===2?fmt(v):point(v))+'</td>';
+      };
+      return '<tr><td>'+name+'</td>'+samples.map(cell).join('')+'</tr>';
+    };
+    const status=spec.decisions[key]?text('通過','Met'):text('未通過','Missed');
+    return '<article><table data-contrast="'+key+'"><caption>'+title+' · '+status+'</caption>'+
+     '<thead><tr><th>'+text('判準','Criterion')+'</th><th>'+text('聲源組','Quartets')+'</th><th>'+text('再加種子','+ fits')+'</th></tr></thead><tbody>'+
+     row(text('原題差 ≥ −5 點','Original ≥ −5 pp'),0,v=>v>=-5)+
+     row(text('換題差 > 0 點','Follow-up > 0 pp'),1,v=>v>0)+
+     row(text('單題 > 50%','Single > 50%'),2,v=>v>50)+'</tbody></table></article>';
+ };
+ const label=text('選定 ','Choice ')+selected;
+ $('criteriaCards').innerHTML=comparison('policy',label+' − Matched+')+
+   comparison('fixed_selected','Fixed − '+label)+comparison('fixed_zero','Fixed − Matched+');
+}
+function usagePanel(){
+ const show=split==='mixed'&&!humanMode;
+ $('usage').hidden=!show;
+ if(!show)return;
+ const config=data.models[model],arms=Object.keys(config.training.changes).sort();
+ const x=Number($('useRate').value);
+ tag('useTitle',text('事後試算 · 如果只有部分問題換題，Fixed 還有優勢嗎？','Post hoc · How often does the question need to change?'));
+ tag('useIntro',text('把原題和換題依比例混合，兩類內的題目分布不變。比較 Fixed 與全部七種首題訓練配方。最強配方取自測試平均，僅供比較。','Reweight original and changed requests, keeping each question pool fixed. Compare Fixed to all seven early recipes. The strongest recipe at this share uses the test averages.'));
+ tag('useLabel',text('使用時的換題比例','Requests that change question'));
+ tag('useValue',x+'%');
+ const row=(label,val)=>'<div class="tally"><span>'+label+'</span><b>'+val+'</b></div>';
+ const count=n=>n.toLocaleString('en-US');
+ const card=(unit,title)=>{
+  const r=config.usage[unit],v=r.means,c=r.crossed,best=arms[v.best[x]];
+  return '<section data-unit="'+unit+'"><h3>'+title+'</h3>'+
+    row(text('最強首題配方的訓練比例','Best early training fraction'),percentTrain(best))+
+    row(text('Fixed 減最強配方','Fixed minus best early score'),point(v.gap[x])+text(' 點',' pp'))+
+    row(text('此比例全勝次數','Wins here'),count(c.point_count[x]))+
+    row(text('此比例至 100% 全勝次數','Wins from here through 100%'),count(c.range_count[x]))+
+    row(text('至少 19,500 次的最低比例','First rate with ≥19,500 such wins'),
+        c.first_percent===null?text('未達','None'):c.first_percent+'%')+'</section>';
+ };
+ $('useRows').innerHTML=card('pair',text('成對 · 兩段都答對','Pair · both recordings correct'))+
+    card('single',text('單題 · 每段分開計分','Single · score each answer'));
+ tag('useNotes',text('重抽聲源組與訓練種子 20,000 次。全勝指在同一次重抽中嚴格勝過七種配方。最低比例逐 1% 檢查，且要求到 100% 一路領先。這是樣本穩定度，無法推估真實換題率或保證部署效果。原題保留判準不變。','Each of 20,000 draws resamples quartets and fits. A win requires beating all seven recipes in that draw. The last row checks each whole percentage and requires a win at all higher shares too. This describes stability on this sample. It gives no population guarantee or real use rate. The original retention rule stays separate.'));
 }
 function compareMix(){
   $('mixture').hidden=!confirmed();
@@ -414,10 +625,10 @@ function compareMix(){
 }
 function showCue(st,truth){
  const set=data.models[model].readers;
- const supported=Object.keys(set).filter(k=>set[k].diagnostic);
+ const supported=['omit','blind'].includes(against)?[]:Object.keys(set).filter(k=>set[k].diagnostic);
  $('cuePanel').hidden=$('cueRate').hidden=!supported.length;
  if(!supported.length)return;
- if(!supported.includes(cueWriter))cueWriter='cued';
+ if(!supported.includes(cueWriter))cueWriter=supported.includes('cued')?'cued':supported[0];
  const k=cueWriter,v=cueTrial(k,g,q,b,s,l),r=set[k],d=r.diagnostic;
  const name=k=>k==='cued'?'Cued':k==='matched'?'Matched':label(k);
  tag('cueHeading',text('同一個寫入器，換三種提示','One writer, three cues'));
@@ -579,7 +790,7 @@ function displayHuman(){
 }
 function display(){
  document.querySelectorAll('#samples audio').forEach(el=>el.pause());
- const r=data.models[model],m=r.readers,ref=m[confirmed()?against:'matched'].m;
+ const r=data.models[model],m=r.readers,ref=m[adjustable()?against:'matched'].m;
  for(const k of ['qwen','dasheng']){
    $(k).className=k===model?'on':'';
    $(k).setAttribute('aria-pressed',String(k===model));
@@ -588,8 +799,9 @@ function display(){
  tag('lead',text('只替換一種聲音。兩段都答對才算成功。','Replace one sound. The answer must be right on both recordings.'));
  tag('language',text('English','繁體中文'));
  $('study').setAttribute('aria-label',text('測試資料','Study'));
- setSelect('study',[['fresh',text('熟悉名稱 · 80 組','Familiar · 80')],['confirmation',text('同預算驗證 · 40 組','Equal exposure · 40')],['transfer',text('保留名稱 · 80 組','Withheld · 80')],['natural',text('自然錄音 · 訓練穩健性','Natural · Fit sensitivity')]].filter(o=>archive[o[0]]||(o[0]==='natural'&&field[model])),humanMode?'natural':split);
+ setSelect('study',[['mixed',text('混合訓練 · 48 組','Mixed training · 48')],['replication',text('提示複驗 · 同 48 組','Cue test · Same 48')],['fresh',text('熟悉名稱 · 80 組','Familiar · 80')],['confirmation',text('同預算驗證 · 40 組','Equal exposure · 40')],['transfer',text('保留名稱 · 80 組','Withheld · 80')],['natural',text('自然錄音 · 訓練穩健性','Natural · Fit sensitivity')]].filter(o=>archive[o[0]]||(o[0]==='natural'&&field[model])),humanMode?'natural':split);
  $('controlledGrid').hidden=$('notes').hidden=humanMode;$('humanGrid').hidden=!humanMode;
+ trainingPanel();
  if(humanMode){displayHuman();return}
  $('reference').setAttribute('aria-label',text('搜尋案例的比較對象','Reference for example search'));
  setSelect('reference',methods.filter(k=>k!=='fixed').map(k=>[k,text('對照 ','Compare to ')+label(k)]),against);
@@ -637,14 +849,14 @@ function display(){
   const p=m[k].p;
   return '<div class="tally bar"><span>'+label(k)+'</span><b>'+fmt(p)+'</b></div><div class="track"><i style="width:'+p+'%;background:'+(k==='fixed'?'var(--teal)':k==='matched'?'var(--rust)':'#6c899b')+'"></i><span class="dot" style="left:'+ref+'%"></span></div>';
  }).join('');
- tag('baseline',text('虛線代表','Dashed line · ')+label(confirmed()?against:'matched')+text('回答原題的成對率 ',' on original questions ')+fmt(ref));
+ tag('baseline',text('虛線代表','Dashed line · ')+label(adjustable()?against:'matched')+text('回答原題的成對率 ',' on original questions ')+fmt(ref));
  const row=(label,v)=>'<div class="tally"><span>'+label+'</span><b>'+v+'</b></div>';
  const delta=(pts,ci)=>point(pts)+(ci?'<br><small>['+point(ci[1])+', '+point(ci[2])+']</small>':'');
  const contrast=(key,description)=>row(description,delta(m.fixed.p-m[key].p,r.ci['vs_'+key]));
- $('stats').innerHTML=contrast('matched',text('換題相對 Matched（點）','New vs. Matched (pp)'))
+ if(!adjustable())$('stats').innerHTML=contrast('matched',text('換題相對 Matched（點）','New vs. Matched (pp)'))
    +row(text('原題相對 Matched（點）','Original vs. Matched (pp)'),delta(m.fixed.p-ref,r.ci.delta_M))
    +(against==='matched'?'':contrast(against,text('換題較','New vs. ')+label(against)+text('（點）',' (pp)')));
- if(confirmed()){
+ if(adjustable()){
    $('stats').innerHTML=contrast(against,text('換題較 ','Follow-up vs. ')+label(against)+text('（點）',' (pp)'))+
      row(text('原題較 ','Original vs. ')+label(against)+text('（點）',' (pp)'),delta(m.fixed.m-ref,r.ci['orig_'+against]));
  }
@@ -666,8 +878,23 @@ function display(){
    notes[2]=text('Matched 原本用 192 段訓練。Matched+、Cued 與 Fixed 都用相同 1,344 段、448 次更新和 10,752 題次。星號是按各方法開發分數選出的版本，可能與等量版本相同。上表只改寫入提示，下表比較不同系統。','Matched used 192 mixtures. Matched+, Cued and Fixed share 1,344 mixtures, 448 updates and 10,752 question exposures. Stars indicate separate development selection, which can choose the same fit. The first table changes only the cue. The second compares systems.');
    tag('explain',text('同樣的訓練題次，仍可能有不同的計算量。請分開看同一寫入器換提示，以及改用固定四向量的效果。','Equal exposure can require different compute. Compare changing a cue within one writer separately from switching to Fixed.'));
  }
+ if(newSet()){
+   tag('title',text('四個向量，兩種訓練目標','Four vectors, two training objectives'));
+   tag('lead',text('原題與換題都要求同一題在兩段錄音上各自答對。','Original and follow-up scores require both recordings to be answered correctly.'));
+   notes[1]=text('區間使用 20,000 次整組錄音及訓練種子重抽。兩次讀取分開進行。比較不同系統時 Fixed 獨立抽取種子。','Intervals use 20,000 draws of entire source quartets and fits. Each read is separate. Fit samples for Fixed are independent in system comparisons.');
+   notes[2]=text('首題寫入器看到一題，讀取器拿到四個向量和另一題或原題。0% 使用 Matched+。Fixed 不接收任何寫入問題。兩者都只讀四個向量，架構和最佳化方法仍有差別。','An early writer gets a question. The reader gets four vectors and either the same or another question. At 0% we use Matched+. Fixed writes without seeing any question. Architecture and optimization differ.');
+   notes[3]=text('192 個來源檔與上傳者各不重複，聲音名稱在訓練中出現過。43 位上傳者有其他錄音出現在舊 40 組。新測試和提示複驗用同樣的 48 組，不重複計算。','The 192 source files have distinct uploaders and familiar names. Of these uploaders, 43 also contributed different files to the prior 40 quartets. Both new views share the same 48 quartets.');
+   tag('explain',text('圖表比較系統，逐題區只替換同一個寫入器的提示。原題是寫入時就看到讀取題，換題則先問另外一個聲音。','The plot compares systems. The cue table holds one writer fixed. Original means it saw the read question. For follow-ups it saw a question about the other sound.'));
+ }
+ if(split==='mixed'){
+   notes[2]+=text(' Omit 沿用 Matched+ 權重但去掉首題。Blind+ 在訓練時就拿掉首題。它們使用相同的語言模型架構和讀取位置。',' Omit drops the writing question on Matched+ weights. Blind+ omits it during training as well. Both retain the language-model writer and read positions.');
+ }
+ if(split==='replication'){
+   tag('title',text('同一個寫入器，換回當前題','One writer, a different cue'));
+   tag('lead',text('比較兩種首題提示和當前提示在同一對錄音上的回答。','Compare two earlier questions and the current question on the same recordings.'));
+ }
  $('method').innerHTML=notes.map(t=>'<p>'+esc(t)+'</p>').join('');
- tag('hash','SHA-256 · '+r.sha);
+ tag('hash','SHA-256 · '+r.sha+(r.control_sha?' · Omit / Blind+ · '+r.control_sha:''));
  tag('credit',sample.audio?text('本機試聽 · FSD50K 混音僅供人耳比對，模型答案來自封存分數。','Local audio · Listen to the FSD50K mixtures. All decisions come from archived scores.'):text('離線展示 · 由封存的原生選項結果重算','Offline replay · recomputed from archived native decisions'));
  document.documentElement.lang=lang==='zh'?'zh-Hant':'en';
 }
@@ -689,11 +916,12 @@ function findCase(want){
 function selectStudy(key){
  humanMode=key==='natural';if(humanMode){display();return}
  split=key;data=archive[key];methods=Object.keys(data.models[model].readers);
- against=held()?'frame':confirmed()?'equal':'matched';cueWriter=confirmed()?'equal':'cued';g=0;q=2;a=b=s=l=0;
+ against=newSet()?data.models[model].focus:held()?'frame':confirmed()?'equal':'matched';cueWriter=newSet()?against:confirmed()?'equal':'cued';g=0;q=2;a=b=s=l=0;
  $('miss').disabled=$('rescue').disabled=false;display();
 }
 $('cueWriter').onchange=()=>{cueWriter=$('cueWriter').value;against=cueWriter;$('miss').disabled=$('rescue').disabled=false;display()};
 $('share').oninput=compareMix;
+$('useRate').oninput=usagePanel;
 $('sameCase').onclick=()=>findCue('I');
 $('directionCase').onclick=()=>findCue('E');
 $('knock').onclick=()=>knockExample();
@@ -703,6 +931,7 @@ $('study').onchange=()=>selectStudy($('study').value);
 $('reference').onchange=()=>{against=$('reference').value;if(data.models[model].readers[against].diagnostic)cueWriter=against;$('miss').disabled=$('rescue').disabled=false;display()};
 $('language').onclick=()=>{lang=lang==='zh'?'en':'zh';display()};
 for(const k of ['qwen','dasheng'])$(k).onclick=()=>{
+ if(!humanMode && newSet() && against===data.models[model].focus)cueWriter=against=data.models[k].focus;
  model=k;$('miss').disabled=$('rescue').disabled=false;display();
 };
 function setGroup(step){g=(g+step+data.groups.length)%data.groups.length;display()}
@@ -726,6 +955,7 @@ function openExample(){
  lang=language==='en'?'en':'zh';
  model='qwen';humanMode=false;
  if(key==='natural'&&field.qwen){margin=5;condition='standard';selectStudy('natural');return}
+ if((!key||key==='mixed'||key==='replication')&&archive.mixed){selectStudy(key==='replication'?key:'mixed');return}
  if(key==='knock'){knockExample();return}
  if(key==='mixture'&&archive.confirmation){selectStudy('confirmation');$('mixture').open=true;$('mixture').scrollIntoView({block:'center'});return}
  if(key==='confirmation'&&archive.confirmation){selectStudy('confirmation');cueWriter=against='cued';display();return}

@@ -20,12 +20,19 @@
 \newcommand{\rnum}[1]{\ifcsname stat/#1\endcsname\csname stat/#1\endcsname\else\PackageError{poster}{Missing number #1}{}\fi}
 \input{four_numbers}
 \input{review_numbers}
+\input{mix_numbers}
 % Use a minus sign for negative statistics in the Lato text font.
 \ExplSyntaxOn
 \tl_new:N \l_review_stat_tl
 \cs_new_protected:Npn \rv #1
  {
   \tl_set:Nx \l_review_stat_tl { \rnum{review/#1} }
+  \tl_replace_all:Nnn \l_review_stat_tl {-} {−}
+  \tl_use:N \l_review_stat_tl
+ }
+\cs_new_protected:Npn \mx #1
+ {
+  \tl_set:Nx \l_review_stat_tl { \rnum{mix/#1} }
   \tl_replace_all:Nnn \l_review_stat_tl {-} {−}
   \tl_use:N \l_review_stat_tl
  }
@@ -82,7 +89,7 @@
 \bodyat{436}{199}{368}{ink}{31}{Keep every read question’s training label. Pair it with an earlier question whose answer matches (Agree), differs (Oppose) or does each equally often (Balanced).}
 \fitat{436}{250}{365}{poster_reversal_rows}
 \bodyat{436}{330}{370}{ink}{29}{The bars use the first question's correct label. Under Oppose, replies still match the model's own first prediction \fourval{qwen/oppose/agreement}\% and \fourval{dasheng/oppose/agreement}\% of the time.}
-\bodyat{436}{377}{370}{graytext}{25}{Direction (points) is the share of grids with four matches to the first label minus the share with four inversions. 64 groups, six fits.}
+\bodyat{436}{377}{370}{graytext}{25}{Cross two earlier and two new questions. Direction is the share with four matches minus the share with four reversals (points). 64 groups, six fits.}
 \end{scope}
 \fill[paper] (0,396) rectangle (841,598);
 \headat{34}{422}{03}{What does the writer see?}
@@ -91,7 +98,7 @@
 \centerat{206}{452}{graytext}{25}{\heavy AT WRITING}
 \centerat{380}{452}{teal}{25}{\heavy FOUR VECTORS}
 \centerat{610}{452}{graytext}{25}{\heavy ONE CALL PER REQUEST}
-\foreach \y/\name/\tone in {478/Matched+/orange,512/Cued/navy,546/Fixed/teal}{
+\foreach \y/\name/\tone in {478/Early/orange,512/Cued/navy,546/Fixed/teal}{
  \leftat{34}{\y}{\tone}{31}{\heavy \name}
  \tile{126}{\y}{navy}{Audio}{45}
  \joinat{152}{166}{\y}
@@ -107,27 +114,30 @@
 \tile{235}{512}{navy}{Pooling + cue}{132}
 \tile{235}{546}{teal}{Pooling only}{132}
 \centerat{418}{581}{navy}{27}{The cue is the first or current question. Fixed writes all four vectors before any question arrives.}
-\headat{34}{623}{04}{What changes when only the writing question changes?}
-\leftat{35}{647}{graytext}{27}{\medium \rv{groups} new groups, \rv{names} familiar names. All three writers see 1,344 mixtures, 10,752 question exposures and 448 updates per fit.}
-\fitat{49}{662}{741}{review_board}
-\leftat{35}{869}{navy}{27}{\heavy On original pairs, Fixed differs from Matched+ by \rv{qwen/new/equal/fixed_minus_M} and \rv{dasheng/new/equal/fixed_minus_M} points. Qwen's lower limit of \rv{qwen/new/equal/fixed_minus_M/lower} misses the five-point margin.}
-\rightat{806}{869}{graytext}{24}{95\% intervals over groups and six fits}
+\headat{34}{623}{04}{Can the early writer learn to answer a different question?}
+\leftat{35}{647}{graytext}{27}{\medium Vary the share of changed questions in training. Each fit sees 1,344 mixtures, 10,752 questions and 448 updates. At 0\% we recover Matched+.}
+\fitat{41}{658}{755}{mix_board}
+\leftat{35}{860}{navy}{26}{\heavy Circles show original pairs.}
+\leftat{151}{860}{orange}{26}{\heavy Squares show new pairs.}
+\rightat{806}{860}{graytext}{25}{Paired accuracy (\%) and 95\% intervals over 48 new groups and five fits}
+\leftat{35}{878}{ink}{26}{On development data, maximize follow-up accuracy while keeping original accuracy within five points of Matched+ or better.}
 \draw[gridcolor,line width=2pt] (34,890)--(807,890);
 \draw[gridcolor,line width=1.8pt] (419,906)--(419,1063);
 \headat{34}{918}{05}{What does direction miss?}
 \headat{436}{918}{06}{What survives refitting?}
-\bodyat{34}{941}{364}{ink}{28}{Cued scores \rv{qwen/new/cued/S} and \rv{dasheng/new/cued/S} on direction. Outside excludes full matches or inversions on either file. Invariant also requires identical replies under both earlier cues. Divide net gains by all pairs.}
-\leftat{34}{1001}{graytext}{24}{\heavy Cued}
-\rightat{218}{1001}{graytext}{24}{\heavy Total gain}
-\rightat{301}{1001}{navy}{24}{\heavy Outside}
-\rightat{396}{1001}{teal}{24}{\heavy Invariant gain}
-\draw[gridcolor,line width=1.5pt] (34,1012)--(398,1012);
-\fill[pale] (312,1014) rectangle (402,1060);
-\foreach \y/\m/\model in {1025/qwen/Qwen2-Audio,1048/dasheng/MiDashengLM}{
- \leftat{34}{\y}{navy}{28}{\medium \model}
- \rightat{218}{\y}{graytext}{28}{\rv{\m/new/cued/gain} pp}
- \rightat{301}{\y}{navy}{28}{\rv{\m/new/cued/outside} pp}
- \rightat{396}{\y}{teal}{28}{\heavy \rv{\m/new/cued/gain_I} pp}}
+\bodyat{34}{940}{364}{ink}{26}{Give Cued the current question. Outside excludes full following and reversal. Invariant counts pairs with identical replies under both earlier cues. Gains use all trials.}
+\leftat{34}{986}{graytext}{23}{\heavy Reader, groups}
+\rightat{218}{986}{graytext}{23}{\heavy Total gain}
+\rightat{301}{986}{navy}{23}{\heavy Outside}
+\rightat{396}{986}{teal}{23}{\heavy Invariant}
+\draw[gridcolor,line width=1.5pt] (34,994)--(398,994);
+\fill[pale] (312,996) rectangle (402,1065);
+\foreach \y/\m/\model/\n in {1004/qwen/Qwen2-Audio/40,1021/dasheng/MiDashengLM/40,1040/qwen/Qwen2-Audio/48,1057/dasheng/MiDashengLM/48}{
+ \leftat{34}{\y}{navy}{25}{\medium \model, \n}
+ \rightat{218}{\y}{graytext}{25}{\mx{\m/\n/gain} pp}
+ \rightat{301}{\y}{navy}{25}{\mx{\m/\n/outside} pp}
+ \rightat{396}{\y}{teal}{25}{\heavy \mx{\m/\n/gain_I} pp}}
+\draw[gridcolor,line width=1pt] (34,1030)--(398,1030);
 \bodyat{436}{941}{368}{ink}{28}{One recording, two human questions with opposite answers. Lab uses 1,888 extra labels. Compare ten fresh fits per side on 100 files. Matched uses 192 mixtures. One failed Qwen fit counts.}
 \leftat{436}{1001}{graytext}{24}{\heavy Original pairs}
 \rightat{601}{1001}{teal}{24}{\heavy Lab}
@@ -139,9 +149,9 @@
  \rightat{601}{\y}{teal}{28}{\heavy \rv{\m/ten/lab/P}\%}
  \rightat{804}{\y}{navy}{27}{\rv{\m/ten/original} [\rv{\m/ten/original/lower}, \rv{\m/ten/original/upper}] pp}}
 \fill[navy] (0,1080) rectangle (841,1189);
-\leftat{35}{1099}{mint}{33}{\heavy A direction score alone cannot tell us what changing the question recovers.}
-\leftat{35}{1122}{white}{27}{Both readers gain outside complete directional patterns. Only Qwen shows a clear gain when earlier replies are invariant.}
-\leftat{35}{1145}{white}{26}{With labels, only MiDashengLM passes in ten fits. Qwen passes in a separate 30-fit check on the same files.}
+\leftat{35}{1099}{mint}{33}{\heavy Fixed improves follow-ups and retains original accuracy against both selected writers.}
+\leftat{35}{1122}{white}{27}{Against Matched+ at 0\% mixing, Qwen misses retention. Only Qwen shows clear gains on invariant pairs in both tests.}
+\leftat{35}{1145}{white}{26}{With labels, only MiDashengLM passes in ten fits. Qwen passes a separate 30-fit check on the same files.}
 \leftat{35}{1168}{white}{22}{ESC-50 training \enspace / \enspace FSD50K substitutions (10.25 s) \enspace / \enspace Clotho-AQA human questions \enspace / \enspace Two option orders}
 \rightat{807}{1168}{white}{21}{Example from FSD50K group 01}
 \end{scope}

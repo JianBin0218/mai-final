@@ -290,15 +290,11 @@ def estimates(base,values):
                 return fmt(d["summary"][k][metric]["mean"])
             if split in ("six","ten"):
                 old=split=="six"
+                delta=change(d["contrasts"]["original"],"independent")
+                raw=change(d["contrasts"]["raw"],"independent")
+                teacher=fmt(prior["summary"]["difference"]["redirect_pair"]["mean"]) if old else "--"
                 if old:
-                    delta=change(prior["contrasts"]["labels-matched"]["match_pair"])
-                    raw=change(prior["contrasts"]["labels-native"]["redirect_pair"])
-                    teacher=fmt(prior["summary"]["difference"]["redirect_pair"]["mean"])
                     assert abs(prior["summary"]["labels"]["redirect_pair"]["mean"]-d["summary"]["lab"]["P"]["mean"])<1.e-8
-                else:
-                    delta=change(d["contrasts"]["original"],"independent")
-                    raw=change(d["contrasts"]["raw"],"independent")
-                    teacher="--"
                 if m=="dasheng" and old:
                     comparison.append(r"\midrule")
                 comparison.append(row(model if old else "","6" if old else "10",rate("matched","M"),rate("matched"),
@@ -306,9 +302,9 @@ def estimates(base,values):
             name={"six":"6","ten":"10","sixteen":"16","stress":r"10$^\dagger$"}[split]
             if m=="dasheng" and split=="six":
                 replicate.append(r"\midrule")
-            replicate.append(row(model if split=="six" else "",name,rate("lab"),rate("matched","M"),rate("matched"),
+            replicate.append(row(model if split=="six" else "",name,rate("lab"),rate("lab","balanced"),rate("matched","M"),
                 change(d["contrasts"]["original"],"independent"),change(d["contrasts"]["new"],"independent"),
-                change(d["contrasts"]["adapt"],"independent"),change(d["contrasts"]["raw"],"independent")))
+                change(d["contrasts"]["text"],"independent"),change(d["contrasts"]["adapt"],"independent")))
             if split=="ten":
                 robust.append(row(model,*[change(data[split][kind]["contrasts"]["original"],"independent")
                         for kind in ("standard","both_layouts","novel_stems","intact")]))
@@ -324,8 +320,8 @@ def estimates(base,values):
                 z=thirty[split]["standard"]
                 assert z["fits"]==30 and z["groups"]==(50 if split=="original" else 10)
                 replicate.append(row("",tag,fmt(z["summary"]["lab"]["M"]["mean"]),
-                    fmt(z["summary"]["matched"]["M"]["mean"]),fmt(z["summary"]["matched"]["P"]["mean"]),
-                    *[change(z["contrasts"][a],"independent") for a in ("original","new","adapt","raw")]))
+                    fmt(z["summary"]["lab"]["balanced"]["mean"]),fmt(z["summary"]["matched"]["M"]["mean"]),
+                    *[change(z["contrasts"][a],"independent") for a in ("original","new","text","adapt")]))
         for split in ("original","stress"):
             for k in ("equal","selected"):
                 est=data["expanded"][split][k]

@@ -24,26 +24,27 @@ Clotho-AQA & Adaptation & 472 & -- & Fit writers with a frozen reader or labels\
 Clotho-AQA & Four inputs & 100 & -- & Test on 400 questions, then repeat fitting\\
 FSD50K & Further test & 160 & 40 & Compare exposure and distinguish cue losses\\
 Clotho-AQA & Stress test & 20 & -- & Test on files with unequal answer counts\\
+FSD50K & Mixed training test & 192 & 48 & Test joint training and replicate the cue comparison\\
 \bottomrule
 \end{tabular*}
 \end{panel}}
 \begin{twoparts}
 \paragraph{Original writers.}
-Use seeds 17, 23, 41, 53, 67 and 79. Initialize all assignments identically per model and seed. Draw zero-mean Gaussian queries with the embedding table's standard deviation. Set bias to zero. Set scale to embedding RMS divided by query-state RMS on 16 fixed training files without a stem. Apply the affine map in FP32, then read BF16 embeddings.
+Use seeds 17, 23, 41, 53, 67 and 79, with identical starts per seed across assignments. Initialize queries as zero-mean Gaussians with embedding-table standard deviation. Set bias to zero and scale to the ratio of embedding and query-state RMS on 16 fixed training files without a stem. Transform in FP32 and read BF16.
 
-Peak-normalize to 0.9. Visit all 192 mixtures twice with opposite option orders. Use 384 AdamW updates with rate $10^{-3}$, zero weight decay, norm clipping at one and four targets per update in Eq.~\eqref{eq:loss}.
+Visit each of 192 peak-normalized (0.9) mixtures twice in opposite layouts. Use four targets per AdamW step, 384 steps, rate $10^{-3}$, no decay and unit clipping.
 
-\paragraph{What is controlled?}
-Each cross-slot text pair has four truth combinations. Each intervention uses it twice per layout. Of 1,536 targets, \arm{Agree} has 768 yes--yes and 768 no--no assignments, \arm{Oppose} 768 of each mismatch and \arm{Balanced} 384 of each combination. Only these three share text counts.
+\paragraph{Counts.}
+Each cross-slot intervention uses each text pair twice per layout. For 1,536 targets, \arm{Agree} has 768 of each truth match, \arm{Oppose} 768 of each mismatch and \arm{Balanced} 384 of each combination.
 
 \paragraph{Selecting sources.}
-Use both FSD50K partitions. Require clips of 0.30--5 seconds, a known uploader and one mapped name in the relevant inventory. Other tags can occur. Exclude familiar tags from the withheld pool. Require supporting tags for narrow mappings, such as a door tag for a knock. For the first 576 sources and 768 subsequent ones, check earlier IDs, uploader names and decoded audio against ESC-50, FSD50K, UrbanSound8K~\cite{urban} and Clotho~\cite{clotho} where available. Modified duplicates can evade these checks.
+From both FSD50K partitions require 0.30--5 seconds, known uploader and one mapped name. Other tags can occur. Withheld sets exclude familiar tags. Narrow mappings require supporting tags, e.g., door for knock. For the first 576 sources and next 768, check earlier IDs, uploader names and decoded audio against ESC-50, FSD50K, UrbanSound8K~\cite{urban} and Clotho~\cite{clotho} where available. Modified duplicates can evade these checks.
 
-The first four-input test excludes all earlier parent IDs and known uploaders from ESC, our FSD50K cohorts and human-question studies. Of 320 distinct uploaders, 69 are absent from a broader inventory including unrelated projects. We report the \fourval{strict} intact quartets that meet it.
+The first four-input test excludes earlier IDs and known ESC, FSD and human-study uploaders. Of 320 uploaders, 69 are absent from a wider project inventory (\fourval{strict} intact quartets). The \arm{Wide} test enforces this wider exclusion. None of its sources duplicate 6,300 earlier decoded signals. All \fourval{transfer/names} withheld stems occur in earlier evaluations. Related concepts may occur in pretraining.
 
-The \arm{Wide} test enforces the broader ban and excludes earlier sources. We sample in rounds across labels. No selected waveform duplicated any of 6,300 earlier decoded signals. The \fourval{transfer/names} stems all occur in earlier evaluations. They are absent from fitting. This does not exclude related concepts or pretraining exposure.
+The 40 quartets exclude training, development, both 80-quartet four-input tests and the human sets. Among 160 distinct uploaders, \rv{overlap} occur in wider inventories.
 
-The 40 new quartets exclude training, development, both preceding 80-quartet tests of four inputs and the human sets. Each of 160 sources has a distinct uploader. Other earlier inventories include \rv{overlap} of these uploaders. None of the 160 decoded source signals duplicate an excluded fingerprint.
+A further 48 quartets use 24 familiar names and 192 new sources, each from a distinct uploader. We exclude known ESC, FSD development and human-set uploaders. Other test contributors can recur. The first 32 quartets also exclude the prior 40 groups' uploaders. Of the remaining 64 sources, 43 have that overlap. Only three uploaders in the 48 are absent from wider inventories. Neither sample repeated an excluded decoded waveform.
 
 \paragraph{Changing one sound.}
 Center sources in five-second slots and normalize to unit RMS including padding. For maximum absolute samples $a,b$ across the two choices per slot, apply gain $0.94/(a+b)$ throughout. Quantize at 16 bits, 44.1\,kHz. Sequential substitutions leave the entire retained slot unchanged.

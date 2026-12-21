@@ -13,37 +13,52 @@ Model & System & $100S$ & Sign & Grid & $C$ & $P$ & Follows & Opposes & Wrong fl
 \end{panel}}
 
 \begin{twoparts}
-\paragraph{Two grids.}
-Use the same writing and target texts on both recordings, fixing layout and fit. Each of four cells must be correct twice. Target truths flip and writing truths stay fixed. All rates below are fractions.
-
 \paragraph{Grid bound.}
-Call a grid outside F and R a U. FF and RR give zero successes. FR gives two. FU and RU allow two. UU allows four. Making each U correct attains these maxima since the two column truths differ. With $N$ directional grids and $H$ indicating FR in either order, the minimum failure fraction is $(N-H)/2$. Its expectation is $f+r-u/2$. Pair each minority grid with a majority grid to attain $u=2\min(f,r)$. Given only $S$, use $f=\max(S,0)$, $r=\max(-S,0)$.
+Fix two recordings, stems, layout and fit. Target truths flip and writing truths stay fixed. Call grids outside F and R U. Of four cells, FF and RR give no successes, FR gives two, FU and RU allow two, and UU allows four. Perfect U grids attain the maxima. With $N$ directional grids and $H$ indicating FR in either order, the minimum failure fraction is $(N-H)/2$, averaging $f+r-u/2$. Pair each minority grid with a majority one to attain $u=2\min(f,r)$. Given only $S$, use $f=\max(S,0)$ and $r=\max(-S,0)$.
 
 \paragraph{Row bound.}
-At a fixed writing question, a constant row precludes success on one column. Two such rows preclude both if they persist and exactly one if they flip. Making all other rows correct attains this bound. Both rows persist on FF or RR, both flip on FR and at least one grid has constant rows on FU and RU. Thus the row bound implies the grid bound. Table~\ref{tab:limits} splits failures into persistent judgments in either direction and answers that flip incorrectly.
+One constant row precludes a success. Two lose both columns if they persist and one if they flip. Correct answers elsewhere attain the bound. FF and RR persist, FR flips and FU and RU each have a grid of constant rows. This proves the improvement over the grid bound.
 
-\paragraph{What can three rates identify?}
-For $J=G_{\mathcal I}$ allow any mixture of deterministic binary responses in the controlled design. Given $0\le M\le1$, $P\ge0$ and $P+|S|\le1$, the sharp region is
+\paragraph{An indistinguishable failure split.}
+The two target truths are YN on one recording and NY on the other. The current cue always succeeds. Each entry below gives both earlier answers, in target order.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+&\multicolumn{2}{c}{System A}&\multicolumn{2}{c}{System B}\\
+Earlier truth & File 1 & File 2 & File 1 & File 2\\
+\midrule
+Yes & YY & YN & YY & YN\\
+No  & YY & YN & NY & YY\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both have $M=1$, $P=S=f=r=u=0$, $C=1/2$ and failure rates $(1/4,1/4,1/2)$ in table order. Each scores 25\% on single follow-ups, says yes 75\% of the time and repeats a perfect first reply 50\% of the time. Both targets are invariant in A ($d=J=1$). Each changes on one recording in B ($d=J=0$).
+
+\paragraph{Sharp region.}
+Allow arbitrary mixtures of deterministic binary answers. For $0\le M\le1$, $P,d\ge0$ and $P+d+|S|\le1$, $J$ is feasible if and only if
 \begin{equation}
 \begin{aligned}
-\max(-P,M-1)&\le J\le M,\\
-P+J+|S|&\le 1,\\
-2P+J+\max(J,0)&\le 1+M .
+\max(-P,M+d-1)&\le J,\\
+J&\le\min(d,M,1+M-2P-d).
 \end{aligned}
 \label{eq:region}
 \end{equation}
-Thus no triple forces a \emph{positive} $J$. At the minimum, use two perfect grids with probability $P$ and otherwise FF or RR in proportions giving $S$. Assign current successes to earlier failures first.
+Giving every invariant failure full credit preserves the grid bound since $\mathcal I$ occurs only on UU. Thus $P+d+|S|\le1$.
 
 \paragraph{Necessity.}
-For one target let $j=(t-e)\mathbf 1_{\mathcal I}$. The first line follows from $-e\le j\le t$ and $j\ge t-1$. For the second, $e+j$ replaces earlier success by $t$ only on invariant trials. Such trials occur only in UU. Even making them perfect leaves the grid bound valid. For the third, $2e+j+\max(j,0)\le1+t$. On $\mathcal I$ this follows by checking binary $e,t$. Else one file changes its answer, so $e\le 1/2$ and $j=0$. Average and use convexity of the positive part.
+Let $b=\Pr(\mathcal I,e=1)$. On $\mathcal I$, $e$ is binary. Off $\mathcal I$, $e\le1/2$ since one answer changes. Thus
+$\max(0,2P+d-1)\le b\le P$.
+The mass of current successes in $\mathcal I$ is $b+J$. It lies between $\max(0,M+b+d-1)$ and $\min(M,b+d)$. Eliminating $b$ gives Eq.~\eqref{eq:region}.
 
 \paragraph{Attainability.}
-Take any feasible $(M,P,S,J)$. Put masses $d=\max(-J,0)$, $v=\max(J,0)$ and $h=\min(M-v,P-d)$ on $(0,1,0,-1)$, $(1,0,0,1)$ and $(1,1,0,0)$, respectively. Use identical answers under both earlier cues, perfect for $P=1$ and constant otherwise.
+Take $b=\max(0,2P+d-1,-J)$. Assign masses $d,b$ to invariant failures and successes using constant and perfect grids respectively. Put $2(P-b)$ on a perfect grid paired with F or R, and $1-d+b-2P$ on FF or RR. The last two types have $e=1/2,0$ respectively and no invariant targets. Mixing their signs attains any $|S|\le 1-P-d$. Allocate $b+J$ current successes inside $\mathcal I$ and $M-b-J$ outside. Eq.~\eqref{eq:region} ensures that both fit. These constructions work for either slot.
 
-Put $b=M-v-h$ on $(1,0,\pm1,0)$ using FF or RR. Put $c=2(P-d-h)$ on $(0,\frac12,\pm\frac12,0)$ using one perfect grid and one F or R. Put the rest $a$ on $(0,0,\pm1,0)$. All masses are nonnegative since $a=\min(1-M-d,1+M-2P+d-2v)\ge0$ by Eq.~\eqref{eq:region}. Mixing signs realizes any $|S|\le a+b+c/2=1-P-v$. Each construction works in both slot directions.
+\paragraph{If $b$ is also known.}
+The same construction with that $b$ gives the sharp range $[\max(-b,M+d-1),\min(d,M-b)]$. For MiDashengLM on 40 quartets it narrows the range in Table~\ref{tab:primary} to \mx{dasheng/40/MPSDq} pp.
 
-The $2^{12}$ assignments give 48 distinct summaries. Intersecting 12 bounding planes four at a time verifies all nine vertices. On the 40 new quartets the Cued summaries admit $J$ in \rv{qwen/new/cued/region} pp on Qwen and \rv{dasheng/new/cued/region} pp on MiDashengLM. Both ranges contain zero. These are identification bounds. Fig.~\ref{fig:effects} instead shows sampling uncertainty using the individual answers.
+\paragraph{Without the extra count.}
+Eliminating $d$ yields the lower limit $\max(-P,M-1)$ and upper limit
+$\min(M,1-P-|S|,z,z/2)$ for $z=1+M-2P$.
+Enumerating $2^{12}$ assignments gives 56 summaries with $d$ (10 vertices), 48 without (9 vertices). The code checks all vertices with rational arithmetic.
 
-\paragraph{Reuse.}
-A writer and reader ignoring the earlier question repeat the same paired outcome under either cue. With complete, equally weighted trials this gives $\Mc=\Pc$. The identity may fail if some cues are missing or weights differ.
 \end{twoparts}

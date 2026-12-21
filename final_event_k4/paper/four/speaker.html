@@ -35,15 +35,15 @@ html[lang=en] [lang=zh-Hant],html[lang=zh-Hant] [lang=en]{display:none}
 <section><time>0:30</time><div><h2>首題正解和模型自己的預測是兩回事</h2>
 <p>訓練時，讀取題的標註保持不變。只改它讀到哪一份記憶，追問就能從跟隨首題正解變成反向回答。在反向訓練下，兩個模型的追問仍有 90.5% 和 80.6% 重複自己對首題的預測。</p></div></section>
 <section><time>1:00</time><div><h2>換兩個首題都沒用，換成當前題呢？</h2>
-<p>打開<a href="four.html#knock-zh">敲門與拍手</a>。先問呼吸或笑聲，正解相反，Qwen 卻兩段都說沒有敲門。讓同一個寫入器直接看敲門這題，才答對兩段。只靠前後正確率和方向分數，推不出這類改善有多少。</p></div></section>
-<section><time>1:30</time><div><h2>在同樣的訓練量下再測一次</h2>
-<p>看<a href="four.html#confirmation-zh">新增的 40 組聲源</a>。三個寫入器各用 1,344 段混音、448 次更新。Cued 只換寫入時的問題，Qwen 和 MiDashengLM 的淨變化分別為 <b>+34.9 和 +3.7 點</b>。排除完整跟隨與反轉後兩者仍有改善。兩個首題同答的貢獻為 +20.9 和 −0.1 點，只有 Qwen 明確為正。</p></div></section>
-<section><time>2:00</time><div><h2>能不能在問題出現前就存好？</h2>
-<p>Fixed 存四個向量，每題只呼叫一次。比起同樣訓練量的 Matched+，換題都多答對六十多個百分點。原題差距是 −2.2 和 +5.2 點。Qwen 的區間下限低於 −5 點，未通過原題保留。可<a href="four.html#mixture-zh">調整換題比例</a>看兩種方法的取捨。</p></div></section>
+<p>打開<a href="four.html#knock-zh">敲門與拍手</a>。先問呼吸或笑聲，正解相反，Qwen 卻兩段都說沒有敲門。讓同一個寫入器直接看敲門這題，才答對兩段。只要兩個首題同答又失敗的比例超過當前提示失敗率，就能保證同答部分有淨增益。</p></div></section>
+<section><time>1:30</time><div><h2>哪個效果在新錄音上也看得到？</h2>
+<p>在<a href="four.html#confirmation-zh">首批 40 組</a>，只換 Cued 的寫入提示，Qwen 和 MiDashengLM 分別進步 +34.9 和 +3.7 點。兩個首題同答部分貢獻 +20.9 和 −0.1 點。換成<a href="four.html#replication-zh">另外 48 組</a>，這部分是 <b>+18.6 和 +1.2 點</b>。兩批都只有 Qwen 的同答貢獻明確為正。</p></div></section>
+<section><time>2:00</time><div><h2>讓寫入器練習換題呢？</h2>
+<p>維持 10,752 題次，各自選出 <a href="four.html#mixed-zh">25% 和 0% 的換題訓練</a>。用另外五個種子測這 48 組，換題成對答對率是 9.0% 和 6.6%。完全不看問題的 Fixed 則是 72.2% 和 72.9%。相對選出的配方，Fixed 都能保住原題。和只練原題的 Matched+ 比，Qwen 沒通過五點標準。</p></div></section>
 <section><time>2:30</time><div><h2>自然錄音要分開看</h2>
-<p>改為一段錄音答對兩個人寫的問題。只學完整模型分數的主方法沒有同時通過兩模型。Lab 多用了 1,888 個人工答案。打開<a href="four.html#natural-zh">訓練穩健性</a>。同一批 100 段錄音，各自重訓十次後，Lab 相對原始 Matched 的下限為 −13.84 和 +17.08 點。保留一次訓練失敗，只有 MiDashengLM 過關。另做三十次的 Qwen 過關，仍用同一批錄音。</p></div></section>
+<p>改為一段錄音答對兩個人寫的問題。用完整模型分數訓練、用標註選模，未通過雙模型檢驗。Lab 多用了 1,888 個人工答案。打開<a href="four.html#natural-zh">訓練穩健性</a>。同一批 100 段錄音，各自重訓十次後，Lab 相對原始 Matched 的下限為 −13.84 和 +17.08 點。保留一次訓練失敗，只有 MiDashengLM 過關。另做三十次的 Qwen 過關，仍用同一批錄音。</p></div></section>
 <aside><b>現場補充</b>
-<p>敲門是看過結果後挑的例子。新增 40 組才是事先指定的檢驗。每次訓練分別作答，最後平均成績。</p>
+<p>敲門例子是事後挑的。40 組上 Fixed 相對 Matched+ 的原題差 −2.2、+5.2 點。可改<a href="four.html#mixture-zh">使用時的換題比例</a>。</p>
 <p>換成訓練未見的 31 個名稱，Wide 在 Qwen 從 33.9% 提高到 40.5%。它找回了<a href="four.html#phone">電話聲</a>，也漏掉了<a href="four.html#cutlery">餐具碰撞</a>。</p></aside>
 </article>
 <article lang="en">
@@ -54,15 +54,15 @@ html[lang=en] [lang=zh-Hant],html[lang=zh-Hant] [lang=en]{display:none}
 <section><time>0:30</time><div><h2>Separate the label from the prediction</h2>
 <p>Keep the training label for every question. Change only which memory it reads. Replies can follow or invert the first label. Under Oppose, the two models still repeat their own initial prediction 90.5% and 80.6% of the time.</p></div></section>
 <section><time>1:00</time><div><h2>What if two earlier cues lead to the same mistake?</h2>
-<p>Open <a href="four.html#knock-en">knocking and applause</a>. Breathing and laughter have opposite labels. With either cue, Qwen denies hearing knocks twice. Give the same writer the knock question and both replies are right. The two accuracies and the direction score alone cannot tell us how much this contributes.</p></div></section>
-<section><time>1:30</time><div><h2>Match training exposure</h2>
-<p>On <a href="four.html#confirmation-en">40 new groups</a> all three writers used 1,344 mixtures and 448 updates. Changing only the writing cue for Cued gives <b>+34.9 and +3.7 points</b> on Qwen and MiDashengLM. Both gain outside full directional patterns. Invariant pairs contribute +20.9 and −0.1 points, clearly positive only on Qwen.</p></div></section>
-<section><time>2:00</time><div><h2>Can we write before a question arrives?</h2>
-<p>Fixed stores four vectors for one call. It gains over 60 points on follow-ups against Matched+. Original scores change by −2.2 and +5.2 points. Qwen misses the −5 point lower limit. Explore the <a href="four.html#mixture-en">mix of requests</a>.</p></div></section>
+<p>Open <a href="four.html#knock-en">knocking and applause</a>. Breathing and laughter have opposite labels. With either cue, Qwen denies hearing knocks twice. Give the same writer the knock question and both replies are right. If invariant failures exceed all current-cue errors, a net gain on invariant pairs is guaranteed.</p></div></section>
+<section><time>1:30</time><div><h2>Does the cue effect replicate?</h2>
+<p>On the <a href="four.html#confirmation-en">first 40 groups</a>, changing only the Cued writing question gains +34.9 and +3.7 points for Qwen and MiDashengLM. Invariant pairs contribute +20.9 and −0.1 points. On <a href="four.html#replication-en">48 more groups</a> they contribute <b>+18.6 and +1.2 points</b>. Only Qwen shows a clear invariant gain on both sets.</p></div></section>
+<section><time>2:00</time><div><h2>Train the early writer to expect a change</h2>
+<p>With 10,752 examples per fit, we select <a href="four.html#mixed-en">25% and 0% cross-slot training</a>. Five other fits on 48 groups score 9.0% and 6.6% on follow-ups. Fixed sees no question and scores 72.2% and 72.9%. Both pass five-point retention against the selected writers. Against Matched+ alone, Qwen misses it.</p></div></section>
 <section><time>2:30</time><div><h2>Keep the natural test separate</h2>
-<p>Answer two human questions on one recording. Learning from the full reader alone missed the joint criterion. Lab uses 1,888 extra human labels. Open <a href="four.html#natural-en">fit sensitivity</a>. With ten fresh fits per side on the same 100 files, lower limits against the original Matched writer are −13.84 and +17.08 points. We keep one failed fit. Only MiDashengLM passes. A separate thirty-fit Qwen check passes on the same files.</p></div></section>
+<p>Answer two human questions on one recording. Teacher scores with labelled development selection missed the joint criterion. Lab uses 1,888 extra human labels. Open <a href="four.html#natural-en">fit sensitivity</a>. With ten fresh fits per side on the same 100 files, lower limits against the original Matched writer are −13.84 and +17.08 points. We keep one failed fit. Only MiDashengLM passes. A separate thirty-fit Qwen check passes on the same files.</p></div></section>
 <aside><b>For questions</b>
-<p>The knock example was chosen after scoring. The 40 groups test a prespecified claim. Each fit answers separately.</p>
+<p>We chose the knock example after scoring. On 40 groups, Fixed changes original accuracy by −2.2 and +5.2 points vs. Matched+. Vary the <a href="four.html#mixture-en">mix at use time</a>.</p>
 <p>For 31 withheld names, Wide takes Qwen from 33.9% to 40.5%. It recovers <a href="four.html#phone-en">a phone</a> but misses <a href="four.html#cutlery-en">clinking cutlery</a>.</p></aside>
 </article>
 <footer>Multimodal AI Final Project &nbsp;·&nbsp; When to Bind a Question to Audio Memory</footer>

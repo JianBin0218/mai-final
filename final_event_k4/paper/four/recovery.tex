@@ -1,20 +1,20 @@
 \apppage{Which earlier answers can the current question recover?}{recovery}{%
 \begin{panel}
 \sformat
-\caption{\textbf{Discovery data.} The same comparisons as Table~\ref{tab:fixed} on the earlier 80 four-input quartets. The Matched$+$, Matched$^\star$ and newly selected Qwen Cued$^\star$ results are follow-up analyses. All differences in pp resample quartets and fits. \arm{Fixed} has $M=P$ of \fourval{qwen/fresh/P}\% and \fourval{dasheng/fresh/P}\%.}
-\label{tab:discovery}
+\caption{\textbf{The 40-quartet test.} Compare cues within each early writer ($G$), then replace the system ($\Delta M,\Delta P$). Changes in points resample quartets and fits. Repeat measures agreement with the model's own answer. A star maximizes original accuracy over eight development options. Matched$+$, Cued and Fixed use the same 1,344 mixtures for two epochs. \arm{Fixed} has $M=P$ of \rv{qwen/new/fixed/P}\% and \rv{dasheng/new/fixed/P}\%.}
+\label{tab:confirmation}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrccc@{}}
 \toprule
 Reader & Early writer & $M$ & $P$ & $100S$ & Repeat & $G$ within writer & Fixed $\Delta M$ & Fixed $\Delta P$\\
 \midrule
-\rows{review_discovery}
+\rows{review_confirmation}
 \bottomrule
 \end{tabular*}
 \end{panel}
 \medskip
 \begin{panel}
 \sformat
-\caption{\textbf{Loss outside F and R.} Prevalence (\%) and signed contribution (pp) by class. The three terms sum to $G$ before rounding. The final columns give the contribution outside $\mathcal E$ and within $\mathcal I$, with pointwise 95\% intervals resampling quartets and fits. Only the new 40 quartets test the prespecified direction for equal-exposure Cued.}
+\caption{\textbf{Loss outside F and R.} Prevalence (\%) and signed contribution (pp) by class. The three terms sum to $G$ before rounding. The final columns give the contribution outside $\mathcal E$ and within $\mathcal I$, with pointwise 95\% intervals resampling quartets and fits. The 80 quartets informed the test on 40. Table~\ref{tab:primary} adds a separate replication on 48.}
 \label{tab:partition}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrcc@{}}
 \toprule
@@ -33,7 +33,7 @@ Let $h_{iw}$ indicate success on recording $i$ using earlier question $w$. Even 
 Any choice of a single earlier cue per pair scores at most $a$. Then $G=\mathbb E[t-a]+\mathbb E[a-e]$ and $a=e$ on $\mathcal I$. This oracle sees the answers and can switch cues between requests. It can only select observed responses.
 
 \paragraph{Which losses survive?}
-In $\mathcal I$ on the new quartets, Cued wins \rv{qwen/new/cued/won_I}\% and loses \rv{qwen/new/cued/lost_I}\% of all Qwen trials. On MiDashengLM wins (\rv{dasheng/new/cued/won_I}\%) nearly cancel losses (\rv{dasheng/new/cued/lost_I}\%). The post hoc Qwen minus MiDashengLM difference in $G_{\mathcal I}$ is $\rv{reader/gain_I}$ \rv{reader/gain_I/ci} pp with shared quartets and independent fits. Over all trials, current minus oracle is $\rv{qwen/new/cued/vs_oracle}$ \rv{qwen/new/cued/vs_oracle/ci} pp on Qwen and $\rv{dasheng/new/cued/vs_oracle}$ \rv{dasheng/new/cued/vs_oracle/ci} pp on MiDashengLM.
+In $\mathcal I$ on the 40 quartets, Cued wins \rv{qwen/new/cued/won_I}\% and loses \rv{qwen/new/cued/lost_I}\% of all Qwen trials. On MiDashengLM wins (\rv{dasheng/new/cued/won_I}\%) nearly cancel losses (\rv{dasheng/new/cued/lost_I}\%). The post hoc Qwen minus MiDashengLM difference in $G_{\mathcal I}$ is $\rv{reader/gain_I}$ \rv{reader/gain_I/ci} pp with shared quartets and independent fits. Over all trials, current minus oracle is $\rv{qwen/new/cued/vs_oracle}$ \rv{qwen/new/cued/vs_oracle/ci} pp on Qwen and $\rv{dasheng/new/cued/vs_oracle}$ \rv{dasheng/new/cued/vs_oracle/ci} pp on MiDashengLM.
 
 \paragraph{Checks.}
 Omitting fit 17 gives gains outside $\mathcal E$ of $\rv{qwen/new/cued/nonpilot/outside}$ \rv{qwen/new/cued/nonpilot/outside/ci} and $\rv{dasheng/new/cued/nonpilot/outside}$ \rv{dasheng/new/cued/nonpilot/outside/ci} pp.

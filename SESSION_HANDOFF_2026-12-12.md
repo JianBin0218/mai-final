@@ -1,4 +1,4 @@
-# 音訊記憶 final project 交接｜2026-12-21 台北時間
+# 音訊記憶 final project 交接｜2026-12-22 台北時間
 
 ## 最新作品
 
@@ -7,6 +7,28 @@
 [新版論文](final_event_k4/paper/four/report.pdf) · [A0 直式海報](final_event_k4/paper/four/poster.pdf) · [中英講稿](final_event_k4/paper/four/speaker.html) · [互動展示](final_event_k4/paper/four/four.html) · [摘要與展示說明](final_event_k4/paper/four/README.md) · [數據和單檔介面](final_event_k4/four_query/README.md) · [封裝與核對紀錄](final_event_k4/paper/four/release.json)
 
 [前一版](final_event_k4/paper/submission/report.pdf)已合併至 [main](https://github.com/JianBin0218/mai-final/commit/c19222851a58ea2c29b5817a9cb6d7f83f7b2633)，也保留 `release/audio-memory-course-v1`。兩版都是 8 頁正文、2 頁參考文獻、7 頁附錄。研究分支是後續加強版，尚未合併至 main，未代交課程。沿用 GitHub 的四個歷史分數封存檔和 `restore_scores.py`。本機舊資料採直接展開儲存，兩邊歷史提交雜湊不同。同步時保留遠端既有封存檔，並逐項核對新增檔案。
+
+## 12 月 22 日，回應最新複審
+
+最新研究的問題是，把同樣的訓練機會交給首題寫入器，並且真的讓它練習換題，是否還需要在問題出現前寫好四個向量？先讀新版正文第 1、4、6–8 頁。[中文解讀](final_event_k4/paper/four/README.md)和[逐項結果](final_event_k4/four_query/mix_study.md)有完整判準。第 13 頁是開發集選模，第 12 頁是新定理。舊稿與舊判定另留在歷史版本。
+
+### 哪些選擇在何時決定
+
+- 12 月 21 日 06:06、06:08 先在本機固定主計畫、訓練順序與初始狀態，06:08:52 啟動第一批。只有寫入時的題目隨配方改變。七種訓練換題比例為 0、1/16、2/16、4/16、8/16、12/16、16/16。0 沿用 Matched+ 的六個權重。[公開程式和計畫](https://github.com/JianBin0218/mai-final/commit/3c2fb40754bc4701ccfa902d5cfa64a58be4d0b5)整批在開發訓練期間上傳。額外計數的證明與固定混用上界也在這一階段加入。
+- 用種子 17 的 32 組開發集，要求原題 M 至少為 0% 配方的 M 減五點，再最大化換題 P。前五個 Qwen 開發結果出來後才[設計三個補充比例](https://github.com/JianBin0218/mai-final/commit/c87c6498f51a99709aa8befc121cbc389af860fd)。[七點的選擇](https://github.com/JianBin0218/mai-final/commit/8e077573ae0234b30bbb3c85a832474d52aafa5b)為 25% 和 0%，加密到十點後不變。另有事前指定的最大化 min(M,P)，選出 50% 和 100%。
+- [同架構不給題目](https://github.com/JianBin0218/mai-final/commit/eaa1572b1cf8a6bd7ff03bcf90712e922e186cdc)是看過開發結果及部分訓練軌跡後的次要分析。每個模型 36 次主實驗、3 次補查、6 次 Blind+，共 90 次新訓練。[五個非開發種子的權重](https://github.com/JianBin0218/mai-final/commit/9c7eec0cde9edfa98c7437fd42610c6e746ae846)、[測試封存](https://github.com/JianBin0218/mai-final/commit/29256ea97e2de30d64910b980e41c9634b7656ab)與[最後補充封存](https://github.com/JianBin0218/mai-final/commit/5a6d869d61138ba5854629a280ff4241418fd746)都早於新錄音推論。
+- 兩模型共用 48 組新聲源，192 個不同來源、192 位上傳者、24 個熟悉名稱。43 位上傳者曾出現在上輪 40 組，前 32 組不含這項重疊。只有三位完全未出現在整個計畫的清單。用同一批錄音做兩種比較，不能當成 96 組。
+
+### 哪些結論可以說
+
+1. **改寫入提示。** 原來的六個 Cued 擬合在 48 組上的總增益為 +34.85 和 +5.18 點，排除完整跟隨及反轉的貢獻 +27.59 [21.92, 33.68]、+5.13 [2.27, 8.25]，同答部分 +18.62 [14.43, 23.11]、+1.19 [−0.72, 3.52]。延續 40 組的判定。MiDashengLM 在新一批拿掉任一個種子或名稱等權都仍通過第二項。只看同答則仍僅 Qwen 明確。
+2. **從摘要能知道什麼。** d 為兩個首題同答又都沒答對整對的次數占全部試次的比例。只知 M、P、S、d 時，同答貢獻 J 的下限為 max(−P, M+d−1)，上限為 min(d,M,1+M−2P−d)。[證明與反例](final_event_k4/four_query/mix_extension.md)及[4,096 種枚舉](final_event_k4/four_query/mix_theory.py)已核對。Qwen 40、48 組的樣本下界為 +5.65、+0.74 點，重抽區間都含零。直接估 J 的區間不含零。
+3. **等量練習換題。** 每次 10,752 題次與 448 次更新。五個未參與選模的種子做主比較。Qwen 25% 對 0% 的 P +2.21、M −7.42 點，MiDashengLM 保留 0%。兩個選出的配方都沒同時改善換題並保留原題。Fixed 在兩模型的成對正確率 72.24% 和 72.86%，對選定配方換題 +63.28 和 +66.29 點，通過兩模型三項判準。但對 0% 的 Qwen 原題是 −1.61 [−5.73, 2.58] 點，仍未通過 −5 點。不能把它寫成保住所有基線。
+4. **可行解法的邊界。** [七種配方的事前固定混用](final_event_k4/four_query/mix_frontier.md)若要保留原題，換題對 Fixed 落後的下限為 43.60 和 59.68 點。這不涵蓋逐題路由或其他訓練法。[同一語言模型寫入器](final_event_k4/four_query/mix_blind_results.md)在使用時直接拿掉題目只有 4.32% 和 8.15%，訓練時也拿掉可達 63.31% 和 20.36%。部分全換題擬合在第二輪仍接近猜測，不能宣稱架構不可能學會。
+5. **使用時多常換題。** [事後用途分析](final_event_k4/four_query/mix_use.md)是在看過 Qwen 的測試結果後加入。成對計分時，從 9% 和 0% 起，20,000 次重抽中至少 19,500 次一路到 100% 都勝過七種配方。單題為 9% 和 1%。不當作實際換題率、部署保證或新的原題保留條件。
+6. **自然錄音。** 在曾用過的 100 段、20 段分別測轉移，無新增確認樣本。Qwen 的 25% 在 100 段換題 +5.80 [−0.53, 13.54] 點。舊的 Lab、Diff 及六次、十次、三十次檢驗均保留，見下方。
+
+[兩模型完整分數與重算](https://github.com/JianBin0218/mai-final/commit/4abd3122c5ceb1a8f468c825e265516c755c2e28)涵蓋 741,888 筆新增 A/B 決策。90 次新訓練共 967,680 次題目曝光、40,320 次更新，訓練計時合計 15.77 小時，未計入前處理、模型載入、開發評分、訓練間隔及測試推論。依共用帳號單卡鎖執行。CPU 核對了 192 份記憶分檔，共 95,040 筆記憶。分檔留在本機，公開重算採用兩選項分數。
 
 ## 12 月 21 日，回應複審的三項研究工作
 
@@ -66,14 +88,16 @@
 
 ## 本機交付檔
 
-在 `final_event_k4/paper/four/` 開 `speaker.html`。正文 8 頁，參考文獻 2 頁，附錄 7 頁，共 37 筆引用。海報為 A0 直式。講稿中英文各可印一頁 A4。互動頁核對 849,920 筆原生 A/B 決策，附 720 種配對、逐次訓練和單次重訓估算。本機 `build/listen.html` 可播放 800 段混音。公開展示和 ZIP 均不含音檔。
+在 `final_event_k4/paper/four/` 開 `speaker.html`。正文 8 頁、參考文獻 2 頁、附錄 7 頁，共 40 筆引用、6 張圖和 16 張表。已核對其中 15 張數值表的 1,290 個小數。海報為 A0 直式。講稿中英文各可印一頁 A4。
+
+互動頁以兩種語言、四種螢幕寬度檢查。五個受控檢視核對了 1,473,536 筆原生 A/B 決策的顯示，其中 48 組新聲源在兩個檢視重複出現。四批資料共 248 組聲源，本機 `build/listen.html` 可播放全部 992 段混音。自然錄音另含 720 種訓練配對、逐次成績和允許重訓一次的估算。公開展示和 ZIP 均不含音檔。
 
 | 檔案 | 項目數 | bytes | SHA-256 |
 |---|---:|---:|---|
-| `audio-memory-four-demo.zip` | 4 | 606,595 | `4e56c86d10b7c4493967008f64ea77b506c5c8695755c6274442b72918326ce1` |
-| `audio-memory-four.zip` | 14,800 | 272,669,151 | `4a35ba0fa540012dcdd1c1b5e8221d69f6c3095afea7747c47b2d3132e7c62e7` |
+| `audio-memory-four-demo.zip` | 4 | 699,205 | `38be668133d037961a6fac418a1bcd70d048bc8284e02827b2df04be704a3a16` |
+| `audio-memory-four.zip` | 15,085 | 284,417,622 | `a191d8cb51f62ad8d1b7866b3c5421bbbdd24071d06e7436f74c09930b39f74d` |
 
-已從乾淨目錄重算分數，重編兩份 PDF 和兩個網頁並逐位元組核對。兩份 ZIP 留在本機。GitHub 收錄原始碼、分數、凍結寫入器權重、圖文和[檢查紀錄](final_event_k4/paper/four/release.json)，可在專案根目錄以 `taskset -c 0-3 python3 -B final_event_k4/paper/four/bundle.py` 重建兩檔。上一個四向量版的 PDF、HTML 和 ZIP 保留在本機 `final_event_k4/paper/four/build/reviewed20/`。
+已從乾淨目錄以 CPU 重算封存選項分數衍生的指標，重編兩份 PDF 和兩個網頁並逐位元組核對。兩份 ZIP 留在本機。GitHub 收錄原始碼、分數、凍結寫入器權重、圖文和[檢查紀錄](final_event_k4/paper/four/release.json)，可在專案根目錄以 `taskset -c 0-3 python3 -B final_event_k4/paper/four/bundle.py` 重建兩檔。上一版的 PDF、HTML 和 ZIP 保留在本機 `final_event_k4/paper/four/build/reviewed21/`。
 
 ## 執行環境
 

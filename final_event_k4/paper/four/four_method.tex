@@ -15,12 +15,7 @@ In \arm{Cued}, a question stem determines the four scorers $c_j$. We can supply 
 \paragraph{Do the values need compression?}
 The byte limit allows vectors outside the trained subspace. Write $X_t$ for a projected encoder frame. Without quantization, the key score is $w_j^\top(X_t-\mu)$, where $w_j=B(c_j\oslash\sigma)$ and $\oslash$ divides elementwise. The constant $-w_j^\top\mu$ cancels in the softmax. Our follow-up \arm{Wide} therefore scores $X_t$ directly with $w_j$, adds the same bonus, and pools $X_t$ itself before the same affine map. No refitting is needed. Even on full features, the fitted scorer is blind to directions orthogonal to $B$. Only the pooled values can use them. The write needs only $12D$ shared floats and $8TD$ matrix multiply-accumulates after encoding.
 
-\paragraph{Why train again?}
-Can one vector reproduce all outputs of a cued selector? Consider a slot and two scorers $c,c'$ with weights $a,a'$ and weighted means $m,m'$ of $z_t$. Subtract the two log-softmax equations and sum against $a-a'$. The common prior cancels and the normalizers vanish, giving
-\[
- D_{\rm KL}(a\Vert a')+D_{\rm KL}(a'\Vert a)
-  = (c-c')^\top(m-m').
-\]
-Equal means force identical weights. With positive scales, a full-column-rank basis and nonzero gains this also holds for equal outputs before rounding. Changed attention can change the record while preserving the answer. We evaluate decisions directly.
+\paragraph{What reaches the reader?}
+For an early writer we evaluate each possible writing stem separately. A new process retrieves only the addressed record. It sees neither the earlier stem nor its answer. Current \arm{Cued} instead needs the compressed frame sequence to survive until the prompt arrives.
 
-All three use four acoustic inputs per call with the midpoint rotary indices of the quarters. Proportional attention~\cite{tome} weights their keys by the represented lengths (Appendix~\ref{app:resources}). No extra frames enter the language model. We keep its weights frozen.
+All three selectors use four acoustic inputs per call with the midpoint rotary indices of the quarters. Proportional attention~\cite{tome} weights their keys by the represented lengths (Appendix~\ref{app:resources}). No extra frames enter the language model. We keep its weights frozen.

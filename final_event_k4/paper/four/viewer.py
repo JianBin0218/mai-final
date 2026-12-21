@@ -65,31 +65,50 @@ def payload(groups,build_data,seeds=SEEDS):
     return data
 
 
-def cue_payload(table,name,raw,record=None):
+def cue_payload(table,name,raw,record=None,first=0):
     from review_cues import grids,gain
     from review_region import interval
-    assert name in ("matched","equal","selected","cued","tuned","fixed")
+    condition="equal" if name.startswith("early") else ("fixed" if name in ("omit","blind") else name)
+    assert condition in ("matched","equal","selected","cued","tuned","fixed")
     if name in ("cued","tuned"):
         raw=raw[:,:,:,:,:3]
-    v=gain(grids(raw,name))
+    z=grids(raw,condition)[:,first:]
+    raw=raw[:,first:]
+    v=gain(z)
     if record:
-        for key,z in v.items():
-            assert abs(100*z.mean()-record[key]["mean"])<1.e-8
+        for key,value in v.items():
+            assert abs(100*value.mean()-record[key]["mean"])<1.e-8
     fields=("gain","S","outside","gain_I","gain_B","gain_E","vs_oracle")
     item=dict(n=raw.shape[1],letters=encode(raw),
               m=v["M"].mean()*100,p=v["P"].mean()*100)
-    if name!="fixed":
+    if condition!="fixed":
         item["diagnostic"]={k:v[k].mean()*100 for k in fields}
         d=item["diagnostic"]
         lo,hi=interval(item["m"],item["p"],d["S"],100)
         assert lo<=0 and lo-1.e-8<=d["gain_I"]<=hi+1.e-8
         item["limits"]=[lo,hi]
+        # Count invariant failures directly, including unchanged wrong flips.
+        failed=[]
+        for t in range(4):
+            for h in range(2):
+                i,j=(h,2+h) if t<2 else (2*h,2*h+1)
+                pos,neg=(i,j) if t%2==0 else (j,i)
+                a,b=z[:,:,pos,t,1:],z[:,:,neg,t,1:]
+                same=(a[:,:,0]==a[:,:,1])&(b[:,:,0]==b[:,:,1])
+                failed.append(same&~(a[:,:,0]&~b[:,:,0]))
+        fail=100*float(np.mean(failed))
+        d["D"]=fail
+        dmin=max(-item["p"],item["m"]+fail-100)
+        dmax=min(fail,item["m"],100+item["m"]-2*item["p"]-fail)
+        assert lo-1.e-8<=dmin<=d["gain_I"]+1.e-8 and d["gain_I"]<=dmax+1.e-8<=hi+2.e-8
+        item["limits_d"]=[dmin,dmax]
         if record:
             item["intervals"]={k:record[k]["crossed"] for k in ("gain","outside","gain_I")}
     if name in table:
         for k in ("letters","n","p","m"):
             assert table[name][k]==item[k]
     table[name]=item
+    return v
 
 
 def add_discovery(data,root):
@@ -130,6 +149,122 @@ def confirmation(groups,root):
                 ci["orig_"+name]=interval(estimates[name]["fixed_minus_M"])
         data["models"][m]=dict(readers=table,sha=stamp,ci=ci,mix=reweight(cohort[m],m))
     return data
+
+
+def mixed_test(groups,raw,models,scores,replication,controls):
+    """Two views of one held-out set. Preserve the two different fit populations."""
+    from mix_design import GRID,arm
+    from review_cues import Quartets
+    static=("omit","blind","fixed")
+    first=0 if replication else 1
+    seeds=list(SEEDS[first:])
+    draw=Quartets(len(groups),len(seeds))
+    data=dict(groups=[dict(index=g["index"],stems=g["clips"][0]["stems"]) for g in groups],
+              seeds=seeds,models={})
+    assert len(groups)==48 and [r["index"] for r in data["groups"]]==list(range(48))
+    for m in MODELS:
+        x=models[m]
+        tab={}
+        values={}
+        names=["cued",arm(0),"fixed"] if replication else [*(arm(k) for k in GRID),*static]
+        focus="cued" if replication else arm(x["choice"]["selected"])
+        main=x["all_six" if replication else "primary"]
+        assert seeds==main["seeds"]
+        for name in names:
+            v=cue_payload(tab,name,raw[m][name],first=first)
+            values[name]=v
+            if name in ("omit","blind"):
+                ref=controls[m]["primary"]["levels"][name]
+            else:
+                ref=x["cued"]["all"] if name=="cued" else main["levels"][name]
+            item=tab[name]
+            assert abs(item["m"]-ref["M"]["mean"])<1.e-8
+            assert abs(item["p"]-ref["P"]["mean"])<1.e-8
+            if "D" in ref and name not in static:
+                assert abs(item["diagnostic"]["D"]-ref["D"]["mean"])<1.e-8
+            if name not in static:
+                item["intervals"]={}
+                for key in ("gain","outside","gain_I"):
+                    if key in ref:
+                        item["intervals"][key]=ref[key]["paired"]
+                        assert abs(item["diagnostic"][key]-ref[key]["mean"])<1.e-8
+                    else:
+                        item["intervals"][key]=draw.interval(v[key])["crossed"]
+        ci={}
+        for name in names[:-1]:
+            for metric,prefix in (("M","orig_"),("P","vs_")):
+                diff=draw.interval(values["fixed"][metric],values[name][metric])
+                ci[prefix+name]=[diff["mean"],*diff["independent"]]
+                if not replication and name in (arm(0),focus):
+                    which="fixed_zero" if name==arm(0) else "fixed_selected"
+                    check=main["contrasts"][which][metric]
+                    np.testing.assert_allclose(ci[prefix+name],[check["mean"],*check["independent"]],rtol=0,atol=1.e-8)
+        d=dict(readers=tab,sha=scores[m],ci=ci,focus=focus)
+        if replication:
+            d["sensitivity"]=dict(weighted=x["cued"]["equal_name"]["outside"],
+                                  omit=x["cued"]["omit"]["17"]["outside"],
+                                  first=x["cued"]["first_block"]["outside"])
+        else:
+            unprompted=controls[m]["primary"]
+            no_stem={}
+            for key in ("omit","blind"):
+                no_stem[key]={}
+                for field in ("M","P"):
+                    z=unprompted["contrasts"][key][field]
+                    alt=draw.interval(values[key][field],values[arm(0)][field])
+                    no_stem[key][field]=[z["mean"],*z["paired"]]
+                    np.testing.assert_allclose(no_stem[key][field],[alt["mean"],*alt["crossed"]],rtol=0,atol=1.e-8)
+            delta=unprompted["training"]
+            alt=draw.interval(values["blind"]["P"],values["omit"]["P"])
+            np.testing.assert_allclose([delta["mean"],*delta["paired"]],[alt["mean"],*alt["crossed"]],rtol=0,atol=1.e-8)
+            tests={}
+            for key in ("policy","fixed_selected","fixed_zero"):
+                contrast=main["contrasts"][key]
+                coupling=contrast["fit_scheme"]
+                def endpoints(kind):
+                    return [contrast[name]["paired" if name=="level" and kind=="independent" else kind][0]
+                            for name in ("M","P","level")]
+                tests[key]=[endpoints("groups"),endpoints(coupling)]
+                for (lo,p_gain,single),kind in zip(tests[key],("groups",coupling),strict=True):
+                    assert (lo>=-5 and p_gain>0 and single>50)==contrast["rules"][kind]["pass_all"]
+            d["control_sha"]=controls[m]["scores"]
+            d["training"]=dict(tests=tests,controls=no_stem,refit=[delta["mean"],*delta["paired"]],
+                  grid=x["choice"]["grid"],selected=focus,compromise=arm(x["choice"]["compromise"]),
+                  changes={r:{metric:[v["mean"],*v["paired"]] for metric,v in cells.items()}
+                           for r,cells in main["against_zero"].items()},
+                  retains_zero=all(main["contrasts"]["fixed_zero"]["rules"][key]["M"] for key in ("groups","independent")),
+                  decisions=main["decisions"],frontier=main["frontier"]["lower"],
+                  fixed=main["levels"]["fixed"]["P"]["paired"])
+        data["models"][m]=d
+    return data
+
+
+def new_tests(root,lists,studies):
+    from mix_lock import locked,results
+    key=locked()
+    doc=read(root/"mix/results.json")
+    assert doc["lock"]==key
+    groups=read(root/"mix/waves.json")["groups"]
+    raw={m:results(m,"new",key) for m in MODELS}
+    assert all(sha(root/f"mix/{m}-new.npz")==doc["scores"][m] for m in MODELS)
+    from mix_blind_stats import verify_scores
+    from mix_blind import locked as blind_lock
+    from mix_between import locked as finer_lock
+    locks=(key,finer_lock(),blind_lock())
+    control=read(root/"mix/blind/results.json")
+    assert control["control"]==locks[2] and control["primary"]==key
+    for m in MODELS:
+        raw[m].update(verify_scores(m,locks,False))
+        assert sha(root/f"mix/blind/{m}-new.npz")==control["models"][m]["scores"]
+    for split in ("mixed","replication"):
+        lists[split]=groups
+        studies[split]=mixed_test(groups,raw,doc["models"],doc["scores"],split=="replication",control["models"])
+    usage=read(root/"mix/use.json")
+    assert usage["lock"]==key and usage["original"]==sha(root/"mix/results.json")
+    assert usage["draws"]==20000 and usage["minimum"]==19500
+    for m,record in studies["mixed"]["models"].items():
+        assert sorted(record["training"]["changes"])==usage["recipes"]
+        record["usage"]=usage["models"][m]["primary"]
 
 
 def stability_summary(root,earlier):
@@ -200,10 +335,11 @@ def render(info,out,field=None):
     scores=json.dumps(field or {},ensure_ascii=False,separators=(",",":"),allow_nan=False)
     assert "<" not in scores
     out.write_text(tpl.replace("@@PAYLOAD@@",raw).replace("@@NATURAL@@",scores))
-    print("Offline pairs",out,sum(len(v["groups"]) for v in info.values()),"quartets",len(SEEDS),"fits",sha(out))
+    print("Offline pairs",out,sum(len(v["groups"]) for k,v in info.items() if k!="replication"),
+          "distinct quartet groups",len(info),"controlled views",sha(out))
 
 
-def script(held,out):
+def script(held,out,mixed=None):
     from decimal import Decimal, ROUND_HALF_UP
     def number(value,signed=False,places=1):
         z=Decimal(str(value)).quantize(Decimal(1).scaleb(-places),rounding=ROUND_HALF_UP)
@@ -213,6 +349,8 @@ def script(held,out):
     study=read(Q/"evidence/review/controlled.json")["splits"]["confirmation"]["models"]
     natural=read(Q/"evidence/review/human.json")["models"]
     agreement=read(Q/"prediction_check.json")["models"]
+    if mixed is None:
+        mixed=read(Q/"evidence/mix/results.json")["models"]
     data=dict(groups=str(study["qwen"]["groups"]),names=str(len(held["sources"]["labels"])))
     for m,code in (("qwen","q"),("dasheng","d")):
         assert study[m]["groups"]==40
@@ -221,6 +359,13 @@ def script(held,out):
         data[code+"_gain"]=number(row["cued"]["gain"]["mean"],True)
         data[code+"_inv"]=number(row["cued"]["gain_I"]["mean"],True)
         data[code+"_dm"]=number(row["equal"]["fixed_minus_M"]["mean"],True)
+        x=mixed[m]
+        k=x["choice"]["selected"]
+        z=x["primary"]["levels"]
+        data[code+"_train"]=f"{k*6.25:g}"
+        data[code+"_eP"]=number(z[f"early{k:02d}"]["P"]["mean"])
+        data[code+"_fxP"]=number(z["fixed"]["P"]["mean"])
+        data[code+"_newinv"]=number(x["cued"]["all"]["gain_I"]["mean"],True)
         data[code+"_lb"]=number(natural[m]["ten"]["standard"]["contrasts"]["original"]["independent"][0],True,2)
     for key,field in (("q_un","P"),("q_frame","frame_P")):
         data[key]=number(held["models"]["qwen"]["estimates"]["source"][field][0])
@@ -236,7 +381,7 @@ def listening(groups,data,split):
     """A private page next to the cached test recordings, with relative URLs and no server."""
     folder = HERE/"build"
     folder.mkdir(exist_ok=True)
-    folder_key="review/confirmation" if split=="confirmation" else split
+    folder_key={"confirmation":"review/confirmation","mixed":"mix/test","replication":"mix/test"}.get(split,split)
     recordings = (Q/"build"/folder_key/"mixtures").resolve()
     for g,row in zip(groups,data["groups"],strict=True):
         clips = []
@@ -273,6 +418,7 @@ def main():
     assert len(names)==40 and [r["index"] for r in names]==list(range(40))
     lists["confirmation"]=groups
     studies["confirmation"]=confirmation(names,root)
+    new_tests(root,lists,studies)
     human=natural_summary(root,read(root/"review/human.json")["models"])
     assert all("ten" in item["tests"] and "stress" in item["tests"] for item in human.values())
     render(studies,HERE/"four.html",human)

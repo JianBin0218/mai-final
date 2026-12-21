@@ -1,12 +1,12 @@
 \apppage{Natural recordings and independent training runs}{people}{%
 \begin{panel}
 \sformat
-\caption{\textbf{Does retention survive independent fits?} Compare Lab and Matched on 100 files or 20 unbalanced files ($\dagger$). Sixteen pools six and ten. Thirty uses only later Qwen fits. Share swaps, draw fits independently across families and jointly within the Wide--Lab lineage.}
+\caption{\textbf{Does retention survive independent fits?} On 100 files or 20 unbalanced files ($\dagger$), $M,P$ use Matched (192 mixtures). Lab gives paired accuracy. Bal.\ gives Lab single accuracy with positives and negatives weighted equally per file. Sixteen combines six and ten. Thirty uses later Qwen fits. Intervals share swaps and draw fits independently across families.}
 \label{tab:replication}
 \setlength{\tabcolsep}{1.75pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrcccc@{}}
 \toprule
-Reader & Fits & Lab & $M$ & $P$ & Lab $-M$ & Lab $-P$ & Lab $-$ Wide & Lab $-$ Raw\\
+Reader & Fits & Lab & Bal. & $M$ & Lab $-M$ & Lab $-P$ & Lab $-$ Text & Lab $-$ Wide\\
 \midrule
 \rows{review_sensitivity}
 \bottomrule
@@ -28,7 +28,7 @@ Reader & Files & Writer & $M$ & $P$ & $M-P$ & Lab $-M$ & $G_{\mathcal I}$\\
 \medskip
 \begin{panel}
 \sformat
-\caption{\textbf{Lab minus Matched $M$ (pp), ten fits.} Both requires both layouts correct. Novel excludes support and development stems (251 pairs weighted equally on 88 files). Strict keeps 24 swaps outside earlier uploader inventories.}
+\caption{\textbf{Lab minus Matched $M$ (pp), ten fits.} \emph{Both} requires success in both layouts. Novel excludes support and development stems (251 pairs weighted equally on 88 files). Strict keeps 24 swaps outside earlier uploader inventories.}
 \label{tab:naturalrobust}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
 \toprule
@@ -40,7 +40,7 @@ Reader & Original metric & Both & Novel & Strict\\
 \end{panel}}
 \begin{twoparts}
 \paragraph{Sampling.}
-Adaptation (472), development (80) and test (100) have disjoint uploaders. Test includes 80 train and 20 validation files. Of 400 prompts, 89 recur and 192 have split votes. Other inventories share 51 uploaders. Only one further balanced file was available. From 21 mixed-label uploaders we take 20 in hash order for swaps, all from validation. Seventeen have three positives, three have one. The official test stays unused.
+Adaptation (472), development (80) and test (100) have disjoint uploaders. Test includes 80 train and 20 validation files. Of 400 prompts, 89 recur and 192 have split votes. Other inventories share 51 uploaders. Only one further balanced file was available. From 21 mixed-label uploaders we take 20 in hash order for swaps, all from validation. With 54 positives in 80 questions, always answering yes gives 67.5\% single accuracy and zero pairs. The official test stays unused.
 
 \paragraph{Scoring.}
 Average opposite-label pairs within files, both layouts and both remaining cues. $M$ allows separate writes. Swap keeps labels fixed.

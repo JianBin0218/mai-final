@@ -6,6 +6,31 @@ Here the constraint applies twice. Store exactly 32 KiB on Qwen2-Audio or 28 KiB
 
 [Development plan and decision criteria](PLAN.md) · [First source list](evidence/parents.json) · [Withheld-name protocol](TRANSFER.md) · [Single-record interface](record.py) · [CPU tests](test_cpu.py)
 
+## What a failure on another question tells us
+
+[CarryKV, Section 5.4](https://arxiv.org/pdf/2612.12618#page=8) tests a text cache on its original question and other questions across swapped histories. [Zheng et al.](https://arxiv.org/abs/2612.16320) find that focusing summaries on an immediate question can cost later answers. In audiovisual QA, [Wang et al.](https://arxiv.org/abs/2611.23085) select reusable tokens before any question. Our design manipulates the truth of the earlier prompt independently of the target sound. It separates complete tracking of that truth, complete reversal and responses that never change under either earlier prompt. Training can change the sign of the first contrast even while both families of fits repeat their own first answers.
+
+Let d be the share of **all** trials in which the target response stays unchanged on each recording across both earlier cues and neither cue answers the pair correctly. The gain J on unchanged responses uses the same denominator. With only M, P and signed tracking S, the sharp lower bound on J never exceeds zero. Adding d gives a positive lower bound exactly when d > 1 − M. This certifies a property of the sample. Resampling asks a separate question about uncertainty. The [proof and design](mix_extension.md) include the full feasible range. The [exact check](mix_theory.py) enumerates 4,096 deterministic responses and verifies all ten vertices. The [new experimental report](mix_study.md) compares the ranges, direct estimates and sampling intervals.
+
+[Omitting the writing question](mix_blind_results.md) separates removing the prompt when using a fitted Matched+ writer from training without it at the same exposure. These two question-independent controls keep the original language-model architecture and read positions. Neither changes the main development choice.
+
+The [change-rate analysis](mix_use.md) asks when a single static writer beats every one of the seven early recipes on a mix of repeated and changed questions. It uses the observed pairs or individual answers from the same 48 quartets. This post hoc sensitivity check leaves all selection and original-retention criteria in place.
+
+### A second intervention at the same exposure
+
+The [main plan](mix_protocol.md) changes which question enters the original language-model writer on 0, 6.25, 12.5, 25, 50, 75 or 100 percent of training examples. Within each seed we reuse the initialization, examples, read prompts, targets, answer layout, batch order and 448 updates. On 32 development quartets, seed 17 picks the highest follow-up score subject to retaining original performance within five points of 0%. Five other fits evaluate those choices on 48 additional quartets. Both choices stayed the same after [three secondary development checks](mix_between_results.md).
+
+| Reader | Chosen training share | Original | Follow-up | Fixed | Fixed minus chosen original in points | Fixed minus chosen follow-up in points |
+|---|---:|---:|---:|---:|---:|---:|
+| Qwen2-Audio | 25% | 66.43% | 8.96% | 72.24% | +5.81 [−1.02, +14.12] | +63.28 [+57.59, +69.01] |
+| MiDashengLM | 0% | 67.73% | 6.58% | 72.86% | +5.13 [+1.12, +9.19] | +66.29 [+60.16, +72.41] |
+
+Fixed passes all three criteria against both selected writers. Against 0%, Qwen's original difference is −1.61 [−5.73, +2.58] points, missing retention. On Qwen, 25% training gains 2.21 points on follow-ups but loses 7.42 points on originals relative to 0%. MiDashengLM's development choice keeps the original recipe. Even a [fixed lottery over the seven recipes](mix_frontier.md) has a large shortfall under retention. This is a comparison of specific training schedules. Several fits struggled on the training examples themselves.
+
+The six frozen Cued fits on these **same 48 groups** again show gains outside full tracking or inversion. These are +27.59 [+21.92, +33.68] and +5.13 [+2.27, +8.25] points. All leave-one-fit intervals stay positive in this sample. Invariant contributions are +18.62 [+14.43, +23.11] and +1.19 [−0.72, +3.52]. The [report](mix_study.md) also gives equal-name and 32-group checks. Forty-three of the 192 uploaders contributed other material to the previous 40 groups. The 32-group subset excludes them.
+
+[Pretest choices and weights](evidence/mix/lock.json) · [Additional no-question lock](evidence/mix/blind/lock.json) · [Results and sensitivities](evidence/mix/results.json) · [Transfer to the earlier natural files](evidence/mix/natural.json) · [Change-rate sweep](evidence/mix/use.json)
+
 ## Replacing an earlier question and replacing the writer
 
 [Follow-up estimates](review_study.md) · [Decision rules](review_protocol.md) · [Reference sensitivity](review_reference.md) · [Cue oracle](review_scope.md) · [Exact limits](review_region.py)
@@ -287,6 +312,19 @@ taskset -c 0-3 python3 -B "$q/review_stability.py" check
 taskset -c 0-3 python3 -B "$q/stability_scores.py" complete
 taskset -c 0-3 python3 -B "$q/stability_scores.py" audit
 taskset -c 0-3 python3 -B "$q/stability_report.py" check
+taskset -c 0-3 python3 -B "$q/mix_privacy.py" check
+taskset -c 0-3 python3 -B "$q/mix_lock.py" complete
+taskset -c 0-3 python3 -B "$q/mix_theory.py" check
+taskset -c 0-3 python3 -B "$q/mix_stats.py" check
+taskset -c 0-3 python3 -B "$q/mix_natural.py" check
+taskset -c 0-3 python3 -B "$q/mix_law.py" check
+taskset -c 0-3 python3 -B "$q/mix_test.py" --complete
+taskset -c 0-3 python3 -B "$q/mix_report.py" check
+taskset -c 0-3 python3 -B "$q/mix_between.py" check
+taskset -c 0-3 python3 -B "$q/mix_between_stats.py" check
+taskset -c 0-3 python3 -B "$q/mix_blind.py" check
+taskset -c 0-3 python3 -B "$q/mix_blind_stats.py" check
+taskset -c 0-3 python3 -B "$q/mix_use.py" check
 taskset -c 0-3 python3 -B "$q/merging.py"
 taskset -c 0-3 python3 -B "$q/prediction_check.py"
 ```
@@ -426,3 +464,43 @@ review_python "$q/stability_report.py" write
 A reconstruction yields new timings, feature digests and locks. Numerical differences can also arise from BF16 kernels, model-library versions, batching and device-dependent initialization. The matched-exposure writer batches equal-length prefixes and keeps the original loss, token parameters and calibration rule. Compare each reader's `vectorization.json` with the archived single-example implementation. The exact receipt applies to replay from the original logits. No official Clotho-AQA test answers enter the follow-up.
 
 </details>
+
+### Reconstructing the mixed-writer test
+
+Use the original review inputs and immutable checkpoints for Matched+, Cued and Fixed. Keep the frozen encoder caches for the varied training set, development set and 100 natural files. The 20 stress files come from the review study. The [protocol](mix_protocol.md) and [complementary bound](mix_frontier.md) describe training and selection. Use the same working directory layout and single-device launcher as above. In a separate reproduction copy, start `evidence/mix` with the published `parents.json`, `waves.json`, `design.json`, `theory.json` and both readers' `init-*` files. Start without a previous `build/mix` directory. Initialization hashes must equal Matched+ for every seed. Reusing those tensors avoids hardware-dependent reinitialization. The audio command retrieves the listed IDs and verifies the manifest before training.
+
+~~~bash
+set -euo pipefail
+q=final_event_k4/four_query
+export CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+mix_python() { taskset -c 0-3 .venv/bin/python -B "$@"; }
+mix_model() { mix_python "$q/launch.py" "$@"; }
+mix_python "$q/mix_sources.py" audio
+mix_python "$q/mix_design.py"
+mix_python "$q/mix_test.py"
+REUSE_POOL_MIB=33500 mix_model mix_fit qwen,dasheng pilot
+REUSE_POOL_MIB=33500 mix_model mix_fit qwen,dasheng replicate
+mix_python "$q/mix_between.py" design
+REUSE_POOL_MIB=33500 mix_model mix_between_fit dasheng,qwen
+mix_python "$q/mix_blind.py" design
+REUSE_POOL_MIB=33500 mix_model mix_blind_fit qwen,dasheng
+mix_python "$q/mix_privacy.py" scrub
+mix_python "$q/mix_lock.py" lock
+mix_python "$q/mix_between.py" lock
+mix_python "$q/mix_blind.py" lock
+REUSE_POOL_MIB=33500 mix_model mix_blind_infer qwen,dasheng write
+REUSE_POOL_MIB=31200 mix_model mix_blind_infer qwen,dasheng read
+mix_python "$q/mix_lock.py" complete
+mix_python "$q/mix_stats.py" save
+mix_python "$q/mix_natural.py" save
+mix_python "$q/mix_law.py" save
+mix_python "$q/mix_test.py" --complete --files
+mix_python "$q/mix_report.py" save
+mix_python "$q/mix_between_stats.py" save --files
+mix_python "$q/mix_blind_stats.py" save --files
+mix_python "$q/mix_use.py" save
+~~~
+
+The [secondary analysis](mix_between.md) adds three development fractions. It requires reproducing the two motivating Qwen development rates exactly. If either differs, keep the published analysis for replay and run the seven-point study alone by omitting the `mix_between*` and `mix_blind*` commands and using `mix_infer` for both inference stages. The [no-stem control](mix_blind.md) binds its test to both earlier locks. The combined driver invokes the original evaluator for every primary condition, evaluates the finer choice only if it changes, then scores Omit and Blind+ with the same acoustic features.
+
+The two inference stages run in separate processes. The reading stage checks each file's length and SHA-256 digest and disables access through the model's audio loader. The optional local byte audit requires the actual records, which are excluded from distribution. Scores, per-fit traces, byte counts and hashes support the offline replay. A new fit can have a different trace, elapsed time or device stamp. The metadata records a hash of each device identifier before computing the new lock for that reproduction.

@@ -1,12 +1,15 @@
 \begin{table*}[t]
 \sformat
-\caption{\textbf{What does the first question cost?} On \rv{groups} further quartets we change only the writing cue within a row ($G=M-P$), then replace the entire writer with \arm{Fixed} ($\Delta M,\Delta P$). $M,P$ and repetition of the model's own initial decision are percentages. $100S$ is signed. Changes in pp include 95\% intervals resampling quartets and fits together. Matched uses 192 mixtures. Matched$+$, Cued and Fixed share the same exposure on 1,344. A star selects each writer's own development optimum. A repeated row uses identical weights.}
+\setlength{\tabcolsep}{1.65pt}
+\caption{\textbf{Can an early writer learn to handle a change of question?} At 10,752 examples per fit, vary the share of cross-slot training. Choose the highest development $P$ with $M$ at most five points below Matched$+$ (0\%). \textbf{Bold} gives the selected test rates on 48 new quartets and five other fits. Omit drops the question at writing with Matched$+$ weights. Blind$+$ also omits it during training. $M,P$ are percentages. Differences in points compare with 0\%, except for the last row. The 95\% intervals resample quartets and fits, paired across language-model writers and independent for \arm{Fixed}.}
 \label{tab:fixed}
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrccc@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrccrrcc@{}}
 \toprule
-Reader & Early writer & $M$ & $P$ & $100S$ & Repeat & $G$ within writer & Fixed $\Delta M$ & Fixed $\Delta P$\\
+& \multicolumn{4}{c}{Qwen2-Audio} & \multicolumn{4}{c}{MiDashengLM}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Cross-slot & $M$ & $P$ & $\Delta M$ & $\Delta P$ & $M$ & $P$ & $\Delta M$ & $\Delta P$\\
 \midrule
-\rows{review_confirmation}
+\rows{mix_grid}
 \bottomrule
 \end{tabular*}
 \end{table*}

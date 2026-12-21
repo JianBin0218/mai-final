@@ -18,18 +18,29 @@ def exercise(browser,path):
     page.goto(path.as_uri())
     assert not errors,errors
     cohorts = json.loads(page.locator("#data").text_content())
-    assert set(cohorts)=={"fresh","transfer","confirmation"}
+    assert set(cohorts)=={"fresh","transfer","confirmation","mixed","replication"}
+    assert cohorts["mixed"]["groups"]==cohorts["replication"]["groups"]
+    assert cohorts["mixed"]["seeds"]==[23,41,53,67,79] and cohorts["replication"]["seeds"]==[17,23,41,53,67,79]
+    assert page.locator("#study").input_value()=="mixed"
     checked = 0
     for split,data in cohorts.items():
         assert data["groups"] and not any("audio" in g for g in data["groups"])
         page.locator("#study").select_option(split)
         assert not page.locator("audio").count()
-        assert page.locator("#reference").input_value()=={"fresh":"matched","transfer":"frame","confirmation":"equal"}[split]
+        active=page.evaluate("()=>model")
+        newer=split in ("mixed","replication")
+        focus=data["models"][active].get("focus")
+        assert page.locator("#reference").input_value()==(focus or {"fresh":"matched","transfer":"frame","confirmation":"equal"}[split])
+        assert page.locator("#trainPanel").is_visible()==newer
+        for component in ("#usage","#criteria"):
+            assert page.locator(component).is_visible()==(split=="mixed")
         for m in ("qwen","dasheng"):
             page.locator("#"+m).click()
             assert page.locator("#"+m).get_attribute("aria-pressed")=="true"
+            if split=="mixed":
+                page.locator("#recipeControls .lock").click()
             for k,r in data["models"][m]["readers"].items():
-                factor=4 if k in ("matched","equal","selected") else (3 if k in ("cued","tuned") else 1)
+                factor=4 if k.startswith("early") or k in ("matched","equal","selected") else (3 if k in ("cued","tuned") else 1)
                 n = len(data["groups"])*r["n"]*32*factor
                 assert len(r["letters"])==n and set(r["letters"])<={"A","B","="}
                 result = page.evaluate("k=>totals(k)",k)
@@ -41,8 +52,12 @@ def exercise(browser,path):
                     assert page.locator("#cueRows tr").count()==3
                     left,right=r["limits"]
                     assert left<=0 and left-1.e-8<=r["diagnostic"]["gain_I"]<=right+1.e-8
-                    assert page.locator("#identified .measure").count()==1
-                    assert page.locator("#cueRate .range").count()==(3 if split=="confirmation" else 0)
+                    assert page.locator("#identified .measure").count()==2
+                    d=check["D"]
+                    a,b=r["limits_d"]
+                    assert left-1.e-8<=a<=check["gain_I"]+1.e-8 and check["gain_I"]<=b+1.e-8<=right+2.e-8
+                    assert abs(a-max(-r["p"],r["m"]+d-100))<1.e-8 and abs(b-min(d,r["m"],100+r["m"]-2*r["p"]-d))<1.e-8
+                    assert page.locator("#cueRate .range").count()==(3 if split=="confirmation" or newer else 0)
                     for button,kind in (("sameCase","I"),("directionCase","E")):
                         page.locator("#"+button).click()
                         if not page.locator("#"+button).is_disabled():
@@ -52,11 +67,19 @@ def exercise(browser,path):
                 assert abs(100*result["hit"]/result["n"]-r["p"])<1.e-8
                 checked += n
             assert page.locator("#mixture").is_visible()==(split=="confirmation")
+            if split=="mixed":
+                check_training(page,data["models"][m])
+            if split=="replication":
+                assert page.locator("#testDeltas .replica").count()==4
+                assert not page.locator("#recipeControls button").count()
             if split=="confirmation":
                 page.locator("#mixture").evaluate("x=>x.open=true")
             for language in ("zh-Hant","en"):
                 if page.locator("html").get_attribute("lang")!=language:
                     page.locator("#language").click()
+                if split=="mixed":
+                    verify_criteria(page,data["models"][m],m)
+                    verify_use(page,data["models"][m])
                 for w in (1220,915,390,340):
                     page.set_viewport_size({"width":w,"height":1000})
                     assert page.evaluate("document.documentElement.scrollWidth")<=w
@@ -80,14 +103,14 @@ def exercise(browser,path):
                         continue
                     page.locator("#reference").select_option(target)
                     counts = page.locator("#stats .tally")
-                    assert counts.count()==(2 if target=="matched" or split=="confirmation" else 3)
-                    selected = counts.nth(0 if target=="matched" or split=="confirmation" else 2)
+                    assert counts.count()==(2 if target=="matched" or split=="confirmation" or newer else 3)
+                    selected = counts.nth(0 if target=="matched" or split=="confirmation" or newer else 2)
                     printed = selected.locator("b").inner_text().splitlines()[0]
                     ci = data["models"][m]["ci"]["vs_"+target]
                     assert abs(float(printed)-ci[0])<=.00500001
                     if split=="confirmation":
                         verify_mix(page,data["models"][m],target)
-                    if target not in ("matched",{"transfer":"frame","confirmation":"equal","fresh":"current"}[split]):
+                    if target not in ("matched","early00",data["models"][m].get("focus") or {"transfer":"frame","confirmation":"equal","fresh":"current"}[split]):
                         continue
                     for mode in ("rescue","miss"):
                         page.locator("#"+mode).click()
@@ -111,6 +134,108 @@ def exercise(browser,path):
         assert not errors,errors
     ctx.close()
     print("Verified",checked,"native option decisions over both models, English and Chinese on four widths.")
+
+
+def check_training(page,record):
+    spec=record["training"]
+    assert spec["selected"]==record["focus"]
+    assert page.locator("#recipeControls [data-recipe]").count()==7
+    assert page.locator("#recipeControls [data-control]").count()==2
+    page.locator("#notes").evaluate("x=>x.open=true")
+    stamp=page.locator("#hash").text_content()
+    assert record["sha"] in stamp and record["control_sha"] in stamp,stamp
+    page.locator("#notes").evaluate("x=>x.open=false")
+    assert page.locator("#recipeControls .lock").get_attribute("data-recipe")==record["focus"]
+    before=page.locator("#testConclusion").inner_text()
+    for key in sorted(spec["changes"]):
+        page.locator('[data-recipe="'+key+'"]').click()
+        assert page.locator("#reference").input_value()==page.locator("#cueWriter").input_value()==key
+        assert page.locator("#recipeControls .on").get_attribute("aria-pressed")=="true"
+        assert page.locator("#testConclusion").inner_text()==before
+        vals=page.locator("#testDeltas .replica b").all_inner_texts()
+        assert len(vals)==4
+        metrics=[spec["changes"][key][k] for k in ("M","P")]+[record["ci"][p+key] for p in ("orig_","vs_")]
+        for text,actual in zip(vals,metrics,strict=True):
+            nums=text.replace("[","").replace("]","").replace(",","").split()
+            assert len(nums)==3
+            assert max(abs(float(a)-b) for a,b in zip(nums,actual))<.0050001
+    for key in ("omit","blind"):
+        page.locator('[data-control="'+key+'"]').click()
+        assert page.locator("#reference").input_value()==key
+        assert not page.locator("#cuePanel").is_visible()
+        assert record["readers"][key]["m"]==record["readers"][key]["p"]
+        vals=page.locator("#testDeltas .replica b").all_inner_texts()
+        metrics=[spec["controls"][key][k] for k in ("M","P")]+[spec["refit"],record["ci"]["vs_"+key]]
+        assert len(vals)==4
+        for text,actual in zip(vals,metrics,strict=True):
+            nums=text.replace("[","").replace("]","").replace(",","").split()
+            assert len(nums)==3
+            assert max(abs(float(a)-b) for a,b in zip(nums,actual))<.0050001
+        prior=page.locator('[data-row="'+key+'"]').inner_text()
+        page.locator("#swap").click()
+        assert page.locator('[data-row="'+key+'"]').inner_text()==prior
+    page.locator('[data-recipe="'+record["focus"]+'"]').click()
+    assert page.locator("#cuePanel").is_visible()
+
+
+def verify_criteria(page,model,m):
+    page.locator("#criteria").evaluate("x=>x.open=true")
+    path=HERE.parents[1]/"four_query/evidence/mix/results.json"
+    raw=json.loads(path.read_text())["models"][m]["primary"]
+    assert page.locator("#criteriaCards table").count()==3
+    for name in ("policy","fixed_selected","fixed_zero"):
+        z=raw["contrasts"][name]
+        cells=page.locator(f'#criteriaCards [data-contrast="{name}"] tbody td:not(:first-child)')
+        assert cells.count()==6
+        texts=cells.all_text_contents()
+        checks=[]
+        for i,metric in enumerate(("M","P","level")):
+            for j,method in enumerate(("groups",z["fit_scheme"])):
+                if metric=="level" and method=="independent":
+                    method="paired"
+                v=z[metric][method][0]
+                symbol,value=texts[2*i+j].split()
+                assert abs(float(value.strip("%"))-v)<=.005001
+                good=(v>=-5,v>0,v>50)[i]
+                assert symbol==("✓" if good else "✗")
+                assert cells.nth(2*i+j).get_attribute("class")==("good" if good else "bad")
+                checks.append(good)
+        assert all(checks)==raw["decisions"][name]==model["training"]["decisions"][name]
+
+
+def verify_use(page,model):
+    """Exercise the post hoc control at each share and recover pair scores independently."""
+    page.locator("#usage").evaluate("x=>x.open=true")
+    actual=page.evaluate(r"""()=>{
+      const el=document.querySelector('#useRate');
+      const set=i=>{el.value=i;el.dispatchEvent(new Event('input'))};
+      const rows=Array.from({length:101},(_,i)=>{
+        set(i);return [document.querySelector('#useValue').textContent,
+          ...[...document.querySelectorAll('#useRows section')].map(section=>
+            [section.dataset.unit,...[...section.querySelectorAll('b')].map(v=>v.textContent.replaceAll(',',''))])];
+      });
+      set(10);return rows;
+    }""")
+    arms=sorted(model["training"]["changes"])
+    r=model["readers"]
+    assert len(arms)==7
+    for i,(label,*cards) in enumerate(actual):
+        assert label==f"{i}%" and [c[0] for c in cards]==["pair","single"]
+        for unit,recipe,gap,n,total,start in cards:
+            u=model["usage"][unit]
+            mean=u["means"]
+            c=u["crossed"]
+            name=arms[mean["best"][i]]
+            assert float(recipe.strip("%"))==int(name[5:])*6.25
+            assert abs(float(gap.split()[0])-mean["gap"][i])<=.005001
+            assert int(n)==c["point_count"][i] and int(total)==c["range_count"][i]<=int(n)
+            first=next((j for j,count in enumerate(c["range_count"]) if count>=19500),None)
+            assert c["first_percent"]==first
+            assert start in (("None","未達") if first is None else (f"{first}%",))
+            if unit=="pair":
+                candidates={k:((100-i)*r[k]["m"]+i*r[k]["p"])/100 for k in arms}
+                assert abs(max(candidates.values())-candidates[name])<1.e-8
+                assert abs(r["fixed"]["p"]-candidates[name]-mean["gap"][i])<1.e-8
 
 
 def verify_mix(page,model,k):
@@ -280,6 +405,9 @@ def listen(browser,path):
     assert pair()!=before
     page.locator("#study").select_option("confirmation")
     assert all("/build/review/confirmation/mixtures/" in name for _,name in pair())
+    for view in ("mixed","replication"):
+        page.locator("#study").select_option(view)
+        assert all("/build/mix/test/mixtures/" in name for _,name in pair())
     page.locator("#study").select_option("transfer")
     held = pair()
     assert all("/build/transfer/mixtures/" in name for _,name in held)
@@ -307,8 +435,8 @@ def guide(browser,path):
     assert {link.split("#")[0] for link in links}=={"four.html","report.pdf","poster.pdf"}
     assert all((path.parent/name.split("#")[0]).is_file() for name in links)
     examples = [link for link in links if "#" in link]
-    assert len(examples)==12
-    assert {v.split("#")[1].split("-")[0] for v in examples}=={"knock","confirmation","mixture","natural","phone","cutlery"}
+    assert len(examples)==16
+    assert {v.split("#")[1].split("-")[0] for v in examples}=={"knock","confirmation","mixture","natural","phone","cutlery","mixed","replication"}
     view = ctx.new_page()
     view.on("pageerror",lambda e:errors.append(str(e)))
     for link in examples:
@@ -317,6 +445,11 @@ def guide(browser,path):
         view.goto((path.parent/"four.html").as_uri()+"#"+mark)
         view.wait_for_function("k=>document.documentElement.lang===(k.endsWith('-en')?'en':'zh-Hant')",arg=mark)
         key=mark.split("-")[0]
+        if key in ("mixed","replication"):
+            view.wait_for_function("k=>document.querySelector('#study').value===k",arg=key)
+            assert view.locator("#trainPanel").is_visible()
+            assert view.locator("#reference").input_value()==view.evaluate("()=>data.models[model].focus")
+            continue
         if key in ("confirmation","natural"):
             view.wait_for_function("k=>document.querySelector('#study').value===k",arg=key)
             if key=="confirmation":

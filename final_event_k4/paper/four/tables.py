@@ -15,6 +15,7 @@ sys.path.insert(1,str(RESEARCH))
 import evidence as base
 import natural_numbers
 import review_numbers
+import mix_numbers
 
 base.BUILD = BUILD
 fmt = base.fmt
@@ -275,4 +276,5 @@ if __name__=="__main__":
     earlier()
     outcomes()
     print("Follow-up entries",review_numbers.render(base,RESEARCH))
+    print("Mixed training entries",mix_numbers.render(base,RESEARCH))
     (BUILD/"sources.json").write_text(json.dumps(base.inputs,sort_keys=True,indent=2)+"\n")

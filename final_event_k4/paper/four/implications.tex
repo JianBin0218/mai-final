@@ -1,20 +1,14 @@
 \section{Discussion}
 \label{sec:discussion}
 
-\paragraph{What did the writer learn?}
-Changing which memory gets read can make the reader repeat a wrong first answer. Conversely, a small $S$ can mask a large gain from writing with the target. These are claims about responses to particular cues. Another decoder might recover different facts.
+\paragraph{How often must questions change?}
+At change rate $x$, \arm{Fixed} gains $F-(1-x)M_k-xP_k$ over recipe $k$, where $F$ is static accuracy. Check both endpoints to beat all seven throughout $[x,1]$. On 48 groups we require 19,500 wins in 20,000 quartet-and-fit draws. The first whole percentages are \mx{qwen/use/pair/crossed} and \mx{dasheng/use/pair/crossed} for pairs (Qwen, MiDashengLM), \mx{qwen/use/single/crossed} and \mx{dasheng/use/single/crossed} for single answers. This post hoc check describes resampling stability with the same two question pools. It estimates no real-world rate.
 
-\paragraph{When would we prefer a static writer?}
-Suppose a fraction $x$ of requests switch slots. Keeping each type of pair equally weighted within its class, the advantage of \arm{Fixed} is $\Delta M+xG$. Against Matched$+$ on the new Qwen sample the means cross at $x=\rv{qwen/new/equal/intersection}\%$. This post hoc illustration leaves the separate retention test unchanged.
-
-\paragraph{Do four inputs save time?}
-Starting with host bytes, median warm times in ms are \fourval{qwen/time/fixed} and \fourval{dasheng/time/fixed} for \arm{Fixed}, \fourval{qwen/time/current} and \fourval{dasheng/time/current} for \arm{Cued}, and \fourval{qwen/time/full} and \fourval{dasheng/time/full} for full \arm{Frame}. Compare within device (RTX 6000 Ada and RTX PRO 5000 Blackwell, respectively). End-to-end times also depend on encoding, transmission and reuse.
-
-\paragraph{What does retention mean?}
-On the 80 familiar-name quartets \arm{Fixed} keeps \fourval{qwen/tracked/retained}\% and \fourval{dasheng/tracked/retained}\% of original successes under seed matching. A net gain allows individual losses. Training-free merging trails at four positions (Table~\ref{tab:merging}).
+\paragraph{Cost and retention.}
+Starting from host memory, \arm{Fixed} and \arm{Cued} take \fourval{qwen/time/fixed} and \fourval{qwen/time/current}\,ms on Qwen, \fourval{dasheng/time/fixed} and \fourval{dasheng/time/current}\,ms on MiDashengLM (different devices). \arm{Fixed} keeps \fourval{qwen/tracked/retained}\% and \fourval{dasheng/tracked/retained}\% of Matched original successes on 80 quartets with paired fits.
 
 \paragraph{Scope.}
-Both models use Qwen-family decoders. Controlled pairs have fixed slots and templated questions. Natural pairs use public training and validation splits. Exchanging recordings need not reverse the answer.
+Both readers use Qwen-family decoders. We control sounds in fixed slots. Natural files come from public splits. Swapping audio need not reverse the answer.
 
 \paragraph{Conclusion.}
-Measure the effect of changing cues within a writer. Replacing the writer can rescue follow-ups while leaving retention against a stronger reference unresolved.
+Changing the cue recovers answers that direction misses. A static record improves follow-ups over both selected writers. Against Matched$+$ on Qwen, original retention remains unresolved.

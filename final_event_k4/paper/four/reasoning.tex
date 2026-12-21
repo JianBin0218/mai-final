@@ -29,7 +29,10 @@ Classify trials using only earlier answers. In $\mathcal E$ at least one of the 
 \end{equation}
 Each term counts wins minus losses over \emph{all} trials. A positive $G_{\mathcal I}$ cannot arise just from cancellation between F and R. Even an oracle switching between the earlier answers separately on each recording has no effect there.
 
-Knowing $M,P,S$ exactly still cannot establish a positive $G_{\mathcal I}$. Its sharp lower bound is $\max(-P,M-1)$ (Appendix~\ref{app:bounds}). For example, let the current cue be perfect. Have both earlier cues always say yes, or have each choose a different target to call positive on both recordings. Both give $M=1$, $P=S=0$, with no F or R. Yet $G_{\mathcal I}$ is one in the first case and zero in the second.
+\paragraph{One extra count.}
+Write $J=G_{\mathcal I}$. Knowing $M,P,S$ gives the sharp lower bound $\max(-P,M-1)$. It can never establish a positive $J$. Even adding $C$ and the three failure rates in Table~\ref{tab:limits} leaves systems with $J=0$ and $J=1$ indistinguishable in one example.
+
+Count the earlier failures on $\mathcal I$ as a fraction of all trials, $d=\Pr(\mathcal I,e=0)$. On these trials both earlier cues fail. Even if every current error works against us, $J\ge d-(1-M)$. Given $M,P,S,d$, a positive $J$ is guaranteed \emph{exactly} when $d>1-M$ (Appendix~\ref{app:bounds}).
 
 \paragraph{A sufficient condition for reuse.}
 For a writer and reader independent of the first question, the complete design gives $\Pc=\Mc$ by symmetry. Let $L=\Mzero-\Mc$. Then
