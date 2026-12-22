@@ -56,13 +56,15 @@ def poster_evidence(page, text):
     """Check the actual answer cells, signed estimates and bar lengths on paper."""
     values = facts()
     sections = ["The Problem", "Three Ways to Store Audio",
-                "How the First Question Shapes Later Answers", "Results"]
+                "How the First Question Shapes Later Answers", "When the Next Question Is Unknown"]
     must = [TITLE, "Group 29", *sections,
             "Can a voice assistant answer a new question after the original recording is gone?",
             "Truth (A/B)", "Knock in A?", "Knock in B?", "Retrieval per method", "Frozen LM + queries",
             "Question-guided pooling", "Learned-query pooling", "Fixed (ours)", "Audio only",
             "Four vectors + current question", "Frozen reader",
-            "Net pairs recovered per 100 trials overall", "unchanged replies across first questions",
+            "Correct answers in training", "Bias score", "follows the first question’s correct answer",
+            "What if Cued sees the next question in advance?", "Net pairs recovered per 100 trials overall",
+            "Only pairs with unchanged replies, as in the first two rows of 01.",
             "48 controlled FSD50K groups", "5 runs each", "Equal training exposure",
             "A pair counts only if both answers are correct.", "Cued shares the Fixed readout (post hoc).",
             "Store the audio first. Bind the question at retrieval.", "Paul Sinnett", "CC BY 3.0"]

@@ -488,11 +488,21 @@ def guide(browser,path):
         assert article.count()==1 and article.get_attribute("lang").startswith(lang)
         assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,145,215,262]
         # Introduce the writers before interpreting the signed scores and gains.
-        methods, analysis = article.locator(".beat").all()[2:4]
+        methods, analysis, results = article.locator(".beat").all()[2:5]
         assert methods.locator(".loc").text_content().endswith("02")
         assert analysis.locator(".loc").text_content().endswith("03")
         assert all(name in methods.locator(".lines").text_content() for name in ("LM writer","Cued","Fixed"))
+        assert results.locator(".loc").text_content().endswith("04")
         assert "19" in analysis.locator(".cue").text_content()
+        # In the diagnostic only, Cued can see the follow-up at storage.
+        early = "先看到追問" if lang=="zh" else "in advance"
+        unknown = "不知道下一題" if lang=="zh" else "no method knows the next question"
+        for selector in (".lines", ".cue"):
+            test = analysis.locator(selector).text_content()
+            comparison = results.locator(selector).text_content()
+            assert "Cued" in test and "Fixed" not in test
+            assert early in test and unknown in comparison.lower()
+            assert all(name in comparison for name in ("Cued", "Fixed"))
         assert article.locator(".qa section").count()==9
         closing = article.locator(".beat").last
         takeaway = ("先存聲音，讀取時再帶入問題" if lang=="zh" else

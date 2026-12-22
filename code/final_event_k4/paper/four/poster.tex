@@ -127,8 +127,8 @@
 \leftat{66}{635}{navy}{60}{\heavy How the First Question Shapes Later Answers}
 \draw[grid,line width=.65mm] (420.5,666)--(420.5,814);
 \leftat{35}{676}{slate}{44}{\heavy Training flips the LM writer’s bias}
-\leftat{440}{676}{blue}{44}{\heavy Qwen gains when Cued sees the follow-up}
-\leftat{35}{712}{slate}{34}{\medium Training labels}
+\leftat{440}{676}{blue}{44}{\heavy What if Cued sees the next question in advance?}
+\leftat{35}{712}{slate}{34}{\medium Correct answers in training}
 \midat{217}{712}{ink}{34}{\heavy Same}
 \midat{350}{712}{red}{34}{\heavy Opposite}
 \leftat{440}{712}{slate}{34}{\medium Net pairs recovered per 100 trials overall}
@@ -143,12 +143,12 @@
   \rightat{806}{\y}{\tone}{49}{\heavy \statval{\m_label}}
 }
 \draw[grid,line width=.62mm] (561,735)--(561,804);
-\leftat{35}{824}{slate}{32}{\medium + follows the first label \enspace / \enspace − inverts it}
-\leftat{440}{824}{slate}{32}{\medium Only pairs with unchanged replies across first questions.}
+\leftat{35}{824}{slate}{32}{\medium Bias score \enspace + follows the first question’s correct answer \enspace / \enspace − inverts it}
+\leftat{440}{824}{slate}{32}{\medium Only pairs with unchanged replies, as in the first two rows of 01.}
 
 % Every method is evaluated on controlled follow-ups at equal training exposure.
 \leftat{35}{887}{sea}{41}{\heavy 04}
-\leftat{66}{887}{navy}{60}{\heavy Results}
+\leftat{66}{887}{navy}{60}{\heavy When the Next Question Is Unknown}
 \rightat{806}{887}{slate}{32}{\medium 48 controlled FSD50K groups \enspace / \enspace 5 runs each \enspace / \enspace Equal training exposure}
 \leftat{35}{928}{ink}{36}{\heavy Follow-up accuracy}
 \foreach \x/\name in {192/Qwen2-Audio,513/MiDashengLM}{
