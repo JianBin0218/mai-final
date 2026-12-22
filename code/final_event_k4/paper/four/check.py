@@ -55,14 +55,27 @@ def logs(session=False):
 def poster_evidence(page, text):
     """Check the actual answer cells, signed estimates and bar lengths on paper."""
     values = facts()
-    must = ["Can audio memory answer a new question?", "Knocking in A?", "Knocking in B?",
-            "selected after scoring", "64 FSD50K source groups", "48 groups and six fits",
-            "divided by all trials", "48 FSD50K groups", "five fits", "10,752", "post hoc",
-            "32 KiB", "28 KiB", "four vectors", "original questions remains uncertain"]
+    must = [TITLE, "Group 29", "stored before any question", "Knock in A?", "Knock in B?",
+            "selected after scoring", "64 groups left, 48 right", "across all trials",
+            "48 FSD50K groups", "Five runs per method", "Equal training exposure",
+            "Four vectors read per question", "32 KiB", "28 KiB", "One caveat for Qwen",
+            "five-point margin", "trained only on first questions", "after the main test",
+            "Net pairs recovered per 100 trials", "over "+values["floor"]+"%"]
+    assert not any(term in text for term in ("95% interval", "Finding", "QR code"))
     for model in ("q", "d"):
         key = model + "_"
-        must.append("[" + values[key+"lo"] + ", " + values[key+"hi"] + "]")
-        assert text.count(values[key+"fixed"]+"%")==2
+        assert float(values[key+"fixed"]) > float(values["floor"])
+        assert text.count(values[key+"fixed"]+"%")==1
+        assert 0 < float(values[key+"bar"]) <= 20
+        assert values[key+"label"] == "+"+values[key+"bar"]
+    # Require the actual title and upper-right group tag, not just PDF metadata.
+    headings = [s for b in page.get_text("dict")["blocks"] for line in b.get("lines", []) for s in line["spans"]]
+    assert max(headings, key=lambda s: s["size"])["text"] == TITLE
+    tag, = [s for s in headings if s["text"] == "Group 29"]
+    assert tag["bbox"][0] > page.rect.width * .80 and tag["bbox"][3] < page.rect.height * .04
+    # The board shows point estimates. Keep the uncertainty check in the spoken caveat.
+    assert float(values["q_lo"])>0
+    assert float(values["d_lo"].replace("−","-"))<0<float(values["d_hi"])
     assert all(t in text for t in must), [t for t in must if t not in text]
     mm = 25.4 / 72
     words = [((x+r)*mm/2,(y+b)*mm/2,w) for x,y,r,b,w,*_ in page.get_text("words")]
@@ -75,9 +88,12 @@ def poster_evidence(page, text):
         cell(670,y,reply_a)
         cell(760,y,"No")
     fills = [[v*mm for v in path["rect"]] for path in page.get_drawings() if path["type"]=="f"]
-    for m,row,x in (("q",594,241),("d",627,537)):
-        for key,mid in (("agree",235),("oppose",359),("inv",638)):
+    for m,row,x in (("q",595,241),("d",630,537)):
+        for key,mid in (("agree",225),("oppose",352)):
             cell(mid,row,values[m+"_"+key])
+        cell(789,row,values[m+"_label"],6)
+        net = [r-l for l,t,r,b in fills if abs(l-558)<.1 and abs((t+b)/2-row)<.1]
+        assert len(net)==1 and abs(net[0]-8.7*float(values[m+"_bar"]))<.1
         for key,y in (("lm",932),("early",969),("fixed",1006)):
             label = values[m+"_"+key]
             cell(x+249,y,label+"%",14)
@@ -300,7 +316,7 @@ def evidence(report,poster):
             require(report[5],[fmt(z[k]["mean"],2,True) for k in ("gain","outside","gain_I","S")])
             if record is a["cued"]:
                 g=z["gain_I"]
-                require(poster,[fmt(g["mean"],2,True), *(fmt(t,2) for t in g["paired"])])
+                require(poster,[fmt(g["mean"],1,True)])
                 require(poster,[fmt(sum(z["P"]["by_seed"][1:])/5,1)+"%"])
             assert abs(z["gain_I"]["mean"]-(z["won_I"]["mean"]-z["lost_I"]["mean"]))<1.e-8
             bounds=record["bounds"]

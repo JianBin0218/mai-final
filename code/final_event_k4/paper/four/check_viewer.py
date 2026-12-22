@@ -504,7 +504,7 @@ def guide(browser,path):
                 box = doc[0].rect
                 assert abs(box.width*25.4/72-210)<1 and abs(box.height*25.4/72-297)<1
                 text = doc[0].get_text()
-                assert "Multimodal AI Final Project" in text and "\ufffd" not in text
+                assert "Multimodal AI Final Project" in text and "Group 29" in text and "\ufffd" not in text
                 if mode=="qa":
                     assert "+18.62" in text and "+41.77" in text and "4:22" not in text
                 else:

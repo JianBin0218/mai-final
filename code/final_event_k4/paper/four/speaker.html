@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
-<title>When to Bind a Question to Audio Memory · Five-minute poster session</title>
+<title>When to Bind a Question to Audio Memory · Group 29 · Five-minute poster session</title>
 <style>
 :root{--ink:#102642;--teal:#00685d;--blue:#31588c;--faint:#e7f4f0;--gray:#496177;--edge:#cfdae3;--line:#dce6ed;--paper:#fff;--spot:#ffbd85;--bar:0%;--scroll:145px}
 *{box-sizing:border-box}
@@ -27,6 +27,7 @@ header{padding-top:22px;padding-bottom:22px}
 .eyebrow,footer{justify-content:space-between;gap:10px;flex-wrap:wrap}
 .brand{color:var(--teal);font-size:.92rem;letter-spacing:.016em;font-weight:900;display:flex;align-items:center;gap:10px}
 .mark{height:30px;width:40px;flex:none;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.group{margin-left:auto;color:var(--teal);font-weight:900;font-size:.95em;white-space:nowrap}
 .actions,.tabs,.timer,.timerbox{gap:8px}
 .actions button{font-size:15px;min-height:36px}
 h1{font-weight:900;font-size:clamp(1.55rem,3.2vw,2.55rem);line-height:1.22;letter-spacing:-.024em;margin:.6em 0 .24em}
@@ -104,7 +105,8 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
  .cue{font-size:1.12rem}aside{padding:17px 15px}
  .tabs{width:100%}.tabs button{flex:1;padding-inline:6px}
 }
-@media(max-width:410px){.brand{font-size:.77rem}.actions{margin-left:auto}.display{padding-inline:14px}.tabs{gap:4px}}
+@media(max-width:560px){.actions{width:100%;justify-content:flex-end}}
+@media(max-width:410px){.brand,.group{font-size:.77rem}.actions{margin-left:auto}.display{padding-inline:14px}.tabs{gap:4px}}
 @page{size:A4;margin:12mm 14mm 11mm}
 @media print{
  :root{--ink:#102642;--teal:#00685d}
@@ -113,7 +115,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
  main{max-width:none;box-shadow:none;margin:0;border-top:3pt solid var(--teal)}
  header,article,footer{padding:0}header{padding-block:7pt 3pt}
  .actions,nav,.clock,.heading,.links,section.beat.live:before{display:none}
- .brand,.printhead{font-size:9.6pt}.printhead{color:var(--gray);display:block}
+ .brand,.group,.printhead{font-size:9.6pt}.printhead{color:var(--gray);display:block}
  .mark{width:24pt;height:16pt}.brand{gap:6pt}
  h1{font-size:19pt;margin:5pt 0 2pt;line-height:1.23}
  .printhead p{font-size:10pt}
@@ -129,24 +131,24 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
  .cue{font-size:12pt;line-height:1.42}.notes{margin:10pt 0 0;padding:9pt 12pt}
  .notes h3{font-size:11pt}.notes p{font-size:10.5pt;line-height:1.37;text-wrap:balance}.notes p+p{margin-top:3pt}
  .wrapup,footer{font-size:9.6pt;padding-block:6pt}
- .qa{padding-top:2pt}.qa section,.qa section:first-child{padding:7pt 0;break-inside:avoid;background:none}
- .qa h2{font-size:11.9pt;margin-bottom:2pt;line-height:1.2}.qa p{font-size:10.9pt;line-height:1.38}
+ .qa{padding-top:2pt}.qa section,.qa section:first-child{padding:8.5pt 0;break-inside:avoid;background:none}
+ .qa h2{font-size:11.9pt;margin-bottom:2pt;line-height:1.2}.qa p{font-size:11.6pt;line-height:1.44}
  [data-view=qa] .printhead p{display:none}
  [data-view=script] section.beat{display:block;padding-block:7pt}
  [data-view=script] .where{display:flex;align-items:baseline;gap:7pt;min-width:77pt;float:left}
  [data-view=script] time{line-height:1.3;font-size:11.9pt}
  [data-view=script] h2{display:inline-block;margin-right:9pt;font-size:12.3pt}
  [data-view=script] .point{display:inline-block;margin:0 0 1pt}
- [data-view=script] .lines{clear:both;margin-top:3pt;line-height:1.38;font-size:11.4pt}
+ [data-view=script] .lines{clear:both;margin-top:4pt;line-height:1.48;font-size:12.1pt}
  [data-view=script] .lines p{display:inline;margin:0}
- html[lang=en][data-view=script] .lines{font-size:11.2pt;line-height:1.27}
+ html[lang=en][data-view=script] .lines{font-size:11.6pt;line-height:1.35}
  html[lang=en][data-view=script] h2{font-size:11.8pt}
  html[lang=en][data-view=script] .point{font-size:9.5pt}
  [data-view=card] .cue{font-size:13.3pt}
  [data-view=card] section.beat{padding-block:10.9pt}
  .printhead h1{color:var(--ink)}
  [data-view=qa] .printhead h1{font-size:17.8pt}
- html[lang=en] .qa p{font-size:10.6pt;line-height:1.28}
+ html[lang=en] .qa p{font-size:11.2pt;line-height:1.35}
 }
 </style>
 </head>
@@ -155,11 +157,12 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
 <header>
   <div class="eyebrow">
     <div class="brand"><svg class="mark" viewBox="0 0 40 30" aria-hidden="true"><path d="M2 12v6 M8 7v16 M14 3v24 M20 11v8 M26 6v18 M32 10v10 M38 13v4"/></svg>Multimodal AI Final Project</div>
+    <span class="group">Group 29</span>
     <div class="actions"><button id="print"><span lang="zh-Hant">列印</span><span lang="en">Print</span></button><button id="switch">English</button></div>
   </div>
   <div class="heading">
-    <h1><span lang="zh-Hant">先問笑聲，還記得敲門嗎？</span><span lang="en">Can audio memory answer a new question?</span></h1>
-    <p><span lang="zh-Hant">全組 5 分鐘。目標 4:40 講完，保留 20 秒。藍字是指圖動作，不用念。</span><span lang="en">Five minutes per group. Aim to finish at 4:40 with 20 seconds to spare. Blue text is a stage direction.</span></p>
+    <h1><span lang="zh-Hant">先問笑聲，還記得敲門嗎？</span><span lang="en">When to Bind a Question to Audio Memory</span></h1>
+    <p><span lang="zh-Hant">全組 5 分鐘。目標 4:40 講完，保留 20 秒。藍字是指圖動作，不用念。</span><span lang="en">Five minutes per group. Aim to finish at 4:40 with 20 seconds to spare. Skip the blue cues.</span></p>
   </div>
   <div class="printhead">
     <h1 id="printtitle"></h1>
@@ -196,107 +199,107 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
     <section class="beat" data-start="0">
       <div class="where"><time>0:00</time><span class="loc">海報 01</span></div>
       <div>
-        <h2>哪一段有敲門聲？</h2>
-        <p class="point">指左上 A、B，停兩秒。</p>
+        <h2>哪一段有人敲門？</h2>
+        <p class="point">指 A 和 B，等聽眾回答。</p>
         <div class="lines">
-          <p>先看左上角這兩段聲音的波形。A 跟 B，哪一段有敲門聲？</p>
-          <p>開頭是同一段笑聲。接著 A 有四下敲門，B 只有一聲拍手。所以問「有人敲門嗎」，應該答 A 有、B 沒有。<b>兩段都答對，這一對才得分。</b></p>
-          <p>想像你有一個語音助理，錄音只能聽一次。你先問有沒有人在笑，過了一會兒才想問敲門。要是它照著第一題整理記憶，還能回答第二題嗎？</p>
+          <p>假設你的語音助理只能聽一次錄音。你先問「有人在笑嗎？」過一會兒才想起來，剛剛是不是有人敲門？</p>
+          <p>看這兩段。開頭是同一段笑聲。A 接著有四下敲門，B 只有一聲拍手。問有沒有敲門，<b>A 要答有，B 要答沒有。</b>兩段都答對才得分。</p>
         </div>
-        <p class="cue">笑聲相同。A 四下敲門，B 一聲拍手。A 有、B 沒有才得分。</p>
+        <p class="cue">先問笑聲，再問敲門。A 有，B 沒有。兩段都對才得分。</p>
       </div>
     </section>
     <section class="beat" data-start="45">
       <div class="where"><time>0:45</time><span class="loc">海報 01</span></div>
       <div>
-        <h2>只換寫入時看到的問題</h2>
-        <p class="point">指右上，先指前兩列，再移到第三列。</p>
+        <h2>換了首題，還是漏聽</h2>
+        <p class="point">指前兩列的叉，再指第三列。</p>
         <div class="lines">
-          <p>右邊是我們看完結果後挑的例子。把聲音壓成四個向量的模組，我們叫它寫入器。這裡的寫入器叫 Cued，存聲音的時候可以看一個問題。</p>
-          <p>三列用同一個 Cued，最後都問有沒有敲門。第一列，存的時候問笑聲，Qwen 說兩段都沒有敲門，漏掉了 A。第二列，改問呼吸。兩段都有笑聲，都沒有呼吸聲的標籤。所以<b>首題正解翻過來了，追問卻還是答兩個沒有。</b></p>
-          <p>到第三列，寫入時直接問敲門，Qwen 才答對這一對。</p>
+          <p>這是看完結果後挑的例子。我們用同一個寫入器 Cued，把每段聲音存成四個向量。存的時候，它看得到第一題。等我們問敲門，Qwen 只拿到這四個向量和眼前這題，看不到上次的答案。</p>
+          <p>先問笑聲，兩段都有。改問呼吸聲，兩段都沒有。<b>首題的正解反過來了，Qwen 卻兩次都漏掉 A 的敲門聲。</b></p>
+          <p>存的時候就問敲門，它才答對。可是我們事先怎麼知道下一題？</p>
         </div>
-        <p class="cue">最後都問敲門。笑聲題、呼吸題的正解相反，Qwen 兩次都說兩段沒有敲門。第三列才答對。</p>
+        <p class="cue">同一個模型。笑聲、呼吸，正解相反，卻都漏掉 A。存的時候問敲門才答對。</p>
       </div>
     </section>
     <section class="beat" data-start="100">
       <div class="where"><time>1:40</time><span class="loc">海報 02</span></div>
       <div>
-        <h2>把訓練的影響和提示的影響拆開</h2>
-        <p class="point">先指左邊的箭頭，再指右邊的區間。</p>
+        <h2>模型為什麼會答錯？</h2>
+        <p class="point">先看左邊正負號，再看右邊長條。</p>
         <div class="lines">
-          <p>追問會跟著首題的正解走嗎？左邊用語言模型當寫入器。訓練題的標籤都保持正確，只換每題讀到的記憶。如果配成一組的兩題正解總是相同，追問就傾向跟著首題正解走。如果總是相反，兩個模型的方向分數都從正變負。</p>
-          <p>可是，光看方向，解釋不了剛才漏掉的敲門聲。右邊回到同一個 Cued，只換寫入時的問題。我們特別看換了首題以後，A 的回答沒變、B 的回答也沒變的情況。讓它直接看追問，能救回多少？</p>
-          <p>在四十八組新錄音裡，救回來的扣掉反而答錯的，換算成<b>每一百次測試</b>，光是這一類，Qwen 就淨多答對將近十九對。MiDashengLM 約一點二對，區間跨過零。</p>
+          <p>左邊換個實驗，用語言模型來寫記憶。我們把正解相同的兩題配在一起訓練，兩個模型都傾向跟著首題正解答。改配正解相反的兩題，它們就傾向反著答。訓練標籤一直是對的。</p>
+          <p>再看右邊，回到剛才的 Cued。換了首題，Qwen 對 A 和 B 的回答各自都沒變。光看它跟著答還是反著答，就會漏掉這類錯誤。</p>
+          <p>如果存的時候改看目標問題呢？只算這類案例的得失，攤到全部測試，<b>Qwen 每百次淨多答對約十九對。</b>MiDashengLM 的改善還不確定。</p>
         </div>
-        <p class="cue">換訓練配對，方向翻轉。換兩個首題，A、B 各自的回答沒變。讓 Cued 改看追問後，光這類案例就讓 Qwen 每百次淨多答對約 19 對。</p>
+        <p class="cue">左圖偏向反轉。右圖只計換首題仍同答的得失，攤到全部測試，Qwen 每百次多答對約 19 對。</p>
       </div>
     </section>
     <section class="beat" data-start="170">
       <div class="where"><time>2:50</time><span class="loc">海報 03</span></div>
       <div>
-        <h2>不知道下一題時要怎麼存？</h2>
-        <p class="point">沿淺綠色流程從左向右指。</p>
+        <h2>還不知道下一題，怎麼存？</h2>
+        <p class="point">沿綠色流程指到四個向量，停一下。</p>
         <div class="lines">
-          <p>問題是，要等到追問出現才整理聲音，就得一直留著整段聲音的特徵。能不能一開始就只存四個向量？</p>
-          <p>沿著綠色這條路徑看。這個方法叫 <b>Fixed</b>。它在任何問題出現前，用四組學到的權重，分別對聲音特徵做加權平均，存成四個向量。之後每題都用同一份記憶。模型只看到這四個向量和當前問題，拿不到上次的答案，也不用重聽。</p>
+          <p>現實中，等到有人問敲門，錄音可能早就刪了。那我們能不能先把聲音存好，再問問題？</p>
+          <p>這就是 <b>Fixed</b>。它學會用四種方式，分別對聲音特徵做加權平均，存成四個向量。這時它還沒看過任何問題。之後不管問笑聲還是敲門，都讀同一份記憶，不用重聽。</p>
         </div>
-        <p class="cue">等追問要留整串特徵。Fixed 先存四個向量，每題重用。</p>
+        <p class="cue">第三列要先知道追問。Fixed 在問題出現前存四個向量，之後每題重用。</p>
       </div>
     </section>
     <section class="beat" data-start="215">
       <div class="where"><time>3:35</time><span class="loc">海報 04</span></div>
       <div>
-        <h2>哪一種寫法更能應付追問？</h2>
-        <p class="point">先指灰色，再比較藍綠兩列。</p>
+        <h2>先存聲音，追問答得更好</h2>
+        <p class="point">指兩條綠色，再對照藍色。</p>
         <div class="lines">
-          <p>還是這四十八組，這次每種方法各看五次訓練。訓練題數相同，每次只讀四個向量。灰色是語言模型照著首題寫，訓練配方用開發集從七種裡面挑。</p>
-          <p>請看藍色和綠色，這是事後補的比較。Cued 跟 Fixed 讀法一樣，寫入時只有 Cued 先看首題。從藍色換成綠色，Qwen 的成對正確率從三成左右升到七成二。MiDashengLM 從六成五升到七成三。<b>兩個模型都有進步，幅度差很多。</b></p>
+          <p>這裡看整體答對率。三種方法看過一樣多的訓練題，每題都讀四個向量。灰色的語言模型和藍色的 Cued 存的時候都看首題，綠色的 Fixed 只看聲音。</p>
+          <p>藍色和綠色讀法相同。改成先存聲音，Qwen 從三成升到七成二，MiDashengLM 從六成五升到七成三。<b>在這批受控測試中，兩個模型都答對了超過七成的錄音對。</b></p>
         </div>
-        <p class="cue">灰色從七種配方選出。藍綠是事後比較。Qwen 約 30% 到 72%，MiDashengLM 約 65% 到 73%。</p>
+        <p class="cue">藍綠讀法相同。Qwen 約 30% → 72%，MiDashengLM 約 65% → 73%。</p>
       </div>
     </section>
     <section class="beat" data-start="262">
       <div class="where"><time>4:22</time><span class="loc">海報 04</span></div>
       <div>
         <h2>回到那四下敲門</h2>
-        <p class="point">指最下方，再回到 A 的四下敲門。</p>
+        <p class="point">指下方限制，再回到 A。</p>
         <div class="lines">
-          <p>跟只練原題的版本比，還不能排除 Qwen 原題退步超過五個百分點。<b>從笑聲換到敲門，先存聲音、再看問題，讓兩個模型都答對了更多追問。</b></p>
+          <p>比起只練原題的版本，Qwen 的原題表現還可能退步。</p>
+          <p>但從笑聲換到敲門，<b>先存聲音，再問問題</b>，兩個模型都答對了更多追問。</p>
         </div>
-        <p class="cue">跟只練原題的版本比，Qwen 原題可能掉超過五點。先存聲音，兩個模型都答對更多追問。</p>
+        <p class="cue">原題仍有風險。從笑聲換到敲門，先存聲音，再問問題。</p>
       </div>
     </section>
     <aside class="notes">
-      <h3>時間不夠就從這裡收尾</h3>
-      <p>先問笑聲，模型可能漏掉敲門。在測試中，先存四個向量再問，兩個模型都答對更多追問。</p>
-      <p>多人分段可在 1:40 或 2:50 交棒。時間是全組共用，換人時讓計時繼續。</p>
+      <h3>時間不夠就這樣收尾</h3>
+      <p>從笑聲換到敲門，先存聲音再問，兩個模型都答對了更多追問。</p>
+      <p>可在 1:40 或 2:50 交棒，計時不中斷。</p>
     </aside>
-    <div class="wrapup"><b>4:40 – 5:00</b>　留給停頓或提問，也可以提早結束。主講不需要播放音訊或開啟展示頁。</div>
+    <div class="wrapup"><b>4:40 – 5:00</b>　留 20 秒給提問或停頓。</div>
   </div>
   <div class="qa">
-    <section><h2>只有二十秒，怎麼說？</h2>
-      <p>先問笑聲，再問敲門，模型可能就漏掉了。即使把首題改成呼吸聲，它還是漏掉同一聲敲門。先存四個向量再問，兩個模型都答對了更多追問。</p></section>
-    <section><h2>跟一般音訊壓縮比，新意在哪裡？</h2>
-      <p>我們能只改訓練配對，把追問對首題正解的依賴方向反過來。再以正解相反的兩個首題，量出方向分數沒捕捉到的錯誤，並證明只剩彙總成績時，還需記哪個失敗次數。四向量提供可測試的解法。</p></section>
-    <section><h2>首題答案有送回模型嗎？方向分數又是什麼？</h2>
-      <p>沒有。兩次讀取互不傳答案。把兩個首題與兩個追問交叉，四格全跟首題正解走的比例，減掉全反向的比例，再乘一百。分數可以是負值。反向訓練時，Qwen 和 MiDashengLM 的追問仍有 90.5% 和 80.6% 跟自己的首題預測相同。</p></section>
-    <section><h2>為什麼同答貢獻不是那一小群的正確率？</h2>
-      <p>為了知道這些案例占整體進步多少，分母用全部試次。48 組、六次訓練，Cued 改看當前題，Qwen 和 MiDashengLM 總增益為 +34.85 和 +5.18 個百分點，同答部分為 +18.62 和 +1.19 點。只有 Qwen 的同答貢獻區間完全大於零，這個差別會隨寫入器而變。</p></section>
-    <section><h2>定理多記的那個數是什麼？</h2>
-      <p>記 d，也就是兩個首題同答而且整對沒答對的次數占全部試次的比例。M 是寫入時就看見當前題的成對正確率。如果 d 大於 1 − M，就算把所有當前錯誤都算在同答部分，救回來的仍較多。這是樣本界限，實驗的統計區間要另外估。</p></section>
-    <section><h2>第三列已經答對了，為什麼還要 Fixed？</h2>
-      <p>第三列要等追問來了才整理整串聲音特徵。Fixed 先學好加權方式，每段只留四個 BF16 向量。Qwen 每個向量有 4,096 維，共 32 KiB。MiDashengLM 為 3,584 維，共 28 KiB。後續只讀這些向量和當前題。</p></section>
-    <section><h2>為什麼需要灰色和藍色兩條基線？</h2>
-      <p>灰色從七種換題訓練比例中，在原題退步不超過五點下選追問最高者，Qwen 25%、MiDashengLM 0%。每次訓練 1,344 段混音、10,752 題次、448 次更新。參數和算力仍不同。藍色 Cued 與 Fixed 讀法相同，事後比較的增益為 +41.77 和 +7.63 點。</p></section>
-    <section><h2>為什麼一邊六次、一邊五次？原題呢？</h2>
-      <p>同一批 48 組，第二區用六個既有 Cued 權重換提示。第四區比較各系統，排除用於選模的種子 17。Fixed 對只練原題的 Matched+，Qwen 原題差 −1.61 點，95% 區間 [−5.73, 2.58]，下限低於 −5，未確立非劣性。</p></section>
-    <section><h2>對自然錄音也能下相同的結論嗎？</h2>
-      <p>Clotho-AQA 要求同檔兩題都答對，Lab 另用了 1,888 個人工答案。在 100 段、各十次重訓時，只有 MiDashengLM 過關。Qwen 另做三十次才通過這一批，沿用相同錄音。不能把海報的七成外推成自然對話正確率。</p></section>
+    <section><h2>這項研究新在哪裡？</h2>
+      <p>我們把「有笑聲嗎」換成「有呼吸聲嗎」，讓首題正解從有變成沒有。這樣能分出模型是跟著首題正解走，還是怎麼換都漏掉敲門。平均正確率看不出這個差別。</p></section>
+    <section><h2>模型知道上次答了什麼嗎？</h2>
+      <p>不知道。每次只給四個聲音向量和眼前的問題。首題的正解來自資料標註，模型自己也可能答錯。</p></section>
+    <section><h2>左邊的正負分數怎麼讀？</h2>
+      <p>把兩個首題和兩個追問交叉。四格都跟著首題正解走的比例，減掉四格都反著答的比例，再乘 100。左圖用 64 組受控錄音。</p></section>
+    <section><h2>右邊的 19 對怎麼算？</h2>
+      <p>只計入換首題後各段回答都沒變的案例。改用目標題寫入，救回的對數減掉新錯的對數，再除以全部試次。Qwen 為 +18.62 個百分點，MiDashengLM 為 +1.19 點，後者仍無法排除零。</p></section>
+    <section><h2>這代表聲音已經從記憶消失了嗎？</h2>
+      <p>我們看到的是回答變了。聲音線索可能還在，模型卻沒用上。光看答案，無法證明資訊已經消失。</p></section>
+    <section><h2>第三列答對了，為什麼還要 Fixed？</h2>
+      <p>第三列得先知道要問敲門，或留著聲音特徵等題目出現。Fixed 每段只留四個向量，Qwen 共 32 KiB，MiDashengLM 共 28 KiB。</p></section>
+    <section><h2>灰色和藍色各比較什麼？</h2>
+      <p>灰色是從七種訓練配方選出的語言模型寫入器。藍色 Cued 和 Fixed 讀法相同，是事後加入的比較。兩個模型從藍色到綠色分別增加 +41.77 和 +7.63 個百分點。</p></section>
+    <section><h2>三種方法的訓練預算相同嗎？</h2>
+      <p>第 04 區每種方法訓練五次，每次 10,752 題次。題數相同，運算量有差別。第 02 區右圖用同一批 48 組錄音，包含第 04 區選模時用的那次訓練，所以有六次。</p></section>
+    <section><h2>原題和自然錄音也會變好嗎？</h2>
+      <p>跟只練原題的版本比，Qwen 原題差 −1.61 個百分點，95% 區間為 [−5.73, 2.58]，仍可能掉超過五點。七成是受控追問的成績。自然錄音另見論文第 8、17 頁。</p></section>
   </div>
   <div class="links">
     <h3>有追問時再展示</h3>
-    <p>連結會在新分頁顯示封存答案。四個檔案放在同一個資料夾，即可離線使用。論文第 3–7 頁是受控測試，第 8、17 頁是自然錄音。</p>
+    <p>離線檢視封存答案。請把四份檔案放在同一個資料夾。</p>
     <div class="quicklinks">
       <a href="four.html#knock-zh" target="_blank" rel="noopener">敲門範例</a>
       <a href="four.html#confirmation-zh" target="_blank" rel="noopener">40 組提示測試</a>
@@ -315,106 +318,105 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
       <div class="where"><time>0:00</time><span class="loc">Poster 01</span></div>
       <div>
         <h2>Which clip has a knock?</h2>
-        <p class="point">Point to A and B. Pause for two seconds.</p>
+        <p class="point">Point to A and B. Wait for an answer.</p>
         <div class="lines">
-          <p>Look at the two waveforms. Which clip has a knock?</p>
-          <p>Both clips start with the very same laugh. Then A has four knocks and B has one clap. We need yes for A and no for B. <b>Both answers must be right to score.</b></p>
-          <p>Imagine a voice assistant that hears each clip once. You ask about laughter first, then about knocking. If it saved the sound for your first question, can it still answer the second?</p>
+          <p>Imagine your assistant can hear a recording only once. You ask if somebody laughed. A minute later, you wonder if someone knocked.</p>
+          <p>Both clips start with the same laugh. Then A has four knocks. B has one clap. To score the pair, the assistant has to say <b>yes for A and no for B.</b></p>
         </div>
-        <p class="cue">Same laugh. A has four knocks. B has one clap. To score, answer Yes for A and No for B.</p>
+        <p class="cue">Ask about laughter, then knocking. Only A has a knock. Both answers must be right.</p>
       </div>
     </section>
     <section class="beat" data-start="45">
       <div class="where"><time>0:45</time><span class="loc">Poster 01</span></div>
       <div>
-        <h2>Change only the writing question</h2>
-        <p class="point">Point to the third row last.</p>
+        <h2>A different question, the same miss</h2>
+        <p class="point">Point to both crosses, then the last row.</p>
         <div class="lines">
-          <p>We picked this example after scoring. A writer compresses each clip into four vectors. This writer, called Cued, sees a question while storing the sound.</p>
-          <p>Each row asks Qwen the same final question about knocking. Qwen never sees its previous answer. Write for laughter, and Qwen says no twice. It misses A. Now write for breathing. Both clips have laughter. Neither is labeled for breathing. <b>The correct answer to the first question flips, yet Qwen still says no twice.</b></p>
-          <p>Only when Cued sees the knock question does Qwen get both right.</p>
+          <p>We picked this example after scoring. A module called Cued sees the first question as it saves four vectors per clip. Qwen gets those vectors and the question about knocking. It never sees its previous answer.</p>
+          <p>Both clips have laughter. Neither has breathing. <b>The correct first answer flips, but Qwen misses the knock both times.</b></p>
+          <p>Qwen gets the pair right if we ask about knocking from the start. How could we know to ask?</p>
         </div>
-        <p class="cue">The first two cues have opposite labels. Qwen says No twice with either cue. Writing for knocks fixes the pair.</p>
+        <p class="cue">Opposite first answers, same missed knock. Qwen gets the pair right in the last row.</p>
       </div>
     </section>
     <section class="beat" data-start="100">
       <div class="where"><time>1:40</time><span class="loc">Poster 02</span></div>
       <div>
-        <h2>Separate two effects</h2>
-        <p class="point">Trace the arrows, then point to both intervals.</p>
+        <h2>Two patterns in the mistakes</h2>
+        <p class="point">Follow the signs on the left, then the bars.</p>
         <div class="lines">
-          <p>Do replies follow the first question’s correct answer? On the left we trained a writer built on a frozen language model. We kept every target correct and changed which memory each question read. When the two correct answers matched in training, both models tended to follow the first label. When they differed, both tended to reverse it.</p>
-          <p>That score misses cases like our knock. Back with Cued, we changed only the writing question. We looked at pairs where switching earlier cues left each clip’s reply unchanged. Could writing for the current question help?</p>
-          <p>Across 48 new groups, after subtracting losses, those cases gave Qwen nearly 19 extra correct pairs <b>per hundred trials overall</b>. For MiDashengLM, the estimate was 1.2 points. Its interval includes zero.</p>
+          <p>On the left, we trained a language model to write the memory. Pairing questions with matching answers taught both models to follow the first question’s correct answer. Pairing questions with opposite answers reversed that tendency. Every training label stayed correct.</p>
+          <p>Now return to Cued. Think of the knock. The first question changed, yet both replies stayed the same. Tracking the first label alone would miss that.</p>
+          <p>What if we use the target question when storing the sound? Counting gains and losses from these cases alone, <b>Qwen gets about 19 extra pairs right per hundred trials overall.</b> The gain for MiDashengLM is uncertain.</p>
         </div>
-        <p class="cue">Training flips the direction. Each clip’s reply stays the same across earlier cues. Writing for the current question gives Qwen a net 19 more pairs per hundred trials from these cases.</p>
+        <p class="cue">Training flips the bias. In cases like the knock, Qwen gains about 19 pairs per 100 trials overall. The other gain is uncertain.</p>
       </div>
     </section>
     <section class="beat" data-start="170">
       <div class="where"><time>2:50</time><span class="loc">Poster 03</span></div>
       <div>
-        <h2>We cannot know the next question</h2>
-        <p class="point">Follow the green diagram from left to right.</p>
+        <h2>What if the next question is unknown?</h2>
+        <p class="point">Trace the green path. Pause at the four vectors.</p>
         <div class="lines">
-          <p>There’s a catch. Waiting for the next question would mean keeping the full sequence of audio features. Can we save just four vectors up front?</p>
-          <p>Follow the green diagram. We train a writer called <b>Fixed</b> to average the audio features four different ways. Before any question arrives, it saves those four vectors. We reuse them for every question. Each time, the frozen model sees only the vectors and the current question. No replay, no previous answer.</p>
+          <p>By the time someone asks about knocking, the recording may be gone. What can we save while we still have it?</p>
+          <p>Our method, <b>Fixed</b>, learns four weighted averages of the sound features. It saves those four vectors before seeing any question. Whether we ask about laughter or knocking, the reader gets the same memory. No replay is needed.</p>
         </div>
-        <p class="cue">Seeing the target was diagnostic. Fixed pools once, saves four vectors and never replays the audio.</p>
+        <p class="cue">The last row needs the target question. Fixed stores four vectors up front and reuses them.</p>
       </div>
     </section>
     <section class="beat" data-start="215">
       <div class="where"><time>3:35</time><span class="loc">Poster 04</span></div>
       <div>
-        <h2>How well do the memories transfer?</h2>
-        <p class="point">Start with gray. Compare blue and green.</p>
+        <h2>Both models improve</h2>
+        <p class="point">Point to green, then compare blue and green.</p>
         <div class="lines">
-          <p>On the same 48 groups, we compared five training runs per method. We matched training exposure and read four vectors each time. Gray shows the language model writer selected from seven training mixes on development data.</p>
-          <p>Compare blue and green. This comparison is post hoc. Both use the same readout. <b>Only Cued sees the first question at writing.</b> Qwen rises from about 30 to 72 percent of pairs correct. MiDashengLM goes from 65 to 73 percent.</p>
+          <p>Now look at overall accuracy. All three methods saw the same number of training questions and read four vectors each time. The language model in gray and Cued in blue see the first question at storage. Fixed in green uses audio alone.</p>
+          <p>Blue and green share a readout. Qwen goes from about 30 to 72 percent. MiDashengLM goes from 65 to 73. <b>Both green bars pass 72 percent on these controlled pairs.</b></p>
         </div>
-        <p class="cue">Five fits on the same 48 groups. Blue to green is a post hoc check. Qwen goes from about 30% to 72%, MiDashengLM from 65% to 73%.</p>
+        <p class="cue">Same budget. Both green bars pass 72%. Blue and green share a readout. Qwen gains more.</p>
       </div>
     </section>
     <section class="beat" data-start="262">
       <div class="where"><time>4:22</time><span class="loc">Poster 04</span></div>
       <div>
-        <h2>Return to the knock</h2>
-        <p class="point">Point to the caveat and then back to A.</p>
+        <h2>Back to the knock</h2>
+        <p class="point">Point to the caveat, then back to A.</p>
         <div class="lines">
-          <p>Against original-only training, Qwen could still lose over five points on original questions. <b>In our test, storing sound before any question helped both models answer more follow-ups correctly.</b></p>
+          <p>Qwen may lose ground on first questions compared with training for those alone. But when we switch from laughter to knocking, <b>saving the sound first helps both models.</b></p>
         </div>
-        <p class="cue">Qwen could lose over five points against original-only training. Saving sound up front helped both models answer more follow-ups.</p>
+        <p class="cue">First questions remain a concern for Qwen. Saving the sound first helped both models on follow-ups.</p>
       </div>
     </section>
     <aside class="notes">
-      <h3>If you are short on time</h3>
-      <p>When the next question concerns a different sound, saving four vectors before the question helps both models get more pairs right in our test.</p>
-      <p>For a group talk, hand off at 1:40 or 2:50. Leave the timer running between speakers.</p>
+      <h3>Short ending</h3>
+      <p>When a question shifts from laughter to knocking, saving the sound first helped both models answer more follow-ups.</p>
+      <p>Hand off at 1:40 or 2:50. Keep the timer running.</p>
     </aside>
-    <div class="wrapup"><b>4:40 – 5:00</b>　Pause for a question or finish early. The talk works without audio or a live demo.</div>
+    <div class="wrapup"><b>4:40 – 5:00</b>　Leave 20 seconds for a question or a pause.</div>
   </div>
   <div class="qa">
-    <section><h2>What is the twenty-second version?</h2>
-      <p>A question about laughter can make a model miss a knock. A different first question can leave exactly the same mistake. Saving four vectors before any question helped both models answer more follow-ups correctly.</p></section>
-    <section><h2>What is new beyond audio compression?</h2>
-      <p>We can reverse how replies track the first label by changing training assignments. Opposite first cues let us measure failures this direction score misses. We also prove when an extra failure count can certify recovery from summaries. The four vectors give us a practical test of a remedy.</p></section>
-    <section><h2>Does the model get its previous answer? What is direction?</h2>
-      <p>No. Cross two first cues with two follow-ups. Subtract the share of entirely reversed grids from the share of grids where all four replies follow the first label, then multiply by 100. Under Oppose, the two readers still repeated their own initial predictions 90.5% and 80.6% of the time.</p></section>
-    <section><h2>What does the contribution measure?</h2>
-      <p>It uses all trials as the denominator. In 48 groups with six Cued fits, giving the current cue improved accuracy by +34.85 and +5.18 percentage points overall. Trials with unchanged earlier replies contributed +18.62 and +1.19 points. Only Qwen’s interval for that contribution excludes zero. This finding depends on the writer.</p></section>
-    <section><h2>What extra count does the theorem need?</h2>
-      <p>Let d be the fraction of all trials where the two earlier cues give the same replies and both fail the pair. Let M be accuracy with the current cue. If d exceeds 1 − M, recoveries outweigh losses even if every current error works against us. This bound on the sample is distinct from a sampling interval.</p></section>
-    <section><h2>Why use Fixed if the third row already works?</h2>
-      <p>That row needs the sequence of audio features until the current question arrives. Fixed learns how to pool in advance. It saves four BF16 vectors, with 4,096 entries each for Qwen and 3,584 for MiDashengLM. That is 32 or 28 KiB per clip.</p></section>
-    <section><h2>Why include gray and blue?</h2>
-      <p>We picked the best of seven mixes for follow-ups within five points of original accuracy on development data. Qwen chose 25%, MiDashengLM 0%. Each fit used 1,344 mixtures, 10,752 examples and 448 updates. Compute and parameters differ. With the same readout, post hoc gains over Cued are +41.77 and +7.63 points.</p></section>
-    <section><h2>Why six fits and then five? What happened to original questions?</h2>
-      <p>Section 02 reuses six frozen Cued fits. Section 04 uses the same 48 groups but excludes seed 17 used for selection. Against original-only Matched+, Qwen’s original difference was −1.61 points, with a 95% interval of [−5.73, 2.58]. The lower end missed −5, so retention is unresolved.</p></section>
-    <section><h2>Does this transfer to natural recordings?</h2>
-      <p>Clotho-AQA scores two human questions on one file. Lab used 1,888 extra human training answers. Only MiDashengLM passed the ten-fit check on 100 files. Qwen passed a separate 30-fit check on those same files. The poster’s 72% result does not estimate conversational performance.</p></section>
+    <section><h2>What is new here?</h2>
+      <p>Switching from laughter to breathing flips the correct first answer. That lets us distinguish following the first label from missing the knock under both prompts. Average accuracy hides the difference.</p></section>
+    <section><h2>Does the reader see its previous answer?</h2>
+      <p>No. Each call gets four sound vectors and the current question. The first label is the correct answer from the dataset. The model’s prediction can differ.</p></section>
+    <section><h2>How do I read the signs?</h2>
+      <p>Cross two first questions with two follow-ups. Subtract the fraction of grids that reverse the first label in all four cells from the fraction that follow it in all four. Multiply by 100. We tested 64 groups.</p></section>
+    <section><h2>Where do the 19 extra pairs come from?</h2>
+      <p>Count cases where switching the first question leaves each reply unchanged. With the target prompt, subtract pairs lost from pairs recovered and divide by all trials. Qwen gains +18.62 points. MiDashengLM gains +1.19 points, compatible with zero.</p></section>
+    <section><h2>Has the model erased the sound?</h2>
+      <p>We can observe a change in the answers. The reader might fail to use information still in memory. This test cannot establish that the information is gone.</p></section>
+    <section><h2>Why use Fixed if the last row works?</h2>
+      <p>The last row needs the target question up front or access to the audio features later. Fixed keeps four vectors per clip, 32 KiB for Qwen and 28 KiB for MiDashengLM.</p></section>
+    <section><h2>Why two baselines?</h2>
+      <p>Gray is a language model writer selected from seven training mixes. Blue is a later comparison with Cued, which shares the Fixed readout. From blue to green, the gains are +41.77 and +7.63 percentage points.</p></section>
+    <section><h2>Was training matched?</h2>
+      <p>Section 04 uses five runs per method and 10,752 question exposures per run. Compute differs. The right of Section 02 uses the same 48 groups with six Cued runs, including the one used for selection.</p></section>
+    <section><h2>What about first questions and natural audio?</h2>
+      <p>Against a writer trained only on first questions, Qwen’s gap was −1.61 points, with a 95% interval of [−5.73, 2.58]. A loss above five points remains possible. The 72% result covers controlled pairs. See pages 8 and 17 for natural audio.</p></section>
   </div>
   <div class="links">
     <h3>Optional examples for discussion</h3>
-    <p>These links replay saved answers offline. Keep all four files together. The paper covers the controlled test on pages 3–7 and the natural recordings on pages 8 and 17.</p>
+    <p>Keep the four files together to explore the saved answers offline.</p>
     <div class="quicklinks">
       <a href="four.html#knock-en" target="_blank" rel="noopener">Knocking</a>
       <a href="four.html#confirmation-en" target="_blank" rel="noopener">40 groups</a>
@@ -484,7 +486,7 @@ function stage(force=false) {
 function refresh(){
   const mode=root.dataset.view;
   tabs.forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.mode)));
-  get('printtitle').textContent=text(...headers[mode])+' · '+text('先問笑聲，還記得敲門嗎？','Can audio memory answer a new question?');
+  get('printtitle').textContent=text(...headers[mode])+' · '+text('先問笑聲，還記得敲門嗎？','When to Bind a Question to Audio Memory');
   get('switch').textContent=text('English','中文');
   stage(true);
 }

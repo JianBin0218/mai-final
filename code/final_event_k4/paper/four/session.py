@@ -70,6 +70,8 @@ def facts():
             "early": number(early),
             "fixed": number(fixed["P"]["mean"]),
             "diff": number(fixed["P"]["mean"] - early, 2, True),
+            "bar": number(cued["gain_I"]["mean"]),
+            "label": number(cued["gain_I"]["mean"], 1, True),
             "inv": number(cued["gain_I"]["mean"], 2, True),
             "gain": number(cued["gain"]["mean"], 2, True),
             "inv40": number(prev["gain_I"]["mean"], 2, True),
@@ -86,6 +88,9 @@ def facts():
             assert first.count(token) == 1
             values[mode] = first.split(token)[1].split("}")[0].replace("-", "−")
         out.update({short + "_" + k: v for k, v in values.items()})
+    lower = min(float(out[m+"_fixed"]) for m in ("q", "d"))
+    assert int(lower) < lower
+    out["floor"] = str(int(lower))
     return out
 
 

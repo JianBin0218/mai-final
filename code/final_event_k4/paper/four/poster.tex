@@ -52,18 +52,18 @@
 \begin{scope}[shift={(current page.north west)}]
 \fill[white] (0,0) rectangle (841,1189);
 
-% Title and principal finding, legible across a poster aisle.
+% Open with the decision and its controlled scope.
 \markat{35}{28}{1}{sea}
 \leftat{68}{28}{sea}{30}{\heavy \projectauthor}
-\rightat{806}{28}{slate}{30}{\medium When to Bind a Question to Audio Memory}
-\leftat{32}{72}{navy}{103}{\heavy Can audio memory answer a new question?}
-\leftat{35}{113}{sea}{40}{\medium With four vectors stored before any question, the models averaged \heavy\statval{q_fixed}\% and \statval{d_fixed}\%\medium\ on controlled follow-up pairs.}
+\rightat{806}{28}{sea}{35}{\heavy Group 29}
+\leftat{32}{73}{navy}{105}{\heavy When to Bind a Question to Audio Memory}
+\leftat{35}{113}{sea}{40}{\medium With four vectors stored before any question, both models got \heavy over \statval{floor}\% \medium of controlled follow-up pairs right.}
 
-% One observed pair. Both prompts, both traces and all three reads come from the same example.
+% One archived example. All three rows use the same writer and reader.
 \fill[navy] (0,141) rectangle (841,413);
-\leftat{35}{174}{mint}{31}{\heavy 01}
-\leftat{63}{174}{white}{54}{\heavy Can you hear knocking on a door?}
-\rightat{806}{174}{frost}{31}{\medium Same Cued writer \enspace / \enspace Qwen2-Audio}
+\leftat{35}{174}{mint}{33}{\heavy 01}
+\leftat{63}{174}{white}{56}{\heavy Two different questions, the same missed knock}
+\rightat{806}{174}{frost}{31}{\medium Qwen2-Audio \enspace / \enspace Cued}
 \draw[wire,line width=.62mm] (428,204)--(428,352);
 \foreach \i/\y/\k/\name/\tone in {A/250/0/Four knocks/mint,B/329/1/One clap/peach}{
   \leftat{35}{\y}{white}{53}{\heavy \i}
@@ -74,16 +74,16 @@
   \traceLaugh{63}{184}{\y}{frost}
   \ifnum\k=0 \traceKnock{268}{134}{\y}{mint} \else \traceClap{268}{134}{\y}{peach}\fi
 }
-\leftat{452}{210}{frost}{28}{\medium Question used to store audio}
-\midat{679}{210}{frost}{28}{\medium Knocking in A?}
-\midat{770}{210}{frost}{28}{\medium Knocking in B?}
+\leftat{452}{210}{frost}{31}{\medium Question at storage}
+\midat{679}{210}{frost}{31}{\medium Knock in A?}
+\midat{770}{210}{frost}{31}{\medium Knock in B?}
 \foreach \y in {225,268,311,354}{\draw[wire,line width=.65mm] (452,\y)--(806,\y);}
-\leftat{452}{246}{white}{36}{\heavy Laughing?}
-\leftat{522}{246}{frost}{27}{Yes in both}
-\leftat{452}{289}{white}{36}{\heavy Breathing?}
-\leftat{522}{289}{frost}{27}{No in both}
-\leftat{452}{332}{mint}{36}{\heavy Knocking?}
-\leftat{522}{332}{frost}{27}{Current question}
+\leftat{452}{246}{white}{38}{\heavy Laughing?}
+\leftat{533}{246}{frost}{28}{Yes in both}
+\leftat{452}{289}{white}{38}{\heavy Breathing?}
+\leftat{533}{289}{frost}{28}{No in both}
+\leftat{452}{332}{mint}{38}{\heavy Knocking?}
+\leftat{533}{332}{mint}{28}{Target question}
 \foreach \y in {246,289,332}{
   \midat{760}{\y}{white}{40}{\heavy No}
   \correct{782}{\y}}
@@ -92,42 +92,43 @@
   \wrong{692}{\y}}
 \midat{670}{332}{mint}{40}{\heavy Yes}
 \correct{692}{332}
-\leftat{35}{375}{white}{32}{\heavy To score a pair, the model must say Yes for A and No for B.}
-\rightat{806}{375}{mint}{32}{\heavy Qwen misses the knock with either first question.}
-\leftat{35}{396}{frost}{25.5}{FSD50K, group 11, selected after scoring. The traces show excerpts. The same writer stores four vectors per clip. Only the writing question changes.}
+\leftat{35}{376}{white}{34}{\heavy A pair counts only if both answers are correct.}
+\leftat{452}{376}{mint}{34}{\heavy Only the question at storage changes.}
+\leftat{35}{397}{frost}{26}{FSD50K group 11, selected after scoring.}
 
-% Two different controlled studies.
-\leftat{35}{445}{sea}{31}{\heavy 02}
-\leftat{63}{445}{navy}{51}{\heavy How does the first question affect the next answer?}
-\draw[grid,line width=.6mm] (420.5,474)--(420.5,675);
-\leftat{35}{485}{blue}{39}{\heavy Training can reverse the bias}
-\leftat{440}{485}{sea}{39}{\heavy Qwen recovers pairs like the one above}
-\bodyat{35}{505}{365}{ink}{32}{We changed the training pairs for a language model (LM)\\writer. We kept all labels fixed and paired questions with\\the same (Agree) or opposite (Oppose) correct answers.}
-\bodyat{440}{505}{366}{ink}{32}{We changed only the question given to Cued at writing.\\If both earlier questions led to the same reply on each\\clip, did writing for the current question help?}
-\leftat{35}{562}{slate}{28}{\medium Direction score}
-\midat{235}{562}{blue}{28}{\heavy Agree}
-\midat{359}{562}{red}{28}{\heavy Oppose}
-\leftat{440}{562}{slate}{28}{\medium Net contribution}
-\midat{638}{562}{sea}{26}{\heavy Percentage points}
-\rightat{806}{562}{slate}{28}{\medium 95\% interval}
-\draw[grid,line width=.6mm] (35,575)--(400,575) (440,575)--(806,575);
-\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/594/sea,d/MiDashengLM/627/slate}{
-  \leftat{35}{\y}{ink}{34}{\heavy \name}
-  \midat{235}{\y}{blue}{44}{\heavy \statval{\m_agree}}
-  \arrowto{280}{313}{\y}{slate}
-  \midat{359}{\y}{red}{44}{\heavy \statval{\m_oppose}}
-  \leftat{440}{\y}{ink}{34}{\heavy \name}
-  \midat{638}{\y}{\tone}{42}{\heavy \statval{\m_inv}}
-  \rightat{806}{\y}{slate}{32}{\medium [\statval{\m_lo}, \statval{\m_hi}]}
+% Distinguish first-label tracking from identical replies under opposite cues.
+\leftat{35}{445}{sea}{33}{\heavy 02}
+\leftat{63}{445}{navy}{53}{\heavy How the first question shapes later answers}
+\rightat{806}{445}{slate}{28}{\medium FSD50K \enspace / \enspace 64 groups left, 48 right}
+\draw[grid,line width=.6mm] (420.5,473)--(420.5,673);
+\leftat{35}{485}{blue}{41}{\heavy Training can reverse the bias}
+\leftat{440}{485}{sea}{41}{\heavy Qwen recovers pairs like the one above}
+\bodyat{35}{507}{365}{ink}{33}{We paired training questions with the same\\or opposite correct answers.}
+\bodyat{440}{507}{366}{ink}{33}{When two first questions give the same replies,\\does storing for the target question help?}
+\leftat{35}{560}{slate}{29}{\medium Direction score}
+\midat{225}{560}{blue}{30}{\heavy Same}
+\midat{352}{560}{red}{30}{\heavy Opposite}
+\leftat{440}{560}{slate}{29}{\medium Net pairs recovered per 100 trials}
+\draw[grid,line width=.6mm] (35,574)--(400,574) (440,574)--(806,574);
+\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/595/sea,d/MiDashengLM/630/slate}{
+  \leftat{35}{\y}{ink}{35}{\heavy \name}
+  \midat{225}{\y}{blue}{46}{\heavy \statval{\m_agree}}
+  \arrowto{271}{305}{\y}{slate}
+  \midat{352}{\y}{red}{46}{\heavy \statval{\m_oppose}}
+  \leftat{440}{\y}{ink}{35}{\heavy \name}
+
+  \fill[\tone] (558,\y-7) rectangle ++({8.7*\statval{\m_bar}},14);
+  \rightat{806}{\y}{\tone}{44}{\heavy \statval{\m_label}}
 }
-\bodyat{35}{648}{365}{slate}{27}{Score = \% following the first label on all four replies − \% reversing all four.\\Six fits trained on ESC-50 mixes. Test on 64 FSD50K source groups.}
-\bodyat{440}{648}{366}{slate}{27}{Pairs recovered minus pairs lost, divided by all trials.\\We resampled 48 groups and six fits. Only Qwen’s interval excludes zero.}
+\draw[grid,line width=.62mm] (558,581)--(558,644);
+\leftat{35}{663}{slate}{28}{Positive scores follow the first label. Negative scores reverse it.}
+\leftat{440}{663}{slate}{28}{Pairs recovered minus pairs lost, across all trials.}
 
-% Fixed stores only four acoustic inputs. Later requests need no access to the waveform.
+% The two stages use the same four stored vectors for every question.
 \fill[fog] (0,694) rectangle (841,827);
-\leftat{35}{723}{sea}{31}{\heavy 03}
-\leftat{63}{723}{navy}{51}{\heavy Fixed stores four vectors before the first question}
-\rightat{806}{723}{sea}{28}{\heavy 32 KiB for Qwen \enspace / \enspace 28 KiB for MiDashengLM}
+\leftat{35}{723}{sea}{33}{\heavy 03}
+\leftat{63}{723}{navy}{52}{\heavy Fixed reuses one memory for every question}
+\rightat{806}{723}{sea}{29}{\heavy 32 KiB for Qwen \enspace / \enspace 28 KiB for MiDashengLM}
 \markat{42}{771}{1.9}{sea}
 \arrowto{100}{137}{771}{sea}
 \leftat{149}{771}{ink}{35}{\heavy Learned pooling}
@@ -144,32 +145,39 @@
 \midat{616}{771}{white}{35}{\heavy Frozen reader}
 \arrowto{690}{728}{771}{sea}
 \rightat{806}{771}{sea}{38}{\heavy Yes / No}
-\leftat{35}{807}{ink}{29}{\medium Fixed learns four weighted averages of audio features. One call per question. No replay or previous answer.}
+\leftat{35}{807}{sea}{31}{\heavy Store once}
+\leftat{123}{807}{ink}{31}{Four vectors per clip}
+\leftat{401}{807}{sea}{31}{\heavy Ask later}
+\leftat{495}{807}{ink}{31}{Same vectors, new question}
 
-\leftat{35}{862}{sea}{31}{\heavy 04}
-\leftat{63}{862}{navy}{51}{\heavy Fixed improves follow-up accuracy on both models}
-\leftat{35}{894}{slate}{29}{\medium Follow-up pairs correct (\%)}
+% All three rows use the same five non-selection seeds and training exposure.
+\leftat{35}{862}{sea}{33}{\heavy 04}
+\leftat{63}{862}{navy}{53}{\heavy Fixed improves follow-ups on both models}
+\leftat{35}{894}{slate}{31}{\medium Follow-up pairs correct (\%)}
 \foreach \x/\name in {241/Qwen2-Audio,537/MiDashengLM}{
- \leftat{\x}{894}{ink}{35}{\heavy \name}
+ \leftat{\x}{894}{ink}{36}{\heavy \name}
  \foreach \s in {0,50,100}{
    \draw[grid,line width=.45mm] (\x+.01+1.92*\s,920)--++(0,102);\midat{\x+1.92*\s}{912}{slate}{25}{\medium \s}}
  \foreach \y in {932,969,1006}{\fill[rail] (\x,\y-6.7) rectangle ++(192,13.4);}}
-\leftat{35}{932}{slate}{34}{\heavy Selected LM, first question}
-\leftat{35}{969}{blue}{34}{\heavy Cued, first question*}
-\leftat{35}{1006}{sea}{38}{\heavy Fixed, no question}
+\leftat{35}{932}{slate}{35}{\heavy Selected LM}
+\leftat{127}{932}{slate}{30}{First question}
+\leftat{35}{969}{blue}{35}{\heavy Cued*}
+\leftat{127}{969}{blue}{30}{First question}
+\leftat{35}{1006}{sea}{39}{\heavy Fixed}
+\leftat{127}{1006}{sea}{32}{\heavy Audio only}
 \foreach \x/\m in {241/q,537/d}{
  \series{\x}{932}{\m}{lm}{slate}{36}
  \series{\x}{969}{\m}{early}{blue}{36}
  \series{\x}{1006}{\m}{fixed}{sea}{45}}
-\leftat{35}{1039}{ink}{28}{Same 48 FSD50K groups, five fits per method, 10,752 training questions per fit including repeats. All methods store and read four vectors.}
-\leftat{35}{1059}{slate}{26}{We selected each LM writer from seven training mixes on development data. *Cued shares the Fixed readout. We added this comparison post hoc.}
+\leftat{35}{1042}{ink}{29}{48 FSD50K groups  \enspace / \enspace  Five runs per method  \enspace / \enspace  Equal training exposure  \enspace / \enspace  Four vectors read per question}
+\leftat{35}{1062}{slate}{27}{*Cued shares the Fixed readout. We added this comparison after the main test.}
 
-% Original-question retention and audio credits.
+% The retention claim depends on the baseline.
 \fill[navy] (0,1081) rectangle (841,1189);
-\leftat{35}{1105}{mint}{39}{\heavy What about the original question?}
-\leftat{35}{1127}{white}{34}{Fixed met the five-point retention margin against each model’s selected LM writer.}
-\leftat{35}{1146}{white}{34}{For Qwen, retention against a writer trained only on original questions remains uncertain.}
-\leftat{35}{1166}{frost}{26}{Traces from FSD50K mixes. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
+\leftat{35}{1105}{mint}{40}{\heavy One caveat for Qwen}
+\leftat{35}{1130}{white}{33}{Both models met our five-point margin for first questions against the selected LM writer.}
+\leftat{35}{1149}{white}{33}{Against a writer trained only on first questions, Qwen could still lose more than five points.}
+\leftat{35}{1169}{frost}{25}{FSD50K excerpts. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
 \end{scope}
 \end{tikzpicture}
 \end{document}
