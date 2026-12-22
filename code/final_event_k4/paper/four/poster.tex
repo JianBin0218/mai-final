@@ -95,41 +95,15 @@
 
 \end{scope}
 
-% Training pairs and question changes are separate interventions.
-\leftat{35}{431}{sea}{41}{\heavy 02}
-\leftat{66}{431}{navy}{60}{\heavy Why It Happens}
-\draw[grid,line width=.65mm] (420.5,462)--(420.5,610);
-\leftat{35}{472}{slate}{44}{\heavy Training flips the LM writer’s bias}
-\leftat{440}{472}{blue}{44}{\heavy Qwen gains when Cued sees the follow-up}
-\leftat{35}{508}{slate}{34}{\medium Training labels}
-\midat{217}{508}{ink}{34}{\heavy Same}
-\midat{350}{508}{red}{34}{\heavy Opposite}
-\leftat{440}{508}{slate}{34}{\medium Net pairs recovered per 100 trials overall}
-\draw[grid,line width=.65mm] (35,524)--(400,524) (440,524)--(806,524);
-\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/545/blue,d/MiDashengLM/583/blue}{
-  \leftat{35}{\y}{ink}{38}{\heavy \name}
-  \midat{217}{\y}{ink}{51}{\heavy \statval{\m_agree}}
-  \arrowto{269}{300}{\y}{slate}
-  \midat{350}{\y}{red}{51}{\heavy \statval{\m_oppose}}
-  \leftat{440}{\y}{ink}{38}{\heavy \name}
-  \fill[\tone] (561,\y-8.5) rectangle ++({8.7*\statval{\m_bar}},17);
-  \rightat{806}{\y}{\tone}{49}{\heavy \statval{\m_label}}
-}
-\draw[grid,line width=.62mm] (561,531)--(561,600);
-\leftat{35}{620}{slate}{32}{\medium + follows the first label \enspace / \enspace − inverts it}
-\leftat{440}{620}{slate}{32}{\medium Only pairs with unchanged replies across first questions.}
-
 % Three ways to write a memory, shown in the same order as the results below.
-\fill[fog] (0,648) rectangle (841,852);
-\leftat{35}{682}{sea}{41}{\heavy 03}
-\leftat{66}{682}{navy}{60}{\heavy Our Approach}
-\draw[sea!35!white,line width=.7mm] (548,672)--(548,828);
-\midat{382.5}{682}{navy}{43}{\heavy At storage}
-\midat{677}{682}{navy}{43}{\heavy Retrieval per method}
+\leftat{35}{428}{sea}{41}{\heavy 02}
+\leftat{66}{428}{navy}{60}{\heavy Three Ways to Store Audio}
+\draw[sea!35!white,line width=.7mm] (548,418)--(548,574);
+\midat{677}{428}{navy}{43}{\heavy Retrieval per method}
 \foreach \name/\tone/\y/\inputtext/\operation in {
- LM writer/slate/726/+ First question/Frozen LM + queries,
- Cued/blue/769/+ First question/Question-guided pooling,
- Fixed (ours)/sea/812/Audio only/Learned-query pooling}{
+ LM writer/slate/472/+ First question/Frozen LM + queries,
+ Cued/blue/515/+ First question/Question-guided pooling,
+ Fixed (ours)/sea/558/Audio only/Learned-query pooling}{
   \leftat{35}{\y}{\tone}{42}{\heavy \name}
   \markat{132}{\y}{1.22}{\tone}
   \leftat{174}{\y}{\tone}{35}{\heavy \inputtext}
@@ -140,12 +114,37 @@
   \foreach \x in {497,506,515,524}{
     \fill[\tone] (\x,\y-11) rectangle ++(6.5,22);}
 }
-\midat{677}{726}{ink}{37}{\heavy Four vectors + current question}
-\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,741)--(677,754);
-\fill[navy,rounded corners=2mm] (609,761) rectangle (745,793);
-\midat{677}{777}{white}{38}{\heavy Frozen reader}
-\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,799)--(677,812);
-\midat{677}{825}{sea}{38}{\heavy Yes / No}
+\midat{677}{472}{ink}{37}{\heavy Four vectors + current question}
+\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,487)--(677,500);
+\fill[navy,rounded corners=2mm] (609,507) rectangle (745,539);
+\midat{677}{523}{white}{38}{\heavy Frozen reader}
+\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,545)--(677,558);
+\midat{677}{571}{sea}{38}{\heavy Yes / No}
+
+% Training pairs and question changes are separate interventions.
+\fill[fog] (0,598) rectangle (841,852);
+\leftat{35}{635}{sea}{41}{\heavy 03}
+\leftat{66}{635}{navy}{60}{\heavy How the First Question Shapes Later Answers}
+\draw[grid,line width=.65mm] (420.5,666)--(420.5,814);
+\leftat{35}{676}{slate}{44}{\heavy Training flips the LM writer’s bias}
+\leftat{440}{676}{blue}{44}{\heavy Qwen gains when Cued sees the follow-up}
+\leftat{35}{712}{slate}{34}{\medium Training labels}
+\midat{217}{712}{ink}{34}{\heavy Same}
+\midat{350}{712}{red}{34}{\heavy Opposite}
+\leftat{440}{712}{slate}{34}{\medium Net pairs recovered per 100 trials overall}
+\draw[grid,line width=.65mm] (35,728)--(400,728) (440,728)--(806,728);
+\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/749/blue,d/MiDashengLM/787/blue}{
+  \leftat{35}{\y}{ink}{38}{\heavy \name}
+  \midat{217}{\y}{ink}{51}{\heavy \statval{\m_agree}}
+  \arrowto{269}{300}{\y}{slate}
+  \midat{350}{\y}{red}{51}{\heavy \statval{\m_oppose}}
+  \leftat{440}{\y}{ink}{38}{\heavy \name}
+  \fill[\tone] (561,\y-8.5) rectangle ++({8.7*\statval{\m_bar}},17);
+  \rightat{806}{\y}{\tone}{49}{\heavy \statval{\m_label}}
+}
+\draw[grid,line width=.62mm] (561,735)--(561,804);
+\leftat{35}{824}{slate}{32}{\medium + follows the first label \enspace / \enspace − inverts it}
+\leftat{440}{824}{slate}{32}{\medium Only pairs with unchanged replies across first questions.}
 
 % Every method is evaluated on controlled follow-ups at equal training exposure.
 \leftat{35}{887}{sea}{41}{\heavy 04}

@@ -486,7 +486,13 @@ def guide(browser,path):
             page.locator("#switch").click()
         article = page.locator("article:visible")
         assert article.count()==1 and article.get_attribute("lang").startswith(lang)
-        assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,170,215,262]
+        assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,145,215,262]
+        # Introduce the writers before interpreting the signed scores and gains.
+        methods, analysis = article.locator(".beat").all()[2:4]
+        assert methods.locator(".loc").text_content().endswith("02")
+        assert analysis.locator(".loc").text_content().endswith("03")
+        assert all(name in methods.locator(".lines").text_content() for name in ("LM writer","Cued","Fixed"))
+        assert "19" in analysis.locator(".cue").text_content()
         assert article.locator(".qa section").count()==9
         closing = article.locator(".beat").last
         takeaway = ("先存聲音，讀取時再帶入問題" if lang=="zh" else
@@ -516,7 +522,7 @@ def guide(browser,path):
                 if mode=="qa":
                     assert "+18.62" in text and "+41.77" in text and "4:22" not in text
                 else:
-                    assert all(t in text for t in ("0:00","0:45","1:40","2:50","3:35","4:22","4:40","5:00"))
+                    assert all(t in text for t in ("0:00","0:45","1:40","2:25","3:35","4:22","4:40","5:00"))
                 assert all(box.contains(w[:4]) for w in doc[0].get_text("words"))
                 for ref,_,kind,*_ in doc[0].get_fonts():
                     if kind=="Type3":
@@ -549,11 +555,14 @@ def guide(browser,path):
     check_stage(12,"4:15",45)
     page.locator("#go").click()
     check_stage(55,"3:20",100)
+    assert page.locator("#phase").inner_text()=="Three methods · Poster 02"
     page.locator("#switch").click()
     page.locator('[data-mode="script"]').click()
-    check_stage(70,"2:10",170)
-    check_stage(45,"1:25",215)
+    check_stage(45,"2:35",145)
+    assert page.locator("#phase").inner_text()=="首題效應 · 海報 03"
+    check_stage(70,"1:25",215)
     check_stage(47,"0:38",262)
+    assert page.locator("#phase").inner_text()=="準備收尾 · 海報底部"
     check_stage(18,"0:20",262)
     assert page.locator("#phase").inner_text()=="保留時間"
     check_stage(20,"0:00",None)

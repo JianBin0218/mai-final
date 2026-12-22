@@ -55,9 +55,11 @@ def logs(session=False):
 def poster_evidence(page, text):
     """Check the actual answer cells, signed estimates and bar lengths on paper."""
     values = facts()
-    must = [TITLE, "Group 29", "The Problem", "Why It Happens", "Our Approach", "Results",
+    sections = ["The Problem", "Three Ways to Store Audio",
+                "How the First Question Shapes Later Answers", "Results"]
+    must = [TITLE, "Group 29", *sections,
             "Can a voice assistant answer a new question after the original recording is gone?",
-            "Truth (A/B)", "Knock in A?", "Knock in B?", "At storage", "Frozen LM + queries",
+            "Truth (A/B)", "Knock in A?", "Knock in B?", "Retrieval per method", "Frozen LM + queries",
             "Question-guided pooling", "Learned-query pooling", "Fixed (ours)", "Audio only",
             "Four vectors + current question", "Frozen reader",
             "Net pairs recovered per 100 trials overall", "unchanged replies across first questions",
@@ -79,6 +81,15 @@ def poster_evidence(page, text):
     # The header contains only the course, group and paper title.
     header = [s["text"] for s in headings if s["origin"][1] * 25.4 / 72 < 110]
     assert header == [AUTHOR, "Group 29", TITLE]
+    # Check visible section numbers and titles, including their vertical order.
+    last_bottom = 0
+    for number, title in enumerate(sections, 1):
+        tag, = [s for s in headings if s["text"] == f"{number:02}"]
+        label, = [s for s in headings if s["text"] == title]
+        assert tag["bbox"][2] < label["bbox"][0]
+        assert abs(tag["origin"][1] - label["origin"][1]) < 12
+        assert last_bottom < label["bbox"][1]
+        last_bottom = label["bbox"][3]
     # Uncertainty and retention are discussed in the speaker guide.
     assert float(values["q_lo"])>0
     assert float(values["d_lo"].replace("−","-"))<0<float(values["d_hi"])
@@ -99,7 +110,7 @@ def poster_evidence(page, text):
         cell(754,y,"No")
     fills = [[v*mm for v in path["rect"]] for path in page.get_drawings() if path["type"]=="f"]
     # Each writer has four stored vectors. Only the first two see the first question.
-    for name,x,y in (("LM",46,726), ("Cued",52,769), ("Fixed",53,812)):
+    for name,x,y in (("LM",46,472), ("Cued",52,515), ("Fixed",53,558)):
         cell(x,y,name)
         if name=="Fixed":
             cell(222,y,"only")
@@ -108,7 +119,7 @@ def poster_evidence(page, text):
             cell(236,y,"question")
         vectors = [round(l) for l,t,r,b in fills if 490<l<532 and abs((t+b)/2-y)<.1]
         assert vectors == [497,506,515,524]
-    for m,row,x in (("q",545,192),("d",583,513)):
+    for m,row,x in (("q",749,192),("d",787,513)):
         for key,mid in (("agree",217),("oppose",350)):
             cell(mid,row,values[m+"_"+key])
         cell(786,row,values[m+"_label"],6)
