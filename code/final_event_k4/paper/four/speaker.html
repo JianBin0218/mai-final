@@ -134,7 +134,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
  .qa{padding-top:2pt}.qa section,.qa section:first-child{padding:8.5pt 0;break-inside:avoid;background:none}
  .qa h2{font-size:11.9pt;margin-bottom:2pt;line-height:1.2}.qa p{font-size:11.6pt;line-height:1.44}
  [data-view=qa] .printhead p{display:none}
- [data-view=script] section.beat{display:block;padding-block:7pt}
+ [data-view=script] section.beat{display:block;padding-block:6pt}
  [data-view=script] .where{display:flex;align-items:baseline;gap:7pt;min-width:77pt;padding-right:6pt;float:left}
  [data-view=script] time{line-height:1.3;font-size:11.9pt}
  [data-view=script] h2{display:inline-block;margin-right:9pt;font-size:12.3pt}
@@ -145,7 +145,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
  html[lang=en][data-view=script] h2{font-size:11.8pt}
  html[lang=en][data-view=script] .point{font-size:9.5pt}
  [data-view=card] .cue{font-size:13.3pt}
- [data-view=card] section.beat{padding-block:10.9pt}
+ [data-view=card] section.beat{padding-block:9.1pt}
  .printhead h1{color:var(--ink)}
  [data-view=qa] .printhead h1{font-size:17.8pt}
  html[lang=en] .qa p{font-size:11.2pt;line-height:1.35}
@@ -192,7 +192,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
       <button id="go">開始</button><button id="reset"><span lang="zh-Hant">歸零</span><span lang="en">Reset</span></button>
     </div>
   </div>
-  <div class="track" aria-hidden="true"><i style="left:15.000%"></i><i style="left:33.333%"></i><i style="left:48.333%"></i><i style="left:71.667%"></i><i style="left:87.333%"></i><i style="left:93.333%"></i></div>
+  <div class="track" aria-hidden="true"><i style="left:15.000%"></i><i style="left:33.333%"></i><i style="left:48.333%"></i><i style="left:71.667%"></i><i style="left:85.000%"></i><i style="left:93.333%"></i></div>
 </div>
 <article lang="zh-Hant">
   <div class="speech">
@@ -254,21 +254,21 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
         <h2>存聲音時還不知道下一題，怎麼辦？</h2>
         <p class="point">左右兩圖都從藍條指向綠條。</p>
         <div class="lines">
-          <p>回到語音助理。存聲音時，三種方法都不知道下一題。藍色 Cued 看得到首題，綠色 Fixed 只看聲音。兩者讀取向量的方式相同。</p>
-          <p>這裡有四十八組受控錄音。三種方法用一樣多的訓練題。兩段都答對才得分。從 Cued 換成 Fixed，<b>Qwen 從三成左右升到七成二，MiDashengLM 從六成五升到七成三。</b></p>
+          <p>存聲音時，三種方法都不知道下一題。藍色 Cued 看到首題，綠色 Fixed 只看聲音。兩者讀法相同。</p>
+          <p>三種方法用一樣多的訓練題。測試用四十八組受控錄音，兩段都對才得分。從 Cued 換成 Fixed，<b>Qwen 從三成左右升到七成二，MiDashengLM 從六成五升到七成三。</b></p>
         </div>
         <p class="cue">存聲音時都不知道下一題。Cued 看到首題，Fixed 只看聲音。兩段都對才算。Qwen 約 30% → 72%，MiDashengLM 約 65% → 73%。</p>
       </div>
     </section>
-    <section class="beat" data-start="262">
-      <div class="where"><time>4:22</time><span class="loc">海報底部</span></div>
+    <section class="beat" data-start="255">
+      <div class="where"><time>4:15</time><span class="loc">海報 05</span></div>
       <div>
-        <h2>回到敲門聲</h2>
-        <p class="point">指回 A，再指底部結論。</p>
+        <h2>結論</h2>
+        <p class="point">沿著 A 的箭頭指到 Yes，再指 B，最後指左邊。</p>
         <div class="lines">
-          <p>回到開頭。錄音刪了，還有那四個向量。從笑聲追問到敲門，用的是同一份記憶。<b>先存聲音，讀取時再帶入問題。</b></p>
+          <p>回到開頭。先問笑聲，再問有沒有人敲門。看 A，Qwen 用 Cued 時漏掉了敲門聲，換成 Fixed 就答對了。B 呢？兩次都答沒有，也都對。要讓同一份記憶回答下一題，我們的做法是<b>先存聲音，讀取時再帶入問題。</b></p>
         </div>
-        <p class="cue">從笑聲回到敲門。先存聲音，讀取時再帶入問題。</p>
+        <p class="cue">先問笑聲，再問敲門。A 從沒有變成有，B 仍答沒有。先存聲音，讀取時再帶入問題。</p>
       </div>
     </section>
     <aside class="notes">
@@ -290,7 +290,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
     <section><h2>這代表聲音已經從記憶消失了嗎？</h2>
       <p>我們看到的是回答變了。聲音線索可能還在，模型卻沒用上。光看答案，無法證明資訊已經消失。</p></section>
     <section><h2>第 01 區第三列答對了，為什麼還要 Fixed？</h2>
-      <p>第三列得先知道要問敲門，或留著聲音特徵等題目出現。Fixed 每段只留四個向量，Qwen 共 32 KiB，MiDashengLM 共 28 KiB。</p></section>
+      <p>第三列得先知道要問敲門。第 05 區沿用第 01 區的兩段錄音和 Qwen 設定。Fixed 存的時候只看聲音，追問敲門時 A、B 都答對。每段只留四個向量，Qwen 共 32 KiB，MiDashengLM 共 28 KiB。</p></section>
     <section><h2>三種方法的讀取方式都一樣嗎？</h2>
       <p>都讀四個向量。灰色的 LM writer 從七種配方選出，用連續位置。藍色 Cued 和綠色 Fixed 用相同的時間位置與注意力權重規則，這是事後比較。兩個模型從藍色到綠色分別增加 +41.77 和 +7.63 個百分點。</p></section>
     <section><h2>三種方法的訓練預算相同嗎？</h2>
@@ -338,7 +338,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
           <p>Both clips have laughter. Neither has breathing. <b>The correct answers flip, yet Qwen misses the knock twice.</b></p>
           <p>Asking about knocking up front works. But how would we know the next question?</p>
         </div>
-        <p class="cue">Always ask about knocking. Cued first gets a question about laughter or breathing. Qwen misses the knock twice. Giving Cued the knocking question up front works.</p>
+        <p class="cue">Ask about knocking every time. Qwen misses it after laughter or breathing. It gets both right with knocking up front.</p>
       </div>
     </section>
     <section class="beat" data-start="100">
@@ -373,21 +373,21 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
         <h2>What if the next question is unknown?</h2>
         <p class="point">Compare blue and green for each model.</p>
         <div class="lines">
-          <p>Back to our assistant. Now, no method knows the next question when it stores the audio. Cued, in blue, sees the first question. Fixed, in green, uses audio alone. Both read the four vectors the same way.</p>
-          <p>Each method trained on the same number of questions. We tested 48 controlled groups. Both answers must be right. Going from Cued to Fixed takes <b>Qwen from about 30 to 72 percent and MiDashengLM from 65 to 73.</b></p>
+          <p>No method knows the next question at storage. Cued sees the first question. Fixed uses audio alone. Both read the vectors the same way.</p>
+          <p>We matched training exposure and tested 48 controlled groups. Both answers must be right. Switching from Cued to Fixed takes <b>Qwen from about 30 to 72 percent and MiDashengLM from 65 to 73.</b></p>
         </div>
         <p class="cue">No method knows the next question. Cued sees the first question. Fixed uses audio alone. Both answers must be right. Qwen rises from about 30% to 72%, MiDashengLM from 65% to 73%.</p>
       </div>
     </section>
-    <section class="beat" data-start="262">
-      <div class="where"><time>4:22</time><span class="loc">Footer</span></div>
+    <section class="beat" data-start="255">
+      <div class="where"><time>4:15</time><span class="loc">Poster 05</span></div>
       <div>
-        <h2>Back to the knock</h2>
-        <p class="point">Point to A, then the closing line.</p>
+        <h2>Conclusion</h2>
+        <p class="point">Trace A to Yes, point to B, then to the left.</p>
         <div class="lines">
-          <p>Back to the knock. The recording is gone, but we still have those four vectors. <b>Store the audio first. Bind the question at retrieval.</b></p>
+          <p>Back to our clips. We asked about laughter, then knocking. With Cued, Qwen missed the knock in A. With Fixed, it got A right. Both got B right. So when should we bind the question? <b>Store the audio first. Bind the question at retrieval.</b></p>
         </div>
-        <p class="cue">From laughter to knocking. Store the audio first. Bind the question at retrieval.</p>
+        <p class="cue">A goes from No to Yes. B stays No. Store the audio first. Bind the question at retrieval.</p>
       </div>
     </section>
     <aside class="notes">
@@ -409,7 +409,7 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
     <section><h2>Has the model erased the sound?</h2>
       <p>We can observe a change in the answers. The reader might fail to use information still in memory. This test cannot establish that the information is gone.</p></section>
     <section><h2>Why use Fixed if the last row of 01 works?</h2>
-      <p>The last row needs the target question up front or access to the audio features later. Fixed keeps four vectors per clip, 32 KiB for Qwen and 28 KiB for MiDashengLM.</p></section>
+      <p>Row three needs the follow-up up front. Section 05 uses the same example and Qwen settings. Fixed uses audio alone and gets both clips right. Four vectors take 32 KiB on Qwen and 28 KiB on MiDashengLM.</p></section>
     <section><h2>Do all three methods read memory the same way?</h2>
       <p>All read four vectors. The LM writer, selected from seven training mixes, uses consecutive positions. Cued and Fixed share positions and attention rules. We compared them post hoc. From blue to green, the gains are +41.77 and +7.63 percentage points.</p></section>
     <section><h2>Was training matched?</h2>
@@ -448,7 +448,7 @@ const headers = {
 const labels = [
  ['兩段聲音','Look at A and B'],['只換首題','Change the cue'],
  ['三種方法','Three methods'],['首題效應','First question'],
- ['結果比較','Compare results'],['準備收尾','Wrap up']
+ ['結果比較','Compare results'],['結論','Conclusion']
 ];
 let used = 0, since = null, loop = null, lastBeat = -1;
 const running = () => since !== null;
@@ -483,7 +483,7 @@ function stage(force=false) {
   get('remaining').setAttribute('aria-label',text('剩餘 ','Time remaining ')+clock(left));
   get('elapsed').textContent=text('已用 ','Elapsed ')+clock(t)+' / 5:00';
   get('go').textContent=running()?text('暫停','Pause'):t>=300?text('再練一次','Restart'):ms>0?text('繼續','Resume'):text('開始','Start');
-  document.body.classList.toggle('ending',t>=262);
+  document.body.classList.toggle('ending',t>=255);
   root.style.setProperty('--bar',t/3+'%');
 }
 function refresh(){

@@ -28,9 +28,10 @@ if [ "${1:-strict}" != session ]; then
     if grep -q 'Rerun to get' build/report.log; then run_tex pass4 report; fi
     grep -E 'Output written' build/report.log
 fi
+# Match the standalone poster's output basename, which affects the PDF ID.
 for step in board1 board2; do
-    run_cpu "$step" xelatex -no-shell-escape -recorder -file-line-error -halt-on-error \
-        -interaction=nonstopmode -output-directory=build poster.tex
+    run_cpu "$step" env -C build TEXINPUTS=".:../../reuse:" xelatex -no-shell-escape -recorder \
+        -file-line-error -halt-on-error -interaction=nonstopmode ../poster.tex
 done
 if [ "${1:-strict}" = draft ]; then exit 0; fi
 if [ "${1:-strict}" = session ]; then

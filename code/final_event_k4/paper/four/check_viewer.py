@@ -486,7 +486,7 @@ def guide(browser,path):
             page.locator("#switch").click()
         article = page.locator("article:visible")
         assert article.count()==1 and article.get_attribute("lang").startswith(lang)
-        assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,145,215,262]
+        assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,145,215,255]
         # Introduce the writers before interpreting the signed scores and gains.
         methods, analysis, results = article.locator(".beat").all()[2:5]
         assert methods.locator(".loc").text_content().endswith("02")
@@ -505,6 +505,8 @@ def guide(browser,path):
             assert all(name in comparison for name in ("Cued", "Fixed"))
         assert article.locator(".qa section").count()==9
         closing = article.locator(".beat").last
+        assert closing.locator(".loc").text_content().endswith("05")
+        assert all(name in closing.locator(".lines").text_content() for name in ("Cued","Fixed"))
         takeaway = ("先存聲音，讀取時再帶入問題" if lang=="zh" else
                     "Store the audio first. Bind the question at retrieval.")
         for selector in (".lines", ".cue"):
@@ -530,9 +532,9 @@ def guide(browser,path):
                 text = doc[0].get_text()
                 assert "Multimodal AI Final Project" in text and "Group 29" in text and "\ufffd" not in text
                 if mode=="qa":
-                    assert "+18.62" in text and "+41.77" in text and "4:22" not in text
+                    assert "+18.62" in text and "+41.77" in text and "4:15" not in text
                 else:
-                    assert all(t in text for t in ("0:00","0:45","1:40","2:25","3:35","4:22","4:40","5:00"))
+                    assert all(t in text for t in ("0:00","0:45","1:40","2:25","3:35","4:15","4:40","5:00"))
                 assert all(box.contains(w[:4]) for w in doc[0].get_text("words"))
                 for ref,_,kind,*_ in doc[0].get_fonts():
                     if kind=="Type3":
@@ -571,9 +573,9 @@ def guide(browser,path):
     check_stage(45,"2:35",145)
     assert page.locator("#phase").inner_text()=="首題效應 · 海報 03"
     check_stage(70,"1:25",215)
-    check_stage(47,"0:38",262)
-    assert page.locator("#phase").inner_text()=="準備收尾 · 海報底部"
-    check_stage(18,"0:20",262)
+    check_stage(40,"0:45",255)
+    assert page.locator("#phase").inner_text()=="結論 · 海報 05"
+    check_stage(25,"0:20",255)
     assert page.locator("#phase").inner_text()=="保留時間"
     check_stage(20,"0:00",None)
     assert page.locator("#go").inner_text()=="再練一次"

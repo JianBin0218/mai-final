@@ -8,6 +8,7 @@ import sys
 from tables import HERE, BUILD, RESEARCH, fmt
 from session import facts
 
+import numpy as np
 import pymupdf as pdf
 
 TITLE = "When to Bind a Question to Audio Memory"
@@ -56,7 +57,8 @@ def poster_evidence(page, text):
     """Check the actual answer cells, signed estimates and bar lengths on paper."""
     values = facts()
     sections = ["The Problem", "Three Ways to Store Audio",
-                "How the First Question Shapes Later Answers", "When the Next Question Is Unknown"]
+                "How the First Question Shapes Later Answers", "When the Next Question Is Unknown",
+                "Conclusion"]
     must = [TITLE, "Group 29", *sections,
             "Can a voice assistant answer a new question after the original recording is gone?",
             "Truth (A/B)", "Knock in A?", "Knock in B?", "Retrieval per method", "Frozen LM + queries",
@@ -67,7 +69,8 @@ def poster_evidence(page, text):
             "Only pairs with unchanged replies, as in the first two rows of 01.",
             "48 controlled FSD50K groups", "5 runs each", "Equal training exposure",
             "A pair counts only if both answers are correct.", "Cued shares the Fixed readout (post hoc).",
-            "Store the audio first. Bind the question at retrieval.", "Paul Sinnett", "CC BY 3.0"]
+            "Bind the question at retrieval.", "We asked about laughter first", "Did anyone knock?",
+            "Paul Sinnett", "CC BY 3.0"]
     assert not any(term in text for term in ("95% interval", "Finding", "QR code", "One caveat", "KiB"))
     for model in ("q", "d"):
         key = model + "_"
@@ -112,7 +115,7 @@ def poster_evidence(page, text):
         cell(754,y,"No")
     fills = [[v*mm for v in path["rect"]] for path in page.get_drawings() if path["type"]=="f"]
     # Each writer has four stored vectors. Only the first two see the first question.
-    for name,x,y in (("LM",46,472), ("Cued",52,515), ("Fixed",53,558)):
+    for name,x,y in (("LM",46,464), ("Cued",52,505), ("Fixed",53,546)):
         cell(x,y,name)
         if name=="Fixed":
             cell(222,y,"only")
@@ -121,17 +124,35 @@ def poster_evidence(page, text):
             cell(236,y,"question")
         vectors = [round(l) for l,t,r,b in fills if 490<l<532 and abs((t+b)/2-y)<.1]
         assert vectors == [497,506,515,524]
-    for m,row,x in (("q",749,192),("d",787,513)):
+    for m,row,x in (("q",720,192),("d",758,513)):
         for key,mid in (("agree",217),("oppose",350)):
             cell(mid,row,values[m+"_"+key])
         cell(786,row,values[m+"_label"],6)
         net = [r-l for l,t,r,b in fills if abs(l-561)<.1 and abs((t+b)/2-row)<.1]
         assert len(net)==1 and abs(net[0]-8.7*float(values[m+"_bar"]))<.1
-        for key,y in (("lm",964),("early",1002),("fixed",1040)):
+        for key,y in (("lm",916),("early",952),("fixed",988)):
             label = values[m+"_"+key]
             cell(x+273,y,label+"%",14)
             bars = sorted(r-l for l,t,r,b in fills if abs(l-x)<.1 and abs((t+b)/2-y)<.1)
             assert len(bars)==2 and abs(bars[1]-207)<.1 and abs(bars[0]-2.07*float(label))<.1
+    # Section 05 revisits the same clips, seed and yes-first option order as 01.
+    evidence = RESEARCH/"evidence"
+    example = json.loads((evidence/"review/witness.json").read_bytes())
+    scores = evidence/"qwen-fresh.npz"
+    assert sha(scores.read_bytes()) == example["scores"]["qwen"]
+    group, target = example["group_index"], example["target"]
+    assert target == 2 and "laughing" in example["stems"][example["cues"][2]]
+    with np.load(scores) as data:
+        # Cued uses the laughter prompt to write. Fixed has no prompt axis.
+        cued = data["intervention"][group,0,example["clips"],target,2,0,:]
+        fixed = data["fixed"][group,0,example["clips"],target,0,:]
+    assert (cued.argmax(-1)==0).tolist() == [False,False]
+    assert (fixed.argmax(-1)==0).tolist() == [True,False]
+    cell(650,1097,"Cued")
+    cell(768,1097,"Fixed")
+    for x,logits in ((639,cued),(757,fixed)):
+        for y,choice in zip((1125,1153),logits.argmax(-1)):
+            cell(x,y,("Yes","No")[choice])
     assert not page.get_images()  # Preserve the vector traces and bars.
 
 

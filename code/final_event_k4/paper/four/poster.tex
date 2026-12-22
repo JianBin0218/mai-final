@@ -96,14 +96,14 @@
 \end{scope}
 
 % Three ways to write a memory, shown in the same order as the results below.
-\leftat{35}{428}{sea}{41}{\heavy 02}
-\leftat{66}{428}{navy}{60}{\heavy Three Ways to Store Audio}
-\draw[sea!35!white,line width=.7mm] (548,418)--(548,574);
-\midat{677}{428}{navy}{43}{\heavy Retrieval per method}
+\leftat{35}{423}{sea}{41}{\heavy 02}
+\leftat{66}{423}{navy}{60}{\heavy Three Ways to Store Audio}
+\draw[sea!35!white,line width=.7mm] (548,413)--(548,565);
+\midat{677}{423}{navy}{43}{\heavy Retrieval per method}
 \foreach \name/\tone/\y/\inputtext/\operation in {
- LM writer/slate/472/+ First question/Frozen LM + queries,
- Cued/blue/515/+ First question/Question-guided pooling,
- Fixed (ours)/sea/558/Audio only/Learned-query pooling}{
+ LM writer/slate/464/+ First question/Frozen LM + queries,
+ Cued/blue/505/+ First question/Question-guided pooling,
+ Fixed (ours)/sea/546/Audio only/Learned-query pooling}{
   \leftat{35}{\y}{\tone}{42}{\heavy \name}
   \markat{132}{\y}{1.22}{\tone}
   \leftat{174}{\y}{\tone}{35}{\heavy \inputtext}
@@ -114,26 +114,26 @@
   \foreach \x in {497,506,515,524}{
     \fill[\tone] (\x,\y-11) rectangle ++(6.5,22);}
 }
-\midat{677}{472}{ink}{37}{\heavy Four vectors + current question}
-\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,487)--(677,500);
-\fill[navy,rounded corners=2mm] (609,507) rectangle (745,539);
-\midat{677}{523}{white}{38}{\heavy Frozen reader}
-\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,545)--(677,558);
-\midat{677}{571}{sea}{38}{\heavy Yes / No}
+\midat{677}{464}{ink}{37}{\heavy Four vectors + current question}
+\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,479)--(677,491);
+\fill[navy,rounded corners=2mm] (609,498) rectangle (745,530);
+\midat{677}{514}{white}{38}{\heavy Frozen reader}
+\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,536)--(677,546);
+\midat{677}{559}{sea}{38}{\heavy Yes / No}
 
 % Training pairs and question changes are separate interventions.
-\fill[fog] (0,598) rectangle (841,852);
-\leftat{35}{635}{sea}{41}{\heavy 03}
-\leftat{66}{635}{navy}{60}{\heavy How the First Question Shapes Later Answers}
-\draw[grid,line width=.65mm] (420.5,666)--(420.5,814);
-\leftat{35}{676}{slate}{44}{\heavy Training flips the LM writer’s bias}
-\leftat{440}{676}{blue}{44}{\heavy What if Cued sees the next question in advance?}
-\leftat{35}{712}{slate}{34}{\medium Correct answers in training}
-\midat{217}{712}{ink}{34}{\heavy Same}
-\midat{350}{712}{red}{34}{\heavy Opposite}
-\leftat{440}{712}{slate}{34}{\medium Net pairs recovered per 100 trials overall}
-\draw[grid,line width=.65mm] (35,728)--(400,728) (440,728)--(806,728);
-\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/749/blue,d/MiDashengLM/787/blue}{
+\fill[fog] (0,582) rectangle (841,817);
+\leftat{35}{611}{sea}{41}{\heavy 03}
+\leftat{66}{611}{navy}{60}{\heavy How the First Question Shapes Later Answers}
+\draw[grid,line width=.65mm] (420.5,638)--(420.5,783);
+\leftat{35}{651}{slate}{44}{\heavy Training flips the LM writer’s bias}
+\leftat{440}{651}{blue}{44}{\heavy What if Cued sees the next question in advance?}
+\leftat{35}{684}{slate}{34}{\medium Correct answers in training}
+\midat{217}{684}{ink}{34}{\heavy Same}
+\midat{350}{684}{red}{34}{\heavy Opposite}
+\leftat{440}{684}{slate}{34}{\medium Net pairs recovered per 100 trials overall}
+\draw[grid,line width=.65mm] (35,699)--(400,699) (440,699)--(806,699);
+\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/720/blue,d/MiDashengLM/758/blue}{
   \leftat{35}{\y}{ink}{38}{\heavy \name}
   \midat{217}{\y}{ink}{51}{\heavy \statval{\m_agree}}
   \arrowto{269}{300}{\y}{slate}
@@ -142,32 +142,55 @@
   \fill[\tone] (561,\y-8.5) rectangle ++({8.7*\statval{\m_bar}},17);
   \rightat{806}{\y}{\tone}{49}{\heavy \statval{\m_label}}
 }
-\draw[grid,line width=.62mm] (561,735)--(561,804);
-\leftat{35}{824}{slate}{32}{\medium Bias score \enspace + follows the first question’s correct answer \enspace / \enspace − inverts it}
-\leftat{440}{824}{slate}{32}{\medium Only pairs with unchanged replies, as in the first two rows of 01.}
+\draw[grid,line width=.62mm] (561,706)--(561,775);
+\leftat{35}{793}{slate}{32}{\medium Bias score \enspace + follows the first question’s correct answer \enspace / \enspace − inverts it}
+\leftat{440}{793}{slate}{32}{\medium Only pairs with unchanged replies, as in the first two rows of 01.}
 
 % Every method is evaluated on controlled follow-ups at equal training exposure.
-\leftat{35}{887}{sea}{41}{\heavy 04}
-\leftat{66}{887}{navy}{60}{\heavy When the Next Question Is Unknown}
-\rightat{806}{887}{slate}{32}{\medium 48 controlled FSD50K groups \enspace / \enspace 5 runs each \enspace / \enspace Equal training exposure}
-\leftat{35}{928}{ink}{36}{\heavy Follow-up accuracy}
+\leftat{35}{846}{sea}{41}{\heavy 04}
+\leftat{66}{846}{navy}{60}{\heavy When the Next Question Is Unknown}
+\rightat{806}{846}{slate}{32}{\medium 48 controlled FSD50K groups \enspace / \enspace 5 runs each \enspace / \enspace Equal training exposure}
+\leftat{35}{882}{ink}{36}{\heavy Follow-up accuracy}
 \foreach \x/\name in {192/Qwen2-Audio,513/MiDashengLM}{
- \leftat{\x}{928}{ink}{40}{\heavy \name}
- \foreach \y in {964,1002,1040}{\fill[rail] (\x,\y-8.8) rectangle ++(207,17.6);}}
-\leftat{35}{964}{slate}{42}{\heavy LM writer}
-\leftat{35}{1002}{blue}{42}{\heavy Cued*}
-\leftat{35}{1040}{sea}{42}{\heavy Fixed}
+ \leftat{\x}{882}{ink}{40}{\heavy \name}
+ \foreach \y in {916,952,988}{\fill[rail] (\x,\y-8.8) rectangle ++(207,17.6);}}
+\leftat{35}{916}{slate}{42}{\heavy LM writer}
+\leftat{35}{952}{blue}{42}{\heavy Cued*}
+\leftat{35}{988}{sea}{42}{\heavy Fixed}
 \foreach \x/\m in {192/q,513/d}{
- \series{\x}{964}{\m}{lm}{slate}{41}
- \series{\x}{1002}{\m}{early}{blue}{41}
- \series{\x}{1040}{\m}{fixed}{sea}{50}}
-\leftat{35}{1075}{slate}{31}{\medium A pair counts only if both answers are correct.}
-\rightat{806}{1075}{slate}{31}{\medium *Cued shares the Fixed readout (post hoc).}
+ \series{\x}{916}{\m}{lm}{slate}{41}
+ \series{\x}{952}{\m}{early}{blue}{41}
+ \series{\x}{988}{\m}{fixed}{sea}{50}}
+\leftat{35}{1021}{slate}{31}{\medium A pair counts only if both answers are correct.}
+\rightat{806}{1021}{slate}{31}{\medium *Cued shares the Fixed readout (post hoc).}
 
-% Answer the title and keep audio credits on the printed sheet.
-\fill[navy] (0,1096) rectangle (841,1189);
-\midat{420.5}{1134}{white}{73}{\heavy Store the audio first. \textcolor{mint}{Bind the question at retrieval.}}
-\midat{420.5}{1167}{frost}{25}{FSD50K excerpts. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
+% Return to the actual example from 01.
+\fill[navy] (0,1042) rectangle (841,1189);
+\leftat{35}{1069}{mint}{41}{\heavy 05}
+\leftat{66}{1069}{white}{60}{\heavy Conclusion}
+\leftat{35}{1100}{mint}{68}{\heavy Bind the question at retrieval.}
+\leftat{35}{1129}{white}{42}{\medium With four vectors per clip, storing audio alone gave}
+\leftat{35}{1150}{white}{42}{\medium both models their highest follow-up accuracy.}
+\draw[wire,line width=.7mm] (421,1060)--(421,1158);
+\leftat{444}{1069}{white}{41}{\heavy Qwen2-Audio · We asked about laughter first}
+\leftat{444}{1097}{frost}{35}{\medium Did anyone knock?}
+\midat{650}{1097}{frost}{38}{\heavy Cued}
+\midat{768}{1097}{mint}{38}{\heavy Fixed}
+\draw[wire,line width=.65mm] (444,1109)--(806,1109);
+\foreach \lab/\y/\k in {A/1125/0,B/1153/1}{
+ \leftat{444}{\y}{white}{39}{\heavy Clip \lab}
+ \begin{scope}[shift={(515,\y)},yscale=.43]
+ \ifnum\k=0 \traceKnock{0}{79}{0}{mint} \else \traceClap{0}{79}{0}{peach}\fi
+ \end{scope}
+ \arrowto{689}{726}{\y}{frost}
+ \correct{781}{\y}}
+\midat{639}{1125}{peach}{43}{\heavy No}
+\wrong{663}{1125}
+\midat{639}{1153}{white}{43}{\heavy No}
+\correct{663}{1153}
+\midat{757}{1125}{mint}{43}{\heavy Yes}
+\midat{757}{1153}{white}{43}{\heavy No}
+\leftat{35}{1172}{frost}{25}{FSD50K excerpts. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
 \end{scope}
 \end{tikzpicture}
 \end{document}
