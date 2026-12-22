@@ -432,7 +432,7 @@ def guide(browser,path):
     page.goto(path.as_uri())
     assert "@@" not in page.content()
     links = page.locator("a").evaluate_all("a=>a.map(v=>v.getAttribute('href'))")
-    assert {link.split("#")[0] for link in links}=={"four.html","report.pdf","poster.pdf"}
+    assert {link.split("#")[0] for link in links}=={"four.html","report.pdf","../../../../docs/poster.pdf"}
     assert all((path.parent/name.split("#")[0]).is_file() for name in links)
     examples = [link for link in links if "#" in link]
     assert len(examples)==16
@@ -486,40 +486,31 @@ def guide(browser,path):
             page.locator("#switch").click()
         article = page.locator("article:visible")
         assert article.count()==1 and article.get_attribute("lang").startswith(lang)
-        assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,145,215,255]
-        # Introduce the writers before interpreting the signed scores and gains.
-        methods, analysis, results = article.locator(".beat").all()[2:5]
-        assert methods.locator(".loc").text_content().endswith("02")
-        assert analysis.locator(".loc").text_content().endswith("03")
-        assert all(name in methods.locator(".lines").text_content() for name in ("LM writer","Cued","Fixed"))
-        assert results.locator(".loc").text_content().endswith("04")
+        beats = article.locator(".beat")
+        assert beats.evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,20,55,95,125,175,215,240,265]
+        assert [b.inner_text()[-2:] for b in article.locator(".loc").all()]==[
+            "01","02","03","04","05","06","06","07","08"]
+        assert [part.locator(".beat").count() for part in article.locator(".part").all()]==[3,2,4]
+        _, example, methods, design, results, analysis, mixes, transfer, closing = beats.all()
+        assert "Cued" in example.locator(".lines").text_content()
+        assert all(v in methods.locator(".lines").text_content() for v in ("Cued","Fixed"))
+        assert all(v in design.locator(".lines").text_content() for v in ("Qwen2-Audio","MiDashengLM"))
+        assert "72" in results.locator(".cue").text_content()
         assert "19" in analysis.locator(".cue").text_content()
-        # In the diagnostic only, Cued can see the follow-up at storage.
-        early = "先看到追問" if lang=="zh" else "in advance"
-        unknown = "不知道下一題" if lang=="zh" else "no method knows the next question"
+        assert "9%" in mixes.locator(".cue").text_content()
+        assert "Wide" in transfer.locator(".lines").text_content()
         for selector in (".lines", ".cue"):
             test = analysis.locator(selector).text_content()
-            comparison = results.locator(selector).text_content()
             assert "Cued" in test and "Fixed" not in test
-            assert early in test and unknown in comparison.lower()
-            assert all(name in comparison for name in ("Cued", "Fixed"))
-        assert article.locator(".qa section").count()==9
-        closing = article.locator(".beat").last
-        assert closing.locator(".loc").text_content().endswith("05")
-        assert all(name in closing.locator(".lines").text_content() for name in ("Cued","Fixed"))
-        takeaway = ("先存聲音，讀取時再帶入問題" if lang=="zh" else
-                    "Store the audio first. Bind the question at retrieval.")
-        for selector in (".lines", ".cue"):
+            takeaway = "先存聲音" if lang=="zh" else "store audio first"
             assert takeaway in closing.locator(selector).text_content()
-        # The final beat answers the title. Keep the retention comparison in Q&A.
-        assert "−5.73" in article.locator(".qa").text_content()
-        assert "−5.73" not in article.locator(".speech").text_content()
+        assert article.locator(".qa section").count()==9
         for mode,visible in (("script",".lines"),("card",".cue"),("qa",".qa section")):
             tab = page.locator(f'[data-mode="{mode}"]')
             tab.click()
             assert tab.get_attribute("aria-pressed")=="true"
-            assert article.locator(visible+":visible").count()==(9 if mode=="qa" else 6)
-            assert article.locator(".beat:visible").count()==(0 if mode=="qa" else 6)
+            assert article.locator(visible+":visible").count()==9
+            assert article.locator(".beat:visible").count()==(0 if mode=="qa" else 9)
             for width in (320,390,768,1220):
                 page.set_viewport_size({"width":width,"height":920})
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(lang,mode,width)
@@ -532,9 +523,9 @@ def guide(browser,path):
                 text = doc[0].get_text()
                 assert "Multimodal AI Final Project" in text and "Group 29" in text and "\ufffd" not in text
                 if mode=="qa":
-                    assert "+18.62" in text and "+41.77" in text and "4:15" not in text
+                    assert all(v in text for v in ("+18.62","72.24%","72.86%","60.14%","75.11%"))
                 else:
-                    assert all(t in text for t in ("0:00","0:45","1:40","2:25","3:35","4:15","4:40","5:00"))
+                    assert all(t in text for t in ("0:00","0:20","0:55","1:35","2:05","2:55","3:35","4:00","4:25","4:40"))
                 assert all(box.contains(w[:4]) for w in doc[0].get_text("words"))
                 for ref,_,kind,*_ in doc[0].get_fonts():
                     if kind=="Type3":
@@ -547,7 +538,7 @@ def guide(browser,path):
     page.clock.pause_at("2026-12-22T05:00:01Z")
     page.set_viewport_size({"width":390,"height":844})
     page.goto(path.as_uri()+"?lang=en&view=card")
-    assert page.locator(".cue:visible").count()==6 and page.locator("#go").inner_text()=="Start"
+    assert page.locator(".cue:visible").count()==9 and page.locator("#go").inner_text()=="Start"
     page.locator("#follow").check()
     page.locator("#go").click()
     def check_stage(seconds,left,beat):
@@ -561,21 +552,24 @@ def guide(browser,path):
             assert active.count()==1 and int(active.get_attribute("data-start"))==beat
             assert active.bounding_box()["y"]>=page.locator(".clock").bounding_box()["height"]-1
     check_stage(0,"5:00",0)
-    check_stage(45,"4:15",45)
+    check_stage(20,"4:40",20)
     page.locator("#go").click()
     assert page.locator("#go").inner_text()=="Resume"
-    check_stage(12,"4:15",45)
+    check_stage(12,"4:40",20)
     page.locator("#go").click()
-    check_stage(55,"3:20",100)
-    assert page.locator("#phase").inner_text()=="Three methods · Poster 02"
+    check_stage(35,"4:05",55)
+    assert page.locator("#phase").inner_text()=="When to use the question · Sec. 03"
+    check_stage(40,"3:25",95)
     page.locator("#switch").click()
     page.locator('[data-mode="script"]').click()
-    check_stage(45,"2:35",145)
-    assert page.locator("#phase").inner_text()=="首題效應 · 海報 03"
-    check_stage(70,"1:25",215)
-    check_stage(40,"0:45",255)
-    assert page.locator("#phase").inner_text()=="結論 · 海報 05"
-    check_stage(25,"0:20",255)
+    check_stage(30,"2:55",125)
+    check_stage(50,"2:05",175)
+    assert page.locator("#phase").inner_text()=="第一題怎麼影響追問 · 海報 06"
+    check_stage(40,"1:25",215)
+    check_stage(25,"1:00",240)
+    check_stage(25,"0:35",265)
+    assert page.locator("#phase").inner_text()=="回到那聲敲門 · 海報 08"
+    check_stage(15,"0:20",265)
     assert page.locator("#phase").inner_text()=="保留時間"
     check_stage(20,"0:00",None)
     assert page.locator("#go").inner_text()=="再練一次"

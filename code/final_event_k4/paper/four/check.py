@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import sys
 from tables import HERE, BUILD, RESEARCH, fmt
-from session import facts
+from session import POSTER, facts
 
 import numpy as np
 import pymupdf as pdf
@@ -23,15 +23,10 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def logs(session=False):
-    for name,n in (("poster",1),) if session else (("report",17),("poster",1)):
-        log = (BUILD/(name+".log")).read_text(errors="replace")
-        assert f"({n} page" in log and "Output written" in log
-        assert not re.search(r"Warning:|Overfull|Missing character|multiply defined|Rerun to get",log)
-        file = (BUILD/(name+".pdf")).read_bytes()
-        assert file.startswith(b"%PDF-") and file.rstrip().endswith(b"%%EOF")
-    if session:
-        return
+def logs():
+    log = (BUILD/"report.log").read_text(errors="replace")
+    assert "(17 page" in log and "Output written" in log
+    assert not re.search(r"Warning:|Overfull|Missing character|multiply defined|Rerun to get",log)
     assert "Warning--" not in (BUILD/"report.blg").read_text()
     aux = (BUILD/"report.aux").read_text()
     labels = re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]+)\}\{(\d+)\}",aux)
@@ -48,121 +43,65 @@ def logs(session=False):
     files = (BUILD/"report.fls").read_text()
     assert "INPUT ../cvpr.sty" in files
     for path in HERE.glob("*.tex"):
-        if path.stem not in ("report","poster"):
+        if path.stem != "report":
             assert "INPUT ./"+path.name in files,path
     return set(re.findall(r"\\bibcite\{([^}]+)\}",aux))
 
 
 def poster_evidence(page, text):
-    """Check the actual answer cells, signed estimates and bar lengths on paper."""
+    """Check the two-column Typst poster against the saved trials."""
     values = facts()
-    sections = ["The Problem", "Three Ways to Store Audio",
-                "How the First Question Shapes Later Answers", "When the Next Question Is Unknown",
-                "Conclusion"]
-    must = [TITLE, "Group 29", *sections,
-            "Can a voice assistant answer a new question after the original recording is gone?",
-            "Truth (A/B)", "Knock in A?", "Knock in B?", "Retrieval per method", "Frozen LM + queries",
-            "Question-guided pooling", "Learned-query pooling", "Fixed (ours)", "Audio only",
-            "Four vectors + current question", "Frozen reader",
-            "Correct answers in training", "Bias score", "follows the first question’s correct answer",
-            "What if Cued sees the next question in advance?", "Net pairs recovered per 100 trials overall",
-            "Only pairs with unchanged replies, as in the first two rows of 01.",
-            "48 controlled FSD50K groups", "5 runs each", "Equal training exposure",
-            "A pair counts only if both answers are correct.", "Cued shares the Fixed readout (post hoc).",
-            "Bind the question at retrieval.", "We asked about laughter first", "Did anyone knock?",
-            "Paul Sinnett", "CC BY 3.0"]
-    assert not any(term in text for term in ("95% interval", "Finding", "QR code", "One caveat", "KiB"))
-    for model in ("q", "d"):
-        key = model + "_"
-        assert float(values[key+"fixed"]) > float(values["floor"])
-        assert text.count(values[key+"fixed"]+"%")==1
-        assert 0 < float(values[key+"bar"]) <= 20
-        assert values[key+"label"] == "+"+values[key+"bar"]
-    # Require the actual title and upper-right group tag, not just PDF metadata.
-    headings = [s for b in page.get_text("dict")["blocks"] for line in b.get("lines", []) for s in line["spans"]]
-    assert max(headings, key=lambda s: s["size"])["text"] == TITLE
-    tag, = [s for s in headings if s["text"] == "Group 29"]
-    assert tag["bbox"][0] > page.rect.width * .80 and tag["bbox"][3] < page.rect.height * .04
-    # The header contains only the course, group and paper title.
-    header = [s["text"] for s in headings if s["origin"][1] * 25.4 / 72 < 110]
-    assert header == [AUTHOR, "Group 29", TITLE]
-    # Check visible section numbers and titles, including their vertical order.
-    last_bottom = 0
-    for number, title in enumerate(sections, 1):
-        tag, = [s for s in headings if s["text"] == f"{number:02}"]
-        label, = [s for s in headings if s["text"] == title]
+    headings = ["Introduction", "Problem formulation", "How we write four vectors",
+                "Experimental setup", "Main results", "Analysis and ablations",
+                "Generalization and storage", "Conclusion"]
+    spans = [s for b in page.get_text("dict")["blocks"] for line in b.get("lines", [])
+             for s in line["spans"]]
+    assert max(spans, key=lambda s: s["size"])["text"] == TITLE
+    assert all(s["size"]>=18 and pdf.Rect(48,49,2336,3337).contains(s["bbox"]) for s in spans)
+    for i, name in enumerate(headings):
+        number = f"{i+1:02}"
+        assert f"{number} {name}" in text
+        tag, = [s for s in spans if s["text"] == number]
+        label, = [s for s in spans if s["text"] == name]
         assert tag["bbox"][2] < label["bbox"][0]
-        assert abs(tag["origin"][1] - label["origin"][1]) < 12
-        assert last_bottom < label["bbox"][1]
+        assert abs(tag["origin"][1] - label["origin"][1]) < 2
+        assert (label["origin"][0] < page.rect.width/2) == (i < 4)
+        if i % 4:
+            assert last_bottom < label["bbox"][1]
         last_bottom = label["bbox"][3]
-    # Uncertainty and retention are discussed in the speaker guide.
-    assert float(values["q_lo"])>0
-    assert float(values["d_lo"].replace("−","-"))<0<float(values["d_hi"])
-    assert all(t in text for t in must), [t for t in must if t not in text]
-    mm = 25.4 / 72
-    words = [((x+r)*mm/2,(y+b)*mm/2,w) for x,y,r,b,w,*_ in page.get_text("words")]
-
-    def cell(x,y,label,tol=3):
-        found = [w for u,v,w in words if abs(x-u)<tol and abs(y-v)<2]
-        assert found==[label],(x,y,label,found)
-
-    # Keep ground truth separate from the two predictions for the knock question.
-    for y,truth_a,truth_b,reply_a in ((254,"Yes","Yes","No"), (299,"No","No","No"),
-                                     (344,"Yes","No","Yes")):
-        cell(550,y,truth_a)
-        cell(579,y,truth_b)
-        cell(655,y,reply_a)
-        cell(754,y,"No")
-    fills = [[v*mm for v in path["rect"]] for path in page.get_drawings() if path["type"]=="f"]
-    # Each writer has four stored vectors. Only the first two see the first question.
-    for name,x,y in (("LM",46,464), ("Cued",52,505), ("Fixed",53,546)):
-        cell(x,y,name)
-        if name=="Fixed":
-            cell(222,y,"only")
-        else:
-            cell(197,y,"First")
-            cell(236,y,"question")
-        vectors = [round(l) for l,t,r,b in fills if 490<l<532 and abs((t+b)/2-y)<.1]
-        assert vectors == [497,506,515,524]
-    for m,row,x in (("q",720,192),("d",758,513)):
-        for key,mid in (("agree",217),("oppose",350)):
-            cell(mid,row,values[m+"_"+key])
-        cell(786,row,values[m+"_label"],6)
-        net = [r-l for l,t,r,b in fills if abs(l-561)<.1 and abs((t+b)/2-row)<.1]
-        assert len(net)==1 and abs(net[0]-8.7*float(values[m+"_bar"]))<.1
-        for key,y in (("lm",916),("early",952),("fixed",988)):
-            label = values[m+"_"+key]
-            cell(x+273,y,label+"%",14)
-            bars = sorted(r-l for l,t,r,b in fills if abs(l-x)<.1 and abs((t+b)/2-y)<.1)
-            assert len(bars)==2 and abs(bars[1]-207)<.1 and abs(bars[0]-2.07*float(label))<.1
-    # Section 05 revisits the same clips, seed and yes-first option order as 01.
-    evidence = RESEARCH/"evidence"
-    example = json.loads((evidence/"review/witness.json").read_bytes())
-    scores = evidence/"qwen-fresh.npz"
-    assert sha(scores.read_bytes()) == example["scores"]["qwen"]
-    group, target = example["group_index"], example["target"]
-    assert target == 2 and "laughing" in example["stems"][example["cues"][2]]
-    with np.load(scores) as data:
-        # Cued uses the laughter prompt to write. Fixed has no prompt axis.
-        cued = data["intervention"][group,0,example["clips"],target,2,0,:]
-        fixed = data["fixed"][group,0,example["clips"],target,0,:]
-    assert (cued.argmax(-1)==0).tolist() == [False,False]
-    assert (fixed.argmax(-1)==0).tolist() == [True,False]
-    cell(650,1097,"Cued")
-    cell(768,1097,"Fixed")
-    for x,logits in ((639,cued),(757,fixed)):
-        for y,choice in zip((1125,1153),logits.argmax(-1)):
-            cell(x,y,("Yes","No")[choice])
-    assert not page.get_images()  # Preserve the vector traces and bars.
+    required = ["GROUP 29", "Four knocks", "One clap", "Paul Sinnett", "CC BY 3.0",
+                "Laughing? Yes / Yes No × No ✓ Breathing? No / No No × No ✓ Knocking? Yes / No Yes ✓ No ✓",
+                "LM writer", "Question-guided attention pooling", "Fixed (ours)", "Audio only",
+                "When the next question is unknown, store audio first."]
+    for k, label in (("lm","Selected LM"), ("early","Cued"), ("fixed","Fixed"),
+                     ("gain","All trials"), ("inv","Same-reply contribution")):
+        required.append(f"{label} {values['q_'+k]} {values['d_'+k]}")
+    for model, name in (("q_", "Qwen2-Audio"), ("d_", "MiDashengLM")):
+        v = {k[2:]: val for k,val in values.items() if k.startswith(model)}
+        required.extend([f"{name} {v['original']}", f"{v['delta']} pp 95% CI {v['ci']}",
+                         f"{name} {v['oppose']} {v['agree']}", f"{v['lo']} to {v['hi']}",
+                         f"{name} {v['lab']}% {v['passed']}"])
+    assert all(v in text for v in required), [v for v in required if v not in text]
+    # Fig. 4 draws a full track followed by the filled fraction for each reader.
+    bars = [d["rect"] for d in page.get_drawings()
+            if d["rect"].x0>1200 and 530<d["rect"].y0<650 and abs(d["rect"].height-16)<.1]
+    assert len(bars)==12
+    keys = [m+"_"+k for k in ("lm","early","fixed") for m in ("q","d")]
+    for track,fill,key in zip(bars[::2],bars[1::2],keys,strict=True):
+        assert track.contains(fill) and track.x0==fill.x0
+        assert abs(100*fill.width/track.width-float(values[key]))<.01
 
 
 def inspect(kind,refs):
     poster = kind=="poster"
-    path = BUILD/(kind+".pdf")
+    path = POSTER if poster else BUILD/"report.pdf"
+    raw = path.read_bytes()
+    assert raw.startswith(b"%PDF-") and raw.rstrip().endswith(b"%%EOF")
+    author = "Jian-Bin Wu, Yu-Syuan Lee, Cheng-Hsien Hsieh" if poster else AUTHOR
     images,texts,links = [],[],Counter()
     with pdf.open(path) as doc:
         assert not doc.is_repaired and not doc.is_encrypted
-        assert doc.metadata["title"]==TITLE and doc.metadata["author"]==AUTHOR
+        assert doc.metadata["title"]==TITLE and doc.metadata["author"]==author
         assert len(doc)==(1 if poster else 17)
         targets = set()
         dest = doc.resolve_names()
@@ -183,10 +122,7 @@ def inspect(kind,refs):
             texts.append(" ".join(text.split()).replace("−","-"))
             if poster:
                 assert abs(page.rect.width*25.4/72-841)<.05 and abs(page.rect.height*25.4/72-1189)<.05
-                spans = [s for b in page.get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"]]
-                assert all(s["size"]>=24 for s in spans)
                 poster_evidence(page," ".join(text.split()).replace("‐","-"))
-                assert all(pdf.Rect(73,36,2311,3337).contains(s["bbox"]) for s in spans)
             else:
                 assert tuple(page.rect)==(0,0,612,792)
                 assert text.rstrip().endswith("\n"+str(pg))
@@ -196,7 +132,10 @@ def inspect(kind,refs):
             for link in page.get_links():
                 assert page.rect.contains(link["from"])
                 if link["kind"]==pdf.LINK_URI:
-                    assert not poster and pg in (9,10) and link["uri"].startswith("https://")
+                    if poster:
+                        assert link["uri"]=="https://github.com/JianBin0218/mai-final"
+                    else:
+                        assert pg in (9,10) and link["uri"].startswith("https://")
                     links["web"]+=1
                 else:
                     assert link["kind"] in (pdf.LINK_NAMED,pdf.LINK_GOTO)
@@ -212,9 +151,9 @@ def inspect(kind,refs):
         for i in range(1,doc.xref_length()):
             obj = doc.xref_object(i)
             assert all(tag not in obj for tag in ("/GoToR","/Launch","/JavaScript","/EmbeddedFile"))
-    assert TITLE in texts[0] and AUTHOR in texts[0] and len(set(images))==len(images)
+    assert TITLE in texts[0] and all(n in texts[0] for n in author.split(", ")) and len(set(images))==len(images)
     if poster:
-        assert not links and "Full paper" not in texts[0]
+        assert links=={"web":2}
     else:
         assert links["internal"]>=70 and {"appendix."+s for s in "ABCDEFG"}<=targets
         assert "References" in texts[8]
@@ -272,8 +211,7 @@ def evidence(report,poster):
     assert all(f"four_query/evidence/natural/{k}.json" in inputs
                for k in ("sources","development","supervised","lock","results"))
     assert all("four_query/"+k+".json" in inputs for k in ("width","human"))
-    for name in ("report","poster"):
-        assert "LAYOUT" not in (BUILD/(name+".log")).read_text(errors="replace")
+    assert "LAYOUT" not in (BUILD/"report.log").read_text(errors="replace")
     printed_tables(report)
     def mixed(name):
         return load("evidence/mix/"+name)
@@ -361,7 +299,7 @@ def evidence(report,poster):
             assert ok==data["decisions"][tag]
         for tag,level in data["levels"].items():
             if tag in (selected,"fixed"):
-                require(poster,[fmt(level["P"]["mean"],1)+"%"])
+                require(poster,[fmt(level["P"]["mean"],2)])
             require(report[6],[fmt(level[key]["mean"]) for key in ("M","P")])
         for record in (x["previous"][m],a["cued"]):
             assert len(record["omit"])==6
@@ -370,8 +308,8 @@ def evidence(report,poster):
             require(report[5],[fmt(z[k]["mean"],2,True) for k in ("gain","outside","gain_I","S")])
             if record is a["cued"]:
                 g=z["gain_I"]
-                require(poster,[fmt(g["mean"],1,True)])
-                require(poster,[fmt(sum(z["P"]["by_seed"][1:])/5,1)+"%"])
+                require(poster,[fmt(g["mean"],2,True)])
+                require(poster,[fmt(sum(z["P"]["by_seed"][1:])/5,2)])
             assert abs(z["gain_I"]["mean"]-(z["won_I"]["mean"]-z["lost_I"]["mean"]))<1.e-8
             bounds=record["bounds"]
             assert bounds["MPSD"][0]<=bounds["observed"]<=bounds["MPSD"][1]
@@ -504,10 +442,9 @@ def evidence(report,poster):
 def main():
     assert __debug__
     if "--session" in sys.argv:
-        logs(session=True)
         _,board = inspect("poster",set())
         (BUILD/"session-verified.json").write_text(json.dumps(dict(poster=board,renderer=pdf.__version__)))
-        print("A0 portrait. Answer cells, estimates and bars checked. No poster links.")
+        print("A0 portrait. Answer cells, estimates and bars checked. Both project links verified.")
         return
     refs = logs()
     report,a = inspect("report",refs)

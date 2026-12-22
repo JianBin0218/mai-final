@@ -1,6 +1,6 @@
 # When to Bind a Question to Audio Memory
 
-[論文](report.pdf) · [A0 直式海報](poster.pdf) · [中英五分鐘講稿](speaker.html) · [逐題檢視](four.html) · [實驗方法與單檔介面](../../four_query/README.md) · [核對紀錄](release.json)
+[論文](report.pdf) · [A0 直式海報](../../../../docs/poster.pdf) · [中英五分鐘講稿](speaker.html) · [逐題檢視](four.html) · [實驗方法與單檔介面](../../four_query/README.md) · [核對紀錄](release.json)
 
 **聽完錄音時，第一題會不會妨礙下一題？** 我們把「追問跟著首題的正解走」和「把問題換成現在要問的那題，記憶就更好用」分開測量。前者可以被訓練方式反轉。後者即使沒有完整的跟隨或反轉模式，仍可能很大。
 
@@ -159,24 +159,25 @@ Matched 為 0/30，Fixed 為 1/30，發生率的單側 95% 二項上限分別為
 
 ## 五分鐘海報展示
 
-將[海報](poster.pdf)、[中英講稿](speaker.html)、[論文](report.pdf)和[逐題檢視](four.html)放在同一個資料夾，從 `speaker.html` 開始。全組共用五分鐘。中英文都可以選逐字稿、提示卡或九題現場問答，每種各印一張 A4。排練時可以倒數、自動跟稿或暫停。現場只要海報和提示卡，無需連線或播放音檔。
+[組員海報](../../../../docs/poster.pdf) · [中文逐字稿](../../../../docs/talk-zh.pdf) · [英文逐字稿](../../../../docs/talk-en.pdf) · [三人圖文稿](../../../../docs/talk-illustrated.pdf) · [可編輯 Word](../../../../docs/editable/script-editable.docx) · [雙語計時器](speaker.html)
 
-| 時間 | 指哪裡 | 想讓聽眾帶走什麼 |
+全組共五分鐘。海報印 **A0 直式 841 × 1189 mm，實際大小 100%**。先看左欄 01–04，再看右欄 05–08。每種語言的逐字稿、提示卡、九題問答各一張 A4。若三人接力，分別負責 01–03、04–05、06–08，在 1:35、2:55 交棒。計時器持續倒數，4:40 講完，留 20 秒。
+
+| 時間 | 對應位置 | 講解重點 |
 |---|---|---|
-| 0:00–0:45 | 01 的 A、B | 先問笑聲，錄音刪掉後還能追問敲門嗎？請觀眾選 A 或 B，再揭曉。 |
-| 0:45–1:40 | 01 的三列答案 | 三列都追問敲門。前兩列存聲音時問笑聲或呼吸，Qwen 都漏掉 A 的敲門。第三列先知道要問敲門，兩段就都答對了。 |
-| 1:40–2:25 | 02 灰、藍、綠三列，再看右邊 | 兩個模型各試三種存法，每段都存四個向量。LM writer 把聲音和首題交給語言模型，Cued 用首題決定權重，Fixed 只看聲音。 |
-| 2:25–3:35 | 03 左圖，回指 01 三列，再看 03 右圖 | 左邊量的是相對於首題正解的偏向。右邊只測 Cued，像第三列那樣提前給它追問。只計前兩列那樣回答不變的案例，攤到全部測試，Qwen 每百次淨多答對約 19 對。 |
-| 3:35–4:15 | 04 從藍條看到綠條 | 存聲音時，三種方法都不知道追問。藍色 Cued 看到首題，綠色 Fixed 只看聲音。兩個模型用 Fixed 的成對正確率都超過 72%。藍綠讀法相同，這組比較是事後加入。 |
-| 4:15–4:40 | 05 沿著 A 的箭頭指到 Yes，再指 B 和左側結論 | 先問笑聲，再問敲門。Qwen 用 Cued 時漏掉 A，換成 Fixed 就答對了。B 兩次都答對。先存聲音，讀取時再帶入問題。 |
+| 0:00–0:20 | 01 | 錄音刪掉後，還能從笑聲追問敲門聲嗎？ |
+| 0:20–0:55 | 02 圖 1 | A 有敲門、B 有拍手。固定追問敲門，改變 Cued 在寫入時看到的問題。 |
+| 0:55–1:35 | 03 圖 2 | 比較 LM writer、Cued 和 Fixed，讀取時都只用四個向量與當前問題。 |
+| 1:35–2:05 | 04 圖 3 | 只換一個音源，配對中的兩個回答都對才得分。 |
+| 2:05–2:55 | 05 圖 4 | 兩個模型的 Fixed 追問配對正確率都超過 72%。綠底增益比較灰色 Selected LM，藍色 Cued 另作對照。 |
+| 2:55–3:35 | 06 圖 5 和表格 | 訓練配對能翻轉 LM writer 的偏向。Cued 即使對兩個首題給出相同的追問回答，改給目標問題仍可能救回錯誤。 |
+| 3:35–4:00 | 06 圖 6 | 七種訓練比例的原題與追問取捨。右上方綠星是 Fixed。 |
+| 4:00–4:25 | 07 | 先看新聲音名稱，再看使用人工標註調整 Wide 後的自然錄音結果。 |
+| 4:25–4:40 | 08 | 下一題未知時，先存聲音，回答時再帶入問題。 |
 
-若需要換人，可在 1:40 或 2:25 交棒，保留最後 20 秒給停頓或提問。海報印 **A0 直式 841 × 1189 mm，實際大小 100%**。若需要查閱論文，可直接開啟同資料夾的 `report.pdf`。
+圖 1 使用[事後挑出的第 11 組](../../four_query/evidence/review/witness.json)，對應 Qwen2-Audio、種子 17、肯定選項在前。圖中為共同笑聲 3.6 秒與敲門、拍手各 1.2 秒的節錄。各段分別正規化，不能跨段比較音量。
 
-海報依 [MIT EECS 的展示建議](https://mitcommlab.mit.edu/eecs/commkit/poster/)把例子放大、用圖帶出結論，參考 [MARUM 的海報案例](https://www.marum.de/en/research-academy/science-communication-and-public-engagement/posters-and-graphical-abstracts.html)安排標題與主圖。依 [UCL 的大圖輸出說明](https://www.ucl.ac.uk/creative-services/printing/designing-your-poster)保留印刷邊距，最小字超過 24 pt。
-
-**海報數字從哪裡來？** 01 和 05 使用[事後挑出的第 11 組](../../four_query/evidence/review/witness.json)，對應 Qwen2-Audio、種子 17、肯定選項在前。圖中為共同笑聲 3.6 秒與敲門、拍手各 1.2 秒的節錄。高度按每段的均方根振幅取平方根後各自正規化，不能跨段比較音量。05 的敲門題答案取自[同一次封存](../../four_query/evidence/qwen-fresh.npz)，可與[複審紀錄](../../four_query/evidence/review/qwen-discovery.npz)交叉核對。
-
-03 左側用 64 組，右側用 48 組、六次擬合，淨貢獻的分母是全部試次。04 仍用這 48 組，每個模型的三列都取 23、41、53、67、79 這五次擬合。藍色列從[既有結果](../../four_query/evidence/mix/results.json)的 `cued.all.P.by_seed` 排除 17 後取平均。論文表 1 的 Cued 包含種子 17。這裡沒有重新訓練。
+圖 4 取 48 組、五次擬合（23、41、53、67、79）。藍色 Cued 是事後補充比較，取[既有結果](../../four_query/evidence/mix/results.json)的 `cued.all.P.by_seed` 排除 17 後的平均。圖 5 使用 64 組。圖 5 下方的表格用 48 組、六次擬合，淨貢獻的分母是全部試次。自然錄音的另三十次 Qwen 擬合沿用同一批測試錄音。
 
 ## 互動展示
 
@@ -221,7 +222,7 @@ taskset -c 0-3 python3 -B "$v/bundle.py" --demo
 taskset -c 0-3 python3 -B "$v/bundle.py"
 ```
 
-To typeset only the conference poster and five-minute guide, use the saved results, XeLaTeX with TikZ and Lato, and Python with NumPy and PyMuPDF. The optional offline browser check uses Playwright and Chromium. It tests all six A4 print views, the rehearsal clock and the links to the archived examples.
+The presentation check regenerates the timed guide from the saved results and validates the team's [poster PDF](../../../../docs/poster.pdf) with Python, NumPy and PyMuPDF. Keep `docs/` beside `code/`. The [Typst source](../../../../docs/poster.typ) uses Typst 0.14.2, DejaVu Sans, `@preview/peace-of-posters:0.6.0` and the adjacent [QR image](../../../../docs/poster-qr.svg). To typeset a separate proof from `code/`, run `typst compile ../docs/poster.typ poster-proof.pdf` with those dependencies installed. The optional offline browser check uses Playwright and Chromium. It tests all six A4 print views, the rehearsal clock and the links to the archived examples.
 
 ```sh
 v=final_event_k4/paper/four
@@ -229,7 +230,7 @@ bash "$v/build.sh" session
 taskset -c 0-3 python3 -B "$v/check_viewer.py" --guide
 ```
 
-For a full replay use Python 3.10, NumPy 2.2.6, PyMuPDF, and TeX Live with pdfLaTeX, XeLaTeX, BibTeX, TikZ and Lato. The browser test additionally uses Playwright with Chromium. These commands require neither model weights nor audio. The checks compare estimates to the archived values, compile both documents, verify the print dimensions, exercise the saved decisions and rebuild the four display files from the extracted course archive.
+For a full replay use Python 3.10, NumPy 2.2.6, PyMuPDF, and TeX Live with pdfLaTeX, BibTeX and TikZ. The browser test additionally uses Playwright with Chromium. These commands require neither model weights nor audio. The checks compare estimates to the archived values, compile the paper, verify the supplied poster, exercise the saved decisions and rebuild both HTML files from the extracted course archive.
 
 ```sh
 q=final_event_k4/four_query

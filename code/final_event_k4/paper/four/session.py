@@ -1,9 +1,7 @@
-"""Build a single A0 poster and five-minute scripts from the saved results.
+"""Check the team poster against frozen evidence and render the bilingual talk.
 
-No model calls, fitting or bootstraps. For the descriptive five-fit Cued
-comparison use the already reported per-fit follow-up rates, omitting seed
-17 exactly as in the retrospective peer review. Do not use Table 1's
-six-fit mean in that plot.
+The main comparison omits tuning seed 17 from Cued. The cue diagnostic
+uses all six fits. The archived waveform profiles need no audio at build time.
 """
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
@@ -12,7 +10,7 @@ import json
 import re
 
 HERE = Path(__file__).resolve().parent
-BUILD = HERE / "build"
+POSTER = HERE.parents[3] / "docs" / "poster.pdf"
 Q = HERE.parents[1] / "four_query"
 # FSD50K group 10 (zero-based), clips 12 and 13 of the fresh set.
 # The first slot is bit-identical. Show its middle 3.6 s and the middle
@@ -47,7 +45,6 @@ def facts():
     assert witness["decisions"]["dasheng"][0][0] == [[1, 0], [1, 1], [1, 1]]
     assert witness["counts"] == {"dasheng": 10, "qwen": 8}
     first = (HERE.parent / "reuse/first_numbers.tex").read_text()
-    tracking = read("prediction_check.json")["models"]
     natural = read("evidence/review/human.json")["models"]
     out = {}
     for m, short in (("qwen", "q"), ("dasheng", "d")):
@@ -59,38 +56,32 @@ def facts():
         fixed = base["levels"]["fixed"]
         assert fixed["M"]["mean"] == fixed["P"]["mean"]
         cued = a["cued"]["all"]
-        prev = study["previous"][m]["all"]
         early = mean(cued["P"]["by_seed"][1:])
         assert len(cued["P"]["by_seed"]) == 6
         # Check the already-reviewed five-fit summary before printing it.
         assert number(early, 2) == ("30.47" if short == "q" else "65.23")
+        delta = base["contrasts"]["fixed_selected"]["P"]
+        human = natural[m]["ten"]["standard"]
         values = {
-            "lm": number(selected["P"]["mean"]),
-            "mix": number(frac * 6.25, 0),
-            "early": number(early),
-            "fixed": number(fixed["P"]["mean"]),
-            "diff": number(fixed["P"]["mean"] - early, 2, True),
-            "bar": number(cued["gain_I"]["mean"]),
-            "label": number(cued["gain_I"]["mean"], 1, True),
+            "lm": number(selected["P"]["mean"], 2),
+            "early": number(early, 2),
+            "fixed": number(fixed["P"]["mean"], 2),
+            "delta": number(delta["mean"], 2, True),
+            "ci": "[%s, %s]" % tuple(number(v, 2) for v in delta["independent"]),
+            "original": " ".join(number(v, 2) for v in (
+                selected["M"]["mean"], mean(cued["M"]["by_seed"][1:]), fixed["M"]["mean"])),
             "inv": number(cued["gain_I"]["mean"], 2, True),
             "gain": number(cued["gain"]["mean"], 2, True),
-            "inv40": number(prev["gain_I"]["mean"], 2, True),
             "lo": number(cued["gain_I"]["paired"][0], 2),
             "hi": number(cued["gain_I"]["paired"][1], 2),
-            "same": number(tracking[m]["first"]["oppose"]["agreement"]["mean"]),
-            "lab": number(natural[m]["ten"]["standard"]["contrasts"]["original"]["mean"], 2, True),
-            "orig": number(base["contrasts"]["fixed_zero"]["M"]["mean"], 2, True),
-            "low": number(base["contrasts"]["fixed_zero"]["M"]["independent"][0], 2),
-            "high": number(base["contrasts"]["fixed_zero"]["M"]["independent"][1], 2),
+            "lab": number(human["summary"]["lab"]["P"]["mean"], 2),
+            "passed": "Yes" if human["decision"]["independent"]["task"] else "No",
         }
         for mode in ("agree", "oppose"):
             token = "stat/first/" + m + "/" + mode + r"/S\endcsname{"
             assert first.count(token) == 1
             values[mode] = first.split(token)[1].split("}")[0].replace("-", "−")
         out.update({short + "_" + k: v for k, v in values.items()})
-    lower = min(float(out[m+"_fixed"]) for m in ("q", "d"))
-    assert int(lower) < lower
-    out["floor"] = str(int(lower))
     return out
 
 
@@ -114,29 +105,12 @@ def profiles(paths):
         assert np.rint(255 * heights / max(heights)).astype("uint8").tobytes().hex() == target
 
 
-def poster():
-    BUILD.mkdir(exist_ok=True)
-    macros = []
-    for k, v in facts().items():
-        macros.append(r"\expandafter\def\csname talk/" + k + r"\endcsname{" + v + "}")
-    for name, heights in zip(("Laugh", "Knock", "Clap"), PROFILES, strict=True):
-        a = bytes.fromhex(heights)
-        macros.append(r"\newcommand{\trace" + name + "}[4]{%")
-        for i, h in enumerate(a):
-            if h > 0:
-                macros.append(r"\draw[#4,line width=0.88mm] "
-                              r"({#1+#2*%.6f},{#3-%.3f})--++(0,%.3f);" %
-                              ((i + .5) / len(a), h / 255 * 21.5, h / 255 * 43))
-        macros.append("}")
-    (BUILD / "session_numbers.tex").write_text("\n".join(macros) + "\n")
-
-
 def guide(path):
     text = (HERE / "speaker.tpl").read_text()
     lookup = facts()
     for key in set(re.findall(r"@@(\w+)@@", text)):
         token = "@@" + key + "@@"
-        assert text.count(token) % 2 == 0, key
+        assert text.count(token) >= 2, key
         text = text.replace(token, lookup[key])
     assert "@@" not in text
     path.write_text(text)
@@ -144,7 +118,6 @@ def guide(path):
 
 if __name__ == "__main__":
     import sys
-    poster()
     if "--profiles" in sys.argv:
         profiles(HERE.parents[2])
     if "--speaker" in sys.argv:

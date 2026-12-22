@@ -499,14 +499,16 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
     <h1>聽完只存四個向量，<span>換題還能答對嗎？</span></h1>
     <p class="intro">兩段錄音裡都有笑聲，只有第一段接著敲門。如果一開始只問有沒有笑聲，後來還能分辨哪段有敲門嗎？我們讓 Fixed 在問題出現前先存好四個向量，每次都讀同一份記憶。兩段都答對才算成功。</p>
     <div class="downloads">
-      <a data-source="poster.pdf" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/poster.pdf">A0 直式海報 ↗</a>
+      <a href="poster.pdf">A0 直式海報 ↗</a>
       <a href="talk-zh.pdf">中文講稿</a>
       <a href="talk-en.pdf" lang="en">English talk</a>
+      <a href="talk-illustrated.pdf">三人分工圖文稿</a>
+      <a href="editable/script-editable.docx">可編輯講稿</a>
       <a data-source="report.pdf" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/report.pdf">論文</a>
       <a href="https://github.com/JianBin0218/mai-final#readme">程式與可編輯檔</a>
     </div>
     <figure>
-      <a data-source="poster.pdf" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/poster.pdf"><img src="knock.png" width="1440" height="460" style="height:auto" alt="同一個 Qwen 寫入器先看到笑聲題或呼吸題時，都漏掉了敲門聲。看到敲門題時才答對整對。"></a>
+      <a href="poster.pdf"><img src="knock.png" width="1441" height="769" style="height:auto" alt="圖 1 的兩段錄音都有笑聲，只有 A 接著敲門。Cued 先看笑聲或呼吸題時，Qwen 漏掉 A 的敲門聲。先看敲門題時才兩段都答對。"></a>
       <figcaption>上圖是事後挑出的單一例子，使用同一個 Cued 寫入器。敲門聲來自 <a href="https://freesound.org/s/413742/">Paul Sinnett</a>（<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>），笑聲與拍手聲採用 CC0。</figcaption>
     </figure>
     <p class="limit">在另一批 48 組受控音訊上，每種方法各訓練五次。相較於開發集選出的首題寫入器，Fixed 的換題成對正確率在 Qwen2-Audio 從 8.96% 提升到 <strong>72.24%</strong>，在 MiDashengLM 從 6.58% 提升到 <strong>72.86%</strong>。若與只訓練原題的寫入器比較，Qwen 能否將原題退步控制在五個百分點內仍有不確定性。<a data-source="README.md" href="https://github.com/JianBin0218/mai-final/blob/main/code/final_event_k4/paper/four/README.md">研究設計與限制</a></p>

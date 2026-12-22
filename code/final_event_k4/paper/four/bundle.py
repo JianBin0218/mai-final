@@ -19,7 +19,11 @@ ZIP = HERE/(NAME+".zip")
 DEMO = HERE/(NAME+"-demo.zip")
 RECEIPT = HERE/"release.json"
 MANIFEST = ROOT/"SHA256SUMS"
-MEDIA = ("report.pdf","poster.pdf","four.html","speaker.html")
+DOCS = ROOT.parent/"docs"
+SESSION = ("poster.pdf", "poster.typ", "poster-qr.svg", "talk-zh.pdf", "talk-en.pdf",
+           "talk-illustrated.pdf", "editable/script-editable.docx")
+MEDIA = {"report.pdf": HERE/"report.pdf", "poster.pdf": DOCS/"poster.pdf",
+         "four.html": HERE/"four.html", "speaker.html": HERE/"speaker.html"}
 
 
 def sha(body):
@@ -33,6 +37,11 @@ def digest(path):
 def payload():
     """Use a positive list so untracked files can never enter the archive."""
     data = {"README.md": (HERE/"entry.md.in").read_bytes()}
+    for name in SESSION:
+        path = DOCS/name
+        if path.resolve() != path or not path.is_file():
+            raise ValueError(f"Unexpected presentation input {name}")
+        data["docs/"+name] = path.read_bytes()
     omitted = {ROOT/"README.md", HERE/"entry.md.in", HERE/"bundle.py"}
     for line in MANIFEST.read_text(encoding="utf8").splitlines():
         expected, name = line.split("  ", 1)
@@ -71,7 +80,9 @@ def pack(out,content):
 
 
 def demo(folder,prior,release,check):
-    media = {name:(HERE/name).read_bytes() for name in MEDIA}
+    media = {name:path.read_bytes() for name,path in MEDIA.items()}
+    # The compact demo places the poster next to the guide.
+    media["speaker.html"] = media["speaker.html"].replace(b"../../../../docs/poster.pdf", b"poster.pdf")
     zipfile_path = DEMO if check else folder/DEMO.name
     if not check:
         pack(zipfile_path,media)
@@ -84,7 +95,7 @@ def demo(folder,prior,release,check):
     info = dict(archive=DEMO.name,files=len(media),bytes=zipfile_path.stat().st_size,sha256=digest(zipfile_path))
     if not release:
         assert prior["demo"]==info
-        assert prior["documents"]=={k:sha(v) for k,v in media.items()}
+        assert prior["documents"]=={k:digest(path) for k,path in MEDIA.items()}
     if not check and DEMO.exists() and digest(DEMO) not in (prior.get("demo",{}).get("sha256"),info["sha256"]):
         raise SystemExit("A different demo ZIP already exists. No changes made.")
     return info
@@ -152,10 +163,10 @@ def check(out,content,folder,documents_only=False):
                  [sys.executable,"-B",q/"mix_blind_stats.py","check"],
                  [sys.executable,"-B",q/"mix_use.py","check"],
                  ["bash",v/"build.sh","strict"],[sys.executable,"-B",v/"viewer.py"] ]
-    rebuild = MEDIA
+    rebuild = ("report.pdf","speaker.html","four.html")
     if documents_only:
         commands = [["bash",v/"build.sh","strict"]]
-        rebuild = ("report.pdf","poster.pdf","speaker.html")
+        rebuild = ("report.pdf","speaker.html")
     for name in rebuild:
         (code/v/name).unlink()
     for command in commands:
@@ -200,7 +211,8 @@ def main():
         if not args.check:
             pack(out,content)
         info = dict(archive=ZIP.name,files=len(content),bytes=out.stat().st_size,sha256=digest(out),
-                    documents={k:digest(HERE/k) for k in MEDIA},results=digest(Q/"results.json"),
+                    documents={k:digest(path) for k,path in MEDIA.items()},results=digest(Q/"results.json"),
+                    session={name:sha(content["docs/"+name]) for name in SESSION},
                     source_manifest=digest(MANIFEST),demo=demo(folder,prior,args.release,args.check),
                     width=digest(Q/"width.json"),transfer=digest(Q/"transfer.json"),
                     human=digest(Q/"human.json"),merging=digest(Q/"merging.json"),

@@ -1,10 +1,10 @@
 # When to Bind a Question to Audio Memory
 
-**Multimodal AI Final Project** · [Paper](code/final_event_k4/paper/four/report.pdf) · [A0 poster](code/final_event_k4/paper/four/poster.pdf) · [中文導讀](code/final_event_k4/paper/four/README.md) · [Methods and evidence](code/final_event_k4/four_query/README.md)
+**Group 29 · Multimodal AI Final Project** · [Paper](code/final_event_k4/paper/four/report.pdf) · [A0 poster](docs/poster.pdf) · [中文導讀](code/final_event_k4/paper/four/README.md) · [Methods and evidence](code/final_event_k4/four_query/README.md)
 
 **Can a memory written for one question answer the next?** Two recordings start with the same laugh. Only the first has a knock. We ask about knocking in both recordings and count a pair as correct only when the model gets both answers right.
 
-[![Qwen2-Audio misses the knock when the writer sees a question about laughter or breathing. The same writer gets both answers right when asked about knocking.](docs/knock.png)](code/final_event_k4/paper/four/poster.pdf)
+[![Qwen2-Audio misses the knock when the writer sees a question about laughter or breathing. The same writer gets both answers right when asked about knocking.](docs/knock.png)](docs/poster.pdf)
 
 This example was chosen after scoring. The [recorded decisions](code/final_event_k4/four_query/evidence/review/witness.json) show how two earlier questions with opposite correct answers can produce the same mistake. We [separate this effect](code/final_event_k4/four_query/mix_extension.md) from a tendency to follow or reverse the first question’s correct answer.
 
@@ -12,11 +12,14 @@ This example was chosen after scoring. The [recorded decisions](code/final_event
 
 | For the session | Open |
 | --- | --- |
-| Print at 100%, A0 portrait, 841 × 1189 mm | [Poster PDF](code/final_event_k4/paper/four/poster.pdf) · [Editable PowerPoint](docs/editable/poster-editable.pptx) |
-| Rehearse with the script, cue card and Q&A | [繁體中文 A4](docs/talk-zh.pdf) · [English A4](docs/talk-en.pdf) · [Editable Word](docs/editable/script-editable.docx) |
+| Print at 100%, A0 portrait, 841 × 1189 mm | [Poster PDF](docs/poster.pdf) · [Typst source](docs/poster.typ) · [QR artwork](docs/poster-qr.svg) |
+| Rehearse with the script, cue card and Q&A | [繁體中文 A4](docs/talk-zh.pdf) · [English A4](docs/talk-en.pdf) |
+| Share the talk across three speakers | [Illustrated bilingual script](docs/talk-illustrated.pdf) · [Editable Word](docs/editable/script-editable.docx) |
 | Run the timer and inspect the saved answers | [Bilingual guide](code/final_event_k4/paper/four/speaker.html) · [Interactive examples](code/final_event_k4/paper/four/four.html) |
 
-For the offline demo, open `speaker.html` in a browser after downloading the files. Keep it beside `four.html` and the two PDFs. The [packaging command](code/README.md) puts all four in one ZIP. The script ends at 4:40, leaving 20 seconds for pauses.
+Follow sections 01–04 down the left column, then 05–08 down the right. A solo presenter can use the full script. For three speakers, hand off at 1:35 (section 04) and 2:55 (section 06). Aim to finish at 4:40.
+
+For the offline demo, [build the four-file ZIP](code/README.md#open-the-presentation-offline), extract it and open `speaker.html`. In a full checkout, open the guide in its original location so it can reach the poster in `docs/`.
 
 ## What worked
 

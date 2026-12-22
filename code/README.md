@@ -4,7 +4,8 @@ Run the commands below **inside `code/`**. This preserves the paths recorded in 
 
 | Directory | What it contains |
 | --- | --- |
-| [paper/four](final_event_k4/paper/four/README.md) | Current paper, A0 poster, bilingual guide, viewer, typesetting sources and release checks |
+| [paper/four](final_event_k4/paper/four/README.md) | Paper, timed bilingual guide, viewer and release checks |
+| [../docs](../docs) | A0 poster, Typst source, printable talks and editable script |
 | [four_query](final_event_k4/four_query/README.md) | Four-vector memory, equal-budget comparisons, the natural-recording study and saved results |
 | [coupling](final_event_k4/coupling/README.md) | Training interventions that reverse the direction of first-question errors |
 | [reuse](final_event_k4/reuse/DATA.md) | Earlier memory comparisons, source manifests and score formats |
@@ -14,7 +15,7 @@ The other files supply locked inputs, reference fits and dependencies used by th
 
 ## Open the presentation offline
 
-The checked-in PDFs and HTML files are ready to use. From a fresh copy of this directory, Python 3.10 can also produce two local archives using its standard library.
+The checked-in PDFs and HTML files are ready to use. Keep the sibling `docs/` directory in place. From a fresh checkout, Python 3.10 can also produce two local archives using its standard library.
 
 ```sh
 v=final_event_k4/paper/four
@@ -22,7 +23,7 @@ python3 -B "$v/bundle.py" --demo
 python3 -B "$v/bundle.py"
 ```
 
-Open `speaker.html` after extracting `audio-memory-four-demo.zip` from the paper directory. The larger `audio-memory-four.zip` includes code, archived scores and instructions. [release.json](final_event_k4/paper/four/release.json) records their hashes. Recreate both before changing a PDF or source file.
+Open `speaker.html` after extracting `audio-memory-four-demo.zip` from the paper directory. The larger `audio-memory-four.zip` includes code, archived scores, the poster source, the printable scripts and instructions. [release.json](final_event_k4/paper/four/release.json) records their hashes. Recreate both before changing a PDF or source file.
 
 ## Check the saved work
 
@@ -33,7 +34,7 @@ python3 -B restore_scores.py
 
 Restoration checks the four packs and expands 12,221 files in place. It preserves matching files and stops on any mismatch. No audio, model download or GPU is needed. The expanded files stay out of Git. The [CPU replay instructions](final_event_k4/four_query/README.md#replay) use Python 3.10 and NumPy 2.2.6 on Linux.
 
-For a document build from the saved tables, install PyMuPDF, NumPy, TeX Live with pdfLaTeX, XeLaTeX, TikZ and BibTeX, and Lato. The build scripts use Linux CPUs 0–3. The [full guide](final_event_k4/paper/four/README.md#rebuild-the-display-and-course-archives) also covers the optional browser checks.
+To rebuild the paper and timed guide and verify the published poster, install PyMuPDF, NumPy and TeX Live with pdfLaTeX, TikZ and BibTeX. The build scripts use Linux CPUs 0–3. The [full guide](final_event_k4/paper/four/README.md#rebuild-the-display-and-course-archives) also covers the optional browser checks.
 
 ```sh
 bash final_event_k4/paper/four/build.sh strict
