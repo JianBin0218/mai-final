@@ -55,13 +55,16 @@ def logs(session=False):
 def poster_evidence(page, text):
     """Check the actual answer cells, signed estimates and bar lengths on paper."""
     values = facts()
-    must = [TITLE, "Group 29", "stored before any question", "Knock in A?", "Knock in B?",
-            "selected after scoring", "64 groups left, 48 right", "across all trials",
-            "48 FSD50K groups", "Five runs per method", "Equal training exposure",
-            "Four vectors read per question", "32 KiB", "28 KiB", "One caveat for Qwen",
-            "five-point margin", "trained only on first questions", "after the main test",
-            "Net pairs recovered per 100 trials", "over "+values["floor"]+"%"]
-    assert not any(term in text for term in ("95% interval", "Finding", "QR code"))
+    must = [TITLE, "Group 29", "The Problem", "Why It Happens", "Our Approach", "Results",
+            "Can a voice assistant answer a new question after the original recording is gone?",
+            "Truth (A/B)", "Knock in A?", "Knock in B?", "At storage", "Frozen LM + queries",
+            "Question-guided pooling", "Learned-query pooling", "Fixed (ours)", "Audio only",
+            "Four vectors + current question", "Frozen reader",
+            "Net pairs recovered per 100 trials overall", "unchanged replies across first questions",
+            "48 controlled FSD50K groups", "5 runs each", "Equal training exposure",
+            "A pair counts only if both answers are correct.", "Cued shares the Fixed readout (post hoc).",
+            "Store the audio first. Bind the question at retrieval.", "Paul Sinnett", "CC BY 3.0"]
+    assert not any(term in text for term in ("95% interval", "Finding", "QR code", "One caveat", "KiB"))
     for model in ("q", "d"):
         key = model + "_"
         assert float(values[key+"fixed"]) > float(values["floor"])
@@ -73,7 +76,10 @@ def poster_evidence(page, text):
     assert max(headings, key=lambda s: s["size"])["text"] == TITLE
     tag, = [s for s in headings if s["text"] == "Group 29"]
     assert tag["bbox"][0] > page.rect.width * .80 and tag["bbox"][3] < page.rect.height * .04
-    # The board shows point estimates. Keep the uncertainty check in the spoken caveat.
+    # The header contains only the course, group and paper title.
+    header = [s["text"] for s in headings if s["origin"][1] * 25.4 / 72 < 110]
+    assert header == [AUTHOR, "Group 29", TITLE]
+    # Uncertainty and retention are discussed in the speaker guide.
     assert float(values["q_lo"])>0
     assert float(values["d_lo"].replace("−","-"))<0<float(values["d_hi"])
     assert all(t in text for t in must), [t for t in must if t not in text]
@@ -84,21 +90,35 @@ def poster_evidence(page, text):
         found = [w for u,v,w in words if abs(x-u)<tol and abs(y-v)<2]
         assert found==[label],(x,y,label,found)
 
-    for y,reply_a in zip((246,289,332),("No","No","Yes")):
-        cell(670,y,reply_a)
-        cell(760,y,"No")
+    # Keep ground truth separate from the two predictions for the knock question.
+    for y,truth_a,truth_b,reply_a in ((254,"Yes","Yes","No"), (299,"No","No","No"),
+                                     (344,"Yes","No","Yes")):
+        cell(550,y,truth_a)
+        cell(579,y,truth_b)
+        cell(655,y,reply_a)
+        cell(754,y,"No")
     fills = [[v*mm for v in path["rect"]] for path in page.get_drawings() if path["type"]=="f"]
-    for m,row,x in (("q",595,241),("d",630,537)):
-        for key,mid in (("agree",225),("oppose",352)):
+    # Each writer has four stored vectors. Only the first two see the first question.
+    for name,x,y in (("LM",46,726), ("Cued",52,769), ("Fixed",53,812)):
+        cell(x,y,name)
+        if name=="Fixed":
+            cell(222,y,"only")
+        else:
+            cell(197,y,"First")
+            cell(236,y,"question")
+        vectors = [round(l) for l,t,r,b in fills if 490<l<532 and abs((t+b)/2-y)<.1]
+        assert vectors == [497,506,515,524]
+    for m,row,x in (("q",545,192),("d",583,513)):
+        for key,mid in (("agree",217),("oppose",350)):
             cell(mid,row,values[m+"_"+key])
-        cell(789,row,values[m+"_label"],6)
-        net = [r-l for l,t,r,b in fills if abs(l-558)<.1 and abs((t+b)/2-row)<.1]
+        cell(786,row,values[m+"_label"],6)
+        net = [r-l for l,t,r,b in fills if abs(l-561)<.1 and abs((t+b)/2-row)<.1]
         assert len(net)==1 and abs(net[0]-8.7*float(values[m+"_bar"]))<.1
-        for key,y in (("lm",932),("early",969),("fixed",1006)):
+        for key,y in (("lm",964),("early",1002),("fixed",1040)):
             label = values[m+"_"+key]
-            cell(x+249,y,label+"%",14)
+            cell(x+273,y,label+"%",14)
             bars = sorted(r-l for l,t,r,b in fills if abs(l-x)<.1 and abs((t+b)/2-y)<.1)
-            assert len(bars)==2 and abs(bars[1]-192)<.1 and abs(bars[0]-1.92*float(label))<.1
+            assert len(bars)==2 and abs(bars[1]-207)<.1 and abs(bars[0]-2.07*float(label))<.1
     assert not page.get_images()  # Preserve the vector traces and bars.
 
 

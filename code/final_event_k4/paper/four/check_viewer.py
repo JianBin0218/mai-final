@@ -488,6 +488,14 @@ def guide(browser,path):
         assert article.count()==1 and article.get_attribute("lang").startswith(lang)
         assert article.locator(".beat").evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,45,100,170,215,262]
         assert article.locator(".qa section").count()==9
+        closing = article.locator(".beat").last
+        takeaway = ("先存聲音，讀取時再帶入問題" if lang=="zh" else
+                    "Store the audio first. Bind the question at retrieval.")
+        for selector in (".lines", ".cue"):
+            assert takeaway in closing.locator(selector).text_content()
+        # The final beat answers the title. Keep the retention comparison in Q&A.
+        assert "−5.73" in article.locator(".qa").text_content()
+        assert "−5.73" not in article.locator(".speech").text_content()
         for mode,visible in (("script",".lines"),("card",".cue"),("qa",".qa section")):
             tab = page.locator(f'[data-mode="{mode}"]')
             tab.click()

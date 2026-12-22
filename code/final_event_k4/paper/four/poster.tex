@@ -22,7 +22,6 @@
 \definecolor{sea}{HTML}{006B63}
 \definecolor{red}{HTML}{AB4318}
 \definecolor{slate}{HTML}{425971}
-\definecolor{rust}{HTML}{C25924}
 \definecolor{blue}{HTML}{335CA1}
 \definecolor{mint}{HTML}{67EFCE}
 \definecolor{peach}{HTML}{FFAF77}
@@ -35,7 +34,6 @@
 \newcommand{\leftat}[5]{\node[anchor=west,text=#3,font=\sizeat{#4}] at (#1,#2) {#5};}
 \newcommand{\midat}[5]{\node[anchor=center,text=#3,font=\sizeat{#4}] at (#1,#2) {#5};}
 \newcommand{\rightat}[5]{\node[anchor=east,text=#3,font=\sizeat{#4}] at (#1,#2) {#5};}
-\newcommand{\bodyat}[6]{\node[anchor=north west,text width=#3mm,text=#4,font=\sizeat{#5},align=left] at (#1,#2) {#6};}
 \newcommand{\arrowto}[4]{\draw[#4,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (#1,#3)--(#2,#3);}
 \newcommand{\markat}[4]{\begin{scope}[shift={(#1,#2)},scale=#3]
   \foreach \a/\b in {0/2,4/5,8/8,12/3,16/6,20/3.7,24/1.7}{
@@ -44,140 +42,133 @@
 \newcommand{\correct}[2]{\draw[mint,line width=1.7mm,line join=round] (#1-4,#2)--++(3,3)--++(5.5,-7);}
 \newcommand{\wrong}[2]{\draw[peach,line width=1.7mm] (#1-3.2,#2-3.2)--++(6.4,6.4) (#1+3.2,#2-3.2)--++(-6.4,6.4);}
 \newcommand{\series}[6]{
- \fill[#5] (#1,#2-6.7) rectangle ++({1.92*\statval{#3_#4}},13.4);
- \rightat{#1+268}{#2}{#5}{#6}{\heavy\statval{#3_#4}\%}}
+ \fill[#5] (#1,#2-8.8) rectangle ++({2.07*\statval{#3_#4}},17.6);
+ \rightat{#1+293}{#2}{#5}{#6}{\heavy\statval{#3_#4}\%}}
 \begin{document}
 \noindent
 \begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,every node/.style={inner sep=0pt,outer sep=0pt},line cap=round]
 \begin{scope}[shift={(current page.north west)}]
 \fill[white] (0,0) rectangle (841,1189);
 
-% Open with the decision and its controlled scope.
-\markat{35}{28}{1}{sea}
-\leftat{68}{28}{sea}{30}{\heavy \projectauthor}
-\rightat{806}{28}{sea}{35}{\heavy Group 29}
-\leftat{32}{73}{navy}{105}{\heavy When to Bind a Question to Audio Memory}
-\leftat{35}{113}{sea}{40}{\medium With four vectors stored before any question, both models got \heavy over \statval{floor}\% \medium of controlled follow-up pairs right.}
+% Keep the title and the group visible from across the room.
+\markat{35}{28}{1.06}{sea}
+\leftat{70}{28}{sea}{33}{\heavy \projectauthor}
+\rightat{806}{28}{sea}{36}{\heavy Group 29}
+\leftat{32}{72}{navy}{105}{\heavy When to Bind a Question to Audio Memory}
 
-% One archived example. All three rows use the same writer and reader.
-\fill[navy] (0,141) rectangle (841,413);
-\leftat{35}{174}{mint}{33}{\heavy 01}
-\leftat{63}{174}{white}{56}{\heavy Two different questions, the same missed knock}
-\rightat{806}{174}{frost}{31}{\medium Qwen2-Audio \enspace / \enspace Cued}
-\draw[wire,line width=.62mm] (428,204)--(428,352);
-\foreach \i/\y/\k/\name/\tone in {A/250/0/Four knocks/mint,B/329/1/One clap/peach}{
-  \leftat{35}{\y}{white}{53}{\heavy \i}
-  \midat{155}{\y-33}{frost}{32}{\medium Same laugh}
-  \midat{333}{\y-33}{\tone}{33}{\heavy \name}
+% Motivation and one example with the same audio, writer, reader and follow-up in every row.
+\fill[navy] (0,110) rectangle (841,394);
+\leftat{35}{143}{mint}{41}{\heavy 01}
+\leftat{66}{143}{white}{60}{\heavy The Problem}
+\rightat{806}{143}{frost}{35}{\medium Qwen2-Audio predictions with Cued}
+\leftat{35}{179}{white}{43}{\medium Can a voice assistant answer a new question after the original recording is gone?}
+\begin{scope}[shift={(0,23)}]
+\draw[wire,line width=.7mm] (421,181)--(421,342);
+\foreach \i/\y/\k/\name/\tone in {A/228/0/Four knocks/mint,B/317/1/One clap/peach}{
+  \leftat{35}{\y}{white}{54}{\heavy \i}
+  \midat{155}{\y-37}{frost}{36}{\medium Same laugh}
+  \midat{333}{\y-37}{\tone}{37}{\heavy \name}
   \draw[wire,line width=.48mm] (62,\y)--(247,\y) (268,\y)--(402,\y);
   \draw[wire,line width=.8mm] (254,\y+4)--++(3,-8) (259,\y+4)--++(3,-8);
   \traceLaugh{63}{184}{\y}{frost}
   \ifnum\k=0 \traceKnock{268}{134}{\y}{mint} \else \traceClap{268}{134}{\y}{peach}\fi
 }
-\leftat{452}{210}{frost}{31}{\medium Question at storage}
-\midat{679}{210}{frost}{31}{\medium Knock in A?}
-\midat{770}{210}{frost}{31}{\medium Knock in B?}
-\foreach \y in {225,268,311,354}{\draw[wire,line width=.65mm] (452,\y)--(806,\y);}
-\leftat{452}{246}{white}{38}{\heavy Laughing?}
-\leftat{533}{246}{frost}{28}{Yes in both}
-\leftat{452}{289}{white}{38}{\heavy Breathing?}
-\leftat{533}{289}{frost}{28}{No in both}
-\leftat{452}{332}{mint}{38}{\heavy Knocking?}
-\leftat{533}{332}{mint}{28}{Target question}
-\foreach \y in {246,289,332}{
-  \midat{760}{\y}{white}{40}{\heavy No}
-  \correct{782}{\y}}
-\foreach \y in {246,289}{
-  \midat{670}{\y}{peach}{40}{\heavy No}
-  \wrong{692}{\y}}
-\midat{670}{332}{mint}{40}{\heavy Yes}
-\correct{692}{332}
-\leftat{35}{376}{white}{34}{\heavy A pair counts only if both answers are correct.}
-\leftat{452}{376}{mint}{34}{\heavy Only the question at storage changes.}
-\leftat{35}{397}{frost}{26}{FSD50K group 11, selected after scoring.}
+\leftat{444}{191}{frost}{35}{\medium Stored for}
+\midat{564}{191}{frost}{35}{\medium Truth (A/B)}
+\midat{666}{191}{frost}{35}{\medium Knock in A?}
+\midat{765}{191}{frost}{35}{\medium Knock in B?}
+\foreach \y in {209,254,299,344}{\draw[wire,line width=.65mm] (444,\y)--(806,\y);}
+\leftat{444}{231}{white}{41}{\heavy Laughing?}
+\midat{564}{231}{frost}{35}{Yes / Yes}
+\leftat{444}{276}{white}{41}{\heavy Breathing?}
+\midat{564}{276}{frost}{35}{No / No}
+\leftat{444}{321}{mint}{41}{\heavy Knocking?}
+\midat{564}{321}{frost}{35}{Yes / No}
+\foreach \y in {231,276,321}{
+  \midat{754}{\y}{white}{45}{\heavy No}
+  \correct{778}{\y}}
+\foreach \y in {231,276}{
+  \midat{655}{\y}{peach}{45}{\heavy No}
+  \wrong{679}{\y}}
+\midat{655}{321}{mint}{45}{\heavy Yes}
+\correct{679}{321}
 
-% Distinguish first-label tracking from identical replies under opposite cues.
-\leftat{35}{445}{sea}{33}{\heavy 02}
-\leftat{63}{445}{navy}{53}{\heavy How the first question shapes later answers}
-\rightat{806}{445}{slate}{28}{\medium FSD50K \enspace / \enspace 64 groups left, 48 right}
-\draw[grid,line width=.6mm] (420.5,473)--(420.5,673);
-\leftat{35}{485}{blue}{41}{\heavy Training can reverse the bias}
-\leftat{440}{485}{sea}{41}{\heavy Qwen recovers pairs like the one above}
-\bodyat{35}{507}{365}{ink}{33}{We paired training questions with the same\\or opposite correct answers.}
-\bodyat{440}{507}{366}{ink}{33}{When two first questions give the same replies,\\does storing for the target question help?}
-\leftat{35}{560}{slate}{29}{\medium Direction score}
-\midat{225}{560}{blue}{30}{\heavy Same}
-\midat{352}{560}{red}{30}{\heavy Opposite}
-\leftat{440}{560}{slate}{29}{\medium Net pairs recovered per 100 trials}
-\draw[grid,line width=.6mm] (35,574)--(400,574) (440,574)--(806,574);
-\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/595/sea,d/MiDashengLM/630/slate}{
-  \leftat{35}{\y}{ink}{35}{\heavy \name}
-  \midat{225}{\y}{blue}{46}{\heavy \statval{\m_agree}}
-  \arrowto{271}{305}{\y}{slate}
-  \midat{352}{\y}{red}{46}{\heavy \statval{\m_oppose}}
-  \leftat{440}{\y}{ink}{35}{\heavy \name}
+\end{scope}
 
-  \fill[\tone] (558,\y-7) rectangle ++({8.7*\statval{\m_bar}},14);
-  \rightat{806}{\y}{\tone}{44}{\heavy \statval{\m_label}}
+% Training pairs and question changes are separate interventions.
+\leftat{35}{431}{sea}{41}{\heavy 02}
+\leftat{66}{431}{navy}{60}{\heavy Why It Happens}
+\draw[grid,line width=.65mm] (420.5,462)--(420.5,610);
+\leftat{35}{472}{slate}{44}{\heavy Training flips the LM writer’s bias}
+\leftat{440}{472}{blue}{44}{\heavy Qwen gains when Cued sees the follow-up}
+\leftat{35}{508}{slate}{34}{\medium Training labels}
+\midat{217}{508}{ink}{34}{\heavy Same}
+\midat{350}{508}{red}{34}{\heavy Opposite}
+\leftat{440}{508}{slate}{34}{\medium Net pairs recovered per 100 trials overall}
+\draw[grid,line width=.65mm] (35,524)--(400,524) (440,524)--(806,524);
+\foreach \m/\name/\y/\tone in {q/Qwen2-Audio/545/blue,d/MiDashengLM/583/blue}{
+  \leftat{35}{\y}{ink}{38}{\heavy \name}
+  \midat{217}{\y}{ink}{51}{\heavy \statval{\m_agree}}
+  \arrowto{269}{300}{\y}{slate}
+  \midat{350}{\y}{red}{51}{\heavy \statval{\m_oppose}}
+  \leftat{440}{\y}{ink}{38}{\heavy \name}
+  \fill[\tone] (561,\y-8.5) rectangle ++({8.7*\statval{\m_bar}},17);
+  \rightat{806}{\y}{\tone}{49}{\heavy \statval{\m_label}}
 }
-\draw[grid,line width=.62mm] (558,581)--(558,644);
-\leftat{35}{663}{slate}{28}{Positive scores follow the first label. Negative scores reverse it.}
-\leftat{440}{663}{slate}{28}{Pairs recovered minus pairs lost, across all trials.}
+\draw[grid,line width=.62mm] (561,531)--(561,600);
+\leftat{35}{620}{slate}{32}{\medium + follows the first label \enspace / \enspace − inverts it}
+\leftat{440}{620}{slate}{32}{\medium Only pairs with unchanged replies across first questions.}
 
-% The two stages use the same four stored vectors for every question.
-\fill[fog] (0,694) rectangle (841,827);
-\leftat{35}{723}{sea}{33}{\heavy 03}
-\leftat{63}{723}{navy}{52}{\heavy Fixed reuses one memory for every question}
-\rightat{806}{723}{sea}{29}{\heavy 32 KiB for Qwen \enspace / \enspace 28 KiB for MiDashengLM}
-\markat{42}{771}{1.9}{sea}
-\arrowto{100}{137}{771}{sea}
-\leftat{149}{771}{ink}{35}{\heavy Learned pooling}
-\arrowto{253}{285}{771}{sea}
-\foreach \x/\top/\hue in {295/0/sea,311/3/sea,327/2/sea,343/1/sea}{
-  \fill[sea] (\x,752) rectangle ++(12,38);
-  \foreach \row in {0,...,3}{
-   \pgfmathtruncatemacro{\pct}{25+mod(29*\row+43*\top,63)}
-   \fill[mint!\pct!sea] (\x+2,754+9*\row) rectangle ++(8,7);}}
-\leftat{378}{771}{sea}{49}{\heavy +}
-\leftat{401}{771}{ink}{35}{\heavy Current question}
-\arrowto{508}{543}{771}{sea}
-\fill[navy,rounded corners=1.8mm] (554,753) rectangle (678,789);
-\midat{616}{771}{white}{35}{\heavy Frozen reader}
-\arrowto{690}{728}{771}{sea}
-\rightat{806}{771}{sea}{38}{\heavy Yes / No}
-\leftat{35}{807}{sea}{31}{\heavy Store once}
-\leftat{123}{807}{ink}{31}{Four vectors per clip}
-\leftat{401}{807}{sea}{31}{\heavy Ask later}
-\leftat{495}{807}{ink}{31}{Same vectors, new question}
+% Three ways to write a memory, shown in the same order as the results below.
+\fill[fog] (0,648) rectangle (841,852);
+\leftat{35}{682}{sea}{41}{\heavy 03}
+\leftat{66}{682}{navy}{60}{\heavy Our Approach}
+\draw[sea!35!white,line width=.7mm] (548,672)--(548,828);
+\midat{382.5}{682}{navy}{43}{\heavy At storage}
+\midat{677}{682}{navy}{43}{\heavy Retrieval per method}
+\foreach \name/\tone/\y/\inputtext/\operation in {
+ LM writer/slate/726/+ First question/Frozen LM + queries,
+ Cued/blue/769/+ First question/Question-guided pooling,
+ Fixed (ours)/sea/812/Audio only/Learned-query pooling}{
+  \leftat{35}{\y}{\tone}{42}{\heavy \name}
+  \markat{132}{\y}{1.22}{\tone}
+  \leftat{174}{\y}{\tone}{35}{\heavy \inputtext}
+  \arrowto{270}{297}{\y}{\tone}
+  \fill[\tone,rounded corners=2mm] (304,\y-14.5) rectangle (461,\y+14.5);
+  \midat{382.5}{\y}{white}{35}{\heavy \operation}
+  \arrowto{469}{489}{\y}{\tone}
+  \foreach \x in {497,506,515,524}{
+    \fill[\tone] (\x,\y-11) rectangle ++(6.5,22);}
+}
+\midat{677}{726}{ink}{37}{\heavy Four vectors + current question}
+\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,741)--(677,754);
+\fill[navy,rounded corners=2mm] (609,761) rectangle (745,793);
+\midat{677}{777}{white}{38}{\heavy Frozen reader}
+\draw[sea,line width=1.1mm,-{Latex[length=5mm,width=4.7mm]}] (677,799)--(677,812);
+\midat{677}{825}{sea}{38}{\heavy Yes / No}
 
-% All three rows use the same five non-selection seeds and training exposure.
-\leftat{35}{862}{sea}{33}{\heavy 04}
-\leftat{63}{862}{navy}{53}{\heavy Fixed improves follow-ups on both models}
-\leftat{35}{894}{slate}{31}{\medium Follow-up pairs correct (\%)}
-\foreach \x/\name in {241/Qwen2-Audio,537/MiDashengLM}{
- \leftat{\x}{894}{ink}{36}{\heavy \name}
- \foreach \s in {0,50,100}{
-   \draw[grid,line width=.45mm] (\x+.01+1.92*\s,920)--++(0,102);\midat{\x+1.92*\s}{912}{slate}{25}{\medium \s}}
- \foreach \y in {932,969,1006}{\fill[rail] (\x,\y-6.7) rectangle ++(192,13.4);}}
-\leftat{35}{932}{slate}{35}{\heavy Selected LM}
-\leftat{127}{932}{slate}{30}{First question}
-\leftat{35}{969}{blue}{35}{\heavy Cued*}
-\leftat{127}{969}{blue}{30}{First question}
-\leftat{35}{1006}{sea}{39}{\heavy Fixed}
-\leftat{127}{1006}{sea}{32}{\heavy Audio only}
-\foreach \x/\m in {241/q,537/d}{
- \series{\x}{932}{\m}{lm}{slate}{36}
- \series{\x}{969}{\m}{early}{blue}{36}
- \series{\x}{1006}{\m}{fixed}{sea}{45}}
-\leftat{35}{1042}{ink}{29}{48 FSD50K groups  \enspace / \enspace  Five runs per method  \enspace / \enspace  Equal training exposure  \enspace / \enspace  Four vectors read per question}
-\leftat{35}{1062}{slate}{27}{*Cued shares the Fixed readout. We added this comparison after the main test.}
+% Every method is evaluated on controlled follow-ups at equal training exposure.
+\leftat{35}{887}{sea}{41}{\heavy 04}
+\leftat{66}{887}{navy}{60}{\heavy Results}
+\rightat{806}{887}{slate}{32}{\medium 48 controlled FSD50K groups \enspace / \enspace 5 runs each \enspace / \enspace Equal training exposure}
+\leftat{35}{928}{ink}{36}{\heavy Follow-up accuracy}
+\foreach \x/\name in {192/Qwen2-Audio,513/MiDashengLM}{
+ \leftat{\x}{928}{ink}{40}{\heavy \name}
+ \foreach \y in {964,1002,1040}{\fill[rail] (\x,\y-8.8) rectangle ++(207,17.6);}}
+\leftat{35}{964}{slate}{42}{\heavy LM writer}
+\leftat{35}{1002}{blue}{42}{\heavy Cued*}
+\leftat{35}{1040}{sea}{42}{\heavy Fixed}
+\foreach \x/\m in {192/q,513/d}{
+ \series{\x}{964}{\m}{lm}{slate}{41}
+ \series{\x}{1002}{\m}{early}{blue}{41}
+ \series{\x}{1040}{\m}{fixed}{sea}{50}}
+\leftat{35}{1075}{slate}{31}{\medium A pair counts only if both answers are correct.}
+\rightat{806}{1075}{slate}{31}{\medium *Cued shares the Fixed readout (post hoc).}
 
-% The retention claim depends on the baseline.
-\fill[navy] (0,1081) rectangle (841,1189);
-\leftat{35}{1105}{mint}{40}{\heavy One caveat for Qwen}
-\leftat{35}{1130}{white}{33}{Both models met our five-point margin for first questions against the selected LM writer.}
-\leftat{35}{1149}{white}{33}{Against a writer trained only on first questions, Qwen could still lose more than five points.}
-\leftat{35}{1169}{frost}{25}{FSD50K excerpts. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
+% Answer the title and keep audio credits on the printed sheet.
+\fill[navy] (0,1096) rectangle (841,1189);
+\midat{420.5}{1134}{white}{73}{\heavy Store the audio first. \textcolor{mint}{Bind the question at retrieval.}}
+\midat{420.5}{1167}{frost}{25}{FSD50K excerpts. Knock by Paul Sinnett, Freesound 413742 (CC BY 3.0). Laugh and clap, CC0.}
 \end{scope}
 \end{tikzpicture}
 \end{document}
