@@ -13,11 +13,11 @@ This example was chosen after scoring. The [recorded decisions](code/final_event
 | For the session | Open |
 | --- | --- |
 | Print at 100%, A0 portrait, 841 × 1189 mm | [Poster PDF](docs/poster.pdf) · [Typst source](docs/poster.typ) · [QR artwork](docs/poster-qr.svg) |
-| Rehearse with the script, cue card and Q&A | [繁體中文 A4](docs/talk-zh.pdf) · [English A4](docs/talk-en.pdf) |
+| Print the five-minute talk | [繁體中文 A4](docs/talk-zh.pdf) · [English A4](docs/talk-en.pdf) |
 | Share the talk across three speakers | [Illustrated bilingual script](docs/talk-illustrated.pdf) · [Editable Word](docs/editable/script-editable.docx) |
-| Run the timer and inspect the saved answers | [Bilingual guide](code/final_event_k4/paper/four/speaker.html) · [Interactive examples](code/final_event_k4/paper/four/four.html) |
+| Rehearse with the timer, cue cards and Q&A | [Bilingual guide](code/final_event_k4/paper/four/speaker.html) · [Interactive examples](code/final_event_k4/paper/four/four.html) |
 
-Follow sections 01–04 down the left column, then 05–08 down the right. A solo presenter can use the full script. For three speakers, hand off at 1:35 (section 04) and 2:55 (section 06). Aim to finish at 4:40.
+Follow sections 01–04 down the left column, then 05–08 down the right. A solo presenter can use the full script. For three speakers, hand off at sections 04 and 06. The two-page Mandarin script changes speakers at **1:45 and 3:05** and closes from 4:45 to 5:00. The English version changes speakers at 1:35 and 2:55 and finishes at 4:40.
 
 For the offline demo, [build the four-file ZIP](code/README.md#open-the-presentation-offline), extract it and open `speaker.html`. In a full checkout, open the guide in its original location so it can reach the poster in `docs/`.
 

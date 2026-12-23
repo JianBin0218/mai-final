@@ -487,14 +487,28 @@ def guide(browser,path):
         article = page.locator("article:visible")
         assert article.count()==1 and article.get_attribute("lang").startswith(lang)
         beats = article.locator(".beat")
-        assert beats.evaluate_all("a=>a.map(b=>+b.dataset.start)")==[0,20,55,95,125,175,215,240,265]
+        zh = lang=="zh"
+        starts = [0,25,60,105,130,185,235,255,285] if zh else [0,20,55,95,125,175,215,240,265]
+        assert beats.evaluate_all("a=>a.map(b=>+b.dataset.start)")==starts
+        ticks = page.locator(".track i").evaluate_all("a=>a.map(e=>Math.round(parseFloat(e.style.left)*3))")
+        assert ticks == starts[1:] + ([] if zh else [280])
+        if zh:
+            # Check the spoken text against the team's two-page master PDF.
+            with pymupdf.open(HERE.parents[3]/"docs/talk-zh.pdf") as source:
+                assert len(source)==2
+                speech = beats.locator(".lines p:not(.point)").all_text_contents()
+                transcript = "".join("".join(p.get_text().split()) for p in source)
+                for paragraph in speech:
+                    _, found, transcript = transcript.partition("".join(paragraph.split()))
+                    assert found, paragraph
         assert [b.inner_text()[-2:] for b in article.locator(".loc").all()]==[
             "01","02","03","04","05","06","06","07","08"]
         assert [part.locator(".beat").count() for part in article.locator(".part").all()]==[3,2,4]
         _, example, methods, design, results, analysis, mixes, transfer, closing = beats.all()
-        assert "Cued" in example.locator(".lines").text_content()
+        assert ("四下敲門聲" if zh else "Cued") in example.locator(".lines").text_content()
         assert all(v in methods.locator(".lines").text_content() for v in ("Cued","Fixed"))
-        assert all(v in design.locator(".lines").text_content() for v in ("Qwen2-Audio","MiDashengLM"))
+        models = (results if zh else design).locator(".lines").text_content()
+        assert all(v in models for v in ("Qwen2-Audio","MiDashengLM"))
         assert "72" in results.locator(".cue").text_content()
         assert "19" in analysis.locator(".cue").text_content()
         assert "9%" in mixes.locator(".cue").text_content()
@@ -502,7 +516,7 @@ def guide(browser,path):
         for selector in (".lines", ".cue"):
             test = analysis.locator(selector).text_content()
             assert "Cued" in test and "Fixed" not in test
-            takeaway = "先存聲音" if lang=="zh" else "store audio first"
+            takeaway = "先把聲音線索存好" if zh else "store audio first"
             assert takeaway in closing.locator(selector).text_content()
         assert article.locator(".qa section").count()==9
         for mode,visible in (("script",".lines"),("card",".cue"),("qa",".qa section")):
@@ -517,22 +531,26 @@ def guide(browser,path):
             out = BUILD/f"cue-{lang}-{mode}.pdf"
             page.pdf(path=str(out),prefer_css_page_size=True,print_background=True,tagged=True)
             with pymupdf.open(out) as doc:
-                assert len(doc)==1,(lang,mode,len(doc))
-                box = doc[0].rect
-                assert abs(box.width*25.4/72-210)<1 and abs(box.height*25.4/72-297)<1
-                text = doc[0].get_text()
+                assert len(doc)==(2 if zh and mode=="script" else 1),(lang,mode,len(doc))
+                text = "".join(p.get_text() for p in doc)
                 assert "Multimodal AI Final Project" in text and "Group 29" in text and "\ufffd" not in text
                 if mode=="qa":
                     assert all(v in text for v in ("+18.62","72.24%","72.86%","60.14%","75.11%"))
                 else:
-                    assert all(t in text for t in ("0:00","0:20","0:55","1:35","2:05","2:55","3:35","4:00","4:25","4:40"))
-                assert all(box.contains(w[:4]) for w in doc[0].get_text("words"))
-                for ref,_,kind,*_ in doc[0].get_fonts():
-                    if kind=="Type3":
-                        # Chromium embeds CJK glyph outlines as PDF drawing programs.
-                        assert "/CharProcs" in doc.xref_object(ref) and "/ToUnicode" in doc.xref_object(ref)
-                    else:
-                        assert doc.extract_font(ref)[3]
+                    assert all(f"{t//60}:{t%60:02}" in text for t in starts)
+                if zh and mode=="script":
+                    assert "1:45" in doc[0].get_text() and "2:10" in doc[1].get_text()
+                    assert "四下敲門聲" in "".join(doc[1].get_text().split())
+                for sheet in doc:
+                    box = sheet.rect
+                    assert abs(box.width*25.4/72-210)<1 and abs(box.height*25.4/72-297)<1
+                    assert all(box.contains(w[:4]) for w in sheet.get_text("words"))
+                    for ref,_,kind,*_ in sheet.get_fonts():
+                        if kind=="Type3":
+                            # Chromium embeds CJK glyph outlines as PDF drawing programs.
+                            assert "/CharProcs" in doc.xref_object(ref) and "/ToUnicode" in doc.xref_object(ref)
+                        else:
+                            assert doc.extract_font(ref)[3]
     # Advance only the browser's clock. A backgrounded tab must also catch up.
     page.clock.install(time="2026-12-22T05:00:00Z")
     page.clock.pause_at("2026-12-22T05:00:01Z")
@@ -562,16 +580,21 @@ def guide(browser,path):
     check_stage(40,"3:25",95)
     page.locator("#switch").click()
     page.locator('[data-mode="script"]').click()
-    check_stage(30,"2:55",125)
-    check_stage(50,"2:05",175)
-    assert page.locator("#phase").inner_text()=="第一題怎麼影響追問 · 海報 06"
-    check_stage(40,"1:25",215)
-    check_stage(25,"1:00",240)
-    check_stage(25,"0:35",265)
-    assert page.locator("#phase").inner_text()=="回到那聲敲門 · 海報 08"
-    check_stage(15,"0:20",265)
-    assert page.locator("#phase").inner_text()=="保留時間"
-    check_stage(20,"0:00",None)
+    check_stage(0,"3:25",60)
+    check_stage(10,"3:15",105)
+    check_stage(25,"2:50",130)
+    check_stage(55,"1:55",185)
+    assert page.locator("#phase").inner_text()=="首題怎麼影響追問 · 海報 06"
+    check_stage(50,"1:05",235)
+    check_stage(20,"0:45",255)
+    check_stage(25,"0:20",255)
+    assert page.locator("#phase").inner_text()=="陌生聲音與自然錄音 · 海報 07"
+    page.locator("#switch").click()
+    assert page.locator("#phase").inner_text()=="Buffer"
+    page.locator("#switch").click()
+    check_stage(5,"0:15",285)
+    assert page.locator("#phase").inner_text()=="收尾 · 海報 08"
+    check_stage(15,"0:00",None)
     assert page.locator("#go").inner_text()=="再練一次"
     page.locator("#go").click()
     check_stage(1,"4:59",0)
@@ -579,7 +602,7 @@ def guide(browser,path):
     check_stage(3,"5:00",None)
     ctx.close()
     assert not errors,errors
-    print("Six A4 sheets, sixteen links and five-minute rehearsal controls passed offline.")
+    print("Seven A4 sheets, sixteen links and five-minute rehearsal controls passed offline.")
 
 
 if __name__=="__main__":

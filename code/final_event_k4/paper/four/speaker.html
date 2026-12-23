@@ -158,6 +158,14 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
  .qa p{font-size:12pt;line-height:1.55}
  [lang=en] .qa p{font-size:11.5pt;line-height:1.38}
  [data-view=qa] .printhead p{display:none}
+ html[lang=zh-Hant][data-view=script] section.beat{padding-block:9pt}
+ html[lang=zh-Hant][data-view=script] section.beat[data-start="130"]{break-before:page}
+ html[lang=zh-Hant][data-view=script] .lines{font-size:12.5pt;line-height:1.54;margin-top:5pt}
+ html[lang=zh-Hant][data-view=script] .lines p{display:block}
+ html[lang=zh-Hant][data-view=script] .lines p+p{margin-top:3pt}
+ html[lang=zh-Hant][data-view=script] .lines .transition{margin-top:8pt;color:var(--blue)}
+ html[lang=zh-Hant][data-view=script] h2{font-size:12.5pt}
+ html[lang=zh-Hant][data-view=script] .point{font-size:10pt}
 }
 </style>
 </head>
@@ -170,8 +178,8 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
     <div class="actions"><button id="print"><span lang="zh-Hant">列印</span><span lang="en">Print</span></button><button id="switch">English</button></div>
   </div>
   <div class="heading">
-    <h1><span lang="zh-Hant">先問笑聲，還記得敲門嗎？</span><span lang="en">When to Bind a Question to Audio Memory</span></h1>
-    <p><span lang="zh-Hant">海報左欄 01–04，接右欄 05–08。可一人講完全程，或三人接力。藍字是動作提示。目標 4:40 講完。</span><span lang="en">Follow 01–04 down the left, then 05–08 down the right. Present solo or share three parts. Skip the blue cues. Aim to finish at 4:40.</span></p>
+    <h1><span lang="zh-Hant">四下敲門聲</span><span lang="en">When to Bind a Question to Audio Memory</span></h1>
+    <p><span lang="zh-Hant">中文共 5 分鐘。2:10 從左欄移到右欄，4:45 回到四下敲門聲。藍字為動作提示，不用念。</span><span lang="en">Follow 01–04 down the left, then 05–08 down the right. Present solo or share three parts. Skip the blue cues. Aim to finish at 4:40.</span></p>
   </div>
   <div class="printhead">
     <h1 id="printtitle"></h1>
@@ -201,90 +209,132 @@ footer{border-top:1px solid var(--edge);padding-block:18px 25px;color:var(--gray
       <button id="go">開始</button><button id="reset"><span lang="zh-Hant">歸零</span><span lang="en">Reset</span></button>
     </div>
   </div>
-  <div class="track" aria-hidden="true"><i style="left:6.667%"></i><i style="left:18.333%"></i><i style="left:31.667%"></i><i style="left:41.667%"></i><i style="left:58.333%"></i><i style="left:71.667%"></i><i style="left:80.000%"></i><i style="left:88.333%"></i><i style="left:93.333%"></i></div>
+  <div class="track" aria-hidden="true"></div>
 </div>
 <article lang="zh-Hant"><div class="speech">
 <div class="part">
-<div class="turn"><span>第 1 棒　開場與方法</span><span>0:00 – 1:35</span></div>
-<section class="beat" data-start="0"><div class="where"><time>0:00</time><span class="loc">海報 01</span></div>
-            <div>
-<h2>錄音刪掉以後</h2>
-<p class="point">看聽眾，第二個問題後停一拍</p><div class="lines">
-<p>大家好，我們是第 29 組。想像你問語音助理：「剛才有人在笑嗎？」它答完就刪了錄音。過了一會兒，你又問：「那有人敲門嗎？」如果它只留了四個向量，<b>還答得出來嗎？</b></p></div>
-            <p class="cue">先問笑聲，刪掉錄音。再問敲門，剩四個向量，還能答嗎？</p></div>
+<div class="turn"><span>第 1 棒　開場與方法</span><span>0:00 – 1:45</span></div>
+<section class="beat" data-start="0">
+  <div class="where"><time>0:00</time><span class="loc">海報 01</span></div>
+  <div>
+    <h2>開場</h2>
+    <p class="point">看著聽眾，問完停一下</p>
+    <div class="lines">
+      <p>大家好，我們是第 29 組。假設我放一段錄音給你聽，只放一次。播之前，我跟你說「幫我聽一下，裡面有沒有人在笑？」等你聽完，我又問你「欸，那剛剛有人敲門嗎？」你還記得嗎？</p>
+      <p>我們想知道，換成 AI 來聽，<b>一開始問什麼，會不會影響它後來記得什麼？</b></p>
+    </div>
+    <p class="cue">錄音只放一次。先請大家聽笑聲，再追問敲門。換成 AI，第一題會影響它記住什麼嗎？</p>
+  </div>
 </section>
-<section class="beat" data-start="20"><div class="where"><time>0:20</time><span class="loc">海報 02</span></div>
-            <div>
-<h2>同一個追問</h2>
-<p class="point">圖 1｜先比 A、B 的尾端，再往下指三列答案</p><div class="lines">
-<p>這兩段錄音開頭是同一段笑聲。接著 A 有四聲敲門，B 只有一聲拍手。這裡用一種會參考首題的方法，叫 Cued。最後都問 Qwen 有沒有人敲門。正解是 A 有、B 沒有。</p>
-<p>存的時候問笑聲，它後來兩段都答沒有。改問呼吸聲，結果一樣。存的時候就問敲門，它才兩段都答對。<b>可是，誰能事先知道下一題？</b></p></div>
-            <p class="cue">笑聲相同，A 敲門、B 拍手。追問固定問敲門。前兩列都答 No／No，第三列才是 Yes／No。</p></div>
+<section class="beat" data-start="25">
+  <div class="where"><time>0:25</time><span class="loc">海報 02</span></div>
+  <div>
+    <h2>敲門的例子</h2>
+    <p class="point">指圖 1 的兩段波形，再往下指表格</p>
+    <div class="lines">
+      <p>大家看這兩段錄音，開頭是完全一樣的笑聲。接著，A 有四下敲門聲，B 只有一下拍手聲。所以問「有人敲門嗎」，A 要答有，B 要答沒有。</p>
+      <p>在我們挑出來的這個例子裡，模型如果先針對笑聲做筆記，後來問它有沒有敲門，兩段都答沒有。換成先問呼吸聲，結果也一樣。<b>只有一開始就問敲門，它才把兩段都答對。</b></p>
+    </div>
+    <p class="cue">同樣的笑聲，A 敲門四下，B 拍手一下。先問笑聲或呼吸都答「沒有」。先問敲門才兩段都對。</p>
+  </div>
 </section>
-<section class="beat" data-start="55"><div class="where"><time>0:55</time><span class="loc">海報 03</span></div>
-            <div>
-<h2>問題何時介入</h2>
-<p class="point">圖 2｜灰、藍、綠三欄，最後指底部的 reader</p><div class="lines">
-<p>所以，第一題該在什麼時候介入？負責存的叫 writer，負責答的叫 reader。</p>
-<p>灰色的 LM writer 把聲音和第一題一起交給語言模型。藍色的 Cued 用第一題決定各片段的權重。綠色的 Fixed 是我們的方法。<b>它只聽聲音</b>。所有錄音共用四個訓練好的查詢向量，每個查詢都對整段聲音做一次加權平均。</p>
-<p>最後，reader 都只看到存下來的四個向量和當下的問題。</p></div>
-            <p class="cue">灰 LM 同時看聲音和首題。藍 Cued 依首題加權。綠 Fixed 共用四個查詢。交給 reader 的都是四個向量。</p></div>
-</section></div>
+<section class="beat" data-start="60">
+  <div class="where"><time>1:00</time><span class="loc">海報 03</span></div>
+  <div>
+    <h2>三種寫法</h2>
+    <p class="point">指圖 2，從灰色、藍色講到綠色</p>
+    <div class="lines">
+      <p>這份筆記有多小？以 Qwen 來說，這段錄音會轉成兩百五十六個向量，我們只讓它留四個。負責寫的叫 Writer，寫完就把原音拿走。負責回答的叫 Reader，它只看得到這四個向量跟現在的問題。<b>我們固定 Reader，只訓練 Writer。</b></p>
+      <p>灰色的 LM writer 讓語言模型看著第一題整理聲音。藍色的 Cued 也看第一題，用題目來決定哪些片段要多給一點權重。綠色的 Fixed 在還不知道題目的時候，就用四個學出來的查詢向量，把聲音整理好。</p>
+    </div>
+    <p class="cue">Qwen 從 256 個向量留 4 個。固定 Reader，只訓練 Writer。灰、藍看首題，綠色 Fixed 先存聲音。</p>
+  </div>
+</section>
+</div>
 <div class="part">
-<div class="turn"><span>第 2 棒　設計與結果</span><span>1:35 – 2:55</span></div>
-<section class="beat" data-start="95"><div class="where"><time>1:35</time><span class="loc">海報 04</span></div>
-            <div>
-<h2>怎麼算答對</h2>
-<p class="point">圖 3｜指第一列，從 A 移到 B，再指 48 組測試</p><div class="lines">
-<p>怎麼知道模型真的分得出來？看這一列，我們只換掉笑聲之後的聲音。<b>A 要答有，B 要答沒有，兩段都對才得分。</b> 一律答有，一分也拿不到。</p>
-<p>我們固定 Qwen2-Audio 和 MiDashengLM 這兩個 reader 的參數，讓各種方法看一樣多的例子，做一樣多次更新，再用四十八組新音源測原題和追問。</p></div>
-            <p class="cue">只換一個聲音。A、B 全對才得分。48 組，訓練例數和更新次數相同。</p></div>
+<div class="turn"><span>第 2 棒　計分與結果</span><span>1:45 – 3:05</span></div>
+<section class="beat" data-start="105">
+  <div class="where"><time>1:45</time><span class="loc">海報 04</span></div>
+  <div>
+    <h2>怎麼計分</h2>
+    <p class="point">指圖 3，沿第一列從 A 移到 B</p>
+    <div class="lines">
+      <p>我們把笑聲、呼吸、敲門跟拍手，交叉組成四段錄音。像 A 跟 B，只換掉後面的聲音，同一題分開問兩次，<b>兩次都對才拿到一分。</b></p>
+      <p>這樣算有個好處。每次都答「沒有」，單題還能對一半，成對計分就拿零分。兩次各自猜，反而有四分之一的機會都猜對。</p>
+      <p class="point transition">換頁時把手移到右上方的圖 4。先讓聽眾看灰色的短條，再看綠色的長條。</p>
+    </div>
+    <p class="cue">四段錄音。A、B 只換後半。全答「沒有」拿零分，獨立猜中一對的機率是 ¼。轉往右上。</p>
+  </div>
 </section>
-<section class="beat" data-start="125"><div class="where"><time>2:05</time><span class="loc">海報 05</span></div>
-            <div>
-<h2>同樣四個向量，差多少</h2>
-<p class="point">移到右上圖 4｜先指綠條，再指灰、藍和下表</p><div class="lines">
-<p>同樣只存四個向量，差多少呢？看右上角的綠色長條。<b>換成追問，Fixed 在兩個模型上的配對正確率都超過百分之七十二。</b></p>
-<p>灰色是用驗證集選出的 LM writer，兩邊都不到一成。綠色比灰色分別高了六十三和六十六個百分點。</p>
-<p>再跟架構更接近的藍色 Cued 比。換成 Fixed，Qwen 從三成提高到七成二，MiDashengLM 從六成五提高到七成三。那原題呢？看下表，Fixed 也都高於灰色這一版。</p></div>
-            <p class="cue">綠色追問配對都超過 72%。灰色不到 10%，大數字對灰。藍到綠約 30→72%、65→73%。下表看原題。</p></div>
-</section></div>
+<section class="beat" data-start="130">
+  <div class="where"><time>2:10</time><span class="loc">海報 05</span></div>
+  <div>
+    <h2>原題與追問</h2>
+    <p class="point">移到右上圖 4，先指長條，再指下表</p>
+    <div class="lines">
+      <p>我們拿 Qwen2-Audio 和 MiDashengLM 來測。第一題再問一次，答得好不好？換問另一個聲音，還答得出來嗎？</p>
+      <p>先看灰色的 LM writer。我們試了七種換題訓練比例。挑的時候，先看開發集，原題最多只能退五個百分點。符合這個條件的，再挑追問最好的。</p>
+      <p>結果換到四十八組新錄音，追問能整對答對的比例，Qwen 大概只有百分之九，另一個模型只有百分之七。<b>換成綠色的 Fixed，兩邊都超過百分之七十二。</b></p>
+      <p>再看下面的原題。跟灰色比，Fixed 兩邊都守住了五個百分點的標準。但跟只練原題的版本比，Qwen 能不能守住，還不確定。</p>
+    </div>
+    <p class="cue">七種比例，原題最多退 5 個百分點。灰色追問約 9%、7%，綠色都超過 72%。對只練原題的版本，Qwen 仍不確定。</p>
+  </div>
+</section>
+</div>
 <div class="part">
-<div class="turn"><span>第 3 棒　原因與結論</span><span>2:55 – 4:40</span></div>
-<section class="beat" data-start="175"><div class="where"><time>2:55</time><span class="loc">海報 06</span></div>
-            <div>
-<h2>第一題怎麼影響追問</h2>
-<p class="point">圖 5｜指紅藍兩端，再指中間表格的 +18.62</p><div class="lines">
-<p>第一題怎麼影響追問？訓練 LM writer 時，把正解相同的兩題配在一起，模型就偏向跟著第一題的正解走。換成正解相反的題目，偏向也跟著反轉。</p>
-<p>但圖一的 Cued 呢？有笑聲，沒呼吸聲，兩個正解相反，追問卻答得一樣。<b>也可能是存的時候問錯了重點。</b> 寫入時直接給它追問，光這類案例就讓 Qwen 的整體分數淨增約十九個百分點。</p></div>
-            <p class="cue">LM 訓練配對能翻轉偏向。Cued 兩個首題真值相反，追問回答不變。改用目標問題，這類案例對 Qwen 整體淨貢獻約 19 個百分點。</p></div>
+<div class="turn"><span>第 3 棒　分析與結論</span><span>3:05 – 5:00</span></div>
+<section class="beat" data-start="185">
+  <div class="where"><time>3:05</time><span class="loc">海報 06</span></div>
+  <div>
+    <h2>首題怎麼影響追問</h2>
+    <p class="point">指圖 5，再回指圖 1 的前兩列</p>
+    <div class="lines">
+      <p>模型會不會被第一題帶著走？我們保留每題原本的正確答案，只改訓練時哪份筆記配給哪個問題。把正解相同的兩題配在一起練，追問就傾向跟著首題的正解走。配成相反的，方向也跟著反過來了。</p>
+      <p>可是再看錄音 A。有笑聲、沒有呼吸聲，兩題正解相反，後來問敲門卻都答沒有。<b>你叫我從兩個「沒有」裡面挑，我怎麼挑得出「有」？</b></p>
+      <p>所以我們讓同一個 Cued 改看追問，重新做筆記。把 Qwen 的全部試次換算成一百對，光是這類情況就淨多答對約十九對。另一個模型就沒那麼明確。</p>
+    </div>
+    <p class="cue">配對能翻轉偏向。兩個「沒有」怎麼挑出「有」？Cued 改看追問，這類案例讓 Qwen 每百對淨多答對約 19 對。</p>
+  </div>
 </section>
-<section class="beat" data-start="215"><div class="where"><time>3:35</time><span class="loc">海報 06</span></div>
-            <div>
-<h2>多練追問就夠了嗎</h2>
-<p class="point">圖 6｜沿橫軸向右、縱軸向上，指兩顆綠星</p><div class="lines">
-<p>那讓 LM writer 多練追問呢？越往右，原題答得越好，越往上，追問答得越好。我們試了七種比例。Qwen 可以提高追問分數，但會犧牲原題。MiDashengLM 的追問一直不到百分之九。<b>右上角兩顆綠星都是 Fixed。</b></p></div>
-            <p class="cue">右是原題，上是追問。七種比例。Qwen 有取捨，MiDashengLM 追問低於 9%。兩顆綠星。</p></div>
+<section class="beat" data-start="235">
+  <div class="where"><time>3:55</time><span class="loc">海報 06</span></div>
+  <div>
+    <h2>多練追問有用嗎</h2>
+    <p class="point">指圖 6 的灰線與綠色星號</p>
+    <div class="lines">
+      <p>那多練一點換題，有沒有用？這張圖往右是原題好，往上是追問好。Qwen 的追問進步了，原題卻也掉了。另一個模型的灰線一直在百分之九以下。<b>綠色的 Fixed 在兩張圖都靠近右上角。</b></p>
+    </div>
+    <p class="cue">向右看原題，向上看追問。Qwen 有取捨，另一個模型低於 9%。綠星都靠近右上。</p>
+  </div>
 </section>
-<section class="beat" data-start="240"><div class="where"><time>4:00</time><span class="loc">海報 07</span></div>
-            <div>
-<h2>換到自然錄音</h2>
-<p class="point">先指上表 Wide，再指下表 No 與 Yes</p><div class="lines">
-<p>換成沒練過的聲音名稱呢？我們用完整特徵寫成四個向量，叫做 Wide。兩邊都比 Fixed 高。</p>
-<p>再用人工標註調整，測一百段自然錄音。<b>這批十次訓練，只有 MiDashengLM 通過全部標準。</b> Qwen 則在另一批三十次訓練中通過。</p></div>
-            <p class="cue">Wide 用完整特徵，仍存四個向量。人工標註調整後測 100 段。十次只有 MiDashengLM 達標，Qwen 在另一批三十次達標。</p></div>
+<section class="beat" data-start="255">
+  <div class="where"><time>4:15</time><span class="loc">海報 07</span></div>
+  <div>
+    <h2>陌生聲音與自然錄音</h2>
+    <p class="point">指右下兩張表</p>
+    <div class="lines">
+      <p>換成 Writer 沒練過的聲音類別，兩邊分數都掉了。我們改用完整維度的聲音特徵做加權平均，最後一樣存四個向量。這就是 Wide，兩邊都補回了一些分數。</p>
+      <p>換到自然錄音，我們用人工標註調整了 Wide。<b>十次新訓練只有 MiDashengLM 通過所有標準。</b>Qwen 在同一批錄音上另做三十次才通過，訓練穩定性還要改善。</p>
+    </div>
+    <p class="cue">新類別掉分，Wide 補回一些。自然錄音另用人工標註調整。十次只 MiDashengLM 達標，Qwen 在另三十次才達標。</p>
+  </div>
 </section>
-<section class="beat" data-start="265"><div class="where"><time>4:25</time><span class="loc">海報 08</span></div>
-            <div>
-<h2>回到那聲敲門</h2>
-<p class="point">指綠色結論，最後看聽眾</p><div class="lines">
-<p>今天問笑聲，下一題可能就問敲門。<b>不知道下一題時，先存聲音，等要回答時再帶入問題。</b> 謝謝大家。</p></div>
-            <p class="cue">笑聲 → 敲門。下一題未知，先存聲音，讀取時再帶入問題。謝謝大家。</p></div>
-</section></div>
+<section class="beat" data-start="285">
+  <div class="where"><time>4:45</time><span class="loc">海報 08</span></div>
+  <div>
+    <h2>收尾</h2>
+    <p class="point">看回聽眾</p>
+    <div class="lines">
+      <p>所以，如果下一題還不知道會問什麼，<b>我們會先把聲音線索存好。</b>第一題問的是笑聲，下一題可能就要靠那四下敲門聲了。謝謝大家。</p>
+    </div>
+    <p class="cue">下一題未知，先把聲音線索存好。從笑聲回到四下敲門聲。謝謝大家。</p>
+  </div>
+</section>
+</div>
 <aside class="notes"><h3>換人與時間</h3>
-<p>三人接力時，01–03、04–05、06–08 各由一人負責。1:35 和 2:55 直接接下一句，全程共用計時器。</p>
-<p>若時間落後，05 省略藍色的兩組數字，07 直接講自然錄音。4:25 請轉到 08 收尾。</p>
-</aside><div class="wrapup">4:40 收尾，留 20 秒。可由一人講全程，或在 1:35、2:55 換人，計時不中斷。</div></div>
+<p>三人接力時，01–03、04–05、06–08 各由一人負責。1:45 和 3:05 交棒，全程共用計時器。</p>
+<p>2:10 移到右上方圖 4，先看灰色短條，再看綠色長條。4:45 開始收尾，5:00 結束。</p>
+</aside><div class="wrapup">全組五分鐘。三人接力時，1:45 和 3:05 換人，計時不中斷。</div></div>
 <div class="qa">
 <section>
 <h2><span>01–03</span> 這項研究的貢獻是什麼？</h2>
@@ -483,7 +533,6 @@ const headers = {
  card: ['五分鐘提示卡','Cue card'],
  qa: ['現場問答','Poster Q&A']
 };
-const labels = [["錄音刪掉以後", "A second question"], ["同一個追問", "Same follow-up"], ["問題何時介入", "When to use the question"], ["怎麼算答對", "What counts as correct?"], ["同樣四個向量，差多少", "Same budget, different scores"], ["第一題怎麼影響追問", "Two ways a cue can matter"], ["多練追問就夠了嗎", "Would more practice help?"], ["換到自然錄音", "Beyond the controlled test"], ["回到那聲敲門", "Back to the knock"]];
 let used = 0, since = null, loop = null, lastBeat = -1;
 const running = () => since !== null;
 const elapsed = () => Math.min(300000, used + (running() ? Math.max(0, Date.now()-since) : 0));
@@ -509,19 +558,27 @@ function stage(force=false) {
   }
   if (left===0) beats[slot].classList.remove('live');
   const phase = left===0 ? text('時間到','Time is up')
-    : t>=280 ? text('保留時間','Buffer')
+    : root.lang==='en' && t>=280 ? 'Buffer'
     : !running() && ms===0 ? text('準備好再開始','Ready to rehearse')
-    : text(...labels[slot])+' · '+beats[slot].querySelector('.loc').textContent;
+    : beats[slot].querySelector("h2").textContent+' · '+beats[slot].querySelector('.loc').textContent;
   if (phase!==get('phase').textContent) get('phase').textContent=phase;
   get('remaining').textContent=clock(left);
   get('remaining').setAttribute('aria-label',text('剩餘 ','Time remaining ')+clock(left));
   get('elapsed').textContent=text('已用 ','Elapsed ')+clock(t)+' / 5:00';
   get('go').textContent=running()?text('暫停','Pause'):t>=300?text('再練一次','Restart'):ms>0?text('繼續','Resume'):text('開始','Start');
-  document.body.classList.toggle('ending',t>=265);
+  document.body.classList.toggle('ending',slot===beats.length-1);
   root.style.setProperty('--bar',t/3+'%');
 }
 function refresh(){
   const mode=root.dataset.view;
+  const article=document.querySelector('article[lang="'+root.lang+'"]');
+  const marks=[...article.querySelectorAll('.beat')].slice(1).map(b=>Number(b.dataset.start));
+  if(root.lang==='en')marks.push(280);
+  document.querySelector('.track').replaceChildren(...marks.map(time=>{
+    const mark=document.createElement('i');
+    mark.style.left=time/3+'%';
+    return mark;
+  }));
   tabs.forEach(b=>b.setAttribute('aria-pressed',String(mode===b.dataset.mode)));
   get('printtitle').textContent=text(...headers[mode])+' · '+'When to Bind a Question to Audio Memory';
   get('switch').textContent=text('English','中文');
